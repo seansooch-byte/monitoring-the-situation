@@ -8932,3 +8932,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-11-28-05 (Netanyahu and Eisenkot reactions, USGS or Caltech posts); six ids joined the watch list, plan rebuilt for 22Z. For the next story pass: the Taliban story still cites a post X cannot find; re-check older live stories; the Trump "Super Intelligence" SEC claim.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-28T22:20Z
+- Captures read: 2200Z on 11-28. Last read: 2200Z.
+- X's check: 2200Z 135 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier mismatches and the missing Taliban post (2126348304875139216) stand as logged. Build warns of the same four story-cited posts X has not confirmed.
+- Pulse: 38 items in the file, 33 on the front (1 new, 3 dropped; the build holds 5 back as second posts from one account). New: Fortnite chapters ending (ShiinaBR, gaming). Dropped as older than 36 hours: Farage (world), Police Scotland (justice), GTA 6 "nothing to do" post (gaming). Capture field moved to 2200Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Netanyahu's own Hebrew post (the capture text is cut off before the offer, so I cannot say what it says; the BRICSinfo item stays); Musk posts (account already placed); Kalshi post on a fund and Claude (claim unchecked); Passan's Blue Jays signing (sports full); the foster-kids Trump accounts posts (for a story pass); the Hasan Piker dog post (unchecked claim about a person); earlier skips as before.
+- Requests: none added or removed; one id joined the watch list, plan rebuilt for 23Z. For the next story pass: the Taliban story still cites a post X cannot find; the LA earthquake against USGS; Netanyahu offer reactions.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

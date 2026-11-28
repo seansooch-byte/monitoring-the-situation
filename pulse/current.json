@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-28T21:14:50Z",
-  "capture": "2026-11-28T2100Z",
+  "updated_at": "2026-11-28T22:14:40Z",
+  "capture": "2026-11-28T2200Z",
   "items": [
     {
       "id": "2126279085215391931",
@@ -30,12 +30,6 @@
       ]
     },
     {
-      "id": "2126228217077932094",
-      "desk": "world",
-      "line": "Nigel Farage, leader of Reform UK, announces a Reform policy to abolish hospital car parking charges and calls the charges cruel. The post is a party announcement. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2126325372665114876",
       "desk": "music",
       "line": "PopBase says the AI-generated song \"The Adult I Dreamed of\" by MEOMERU has achieved a Perfect All-Kill, topping all major streaming platforms' daily and real-time charts. Not checked here.",
@@ -52,11 +46,6 @@
       "desk": "ai",
       "line": "Elon Musk says Grok keeps getting better. Grok, the model that gathers this site's posts, is made by xAI, a company in this post.",
       "also": []
-    },
-    {
-      "id": "2126249969443029474",
-      "desk": "justice",
-      "line": "Police Scotland says it has a pop-up at a Glasgow shopping centre today to challenge controlling behaviours that can be part of domestic abuse, under the slogan \"You wouldn’t wear it. So why do it?\""
     },
     {
       "id": "2126281598517576049",
@@ -127,11 +116,6 @@
       "id": "2126290276268249115",
       "desk": "offbeat",
       "line": "A user posts two photos of a dog breed they call the most ridiculous looking dog they came across while reading about breeds."
-    },
-    {
-      "id": "2126238071762886808",
-      "desk": "gaming",
-      "line": "A user says there is nothing to do after finishing GTA 6, and that money cannot be spent on cars, properties, planes, boats or stocks. This is one player’s opinion."
     },
     {
       "id": "2126366620679598168",
@@ -243,6 +227,12 @@
       "id": "2126712640819147256",
       "desk": "world",
       "line": "BRICSinfo, an aggregator account, posts that Netanyahu agrees to form a unity government with Gadi Eisenkot as prime minister first and himself as alternate. Euronews describes it as an offer, with the two due to meet on Sunday; see the story.",
+      "also": []
+    },
+    {
+      "id": "2126773042454151310",
+      "desk": "gaming",
+      "line": "ShiinaBR, a Fortnite news account, posts that Fortnite chapters are ending in December. It quotes a line saying \"the epic conclusion of all Fortnite Chapters begins December 5.\" Not checked here.",
       "also": []
     }
   ]
