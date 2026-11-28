@@ -8882,3 +8882,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; the Reuters bank post and the Daily Mail Taliban post joined the watch list, the Arknights id left it, plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-28T17:25Z
+- Captures read: 1707Z on 11-28. Last read: 1707Z.
+- X's check: 1707Z 101 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches stand as logged. The build now warns that the Daily Mail Taliban post (2126348304875139216) is missing on X; story 2026-11-27-taliban-balkh-women-names-bibi cites it. Two older story-cited posts remain unconfirmed (2117537320392130634 missing, 2119523308580511928 withheld).
+- Pulse: 34 items in the file, 30 on the front (0 new, 2 dropped; the build holds 4 back as second posts from one account). Dropped: the SportsCenter Bills post (past 36 hours); the Daily Mail Taliban post (X no longer finds it). Capture field moved to 1707Z. Nothing in 1707Z was both new and clear enough to add.
+- Added: none. Updated: none (pulse pass).
+- Left out: Luka Doncic and fan clips (a fan, a private person); Captain X and NBC ad posts (point not clear from the post); China death sentence (aggregator, desk full); Musk, Tupac, anime, NFL repeats, medical and private-individual posts (as before).
+- Requests: none added or removed; the Bills id came off the watch list, plan rebuilt for 18Z. For the next story pass: the Taliban story cites a post X cannot find; recheck its citations and sources.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
