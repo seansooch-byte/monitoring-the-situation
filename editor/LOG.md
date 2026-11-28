@@ -8912,3 +8912,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; the four new ids joined the watch list, plan rebuilt for 20Z. For the next story pass: the Taliban story still cites a post X cannot find; the LA earthquake is unchecked against USGS.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-28T20:35Z
+- Captures read: 2002Z on 11-28. Last read: 2002Z.
+- X's check: 2002Z 120 confirmed, 0 missing, 0 mismatched, 0 withheld. The Daily Mail Taliban post (2126348304875139216) is still missing on X, as logged. Build warns of the same four story-cited posts X has not confirmed (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126348304875139216).
+- Pulse: 39 items in the file, 34 on the front (4 new, 1 replaced; the build holds 5 back as second posts from one account). New: LAX earthquake clip (airlinevideos, disaster, replaces the PopBase copy; Earthquake2day and Fox News attached in `also`), Pentagon UFO files (Fox News US, defense), Starlink rescue in Argentina (DogeDesigner, tech), 23-hour US stock trading (NoLimit, markets). Capture field moved to 2002Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: the elevator assault clip and the Target card-pack clip (private individuals); an I'm a Celeb tabloid post and a rap-video joke (slur, tabloid); Starlink post by Musk (account already placed); Trump "Super Intelligence" SEC post (WatcherGuru already holds a place); GTA 6 and Claude joke posts (point unclear or profane); earlier skips as before.
+- Requests: none added or removed; six ids joined the watch list, plan rebuilt for 21Z. For the next story pass: the LA earthquake magnitude differs between posts (5.2 vs M4.7), check USGS; the Pentagon UFO release is unchecked; the Taliban story still cites a post X cannot find.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-28T19:18:55Z",
-  "capture": "2026-11-28T1906Z",
+  "updated_at": "2026-11-28T20:14:54Z",
+  "capture": "2026-11-28T2002Z",
   "items": [
     {
       "id": "2126279085215391931",
@@ -195,12 +195,6 @@
       "also": []
     },
     {
-      "id": "2126734466110672963",
-      "desk": "disaster",
-      "line": "PopBase, a pop culture account, says a 5.2 magnitude earthquake was just felt in the Los Angeles area. The post gives no source. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2126441228871045551",
       "desk": "business",
       "line": "PopBase, a pop culture account, says Silly Bandz, the stretchy wristband brand, is shutting down after 18 years and will stop operating this Sunday. Not checked here.",
@@ -216,6 +210,33 @@
       "id": "2126419089040007626",
       "desk": "internet",
       "line": "A user posts a joke that using second person or first person phrasing in a Google search is a sign of age.",
+      "also": []
+    },
+    {
+      "id": "2126731809543311456",
+      "desk": "disaster",
+      "line": "AIRLINE VIDEOS, an account that streams live cameras at Los Angeles airport, posts a 43-second clip it says shows a 5.2 magnitude earthquake shaking the airport. Another account, Earthquake2day, says the quake was M4.7 and was first flagged at 5.2 by ShakeAlert. Not checked against USGS here.",
+      "also": [
+        "2126743731768537162",
+        "2126738010473394364"
+      ]
+    },
+    {
+      "id": "2126647728411419030",
+      "desk": "defense",
+      "line": "Fox News US says the Pentagon has released 40 declassified UFO files and three military videos it had not shown before. The post links to the files. I did not open them, so the details are not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126735163610874366",
+      "desk": "tech",
+      "line": "DogeDesigner, a pro-Musk account, says Starlink let five people, including a child, call for help after two trucks were trapped in snow on a mountain road in Neuquén, Argentina, with no mobile signal. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126733501458219121",
+      "desk": "markets",
+      "line": "NoLimit, a markets account, says US stocks will trade 23 hours a day, five days a week from December 6, with Nasdaq and NYSE Arca open from 9 PM ET Sunday to 8 PM ET Friday. Not checked here.",
       "also": []
     }
   ]
