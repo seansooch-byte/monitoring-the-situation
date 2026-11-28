@@ -8902,3 +8902,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; the two dropped ids came off the watch list, plan rebuilt for 19Z. For the next story pass: the Taliban story cites a post X cannot find.
 - Shipped: yes, commit 0361bd00, live audit clean.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-28T19:20Z
+- Captures read: 1906Z on 11-28. Last read: 1906Z.
+- X's check: 1906Z 89 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches stand as logged. Build warns of the same four story-cited posts X has not confirmed (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126348304875139216).
+- Pulse: 36 items in the file, 30 on the front (4 new, 0 dropped; the build holds 6 back as second posts from one account). New: LA earthquake (PopBase, disaster), Silly Bandz (PopBase, business), Starship 42 catch video (science), a Google-phrasing joke (internet). Capture field moved to 1906Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Michael Dell's Trump Account post (reads as a call to claim accounts; for a story pass); Tupac, Luka Doncic and fan clips, Hunter Schafer, medical and private-individual posts (as before); Fox Air Force hack post (Reuters origin already on the pulse); Voyager post (a user's claim, not checked).
+- Requests: none added or removed; the four new ids joined the watch list, plan rebuilt for 20Z. For the next story pass: the Taliban story still cites a post X cannot find; the LA earthquake is unchecked against USGS.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

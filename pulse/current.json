@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-28T18:14:29Z",
-  "capture": "2026-11-28T1800Z",
+  "updated_at": "2026-11-28T19:18:55Z",
+  "capture": "2026-11-28T1906Z",
   "items": [
     {
       "id": "2126279085215391931",
@@ -192,6 +192,30 @@
       "id": "2126656770705699066",
       "desk": "markets",
       "line": "World Liberty Financial (WLFI) says Binance automatically closed WLFI perpetual futures positions overnight on both sides, and that some users report profitable positions settled as losses. It says Binance runs those markets and WLFI had no involvement. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126734466110672963",
+      "desk": "disaster",
+      "line": "PopBase, a pop culture account, says a 5.2 magnitude earthquake was just felt in the Los Angeles area. The post gives no source. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126441228871045551",
+      "desk": "business",
+      "line": "PopBase, a pop culture account, says Silly Bandz, the stretchy wristband brand, is shutting down after 18 years and will stop operating this Sunday. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126365272923881933",
+      "desk": "science",
+      "line": "A user posts a 95-second video they made by combining onboard, tower and ground camera footage of the Starship 42 catch with audio from the SpaceX livestream.",
+      "also": []
+    },
+    {
+      "id": "2126419089040007626",
+      "desk": "internet",
+      "line": "A user posts a joke that using second person or first person phrasing in a Google search is a sign of age.",
       "also": []
     }
   ]
