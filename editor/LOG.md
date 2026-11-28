@@ -8942,3 +8942,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; one id joined the watch list, plan rebuilt for 23Z. For the next story pass: the Taliban story still cites a post X cannot find; the LA earthquake against USGS; Netanyahu offer reactions.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-28T23:20Z
+- Captures read: 2303Z on 11-28. Last read: 2303Z.
+- X's check: 2303Z 91 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier mismatches and the missing Taliban post (2126348304875139216) stand as logged. Build warns of the same four story-cited posts X has not confirmed.
+- Pulse: 38 items in the file, 33 on the front (2 new, 2 dropped; the build holds 5 back as second posts from one account). New: BBC licence fee for streaming viewers (PolitlcsUK, world, marked not checked), Palmeiras Copa Libertadores win (Fabrizio Romano, sports). Dropped at 36 hours: Reuters Air Force breach (defense), Jake Kozloski Claude audit (ai). Capture field moved to 2303Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Mourinho posts (Romano already placed); Valkyrae and NickEh30 GTA 6 post (streamer dispute, not needed); Jeremiah Smith touchdown (sports full); Netanyahu's own Hebrew post (BRICSinfo item stays); the Cruz and Schmitt posts (foster-kids Trump accounts and USAID, for a story pass); Rupert Lowe Southampton post (claims about a crime, unchecked).
+- Requests: none added or removed; two ids joined the watch list, plan rebuilt for 00Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the Taliban story still cites a post X cannot find.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
