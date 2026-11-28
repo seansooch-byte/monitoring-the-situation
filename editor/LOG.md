@@ -8892,3 +8892,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; the Bills id came off the watch list, plan rebuilt for 18Z. For the next story pass: the Taliban story cites a post X cannot find; recheck its citations and sources.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-28T18:25Z
+- Captures read: 1800Z on 11-28. Last read: 1800Z.
+- X's check: 1800Z 144 confirmed, 1 missing (the Daily Mail Taliban post, 2126348304875139216, already known), 0 mismatched, 0 withheld. Earlier mismatches stand as logged. Build warns of four story-cited posts X has not confirmed (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126348304875139216).
+- Pulse: 32 items in the file, 28 on the front (0 new, 2 dropped; the build holds 4 back as second posts from one account). Dropped: two items past 36 hours (science 2126186615043498354, world 2126195279603085535). Capture field moved to 1800Z. Nothing in 1800Z was both new and large enough to add; the Man Utd record post is sports, which is already full.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new beyond earlier passes' reasons.
+- Requests: none added or removed; the two dropped ids came off the watch list, plan rebuilt for 19Z. For the next story pass: the Taliban story cites a post X cannot find.
+- Shipped: yes, commit 0361bd00, live audit clean.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
