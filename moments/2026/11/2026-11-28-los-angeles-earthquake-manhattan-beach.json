@@ -1,0 +1,28 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-11-28-los-angeles-earthquake-manhattan-beach",
+  "title": "Magnitude 5.0 earthquake off Manhattan Beach shakes Los Angeles and LAX",
+  "dek": "A quake off the Los Angeles coast broke windows at the airport on a holiday travel weekend. Posts gave different magnitudes within hours.",
+  "desks": ["disaster"],
+  "standing": "established",
+  "started_at": "2026-11-28T17:30:00Z",
+  "updated_at": "2026-11-28T21:30:00Z",
+  "what": [
+    "Fox Weather reports a magnitude 5.0 earthquake at 9:30 a.m. Pacific time on Saturday 28 November 2026, about four miles off the coast of Manhattan Beach in Los Angeles County. It gives the depth as about 7.6 miles and says all analysis is preliminary.",
+    "Fox Weather says no major damage was reported, though some windows shattered at LAX Terminal 7, and that a flight preparing to land aborted its approach. It says no tsunami warning, advisory, watch or threat was issued. It lists at least 12 aftershocks of magnitude 2.5 or more, including a 4.5 at 11:41 a.m. Pacific time.",
+    "Caltech's Seismological Laboratory, quoted by Fox Weather, says more earthquakes are possible and expected in the coming days, most of them smaller.",
+    "Posts disagreed on the numbers. RT's post says 5.2. A post by the account Earthquake2day, attached to a pulse item, says M4.7 and says an early alert read 5.2. PopCrave says 5.0 with aftershocks up to 4.6. Eric Daugherty posted at about 11:50 a.m. Pacific time that a second 5.0 quake had struck. Fox Weather's list shows the 4.5 aftershock at 11:41 a.m., which fits that moment, and I found no source for a second 5.0. I could not open the USGS event page, so the figures here rest on Fox Weather's reading of USGS."
+  ],
+  "why": "The quake hit near one of the busiest airports in the country on a holiday weekend, and live airport cameras caught the shaking. Early alert numbers, later revised, were repeated by accounts that posted fast.",
+  "next": "The USGS event page for the final magnitude, and any damage reports from the Office of Emergency Services.",
+  "posts": [
+    { "id": "2126731809543311456", "role": "origin" },
+    { "id": "2126738010473394364", "role": "voice" },
+    { "id": "2126734630716076336", "role": "voice" },
+    { "id": "2126771219945099515", "role": "voice" },
+    { "id": "2126766145030041795", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Fox Weather: Magnitude 5.0 earthquake jolts Southern California coast near Manhattan Beach as aftershocks follow", "url": "https://www.foxweather.com/weather-news/earthquakes-shake-los-angeles-no-tsunami-danger" }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-11-28T20:14:54Z",
+  "updated_at": "2026-11-28T21:15:02Z",
   "requests": [
     {
       "id": "r-2026-11-28-01",
@@ -25,6 +25,12 @@
       "kind": "search",
       "post": null,
       "ask": "Posts defending Gavin Newsom's commutation of 548 California death sentences, from his office, from death penalty opponents or from his supporters, since 20 November."
+    },
+    {
+      "id": "r-2026-11-28-05",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from Netanyahu, Gadi Eisenkot or their parties about the 28 November rotation offer and the Sunday meeting, and any posts from the USGS or Caltech about the Manhattan Beach earthquake."
     }
   ]
 }

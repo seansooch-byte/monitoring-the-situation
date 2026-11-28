@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-28T20:14:54Z",
-  "capture": "2026-11-28T2002Z",
+  "updated_at": "2026-11-28T21:14:50Z",
+  "capture": "2026-11-28T2100Z",
   "items": [
     {
       "id": "2126279085215391931",
@@ -215,7 +215,7 @@
     {
       "id": "2126731809543311456",
       "desk": "disaster",
-      "line": "AIRLINE VIDEOS, an account that streams live cameras at Los Angeles airport, posts a 43-second clip it says shows a 5.2 magnitude earthquake shaking the airport. Another account, Earthquake2day, says the quake was M4.7 and was first flagged at 5.2 by ShakeAlert. Not checked against USGS here.",
+      "line": "AIRLINE VIDEOS, an account that streams live cameras at Los Angeles airport, posts a clip it says shows a 5.2 magnitude earthquake. Earthquake2day says M4.7. Fox Weather reports 5.0, citing preliminary USGS data. See the story.",
       "also": [
         "2126743731768537162",
         "2126738010473394364"
@@ -237,6 +237,12 @@
       "id": "2126733501458219121",
       "desk": "markets",
       "line": "NoLimit, a markets account, says US stocks will trade 23 hours a day, five days a week from December 6, with Nasdaq and NYSE Arca open from 9 PM ET Sunday to 8 PM ET Friday. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126712640819147256",
+      "desk": "world",
+      "line": "BRICSinfo, an aggregator account, posts that Netanyahu agrees to form a unity government with Gadi Eisenkot as prime minister first and himself as alternate. Euronews describes it as an offer, with the two due to meet on Sunday; see the story.",
       "also": []
     }
   ]

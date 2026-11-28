@@ -8922,3 +8922,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; six ids joined the watch list, plan rebuilt for 21Z. For the next story pass: the LA earthquake magnitude differs between posts (5.2 vs M4.7), check USGS; the Pentagon UFO release is unchecked; the Taliban story still cites a post X cannot find.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-28T21:35Z
+- Captures read: 2100Z on 11-28. Last read: 2100Z.
+- X's check: 2100Z 102 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier mismatches and the missing Taliban post (2126348304875139216) stand as logged. Build warns of the same four story-cited posts X has not confirmed.
+- Pulse: 40 items in the file, 35 on the front (1 new, 0 dropped; the build holds 5 back as second posts from one account). New: Netanyahu rotation offer (BRICSinfo, world). Changed: the LA earthquake line now carries Fox Weather's 5.0. Capture field moved to 2100Z.
+- Added: 2026-11-28-los-angeles-earthquake-manhattan-beach (disaster), 2026-11-28-netanyahu-offers-eisenkot-first-turn (world). Updated: none. I did not do step 4 (re-checking older live stories at their sources) this pass.
+- Left out: Ohio State v Michigan and the Qatar GP pole (sports is full; I could not find a source for the Ohio State score); the NYPD "sewerpeople" post, the Pentagon UFO and mammography posts (unchecked); the Target card-pack clip (private individual); earlier skips as before.
+- Requests: added r-2026-11-28-05 (Netanyahu and Eisenkot reactions, USGS or Caltech posts); six ids joined the watch list, plan rebuilt for 22Z. For the next story pass: the Taliban story still cites a post X cannot find; re-check older live stories; the Trump "Super Intelligence" SEC claim.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
