@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T05:40:00Z",
-  "capture": "2026-11-29T0502Z",
+  "updated_at": "2026-11-29T06:14:17Z",
+  "capture": "2026-11-29T0606Z",
   "items": [
     {
       "id": "2126531025568215040",
@@ -24,12 +24,6 @@
       "also": [
         "2126521906195271686"
       ]
-    },
-    {
-      "id": "2126375103780839453",
-      "desk": "sports",
-      "line": "Formula 1's official account posts a video it calls a look at \"that Lewis/Max moment\", tagged #QatarGP. The post does not say what happened in it.",
-      "also": []
     },
     {
       "id": "2126391485834916182",
@@ -71,12 +65,6 @@
       "id": "2126776376938094706",
       "desk": "sports",
       "line": "FOX Sports posts a 14-second video of Ohio State coach Ryan Day, which it calls his mic-drop moment after the team's 45-0 win over Michigan.",
-      "also": []
-    },
-    {
-      "id": "2126376500584702103",
-      "desk": "ideas",
-      "line": "Elon Musk, replying to John Arnold and Paul Graham, says his observation is that giving money to \"non-profits\" rarely helps people and often hurts civilization by building a bureaucracy that cares only about getting more money. That is his opinion. Not checked here.",
       "also": []
     },
     {
@@ -216,6 +204,12 @@
       "id": "2126763233084399945",
       "desk": "gaming",
       "line": "KickChamp, a streaming news account, says the streamer NickEh30 derailed a train with a bulldozer in GTA 6, and posts a 60-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126893489006797243",
+      "desk": "science",
+      "line": "Elon Musk, quoting another post, says the Russians reached orbit first, but only Americans have walked on the Moon. The post he quotes is not shown here, and his claim is not checked here.",
       "also": []
     }
   ]

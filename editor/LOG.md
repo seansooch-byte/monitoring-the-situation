@@ -9013,3 +9013,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; five ids joined the watch list (95), plan rebuilt for 06Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the SpaceX and Iran Starlink claim; Mike Love's death is on Variety's word only here.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T06:20Z
+- Captures read: 0606Z on 11-29. Last read: 0606Z.
+- X's check: 0606Z 11 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs still show 1 missing (1800Z on 11-28) and mismatches (1600Z on 11-28: 1; 0008Z: 2; 0400Z: 1); ids are in the tool output. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 34 items in the file, 32 on the front (1 new, 2 dropped; the build holds 2 back as second posts from one account). New: Elon Musk's Moon post (science; held off the front behind his larger post, stands on the science page). Dropped past 36 hours: the F1 Lewis/Max video, Elon Musk's non-profits reply. Capture field moved to 0606Z. Quiet: medicine, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: the new F1 Lewis tease (account already on the pulse, small); Elon Musk "That's what she said" quote (no words to say what it is about); Osint613 and Variety second Mike Love posts (already on the pulse); Reuters Kabayel, Uber driver and Samsung posts (account cap, small; the Minnesota post concerns an assault victim, unchecked); crypto ETF and AI-agents-cracking-Bitcoin posts (small, unchecked claims).
+- Requests: none added or removed; one id joined the watch list, plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
