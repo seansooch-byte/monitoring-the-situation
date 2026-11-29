@@ -9153,3 +9153,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; Rodgers post joined the watch list and PopCrave left it, plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T20:20Z
+- Captures read: 2000Z on 11-29. Last read: 2000Z.
+- X's check: 2000Z 49 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 45 items (3 new, 2 dropped). New: Musk's KarenBench post (ai), Michael Dell on unclaimed investment accounts (business, which had no item), Polymarket on the alien-colonisation warning (offbeat). Dropped: Reuters Pakistan troops headline (small; defense keeps three others), comfortcafex profile-picture prompt (small). Nothing aged past 36 hours; the GTAVI_mana item will next pass. The build holds back two posts under the one-account rule (elonmusk, polymarket). Capture field moved to 2000Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: JoshuaBarzon college degree post (link only, point unclear); Cumon54321 video (no description); RT_com, CollinRugg, Nobleboy_x, meelah__b (private individual flag); Schefter, RapSheet and Kurt Benkert Rodgers posts (sports already carries Schultz's); RookieWatxh interview (no description); weloveghana042 strike clip (a person being struck); Musk "Working as intended", "Money-laundering" and USAID posts (point unclear or unconfirmed); Nicki Minaj reply; sweis (link only).
+- Requests: none added or removed; watch list rebuilt (4 ids joined, 7 left), plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

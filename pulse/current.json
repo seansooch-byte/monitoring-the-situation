@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T19:25:00Z",
-  "capture": "2026-11-29T1905Z",
+  "updated_at": "2026-11-29T20:15:00Z",
+  "capture": "2026-11-29T2000Z",
   "items": [
     {
       "id": "2126776376938094706",
@@ -119,11 +119,6 @@
       "line": "Unusual Whales, a markets and news account, posts that AI labs are \"sitting on 'bombshell' revelations that could cause global chaos,\" citing the Guardian. The post gives no detail. Not checked here."
     },
     {
-      "id": "2126966939213853009",
-      "desk": "defense",
-      "line": "Reuters reports that Pakistan has deployed troops in Saudi Arabia, citing the Pakistani army. The post is only a headline and a link. Not checked here."
-    },
-    {
       "id": "2126678057763438780",
       "desk": "world",
       "line": "New York Times columnist Nicholas Kristof says he visited South Sudan and found clinics short of medicine and graveyards filling because of aid cuts he blames on Elon Musk, and invites Musk to travel there with him. The post links his column. Not checked here.",
@@ -163,12 +158,6 @@
       "id": "2126735372214514157",
       "desk": "politics",
       "line": "An account called Alex posts a 23-second clip it says shows Hillary Clinton calling data centers in space \"crazy talk\", and asks readers whether they side with Elon Musk or with her. The post does not say where or when she spoke. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126752439777038674",
-      "desk": "internet",
-      "line": "A user called a posts the prompt \"Your pfp is you in your next life\", a profile-picture game for replies.",
       "also": []
     },
     {
@@ -271,6 +260,24 @@
       "id": "2126904055368950266",
       "desk": "life",
       "line": "Complex posts a quote it attributes to the actor Nia Long: \"If I text you & you take a day to reply, I'm never talking to you again.\""
+    },
+    {
+      "id": "2126787897961648383",
+      "desk": "ai",
+      "line": "Elon Musk suggests someone should build a \"KarenBench\" for AI, to measure how much of a Karen any given super intelligence is.",
+      "also": []
+    },
+    {
+      "id": "2126800841780638024",
+      "desk": "business",
+      "line": "Michael Dell says over 90% of the 25 million investment accounts he and his wife Susan funded remain unclaimed, and asks parents to claim their child's account. He says the money is invested in the S&P 500. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126777023741776041",
+      "desk": "offbeat",
+      "line": "Polymarket posts that a former U.S. weapons contractor, named as Gary Moshier, warns that aliens are preparing to colonize Earth. The post offers no evidence. Not checked here.",
+      "also": []
     }
   ]
 }
