@@ -8983,3 +8983,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-11-29-01 (NBC ad reactions on the record) and r-2026-11-29-02 (Take-Two, Anthropic, GitHub statements; build frame rates). None answered yet, none removed. Watch list is 88 ids; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T03:40Z
+- Captures read: 0303Z on 11-29. Last read: 0303Z.
+- X's check: 0303Z 105 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier mismatches and the missing Taliban post stand as logged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 36 items in the file, 32 on the front (1 new, 4 dropped; the build holds 4 back as second posts from one account). New: FOX Sports on Ryan Day after the Ohio State win (sports). Dropped at or near 36 hours: PopBase AI song (music), Tupac clip (music), Hollow Knight Silksong trailer (gaming), NFL Mic'd Up Caleb Williams (sports). Music is now thin on the pulse. Capture field moved to 0303Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Jared Polis Trump accounts post (urges readers to open accounts, a financial recommendation); Luka Doncic fan clips (show a fan); Ohio State banner about Sherrone Moore (a named person's court case); Loomer bike shop post (names a business, unchecked); settlers and reporter post (non-English, unchecked); Man United relegation claim; XFreeze on Google and Anthropic compute (speculation).
+- Requests: none added or removed; one id joined the watch list, plan rebuilt for 04Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the SpaceX and Iran Starlink claim.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

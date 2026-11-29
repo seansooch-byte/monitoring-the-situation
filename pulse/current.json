@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T02:40:00Z",
-  "capture": "2026-11-29T0204Z",
+  "updated_at": "2026-11-29T03:40:00Z",
+  "capture": "2026-11-29T0303Z",
   "items": [
     {
       "id": "2126362766818623807",
@@ -16,12 +16,6 @@
       "also": [
         "2126632285185204499"
       ]
-    },
-    {
-      "id": "2126325372665114876",
-      "desk": "music",
-      "line": "PopBase says the AI-generated song \"The Adult I Dreamed of\" by MEOMERU has achieved a Perfect All-Kill, topping all major streaming platforms' daily and real-time charts. Not checked here.",
-      "also": []
     },
     {
       "id": "2126364062191956112",
@@ -42,11 +36,6 @@
       "also": [
         "2126521906195271686"
       ]
-    },
-    {
-      "id": "2126338145348431874",
-      "desk": "gaming",
-      "line": "Team Cherry, the studio behind Hollow Knight, posts a trailer for \"Hollow Knight: Silksong - Sea of Sorrow\" and says it releases on December 11, alongside three games by other developers."
     },
     {
       "id": "2126375103780839453",
@@ -83,11 +72,6 @@
       ]
     },
     {
-      "id": "2126329415349235973",
-      "desk": "music",
-      "line": "A fan account posts a video it says shows Tupac Shakur's comments about the rap duo Mobb Deep, and says the room was shaken. The date and setting of the clip were not checked here."
-    },
-    {
       "id": "2126366620679598168",
       "desk": "entertainment",
       "line": "A user posts a video they say shows the audience reaction to \"the Squish\" at the world premiere of Hoppers."
@@ -107,9 +91,9 @@
       "also": []
     },
     {
-      "id": "2126336616906080681",
+      "id": "2126776376938094706",
       "desk": "sports",
-      "line": "The NFL posts a clip from its Week 12 \"Mic’d Up\" show on X. It says Caleb Williams lived up to his \"Ice\" nickname in the clutch.",
+      "line": "FOX Sports posts a 14-second video of Ohio State coach Ryan Day, which it calls his mic-drop moment after the team's 45-0 win over Michigan.",
       "also": []
     },
     {
