@@ -9173,3 +9173,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list rebuilt (67 ids), plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. One npm test run failed on a pulse line over 320 characters; I shortened it and it passed 162 of 162.
+
+## 2026-11-29T22:30Z
+- Captures read: 2202Z on 11-29. Last read: 2202Z.
+- X's check: 2202Z 124 confirmed, 0 missing, 1 mismatched (2127002760273178783, findyourmonkey_: the record has an extra "#gta6" tag; not used), 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 45 items (4 new, 4 dropped). New: The Spectator Index on Sánchez losing office (politics, unconfirmed), Forbes on its charged 30 Under 30 listees (business), beewIw on asking Google questions (internet), chart data on the GTA VI soundtrack (music). Dropped: espn and BleacherReport (sports keeps three), DiscussingFilm (entertainment keeps three), PeterObi (world keeps six). Capture field moved to 2202Z. The build holds back one post under the one-account rule (elonmusk).
+- Added: none. Updated: none (pulse pass).
+- Left out: Inevitablewest on Sánchez (insulting framing); Musk USAID posts and mazemoore (unconfirmed); ManCity "club statement" (content not in the post); insiderwave 23-hour trading (a story already covers it); Eli Dicken post (a named private person). For a story pass: the Sánchez result in the Spain election story, and the Musk RSA claim (unusual_whales, Polymarket).
+- Requests: none added or removed (no answers in the captures); watch list rebuilt (64 ids), plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. A scratch file .tmp-load.cjs of mine is left untracked in the repo because I could not delete it without approval; it is not committed.
