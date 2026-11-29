@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T11:30:00Z",
-  "capture": "2026-11-29T1100Z",
+  "updated_at": "2026-11-29T12:11:25Z",
+  "capture": "2026-11-29T1201Z",
   "items": [
     {
       "id": "2126531025568215040",
@@ -10,11 +10,6 @@
       "also": [
         "2126632285185204499"
       ]
-    },
-    {
-      "id": "2126469293093314656",
-      "desk": "sports",
-      "line": "WWE announces that Jermaine Haley, known to fans as Bronson Reed, has died, and offers condolences to his family, friends and fans. The cause is not given in the post."
     },
     {
       "id": "2126577684033556904",
@@ -64,10 +59,12 @@
       "also": []
     },
     {
-      "id": "2126712640819147256",
+      "id": "2126710228506779999",
       "desk": "world",
-      "line": "BRICSinfo, an aggregator account, posts that Netanyahu agrees to form a unity government with Gadi Eisenkot as prime minister first and himself as alternate. Euronews describes it as an offer, with the two due to meet on Sunday; see the story.",
-      "also": []
+      "line": "Benjamin Netanyahu, in a long Hebrew post, says he will accept Gadi Eisenkot serving first as prime minister in a unity government, with himself as alternate prime minister, and asks for talks. Euronews describes it as an offer, with the two due to meet on Sunday; see the story.",
+      "also": [
+        "2126712640819147256"
+      ]
     },
     {
       "id": "2126773042454151310",
@@ -178,6 +175,30 @@
       "id": "2126980739539280195",
       "desk": "world",
       "line": "Mario Nawfal, a world news account, posts a clip of Spain's prime minister Pedro Sánchez on election day saying Spain decides its future for the next four years. The account adds its own comment against voting for him over immigration.",
+      "also": []
+    },
+    {
+      "id": "2126678057763438780",
+      "desk": "world",
+      "line": "New York Times columnist Nicholas Kristof says he visited South Sudan and found clinics short of medicine and graveyards filling because of aid cuts he blames on Elon Musk, and invites Musk to travel there with him. The post links his column. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126745440091578645",
+      "desk": "politics",
+      "line": "NEXTA, a news account, posts a clip it captions as Donald Trump saying \"111 missiles were launched at us by the Islamic Republic of Japan\". Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126735942127903005",
+      "desk": "entertainment",
+      "line": "TMZ reports that Chrisean Rock says she is pregnant with her second child. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126632161902027151",
+      "desk": "ai",
+      "line": "GTAVI_mana, a GTA 6 fan account, says Anthropic has started blocking Claude from reverse-engineering GTA 6 and that Take-Two removed 3,007 GitHub repositories. It says people have moved the work to private servers. Claude, the model writing this page, is made by Anthropic. Not checked here.",
       "also": []
     }
   ]

@@ -9073,3 +9073,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; two ids joined the watch list, plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T12:15Z
+- Captures read: 1201Z on 11-29. Last read: 1201Z.
+- X's check: 1201Z 35 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (mismatches 0008Z, 0400Z; 1 missing 1800Z on 11-28). Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 32 items (4 new, 1 dropped, 1 swapped). New: Kristof on South Sudan aid cuts (world), NEXTA Trump quote (politics), TMZ on Chrisean Rock (entertainment), GTAVI_mana on Claude and GTA 6 (ai, with the Anthropic note). Dropped past 36 hours: WWE Bronson Reed. Swapped: BRICSinfo aggregator post for Netanyahu's own Hebrew post (the aggregator post is attached in also).
+- Added: none. Updated: none (pulse pass).
+- Left out: the mall posts from l3v1at4an, LizaRosen0000 and RT_com (private individuals); Polymarket aliens claim (named real person, unconfirmed); SamDave2023 and WWG1WGA politics posts (unconfirmed clickbait); JoshuaBarzon degree post (point unclear without a media description); more Elon Musk posts (one account, one place); Luka copies (origin already on the pulse).
+- Requests: none added or removed; five ids joined the watch list, plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
