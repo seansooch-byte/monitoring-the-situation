@@ -9103,3 +9103,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; four ids joined the watch list and 50 old ids left it (not on the pulse, not in a story from the last 48 hours); plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T15:27Z
+- Captures read: 1500Z on 11-29. Last read: 1500Z.
+- X's check: 1500Z 89 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 35 items (1 new, 0 dropped). New: realdoiezen's niece/nephew question (internet). Nothing is past 36 hours yet. Capture field moved to 1500Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Cumon54321 and BGatesIsaPyscho videos (no media description, point unclear); RoKhanna Michigan game photo (shows his father, a private person); AfricaFirsts photo set (point unclear); ABC7NY robot nurse clip (hospital visitor on camera, private person); Polymarket Bitcoin and satoxis OpenAI claims (unconfirmed, Polymarket already on the pulse); Schefter and RapSheet NFL posts (sports full, one place per account); milenial_panjii (Indonesian video, point not certain).
+- Requests: none added or removed; one id joined the watch list, plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

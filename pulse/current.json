@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T14:25:00Z",
-  "capture": "2026-11-29T1408Z",
+  "updated_at": "2026-11-29T15:25:00Z",
+  "capture": "2026-11-29T1500Z",
   "items": [
     {
       "id": "2126531025568215040",
@@ -213,6 +213,12 @@
       "id": "2126752439777038674",
       "desk": "internet",
       "line": "A user called a posts the prompt \"Your pfp is you in your next life\", a profile-picture game for replies.",
+      "also": []
+    },
+    {
+      "id": "2126756550706450691",
+      "desk": "internet",
+      "line": "A user called realdoiezen asks, in a one-line text post, why English has no neutral word for a niece or nephew.",
       "also": []
     }
   ]
