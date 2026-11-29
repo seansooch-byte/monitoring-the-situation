@@ -9133,3 +9133,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; five ids joined the watch list and four left it, plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T18:35Z
+- Captures read: 1806Z on 11-29. Last read: 1806Z.
+- X's check: 1806Z 125 confirmed, 0 missing, 1 mismatched (2127066302699409524, hakosbaelz; the record's text differs from X's, left out), 1 withheld (1392307629137956865, mrjasontom). Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 44 items (7 new, 8 dropped). New: Parnell's statement on the Washington Post story with SpaceX's reply attached (politics), Rahul Gandhi on the delimitation bills (world), HYPEX gold skin event (gaming), Polymarket on an X "Undo refresh" feature (internet), F1 Qatar GP result (sports, replaces the grid photo), Tedros on Cuba (medicine), Complex Nia Long quote (life). Dropped: WatcherGuru USD1 depeg (35 hours), Cointelegraph, BullTheoryio, Gerashchenko, F1 grid, MCUFilmNews, kimmonismus, Dexerto (all small now). Capture field moved to 1806Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: messedupfoods before/after photos (no description, point unclear); fadeastride and karenehowell (pile-on or private people, point unclear); kevhulk73 (insult about a woman); selentelechia (speculation about a person's health); 50cent (advertisement); japan_nobunaga (private person); Elon Musk's three WaPo posts (Musk already on the pulse); Schultz_Report Chiefs kicker (sports full); USAID posts (still unconfirmed). For a story pass: the Washington Post / SpaceX / Starlink and Iran dispute, and the Indian delimitation bill with the INDIA bloc and DMK.
+- Requests: none added or removed; new ids joined the watch list and dropped ones left it, plan rebuilt for 19Z. One npm test run showed one failure while other jobs ran; a clean rerun passed 162 of 162.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

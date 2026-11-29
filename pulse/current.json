@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T17:19:47Z",
-  "capture": "2026-11-29T1704Z",
+  "updated_at": "2026-11-29T18:32:00Z",
+  "capture": "2026-11-29T1806Z",
   "items": [
-    {
-      "id": "2126577684033556904",
-      "desk": "markets",
-      "line": "Watcher Guru, a markets news account, says the USD1 stablecoin of the Trump family’s World Liberty Financial has come off its peg to the US dollar. In an attached post it says Tron founder Justin Sun accuses the company of investor fraud. Not checked here.",
-      "also": [
-        "2126582764484899327"
-      ]
-    },
     {
       "id": "2126776376938094706",
       "desk": "sports",
@@ -127,11 +119,6 @@
       "line": "Unusual Whales, a markets and news account, posts that AI labs are \"sitting on 'bombshell' revelations that could cause global chaos,\" citing the Guardian. The post gives no detail. Not checked here."
     },
     {
-      "id": "2126755488805106139",
-      "desk": "defense",
-      "line": "Anton Gerashchenko, a Ukrainian commentator, posts that a Ukrainian strike destroyed a training base and drone storage at a Russian drone unit site in occupied Berdiansk. He cites the South Joint Forces and says early reports put Russian losses at more than 30 killed. Not checked here."
-    },
-    {
       "id": "2126966939213853009",
       "desk": "defense",
       "line": "Reuters reports that Pakistan has deployed troops in Saudi Arabia, citing the Pakistani army. The post is only a headline and a link. Not checked here."
@@ -191,39 +178,15 @@
       "also": []
     },
     {
-      "id": "2127060233646432446",
-      "desk": "markets",
-      "line": "BullTheoryio, a markets account, says the Iranian rial has hit a new all-time low and that Iranians now need over 3 million rials to buy one US dollar. Not checked here: the sources I found put the rial at about 2.5 million per dollar on 29 September.",
-      "also": []
-    },
-    {
-      "id": "2127062641172414905",
-      "desk": "markets",
-      "line": "Cointelegraph, a crypto news outlet, says markets are pricing a 99.2% chance of a quarter-point Fed rate hike on December 9, to a range of 4.00% to 4.25%. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127069233938940142",
       "desk": "entertainment",
       "line": "DiscussingFilm, a film news account, says \"The Hunger Games: Sunrise on the Reaping\" has passed $430 million worldwide and was the number one film over Thanksgiving weekend. Not checked here.",
       "also": []
     },
     {
-      "id": "2127061969761181958",
-      "desk": "sports",
-      "line": "Formula 1's official account posts a photo of the starting grid for the Qatar Grand Prix. A second post from the account says the race is 57 laps with a mandatory minimum of two pit stops.",
-      "also": []
-    },
-    {
       "id": "2127061613651915028",
       "desk": "science",
       "line": "NASA says it is sending science, supplies and holiday cookies to the space station on Northrop Grumman's Cygnus XL cargo spacecraft, with liftoff scheduled for 10:47 a.m. ET (1547 UTC).",
-      "also": []
-    },
-    {
-      "id": "2127027296020140141",
-      "desk": "tech",
-      "line": "Kimmonismus, an AI news account, says 21 cryptographers have launched a Cryptography Incident Review Group to advise on how to disclose a break in cryptography and inform those affected. The account guesses this is the news Scott Aaronson has hinted at. That link is not checked here.",
       "also": []
     },
     {
@@ -257,18 +220,6 @@
       "also": []
     },
     {
-      "id": "2126824438893363226",
-      "desk": "entertainment",
-      "line": "MCU Film News marks the birthday of the actor Chadwick Boseman, saying he would have turned 50 today.",
-      "also": []
-    },
-    {
-      "id": "2127077629316788453",
-      "desk": "business",
-      "line": "Dexerto reports that the bracelet brand Sillybandz admitted it faked going out of business for Black Friday. It says the brand billed a 50% off sale as the last chance to buy, then apologized about eight hours later.",
-      "also": []
-    },
-    {
       "id": "2127053841539399899",
       "desk": "music",
       "line": "PopCrave, a pop music account, says Mariah Carey’s “All I Want For Christmas Is You” returns to number one on the global Spotify chart with 5.757 million streams.",
@@ -279,6 +230,47 @@
       "desk": "world",
       "line": "Peter Obi, a Nigerian politician, says in a long post that four members of his party were murdered in Delta State on 23 November. He says he visited victims and a family there, and calls for politics without violence. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2127041347140112509",
+      "desk": "politics",
+      "also": [
+        "2127083559101853960"
+      ],
+      "line": "Sean Parnell says \"the Department\" has no record of a Central Command report \"on this subject\" and told the Washington Post so before it published. SpaceX, in an attached post, says a Post story is false, says it has no evidence Starlink was used by Iranian forces, and asks for a retraction. Not checked here."
+    },
+    {
+      "id": "2126917259289641354",
+      "desk": "world",
+      "line": "Rahul Gandhi, a leader in India's INDIA bloc, says he and other bloc leaders are going to Chennai to ask M. K. Stalin and the DMK to oppose the delimitation constitutional amendment bills. He says an expansion to 850 seats would \"finish democracy in India\". Those are his claims and are not checked here."
+    },
+    {
+      "id": "2126768983688765595",
+      "desk": "gaming",
+      "line": "HYPEX, a gaming account, posts \"FREE GOLD CAPTAIN SKIN FOR EVERYONE\" and quotes a rule that everyone who attends the December 5 End Event gets one random Gold Captain Outfit they do not own yet from this season. The post does not name the game. Not checked here."
+    },
+    {
+      "id": "2126744431873118300",
+      "desk": "internet",
+      "line": "Polymarket, a prediction-market account, says X is exploring an \"Undo refresh\" feature so that users do not lose track of posts after accidentally refreshing their timeline. Not checked here."
+    },
+    {
+      "id": "2127092153419780241",
+      "desk": "sports",
+      "also": [
+        "2127094100838998406"
+      ],
+      "line": "Formula 1's official account says Kimi Antonelli wins the Qatar Grand Prix. In an attached post it calls it win number 10 of the season for him."
+    },
+    {
+      "id": "2126779239013757363",
+      "desk": "medicine",
+      "line": "Tedros Adhanom Ghebreyesus says he has just returned from Cuba, saddened by what he saw in hospitals, and urges the US to lift its sanctions \"for their sake\". Those are his claims and are not checked here."
+    },
+    {
+      "id": "2126904055368950266",
+      "desk": "life",
+      "line": "Complex posts a quote it attributes to the actor Nia Long: \"If I text you & you take a day to reply, I'm never talking to you again.\""
     }
   ]
 }
