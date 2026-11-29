@@ -9083,3 +9083,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; five ids joined the watch list, plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T13:25Z
+- Captures read: 1307Z on 11-29. Last read: 1307Z.
+- X's check: 1307Z 88 confirmed, 0 missing, 0 mismatched, 2 withheld (2126827938008244646 neoldu, 2126708209213919291 AJEnglish; neither on the pulse). Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 31 items (0 new, 1 dropped). Dropped past 36 hours: viewsceo Kai Cenat post. Capture field moved to 1307Z. Nothing new beat what is shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: Luka fan-shove copies (origin on the pulse); JoshuaBarzon posts (private individual flag, or point unclear); Ghana "juju bulletproof" cutlass clip (graphic risk, unchecked); Schefter and Rapsheet on Aaron Rodgers (small, sports full); MidnightLeaksHQ Supreme Court post (small, unconfirmed claims).
+- Requests: none added or removed; one id left the watch list, plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
