@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T07:07:12Z",
-  "capture": "2026-11-29T0659Z",
+  "updated_at": "2026-11-29T08:25:00Z",
+  "capture": "2026-11-29T0806Z",
   "items": [
     {
       "id": "2126531025568215040",
@@ -139,9 +139,12 @@
       ]
     },
     {
-      "id": "2126712265676054887",
+      "id": "2126709714193186938",
       "desk": "entertainment",
-      "line": "DiscussingFilm, a film news account, posts a new teaser for \"Shrek 5\" and says the film is in theaters on June 30, 2027."
+      "line": "The Shrek account posts a 10-second video with the words \"Whole swamp pulled up for this one.\" DiscussingFilm, a film news account, says in a post attached here that this is the new teaser for \"Shrek 5\", in theaters June 30, 2027.",
+      "also": [
+        "2126712265676054887"
+      ]
     },
     {
       "id": "2126558071652766038",
@@ -193,6 +196,16 @@
       "desk": "science",
       "line": "Elon Musk, quoting another post, says the Russians reached orbit first, but only Americans have walked on the Moon. The post he quotes is not shown here, and his claim is not checked here.",
       "also": []
+    },
+    {
+      "id": "2126492419881595124",
+      "desk": "ideas",
+      "line": "Merriam-Webster, the dictionary publisher, posts a word joke: \"booty\" and \"butt\" are synonyms, \"call\" and \"dial\" are synonyms, but a \"booty call\" and a \"butt dial\" are very different things."
+    },
+    {
+      "id": "2126689559731965969",
+      "desk": "ai",
+      "line": "Unusual Whales, a markets and news account, posts that AI labs are \"sitting on 'bombshell' revelations that could cause global chaos,\" citing the Guardian. The post gives no detail. Not checked here."
     }
   ]
 }

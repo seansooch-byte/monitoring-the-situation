@@ -9033,3 +9033,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T08:30Z
+- Captures read: 0806Z on 11-29. Last read: 0806Z.
+- X's check: 0806Z 19 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (1 missing 1800Z on 11-28; mismatches 1600Z, 0008Z, 0400Z). Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 33 items in the file, 32 on the front (2 new, 0 dropped; the build holds 1 back as a second post from one account). New: Merriam-Webster word joke (ideas), Unusual Whales on the Guardian's AI-labs claim (ai). Changed: the Shrek 5 teaser item now stands on the Shrek account's own post, with DiscussingFilm's post attached. Capture field moved to 0806Z. Quiet: medicine, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Reuters, Cointelegraph, cryptorover and AshCrypto posts from 0806Z (small, or crypto promotion); Gary Moshier alien claim (names an individual, unchecked); GTAVI_mana Anthropic/GTA 6 block claim (unchecked, for the next story pass; Anthropic makes the model writing the page); JoshuaBarzon degree post (no words to say what it shows); Chrisean Rock pregnancy (personal news); Luka fan-shove copies, the Kenowa Hills and niqab mall posts (private people).
+- Requests: none added or removed; three ids joined the watch list, plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
