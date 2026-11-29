@@ -9143,3 +9143,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; new ids joined the watch list and dropped ones left it, plan rebuilt for 19Z. One npm test run showed one failure while other jobs ran; a clean rerun passed 162 of 162.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T19:30Z
+- Captures read: 1905Z on 11-29. Last read: 1905Z.
+- X's check: 1905Z 99 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 44 items (1 new, 1 dropped). New: Jordan Schultz's reporting on Aaron Rodgers and Mike McCarthy (sports, the largest new post under a day old). Dropped: PopCrave Mariah Carey post (no longer among the largest; music keeps the Mike Love item). Nothing aged past 36 hours. Capture field moved to 1905Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Nobleboy_x wedding posts and Rene_noire birthday post (private individual flag); OmrPLI (link only, point unclear); webdivonettinho, Whotfismick, fa4ryji (old content); Gyokeres VAR posts (Romano already holds sports' place for that account, the rest are small or insults); On3 Satterfield firing (sports full, small); USAID posts (unconfirmed); TexasRepublic71 Senate hearing room post (sexual subject, unconfirmed); MidnightLeaksHQ, redatheart0 (point unclear).
+- Requests: none added or removed; Rodgers post joined the watch list and PopCrave left it, plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
