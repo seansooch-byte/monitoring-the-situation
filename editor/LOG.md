@@ -9023,3 +9023,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; one id joined the watch list, plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T07:10Z
+- Captures read: 0659Z on 11-29. Last read: 0659Z.
+- X's check: 0659Z 24 confirmed, 0 missing, 0 mismatched, 1 withheld (not cited). Older runs unchanged (1 missing 1800Z on 11-28; mismatches 1600Z, 0008Z, 0400Z). Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 31 items in the file, 30 on the front (0 new, 3 dropped; the build holds 1 back as a second post from one account). Dropped past 36 hours: PopCrave statement, Andy Burnham, JoJo Siwa and Chris Hughes. Capture field moved to 0659Z. Quiet: medicine, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: the murder-for-hire verdict clip (shows private people); verstappenews clip (no words); Tesla Robotaxi old origin (old, promotional); Boseman and Faris birthday posts, Mourinho on Vinicius, Iron Bowl memes (small, account already on the pulse, or sports full).
+- Requests: none added or removed; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
