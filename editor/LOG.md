@@ -9113,3 +9113,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; one id joined the watch list, plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T16:40Z
+- Captures read: 1605Z on 11-29. Last read: 1605Z.
+- X's check: 1605Z 43 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged.
+- Pulse: 40 items (6 new, 1 dropped). New: BullTheoryio on the rial (markets), Cointelegraph on a December Fed move (markets), DiscussingFilm Hunger Games box office (entertainment), F1 Qatar GP grid (sports), NASA Cygnus launch (science), kimmonismus on the Cryptography Incident Review Group (tech). Dropped past 36 hours: Polymarket United Fidelity post (story is live). Capture field moved to 1605Z.
+- Added: none. Updated: none. Story research found nothing I could confirm outside X for today's claims (rial level, Fed pricing, USAID files, CIRG), so no new stories. Live stories were not individually re-sourced this pass; the Spain election story was checked and results are not out yet.
+- Left out: MAGAVoice, EricLDaugh, cb_doge USAID posts (claims unconfirmed, searches found no November release); Harry Styles balcony fall (private individual flag); Weidel Spain post (unconfirmed); Iran intelligence overhaul and Pakistan troops (Reuters May deployment report found, today's item not confirmed); Polymarket Anthropic vagueposting (involves Anthropic, Polymarket already on the pulse, not confirmed); Gaza births figures (ministry numbers, unchecked); RT_com race post and its replies (insults).
+- Requests: none added or removed; six ids joined the watch list, plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
