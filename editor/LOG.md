@@ -9063,3 +9063,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; two ids joined the watch list, plan rebuilt.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T11:35Z
+- Captures read: 1100Z on 11-29. Last read: 1100Z.
+- X's check: 1100Z 19 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (1 missing 1800Z on 11-28; mismatches 1600Z, 0008Z, 0400Z). Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 29 items (1 new, 3 dropped). New: Mario Nawfal on Spain's election day (world). Dropped past 36 hours: NFL on Prime Al Michaels, White House Newsom clip, PopBase Silly Bandz. Changed: Mike Love line now notes CBS carries the news. Capture field moved to 1100Z.
+- Added: 2026-11-29-mike-love-beach-boys-dies-at-85 (music), 2026-11-29-spain-general-election-day (world). Updated: none.
+- Left out: Iran rial 3 million post (no source found for the figure, kept off the pulse); Laimer injury (Fabrizio Romano already on the pulse); Huang testimony post (small, unchecked); Netanyahu-Eisenkot Sunday talks (no dated source for today's meeting, story not changed); Nawfal "looks" post (point unclear); old-content posts.
+- Requests: none added or removed; two ids joined the watch list, plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

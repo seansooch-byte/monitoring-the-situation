@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-11-29-spain-general-election-day",
+  "title": "Spain votes in an early general election",
+  "dek": "Pedro Sánchez called the vote after parliament rejected his housing measures. Polls before the campaign put the People's Party ahead.",
+  "desks": ["world"],
+  "standing": "developing",
+  "started_at": "2026-11-29T10:05:00Z",
+  "updated_at": "2026-11-29T11:30:00Z",
+  "what": [
+    "Spain holds a general election on Sunday 29 November 2026. Al Jazeera reported on 5 October that Prime Minister Pedro Sánchez called it after parliament rejected his minority government's housing relief measures. He said he wanted \"a much larger progressive majority in Parliament.\"",
+    "The Star (Malaysia) reported on 9 November that polls had the conservative People's Party (PP) well ahead of Sánchez's Socialists and probably needing the far-right Vox party to govern. It cites a 40dB poll for El País that put the Socialists at 29.9% and the gap at 2 points. Polls differ. I did not find a result, and nothing here says who won.",
+    "The post on the record is from Mario Nawfal, an account that posts world news. It carries a clip of Sánchez, from RT, saying the day is when Spain \"decides what future it wants for the next 4 years.\" Nawfal calls him \"soon to be ex-PM\" and adds that voters who do not want to be \"overrun with illegal immigrants\" should not vote for him. Both are the account's own view, not reported fact."
+  ],
+  "why": "A change of government in a large EU country would matter across Europe, and the vote is being read through housing, immigration and the rise of the right.",
+  "next": "The official count from Spain's interior ministry, and whether PP can reach a majority with Vox.",
+  "posts": [
+    { "id": "2126980739539280195", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Al Jazeera: Spain's Pedro Sanchez announces snap election amid housing crisis", "url": "https://aljazeera.com/news/2026/10/5/spanish-prime-minister-pedro-sanchez-announces-snap-election" },
+    { "label": "The Star: Spain's right well ahead in polls for November 29 election", "url": "https://www.thestar.com.my/news/world/2026/11/09/spain039s-right-well-ahead-in-polls-for-november-29-election" }
+  ]
+}

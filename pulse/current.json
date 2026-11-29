@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T10:15:00Z",
-  "capture": "2026-11-29T1000Z",
+  "updated_at": "2026-11-29T11:30:00Z",
+  "capture": "2026-11-29T1100Z",
   "items": [
     {
       "id": "2126531025568215040",
@@ -15,14 +15,6 @@
       "id": "2126469293093314656",
       "desk": "sports",
       "line": "WWE announces that Jermaine Haley, known to fans as Bronson Reed, has died, and offers condolences to his family, friends and fans. The cause is not given in the post."
-    },
-    {
-      "id": "2126443794329407496",
-      "desk": "sports",
-      "line": "The NFL on Prime account posts a short video of Al Michaels reading a message he says he received from Aaron Rodgers that day. The message is not given in the post text.",
-      "also": [
-        "2126467807315423302"
-      ]
     },
     {
       "id": "2126577684033556904",
@@ -39,21 +31,9 @@
       "also": []
     },
     {
-      "id": "2126449108810387647",
-      "desk": "politics",
-      "line": "The White House account posts a clip in which a speaker says Gavin Newsom is commuting the death sentences of 548 people, and says victims' families share their stories. A story on this page covers the commutations.",
-      "also": []
-    },
-    {
       "id": "2126656770705699066",
       "desk": "markets",
       "line": "World Liberty Financial (WLFI) says Binance automatically closed WLFI perpetual futures positions overnight on both sides, and that some users report profitable positions settled as losses. It says Binance runs those markets and WLFI had no involvement. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126441228871045551",
-      "desk": "business",
-      "line": "PopBase, a pop culture account, says Silly Bandz, the stretchy wristband brand, is shutting down after 18 years and will stop operating this Sunday. Not checked here.",
       "also": []
     },
     {
@@ -153,7 +133,7 @@
     {
       "id": "2126888340381110486",
       "desk": "music",
-      "line": "Variety reports that Mike Love, co-founder of the Beach Boys, has died at 85. Not checked here.",
+      "line": "Variety reports that Mike Love, co-founder of the Beach Boys, has died at 85. CBS News, citing his publicist, carries the same news.",
       "also": []
     },
     {
@@ -193,6 +173,12 @@
       "id": "2126966939213853009",
       "desk": "defense",
       "line": "Reuters reports that Pakistan has deployed troops in Saudi Arabia, citing the Pakistani army. The post is only a headline and a link. Not checked here."
+    },
+    {
+      "id": "2126980739539280195",
+      "desk": "world",
+      "line": "Mario Nawfal, a world news account, posts a clip of Spain's prime minister Pedro Sánchez on election day saying Spain decides its future for the next four years. The account adds its own comment against voting for him over immigration.",
+      "also": []
     }
   ]
 }
