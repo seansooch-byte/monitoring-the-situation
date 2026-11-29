@@ -9093,3 +9093,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; one id left the watch list, plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T14:27Z
+- Captures read: 1408Z on 11-29. Last read: 1408Z.
+- X's check: 1408Z 113 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 34 items (4 new, 1 dropped). New: SİYAH SANCAK Turkish airport suitcase clip (offbeat), Muse on Le Brun faces (ideas, replaces the Merriam-Webster post dropped past 36 hours), Clinton space data centres clip (politics), a pfp prompt (internet). Capture field moved to 1408Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: meelah__b (private individual flag); PapistPilled dog post (pile-on against named people); Charrier surfing posts (sports desk full); PKA 5STAR arraignment (accusation about a named person, not confirmed here); BBCBreaking murder charge (minor); Roemmele Grok Bot orders claim (unconfirmed, involves xAI); GenFlynn USAID files (unconfirmed claims); HormuzLetter and Kalshi 23-hour trading (NoLimit already on the pulse); Thai-language entertainment statement (point not certain).
+- Requests: none added or removed; four ids joined the watch list and 50 old ids left it (not on the pulse, not in a story from the last 48 hours); plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
