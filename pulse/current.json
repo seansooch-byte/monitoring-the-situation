@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T16:40:00Z",
-  "capture": "2026-11-29T1605Z",
+  "updated_at": "2026-11-29T17:19:47Z",
+  "capture": "2026-11-29T1704Z",
   "items": [
     {
       "id": "2126577684033556904",
@@ -93,11 +93,6 @@
       ]
     },
     {
-      "id": "2126558071652766038",
-      "desk": "sports",
-      "line": "NBA reporter Jared Weiss posts that Luka Dončić, asked about a fan shoving him after the game, says he tossed his wristband to a fan, heard them say they did not want it, went back to get it and was shoved. Not checked here."
-    },
-    {
       "id": "2126739410506977330",
       "desk": "politics",
       "line": "Bernie Sanders posts a long essay saying four Nobel Prize-winning economists called the explosion of extreme wealth the major social fact of our time, at a summit in Paris. He calls for a wealth tax on billionaires, Medicare for All and a $20 minimum wage. Not checked here."
@@ -121,18 +116,6 @@
       "also": []
     },
     {
-      "id": "2126629054199791934",
-      "desk": "music",
-      "line": "A fan account posts a short video it says shows the K-pop group aespa performing “Jingle Bell Rock”.",
-      "also": []
-    },
-    {
-      "id": "2126763233084399945",
-      "desk": "gaming",
-      "line": "KickChamp, a streaming news account, says the streamer NickEh30 derailed a train with a bulldozer in GTA 6, and posts a 60-second video. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2126893489006797243",
       "desk": "science",
       "line": "Elon Musk, quoting another post, says the Russians reached orbit first, but only Americans have walked on the Moon. The post he quotes is not shown here, and his claim is not checked here.",
@@ -152,12 +135,6 @@
       "id": "2126966939213853009",
       "desk": "defense",
       "line": "Reuters reports that Pakistan has deployed troops in Saudi Arabia, citing the Pakistani army. The post is only a headline and a link. Not checked here."
-    },
-    {
-      "id": "2126980739539280195",
-      "desk": "world",
-      "line": "Mario Nawfal, a world news account, posts a clip of Spain's prime minister Pedro Sánchez on election day saying Spain decides its future for the next four years. The account adds its own comment against voting for him over immigration.",
-      "also": []
     },
     {
       "id": "2126678057763438780",
@@ -247,6 +224,60 @@
       "id": "2127027296020140141",
       "desk": "tech",
       "line": "Kimmonismus, an AI news account, says 21 cryptographers have launched a Cryptography Incident Review Group to advise on how to disclose a break in cryptography and inform those affected. The account guesses this is the news Scott Aaronson has hinted at. That link is not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126962006410293604",
+      "desk": "world",
+      "line": "Pedro Sánchez, Spain’s prime minister, says in Spanish that today is election day and Spain decides the future it wants for the next four years. He urges people to turn out and vote.",
+      "also": []
+    },
+    {
+      "id": "2126801523371889012",
+      "desk": "gaming",
+      "line": "Pulcys, a gaming account, posts a video it says shows a GTA 6 player finding a glitch that lets him enter Mandy’s house. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126986366311616909",
+      "desk": "entertainment",
+      "line": "The official account of 07th Expansion, in Japanese, announces that a new animation of “Umineko no Naku Koro ni” has been decided, and asks fans to wait for more news. The post is in Japanese.",
+      "also": []
+    },
+    {
+      "id": "2126815531189596363",
+      "desk": "tech",
+      "line": "itsnoahd, a developer account, says his Google account was banned. In a later post he says it is tied to Antigravity use. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126776666038899155",
+      "desk": "defense",
+      "line": "deadlyweapns, a defense video account, posts a clip it says shows a THAAD interceptor destroying a warhead from space with no explosive. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126824438893363226",
+      "desk": "entertainment",
+      "line": "MCU Film News marks the birthday of the actor Chadwick Boseman, saying he would have turned 50 today.",
+      "also": []
+    },
+    {
+      "id": "2127077629316788453",
+      "desk": "business",
+      "line": "Dexerto reports that the bracelet brand Sillybandz admitted it faked going out of business for Black Friday. It says the brand billed a 50% off sale as the last chance to buy, then apologized about eight hours later.",
+      "also": []
+    },
+    {
+      "id": "2127053841539399899",
+      "desk": "music",
+      "line": "PopCrave, a pop music account, says Mariah Carey’s “All I Want For Christmas Is You” returns to number one on the global Spotify chart with 5.757 million streams.",
+      "also": []
+    },
+    {
+      "id": "2126812935670698218",
+      "desk": "world",
+      "line": "Peter Obi, a Nigerian politician, says in a long post that four members of his party were murdered in Delta State on 23 November. He says he visited victims and a family there, and calls for politics without violence. Not checked here.",
       "also": []
     }
   ]

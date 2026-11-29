@@ -9123,3 +9123,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; six ids joined the watch list, plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T17:25Z
+- Captures read: 1704Z on 11-29. Last read: 1704Z.
+- X's check: 1704Z 132 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 45 items (9 new, 4 dropped). New: Sánchez's own election-day post (world, replaces the Mario Nawfal repost of it), Pulcys GTA 6 glitch (gaming), 07th Expansion Umineko animation (entertainment, Japanese), itsnoahd Google ban (tech), deadlyweapns THAAD clip (defense), MCUFilmNews Boseman birthday (entertainment), Dexerto Sillybandz (business), PopCrave Mariah Carey number one (music), Peter Obi on the Delta State killings (world). Dropped: aespa clip (X now returns it unavailable), Dončić wristband post (oldest, no longer among the largest), KickChamp NickEh30 train clip (gaming now has a larger item), Nawfal Sánchez clip (replaced by the origin). Capture field moved to 1704Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Harry Styles balcony fall (private individual flag); MAGAVoice, EricLDaugh, cb_doge USAID posts (unconfirmed); ogundamisi on Sunday Igboho (unconfirmed claim); MilesBruner1 Musk claims (unconfirmed); OlenaRohoza Mar-a-Lago post (insults); Schefter and RapSheet NFL posts (sports full, one place per account); EricLDaugh veteran funeral (a dead private person); Dexerto GTA 6 settings trick (reads as advice); kimmonismus on DeepMind and recursive self-improvement (cites the FT, unchecked; for a story pass).
+- Requests: none added or removed; five ids joined the watch list and four left it, plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
