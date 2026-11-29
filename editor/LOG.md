@@ -9183,3 +9183,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed (no answers in the captures); watch list rebuilt (64 ids), plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. A scratch file .tmp-load.cjs of mine is left untracked in the repo because I could not delete it without approval; it is not committed.
+
+## 2026-11-29T23:20Z
+- Captures read: 2302Z on 11-29. Last read: 2302Z.
+- X's check: 2302Z 88 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (the 2202Z mismatch is logged above). Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 45 items (1 new, 1 dropped). New: PopBase on Mark Tuan's marriage announcement (entertainment). Dropped: GTAVI_mana (older than 36 hours). Capture field moved to 2302Z. The build holds back one post under the one-account rule (elonmusk).
+- Added: none. Updated: none (pulse pass).
+- Left out: KobeissiLetter on the GRAT tax loophole (politics full; for a story pass, it cites the FT); NFL "JSN" clip (sports full); RosterRadarTV and AustinAbbott RedZone posts (promotion); Eli Dicken post (a named private person); Dexerto Markiplier ad (small); old_content posts.
+- Requests: none added or removed; watch list rebuilt (GTAVI_mana left, PopBase joined), plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. The .tmp-load.cjs scratch file is gone; the tree was clean at start.
