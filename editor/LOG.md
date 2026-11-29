@@ -9053,3 +9053,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T10:15Z
+- Captures read: 1000Z on 11-29. Last read: 1000Z.
+- X's check: 1000Z 26 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (1 missing 1800Z on 11-28; mismatches 1600Z, 0008Z, 0400Z). Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 31 items in the file (2 new, 2 dropped). New: Gerashchenko on a Ukrainian strike in Berdiansk (defense), Reuters on Pakistani troops in Saudi Arabia (defense). Dropped past 36 hours: MSF watchmen, Libs of TikTok Supreme Court. Capture field moved to 1000Z. Quiet: medicine, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk Tesla, "True" and USAID posts (account already on the pulse); cb_doge USAID claims (unchecked, politics has three); AshCrypto, cryptorover and Cointelegraph crypto posts (small, or promotion); Osint613 Iran boat, Ras Isa and Gaza cabinet posts, Sky News curriculum clips, visegrad24 nativity (small); Reuters A.J. Brown and NBA roundup (sports full).
+- Requests: none added or removed; two ids joined the watch list, plan rebuilt.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

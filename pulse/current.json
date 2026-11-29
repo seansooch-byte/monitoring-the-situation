@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T09:30:00Z",
-  "capture": "2026-11-29T0905Z",
+  "updated_at": "2026-11-29T10:15:00Z",
+  "capture": "2026-11-29T1000Z",
   "items": [
     {
       "id": "2126531025568215040",
@@ -15,11 +15,6 @@
       "id": "2126469293093314656",
       "desk": "sports",
       "line": "WWE announces that Jermaine Haley, known to fans as Bronson Reed, has died, and offers condolences to his family, friends and fans. The cause is not given in the post."
-    },
-    {
-      "id": "2126437061452275776",
-      "desk": "world",
-      "line": "Médecins Sans Frontières (MSF) says two of its watchmen were killed in an Israeli strike on one of its Gaza clinics, that the site was marked with its logos and known to the Israeli military, and calls for accountability. Not checked here."
     },
     {
       "id": "2126443794329407496",
@@ -47,12 +42,6 @@
       "id": "2126449108810387647",
       "desk": "politics",
       "line": "The White House account posts a clip in which a speaker says Gavin Newsom is commuting the death sentences of 548 people, and says victims' families share their stories. A story on this page covers the commutations.",
-      "also": []
-    },
-    {
-      "id": "2126438201548046626",
-      "desk": "politics",
-      "line": "Libs of TikTok, a conservative account, says the Supreme Court will hear a major Second Amendment case next month on whether states can ban AR-15-style rifles, and that 11 Democrat-controlled states and D.C. have such bans. Not checked here.",
       "also": []
     },
     {
@@ -194,6 +183,16 @@
       "id": "2126689559731965969",
       "desk": "ai",
       "line": "Unusual Whales, a markets and news account, posts that AI labs are \"sitting on 'bombshell' revelations that could cause global chaos,\" citing the Guardian. The post gives no detail. Not checked here."
+    },
+    {
+      "id": "2126755488805106139",
+      "desk": "defense",
+      "line": "Anton Gerashchenko, a Ukrainian commentator, posts that a Ukrainian strike destroyed a training base and drone storage at a Russian drone unit site in occupied Berdiansk. He cites the South Joint Forces and says early reports put Russian losses at more than 30 killed. Not checked here."
+    },
+    {
+      "id": "2126966939213853009",
+      "desk": "defense",
+      "line": "Reuters reports that Pakistan has deployed troops in Saudi Arabia, citing the Pakistani army. The post is only a headline and a link. Not checked here."
     }
   ]
 }
