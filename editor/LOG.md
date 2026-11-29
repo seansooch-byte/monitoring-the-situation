@@ -9003,3 +9003,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; one id joined the watch list, plan rebuilt for 05Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the SpaceX and Iran Starlink claim.
 - Shipped: see report.
 - For the main editor: the grabber's capture/NOTES.md line for 0400Z holds unfilled template text (CONTEXT_ID, N_REP, SCREEN_NOTE, cited_status, dropped_cap), so its context, screen and cited-post figures are missing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T05:45Z
+- Captures read: 0502Z on 11-29. Last read: 0502Z.
+- X's check: 0502Z 95 confirmed, 0 missing, 0 mismatched, 0 withheld. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 35 items in the file, 33 on the front (5 new, 7 dropped; the build holds 2 back as second posts from one account). New: ESPN on Auburn's Iron Bowl win (sports), Bleacher Report on Rey Mysterio's retirement date (sports), Variety on the death of Mike Love (music), aespa "Jingle Bell Rock" clip (music), KickChamp on a GTA 6 train clip (gaming). Dropped past 36 hours: NASA galaxy, PopCrave Chicken Shop Date, Polymarket Canada, Rainmaker1973 diver, RT firefighting robot, the 95-second launch video, the Squid Game reaction clip. Capture field moved to 0502Z. Quiet: medicine, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Rainmaker1973 "life saving technique" (no words or description to say what it shows); fascia and psilocin posts (health claims, unchecked); husband "stood on business" post (shows private people); PartyHkt post about a woman and a child (private people); EricLDaugh Victoria election claim (unchecked); Lane Kiffin tampering clip (sports full); Fabrizio Romano Mourinho quotes (account already on the pulse).
+- Requests: none added or removed; five ids joined the watch list (95), plan rebuilt for 06Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the SpaceX and Iran Starlink claim; Mike Love's death is on Variety's word only here.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

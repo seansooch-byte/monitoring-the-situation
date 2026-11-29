@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T04:25:00Z",
-  "capture": "2026-11-29T0400Z",
+  "updated_at": "2026-11-29T05:40:00Z",
+  "capture": "2026-11-29T0502Z",
   "items": [
-    {
-      "id": "2126362766818623807",
-      "desk": "science",
-      "line": "NASA posts an image of a barred galaxy in Coma Berenices that it says astronomers think is what our Milky Way would look like from a similar vantage point.",
-      "also": []
-    },
     {
       "id": "2126531025568215040",
       "desk": "markets",
@@ -16,12 +10,6 @@
       "also": [
         "2126632285185204499"
       ]
-    },
-    {
-      "id": "2126364062191956112",
-      "desk": "entertainment",
-      "line": "PopCrave, a pop culture account, says the final episode of \"Chicken Shop Date\" is out on YouTube and Netflix, with Amelia Dimoldenberg's therapist Esther Perel as the guest.",
-      "also": []
     },
     {
       "id": "2126413886576590925",
@@ -72,11 +60,6 @@
       ]
     },
     {
-      "id": "2126366620679598168",
-      "desk": "entertainment",
-      "line": "A user posts a video they say shows the audience reaction to \"the Squish\" at the world premiere of Hoppers."
-    },
-    {
       "id": "2126577684033556904",
       "desk": "markets",
       "line": "Watcher Guru, a markets news account, says the USD1 stablecoin of the Trump family’s World Liberty Financial has come off its peg to the US dollar. In an attached post it says Tron founder Justin Sun accuses the company of investor fraud. Not checked here.",
@@ -85,21 +68,9 @@
       ]
     },
     {
-      "id": "2126358985385312578",
-      "desk": "world",
-      "line": "Polymarket, a prediction market account, says the Canadian Supreme Court has upheld Quebec’s law banning public employees from wearing religious symbols. A story on this page covers the ruling.",
-      "also": []
-    },
-    {
       "id": "2126776376938094706",
       "desk": "sports",
       "line": "FOX Sports posts a 14-second video of Ohio State coach Ryan Day, which it calls his mic-drop moment after the team's 45-0 win over Michigan.",
-      "also": []
-    },
-    {
-      "id": "2126355368213189072",
-      "desk": "offbeat",
-      "line": "Rainmaker1973 posts a video and says a retired underwater operations soldier jumped in to save a life, and that his speed left onlookers speechless. Where and when it happened is not stated. Not checked here.",
       "also": []
     },
     {
@@ -112,12 +83,6 @@
       "id": "2126449108810387647",
       "desk": "politics",
       "line": "The White House account posts a clip in which a speaker says Gavin Newsom is commuting the death sentences of 548 people, and says victims' families share their stories. A story on this page covers the commutations.",
-      "also": []
-    },
-    {
-      "id": "2126356432618410180",
-      "desk": "tech",
-      "line": "RT posts a video it says shows a Chinese firefighting robot that can endure 1,000°C heat walking into a fire and out again still working. Not checked here.",
       "also": []
     },
     {
@@ -136,12 +101,6 @@
       "id": "2126441228871045551",
       "desk": "business",
       "line": "PopBase, a pop culture account, says Silly Bandz, the stretchy wristband brand, is shutting down after 18 years and will stop operating this Sunday. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126365272923881933",
-      "desk": "science",
-      "line": "A user posts a 95-second video they made by combining onboard, tower and ground camera footage of the Starship 42 catch with audio from the SpaceX livestream.",
       "also": []
     },
     {
@@ -228,6 +187,36 @@
       "id": "2126739410506977330",
       "desk": "politics",
       "line": "Bernie Sanders posts a long essay saying four Nobel Prize-winning economists called the explosion of extreme wealth the major social fact of our time, at a summit in Paris. He calls for a wealth tax on billionaires, Medicare for All and a $20 minimum wage. Not checked here."
+    },
+    {
+      "id": "2126893458598076701",
+      "desk": "sports",
+      "line": "ESPN says Auburn upset No. 6 Alabama to win the Iron Bowl, and that it is the Tigers’ first win in Tuscaloosa since 2010.",
+      "also": []
+    },
+    {
+      "id": "2126888481037459845",
+      "desk": "sports",
+      "line": "Bleacher Report says WWE’s Rey Mysterio has announced he is retiring in 2027, with his final match on June 12, 2027.",
+      "also": []
+    },
+    {
+      "id": "2126888340381110486",
+      "desk": "music",
+      "line": "Variety reports that Mike Love, co-founder of the Beach Boys, has died at 85. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126629054199791934",
+      "desk": "music",
+      "line": "A fan account posts a short video it says shows the K-pop group aespa performing “Jingle Bell Rock”.",
+      "also": []
+    },
+    {
+      "id": "2126763233084399945",
+      "desk": "gaming",
+      "line": "KickChamp, a streaming news account, says the streamer NickEh30 derailed a train with a bulldozer in GTA 6, and posts a 60-second video. Not checked here.",
+      "also": []
     }
   ]
 }
