@@ -1,0 +1,27 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-11-28-us-stocks-23-hour-trading-december-6",
+  "title": "US stocks are set to trade 23 hours a day, five days a week, from December 6",
+  "dek": "Posts call it breaking news. It is a start date for a plan that regulators and exchanges have been preparing for months, and it adds an overnight session on top of the hours that exist now.",
+  "desks": ["markets"],
+  "standing": "developing",
+  "started_at": "2026-11-28T16:11:00Z",
+  "updated_at": "2026-11-29T02:40:00Z",
+  "what": [
+    "On Saturday 28 November, several large accounts posted that US stocks will trade 23 hours a day, five days a week, starting 6 December. One of them says the week opens at 9 p.m. Eastern on Sunday and ends at 8 p.m. Friday, with a one-hour break each night from 8 to 9 p.m.",
+    "Law firm client notes from September describe the same plan. Jones Day says Nasdaq and NYSE Arca will each add an overnight session from 9 p.m. to 4 a.m. Eastern, with a pause from 8 to 9 p.m. each night for clearing and maintenance. WilmerHale says the SEC has conditionally approved 23-hour trading at five exchanges: 24X, Cboe EDGX, MEMX, Nasdaq and NYSE Arca. It says the market data feeds that carry quotes and trades were approved on 26 June to run on the same hours, and that the main clearing system went live for its longer week on 29 June. It gives 6 December as the launch date.",
+    "The change is narrower than \"stocks trade all night\" suggests. Jones Day says the overnight session covers individual stocks and exchange-traded products, that only US broker-dealers who are members of those exchanges can trade in it, and that retail investors must go through such a member. It says firms can block some client orders overnight, and that a 20 percent price band applies. It adds that the London Stock Exchange has announced a similar overnight venue for 2027.",
+    "I could not open the exchanges' own notices or the SEC orders. The dates and hours here come from the two law firms' notes, written in September. Jones Day wrote then that the launch was subject to SEC approval; WilmerHale wrote that conditional approvals were in place. I did not find a newer notice that settles which was the later position."
+  ],
+  "why": "Round-the-clock trading sounds like a large change to anyone who invests, and a start date a week away made a month-old plan read as news. Brokers decide who can use the new hours, so what a reader can actually do depends on their broker.",
+  "next": "The first overnight session, scheduled for the evening of Sunday 6 December, and which brokers offer it.",
+  "posts": [
+    { "id": "2126710577930416196", "role": "origin" },
+    { "id": "2126737812321956061", "role": "voice" },
+    { "id": "2126733501458219121", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "WilmerHale: 23x5 trading comes to US exchanges, what firms should know before launch", "url": "https://www.wilmerhale.com/en/insights/client-alerts/20260929-23x5-trading-comes-to-us-exchanges-what-firms-should-know-before-launch" },
+    { "label": "Jones Day: NYSE and Nasdaq move to 23-hour trading day", "url": "https://www.jonesday.com/en/insights/2026/09/nyse-and-nasdaq-move-to-23hour-trading-day-overnight-session-is-an-evolution-but-not-yet-a-revolution" }
+  ]
+}

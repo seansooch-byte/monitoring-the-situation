@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T01:25:00Z",
-  "capture": "2026-11-29T0107Z",
+  "updated_at": "2026-11-29T02:40:00Z",
+  "capture": "2026-11-29T0204Z",
   "items": [
     {
       "id": "2126362766818623807",
@@ -58,11 +58,6 @@
       "id": "2126391485834916182",
       "desk": "world",
       "line": "Andy Burnham posts that as Islamophobia Awareness Month ends he reaffirms his commitment to tackling anti-Muslim hatred, and says nobody should face discrimination because of their faith."
-    },
-    {
-      "id": "2126307811764174956",
-      "desk": "politics",
-      "line": "CNN reports that about half a dozen members of the Trump administration now live in Washington, DC military housing, which it calls a historically high number. Not checked here."
     },
     {
       "id": "2126385496352006146",
@@ -229,6 +224,21 @@
       "also": [
         "2126803467662426393"
       ]
+    },
+    {
+      "id": "2126712265676054887",
+      "desk": "entertainment",
+      "line": "DiscussingFilm, a film news account, posts a new teaser for \"Shrek 5\" and says the film is in theaters on June 30, 2027."
+    },
+    {
+      "id": "2126558071652766038",
+      "desk": "sports",
+      "line": "NBA reporter Jared Weiss posts that Luka Dončić, asked about a fan shoving him after the game, says he tossed his wristband to a fan, heard them say they did not want it, went back to get it and was shoved. Not checked here."
+    },
+    {
+      "id": "2126488162977698149",
+      "desk": "internet",
+      "line": "viewsceo posts a video and says Kai Cenat announced that at the start of 2027 he will be locked in a jail cell until his mother beats Elden Ring. Not checked here."
     }
   ]
 }

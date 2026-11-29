@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-11-27-china-lan-tianli-death-sentence-with-reprieve",
+  "title": "China sentences former Guangxi government chief to death with a two-year reprieve",
+  "dek": "Viral posts say he was sentenced to death. Xinhua says the sentence carries a two-year reprieve and then becomes life in prison without parole.",
+  "desks": ["world"],
+  "standing": "established",
+  "started_at": "2026-11-27T20:55:00Z",
+  "updated_at": "2026-11-29T02:40:00Z",
+  "what": [
+    "Xinhua, China's state news agency, reports that the Intermediate People's Court of Changde in Hunan province sentenced Lan Tianli, a former chairman of the Guangxi Zhuang Autonomous Region government and former deputy Party chief of the region, to death with a two-year reprieve for taking bribes.",
+    "Xinhua says the court found he took more than 587 million yuan, about $87.5 million, between 2008 and 2025. It says the sentence turns into life imprisonment when the reprieve ends, without further reduction or parole. It also lists lifetime loss of political rights and confiscation of all personal property.",
+    "Xinhua says the court took into account that Lan confessed, disclosed other offences and returned illicit gains, that some bribes were attempted and not completed, and that most of the money was recovered. It says he was expelled from the Party and dismissed in December 2025, and that his trial was held in public on 30 July 2026.",
+    "BRICSinfo's post says China \"sentences former regional government chief to death\" and does not mention the reprieve. RT's post says he will \"face execution after 2-year reprieve\" and gives the bribes as $82 million. Xinhua says the sentence converts to life imprisonment, not execution, and puts the sum at about $87.5 million. I did not find the verdict text itself."
+  ],
+  "why": "A death sentence for a senior official is a striking headline, and the reprieve that usually follows in such cases is a clause that short posts drop.",
+  "next": "Xinhua says the sentence converts to life imprisonment at the end of the two-year reprieve.",
+  "posts": [
+    { "id": "2126419592058941850", "role": "origin" },
+    { "id": "2126429330053967890", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Xinhua: Ex-government chief of south China's Guangxi sentenced to death with reprieve over bribery", "url": "https://english.news.cn/20261127/891f94e0a6dd42b289fa62c2f8ee4dd3/c.html" }
+  ]
+}

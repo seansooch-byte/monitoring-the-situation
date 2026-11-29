@@ -3,23 +3,48 @@
   "id": "2026-11-27-taliban-balkh-women-names-bibi",
   "title": "Taliban in Balkh order women's names replaced with \"Bibi\" in health records",
   "dek": "A Guardian and Zan Times investigation reports the order. Viral headlines went further than what is confirmed.",
-  "desks": ["world"],
+  "desks": [
+    "world"
+  ],
   "standing": "developing",
   "started_at": "2026-11-27T16:11:00Z",
-  "updated_at": "2026-11-28T16:30:00Z",
+  "updated_at": "2026-11-29T02:40:00Z",
   "what": [
-    "The Daily Mail's headline says the Taliban are stripping Afghan women of their names and replacing them with \"granny\" or \"goat\".",
+    "The Daily Mail's headline says the Taliban are stripping Afghan women of their names and replacing them with \"granny\" or \"goat\". BRICSinfo, an aggregator account, posted the same claim on Friday night, naming Balkh province.",
     "The reporting behind it comes from a joint Guardian and Zan Times investigation, as relayed by The New Arab and the Latin Times. They report that in May 2026 the Taliban's vice and virtue ministry told hospitals, clinics and government offices in Balkh province, in northern Afghanistan, to use the word \"Bibi\" instead of women's names, including on prescriptions. \"Bibi\" is a term for a grandmother or an elderly woman.",
-    "The animal names rest on testimony. Activist Lalah Osmany says women inside Afghanistan told her they are called \"goat\" and \"cow\" in some settings. The Latin Times notes that no written Taliban order requiring those terms has been independently confirmed.",
+    "The animal names rest on testimony, not on any order. The Latin Times notes that no written Taliban order requiring those terms has been independently confirmed. On Saturday evening the activist Laleh Osmany, whom the relays name as a source for the \"goat\" and \"cow\" claim, posted that she has never said the Taliban officially ordered women to be called \"goats\" or \"cows\", or that Taliban officials use those terms in official documents. I saw only the first post of her thread.",
     "I could not open the Guardian original, so the order's wording and date come from those two relays. I found no Taliban statement on it. The reports describe the order as applying to Balkh, and I found no sign that it applies across Afghanistan."
   ],
-  "why": "The headline joins a documented health-records order to a claim about animal names, and the second part is harder to check. Accounts that repost it often drop the Balkh and \"reportedly\" qualifiers.",
-  "next": "A Taliban statement, or confirmation of a similar order in other provinces.",
+  "why": "The headline joins a documented health-records order to a claim about animal names, and the second part is harder to check. Accounts that repost it often drop the Balkh and \"reportedly\" qualifiers, and the activist the claim was tied to has now said she did not make it in that form.",
+  "next": "A Taliban statement, the rest of Osmany's thread, or confirmation of a similar order in other provinces.",
   "posts": [
-    { "id": "2126348304875139216", "role": "origin" }
+    {
+      "id": "2126489121614905578",
+      "role": "origin"
+    },
+    {
+      "id": "2126612060226376067",
+      "role": "voice"
+    },
+    {
+      "id": "2126742389884665895",
+      "role": "correction"
+    }
   ],
   "sources": [
-    { "label": "The New Arab: Taliban bans women's names on official documents in province", "url": "https://newarab.com/news/taliban-bans-womens-names-official-documents-province" },
-    { "label": "Latin Times: Taliban orders Afghan women's names replaced with 'Bibi' in Balkh records", "url": "https://www.latintimes.com/taliban-balkh-womens-names-replaced-bibi-601922" }
+    {
+      "label": "The New Arab: Taliban bans women's names on official documents in province",
+      "url": "https://newarab.com/news/taliban-bans-womens-names-official-documents-province"
+    },
+    {
+      "label": "Latin Times: Taliban orders Afghan women's names replaced with 'Bibi' in Balkh records",
+      "url": "https://www.latintimes.com/taliban-balkh-womens-names-replaced-bibi-601922"
+    }
+  ],
+  "corrections": [
+    {
+      "at": "2026-11-29T02:40:00Z",
+      "text": "Earlier text said activist Lalah Osmany told of women being called \"goat\" and \"cow\" in some settings. On 28 November she posted that she never said the Taliban officially ordered this. The story now cites her post and replaces the Daily Mail post, which X could not find, with a post X has confirmed."
+    }
   ]
 }

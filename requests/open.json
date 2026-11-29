@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-11-28T23:13:11Z",
+  "updated_at": "2026-11-29T02:40:00Z",
   "requests": [
     {
       "id": "r-2026-11-28-01",
@@ -31,6 +31,18 @@
       "kind": "search",
       "post": null,
       "ask": "Posts from Netanyahu, Gadi Eisenkot or their parties about the 28 November rotation offer and the Sunday meeting, and any posts from the USGS or Caltech about the Manhattan Beach earthquake."
+    },
+    {
+      "id": "r-2026-11-29-01",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from the Anti-Defamation League, the Orthodox Union, the IMEU Policy Project or NBC about the NBC ad on US aid to Israel that aired during the SNL Thanksgiving special and will not be rerun."
+    },
+    {
+      "id": "r-2026-11-29-02",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from Anthropic, Take-Two, Rockstar or GitHub about the takedown of 3,007 GTA 6 PC port repositories, and posts showing the frame rate of the builds."
     }
   ]
 }

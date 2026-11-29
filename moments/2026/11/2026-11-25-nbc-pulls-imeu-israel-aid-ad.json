@@ -1,0 +1,29 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-11-25-nbc-pulls-imeu-israel-aid-ad",
+  "title": "NBC will not rerun an ad against US aid to Israel after Jewish groups object",
+  "dek": "The ad ran once, during an SNL Thanksgiving special. Each side now describes NBC's decision as a different kind of failure.",
+  "desks": ["politics", "entertainment"],
+  "standing": "established",
+  "started_at": "2026-11-25T22:53:00Z",
+  "updated_at": "2026-11-29T02:40:00Z",
+  "what": [
+    "On Wednesday 25 November, NBC aired a 30-second ad during a prime-time SNL Thanksgiving special. The IMEU Policy Project, a nonprofit that campaigns to end US military aid to Israel, paid for it. It shows an American girl saving $400 for a bike, then cuts to a girl in Gaza who has lost a leg. A voice says: \"Every three seconds, our government sends $400 of taxpayer money to Israel to do this.\"",
+    "On Friday 27 November, reporter JBFlint posted that NBC will not run the ad again, that it drew an immediate backlash from Jewish and Israeli groups, and that, per a person familiar with the matter, NBC senior leadership did not know of the ad until after it ran and NBCU will review its ad approval process. I could not find an NBC statement on the record.",
+    "The Jewish Telegraphic Agency lists groups that objected: the Anti-Defamation League, the Orthodox Union, the Union for Reform Judaism, B'nai B'rith International, the American Jewish Committee and the Conference of Presidents. Its report quotes the ADL's chief executive calling NBC's decision to air it \"indefensible\" and the Orthodox Union saying the ad \"exploits civilian suffering while leaving Hamas's role entirely out of the picture\".",
+    "Truthout reports that critics of NBC's reversal include Kenneth Roth, a former head of Human Rights Watch, who it says noted that the ad only criticized Israel's bombing of Palestinian civilians. Truthout says the ad's $38 billion figure refers to the ten-year US military aid agreement with Israel. I did not check that figure against the agreement itself."
+  ],
+  "why": "The ad ran on a family holiday broadcast, and the reversal turned a single airing into an argument about who gets to buy airtime for a message about Israel. Posts passing it around describe NBC as either having caved to a lobby or having corrected a lapse in its own review.",
+  "common": "On the record: the ad aired once, IMEU paid for it, Jewish groups objected, and NBC will not run it again, per a source speaking to a reporter. NBC has not been quoted on the record in what I found. What the two sides call it is opinion: whether the ad is misleading or accurate, and whether NBC yielded to pressure or fixed a review failure, are not settled by any record I found.",
+  "next": "An on-the-record statement from NBC, and what its review of the ad approval process finds.",
+  "posts": [
+    { "id": "2125724569189400731", "role": "origin" },
+    { "id": "2126377793504317899", "role": "voice" },
+    { "id": "2126393803510800736", "role": "voice" },
+    { "id": "2126424595607515413", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Jewish Telegraphic Agency: Jewish groups slam NBC for anti-Israel ad aired during SNL Thanksgiving special", "url": "https://www.jta.org/2026/11/27/israel/jewish-groups-slam-nbc-for-anti-israel-ad-aired-during-snl-thanksgiving-special" },
+    { "label": "Truthout: Critics blast NBC for pulling pro-Palestine ad after Israel lobby backlash", "url": "https://truthout.org/articles/critics-blast-nbc-for-pulling-pro-palestine-ad-after-israel-lobby-backlash/" }
+  ]
+}

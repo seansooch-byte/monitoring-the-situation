@@ -8972,3 +8972,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; one id joined the watch list, plan rebuilt for 02Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the Taliban story still cites a post X cannot find; the SpaceX and Iran Starlink claim.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T02:45Z
+- Captures read: 0008Z, 0107Z, 0204Z on 11-29. Last read: 0204Z.
+- X's check: 0204Z 120 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier: 0008Z had 2 mismatched (spacing, hashtag order; not cited). The Daily Mail Taliban post (2126348304875139216) is still missing on X and is no longer cited. Three older stories still cite posts X has not confirmed (withheld 2116569280900706479, missing 2117537320392130634, withheld 2119523308580511928); all are past 48 hours and were not touched.
+- Pulse: 39 items (3 new, 1 dropped). New: Shrek 5 teaser (entertainment), Jared Weiss on Luka Doncic's account of the fan incident (sports), Kai Cenat jail cell post (internet). Dropped: CNN administration-in-Washington item, past 36 hours. Capture field moved to 0204Z.
+- Added: 2026-11-28-us-stocks-23-hour-trading-december-6 (markets), 2026-11-27-china-lan-tianli-death-sentence-with-reprieve (world), 2026-11-25-nbc-pulls-imeu-israel-aid-ad (politics), 2026-11-28-gta-6-pc-port-takedown-claude-claims (gaming; involves Anthropic, stated on the page). Updated: 2026-11-27-taliban-balkh-women-names-bibi (Laleh Osmany says she never said the Taliban officially ordered "goat" or "cow"; cited post swapped for confirmed ones; correction added).
+- Left out: Hunter Schafer surgery remark and the Outsports NFL donations item (claims about named people or groups, not researched); Gary Moshier alien claim (Polymarket already holds a place); Luka Doncic fan clips (show a fan); the Grayson Fellows interview (flagged private individual); the GTA story omits the teenage developer one report names (a minor).
+- Not re-checked this pass, searches returned nothing newer: Netanyahu rotation offer, FinCEN outage, Kuwait strike, Air Force Cloud One, SpaceX shares, Steelers. The BBC licence fee and SpaceX Starlink Iran claims from earlier logs were not taken up.
+- Requests: added r-2026-11-29-01 (NBC ad reactions on the record) and r-2026-11-29-02 (Take-Two, Anthropic, GitHub statements; build frame rates). None answered yet, none removed. Watch list is 88 ids; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
