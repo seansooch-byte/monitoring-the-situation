@@ -8952,3 +8952,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; two ids joined the watch list, plan rebuilt for 00Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the Taliban story still cites a post X cannot find.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T00:25Z
+- Captures read: 0008Z on 11-29. Last read: 0008Z.
+- X's check: 0008Z 123 confirmed, 2 mismatched, 0 missing, 2 withheld. Mismatches: 2126541602944405602 (upperroomlabel) and 2126676625467314187 (official_jo1), both only a spacing or hashtag-order difference in the text; neither is on the pulse. Withheld: 1357399076678082561, 2122739496227574143. The missing Taliban post (2126348304875139216) stands as logged. Build warns of the same four story-cited posts X has not confirmed.
+- Pulse: 38 items in the file, 33 on the front (1 new, 1 dropped; the build holds 5 back as second posts from one account). New: Demis Hassabis on a "hall monitor" AI (ai), with Musk's quote attached. Dropped at 36 hours: the dog breed photos (damicelled, offbeat). Capture field moved to 0008Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Luka Doncic fan clips (moonball30, UnderdogNBA, F0RGIAT0; they show a fan and the first has no words); the Acyn LAX video (airlinevideos already placed); Polymarket Money and LeadingReport stock-hours posts (NoLimitGains already placed); JK Rowling's UN post (a claim about a named UN body, unchecked); the SpaceX executives and Starlink post (a WaPo claim relayed, unchecked); Reuters Spain election and France marches (small).
+- Requests: none added or removed; two ids joined the watch list, plan rebuilt for 01Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the Taliban story still cites a post X cannot find; the SpaceX and Iran Starlink claim.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-28T23:13:06Z",
-  "capture": "2026-11-28T2303Z",
+  "updated_at": "2026-11-29T00:20:28Z",
+  "capture": "2026-11-29T0008Z",
   "items": [
     {
       "id": "2126362766818623807",
@@ -97,11 +97,6 @@
       "id": "2126329415349235973",
       "desk": "music",
       "line": "A fan account posts a video it says shows Tupac Shakur's comments about the rap duo Mobb Deep, and says the room was shaken. The date and setting of the clip were not checked here."
-    },
-    {
-      "id": "2126290276268249115",
-      "desk": "offbeat",
-      "line": "A user posts two photos of a dog breed they call the most ridiculous looking dog they came across while reading about breeds."
     },
     {
       "id": "2126366620679598168",
@@ -232,6 +227,14 @@
       "desk": "sports",
       "line": "Fabrizio Romano, a football transfer reporter, announces that Palmeiras have won the 2026 Copa Libertadores, beating Estudiantes.",
       "also": []
+    },
+    {
+      "id": "2126802664591958209",
+      "desk": "ai",
+      "line": "Demis Hassabis says, replying to another post, that he thinks a \"hall monitor\"-type AI would be useful to keep track of a swarm of AI systems and keep it within bounds. Elon Musk quotes it with a line of his own.",
+      "also": [
+        "2126803467662426393"
+      ]
     }
   ]
 }
