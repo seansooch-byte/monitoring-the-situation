@@ -8993,3 +8993,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; one id joined the watch list, plan rebuilt for 04Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the SpaceX and Iran Starlink claim.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T04:25Z
+- Captures read: 0400Z on 11-29. Last read: 0400Z.
+- X's check: 0400Z 104 confirmed, 0 missing, 1 mismatched (2126706556456870112, PPP_Rewritten JoJo game post, spacing only; not on the pulse or cited), 1 withheld (1391861503255584775, not cited). Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 37 items in the file, 33 on the front (1 new, 0 dropped; the build holds 4 back as second posts from one account). New: Bernie Sanders essay on extreme wealth (politics). Nothing is past 36 hours yet; the NASA, Polymarket Canada, RT and Rainmaker1973 items go next pass. Capture field moved to 0400Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Michael Dell on unclaimed investment accounts (urges parents to claim them, a financial recommendation, as with Polis); JoshuaBarzon college degree post (no words or media description to work from); rawsalerts "singularity" search post (speculation about AI control); SMB_Attorney Aschenbrenner thread (claims about a named person, mostly "reportedly", unchecked); farug77 "Blue face" video (point unclear); CM Punk and Seth Rollins at Survivor Series (sports full); FIA president and drivers clip (no context).
+- Requests: none added or removed; one id joined the watch list, plan rebuilt for 05Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the SpaceX and Iran Starlink claim.
+- Shipped: see report.
+- For the main editor: the grabber's capture/NOTES.md line for 0400Z holds unfilled template text (CONTEXT_ID, N_REP, SCREEN_NOTE, cited_status, dropped_cap), so its context, screen and cited-post figures are missing. The starting message had no instructions beyond the contract.

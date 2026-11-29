@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T03:40:00Z",
-  "capture": "2026-11-29T0303Z",
+  "updated_at": "2026-11-29T04:25:00Z",
+  "capture": "2026-11-29T0400Z",
   "items": [
     {
       "id": "2126362766818623807",
@@ -223,6 +223,11 @@
       "id": "2126488162977698149",
       "desk": "internet",
       "line": "viewsceo posts a video and says Kai Cenat announced that at the start of 2027 he will be locked in a jail cell until his mother beats Elden Ring. Not checked here."
+    },
+    {
+      "id": "2126739410506977330",
+      "desk": "politics",
+      "line": "Bernie Sanders posts a long essay saying four Nobel Prize-winning economists called the explosion of extreme wealth the major social fact of our time, at a summit in Paris. He calls for a wealth tax on billionaires, Medicare for All and a $20 minimum wage. Not checked here."
     }
   ]
 }
