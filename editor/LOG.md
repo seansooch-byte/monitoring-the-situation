@@ -8962,3 +8962,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; two ids joined the watch list, plan rebuilt for 01Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the Taliban story still cites a post X cannot find; the SpaceX and Iran Starlink claim.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T01:25Z
+- Captures read: 0107Z on 11-29. Last read: 0107Z.
+- X's check: 0107Z 115 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and the missing Taliban post (2126348304875139216) stand as logged. Build warns of the same four story-cited posts X has not confirmed.
+- Pulse: 37 items in the file (1 swapped, 1 dropped). Dropped at 36 hours: Fox News East Coast storm (disaster). Swapped: Elon Musk's Grok Bots post (ai) replaces his smaller Grok post, so the account's place holds its largest post; the line names xAI. Capture field moved to 0107Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Luka Doncic fan clips (show a fan); the Shrek video post (no words or description to work from); the Tupac clip (quoted insults, unchecked); MeanHash "singularity" video (no description); Jeremiah Smith and Passan Mets post (sports full).
+- Requests: none added or removed; one id joined the watch list, plan rebuilt for 02Z. For the next story pass: the BBC licence fee claim needs a gov.uk or BBC source; the Taliban story still cites a post X cannot find; the SpaceX and Iran Starlink claim.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

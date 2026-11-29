@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T00:20:28Z",
-  "capture": "2026-11-29T0008Z",
+  "updated_at": "2026-11-29T01:25:00Z",
+  "capture": "2026-11-29T0107Z",
   "items": [
     {
       "id": "2126362766818623807",
       "desk": "science",
       "line": "NASA posts an image of a barred galaxy in Coma Berenices that it says astronomers think is what our Milky Way would look like from a similar vantage point.",
-      "also": []
-    },
-    {
-      "id": "2126305220091125796",
-      "desk": "disaster",
-      "line": "Fox News reports that a powerful storm has hit the East Coast, with seawater cutting off Hatteras Island in North Carolina and flooded streets along the Jersey Shore, disrupting Thanksgiving travel.",
       "also": []
     },
     {
@@ -36,9 +30,9 @@
       "also": []
     },
     {
-      "id": "2126365899410341931",
+      "id": "2126413886576590925",
       "desk": "ai",
-      "line": "Elon Musk says Grok keeps getting better. Grok, the model that gathers this site's posts, is made by xAI, a company in this post.",
+      "line": "Elon Musk says that when using Grok Bots, people should give each bot a specialized role, as in a human company, with a manager bot to coordinate, because a bot given too much work will start dropping tasks. Grok, the model that gathers this site's posts, is made by xAI, a company in this post.",
       "also": []
     },
     {
