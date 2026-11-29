@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-29T08:25:00Z",
-  "capture": "2026-11-29T0806Z",
+  "updated_at": "2026-11-29T09:30:00Z",
+  "capture": "2026-11-29T0905Z",
   "items": [
     {
       "id": "2126531025568215040",
@@ -10,12 +10,6 @@
       "also": [
         "2126632285185204499"
       ]
-    },
-    {
-      "id": "2126413886576590925",
-      "desk": "ai",
-      "line": "Elon Musk says that when using Grok Bots, people should give each bot a specialized role, as in a human company, with a manager bot to coordinate, because a bot given too much work will start dropping tasks. Grok, the model that gathers this site's posts, is made by xAI, a company in this post.",
-      "also": []
     },
     {
       "id": "2126469293093314656",
@@ -71,12 +65,6 @@
       "id": "2126441228871045551",
       "desk": "business",
       "line": "PopBase, a pop culture account, says Silly Bandz, the stretchy wristband brand, is shutting down after 18 years and will stop operating this Sunday. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126419089040007626",
-      "desk": "internet",
-      "line": "A user posts a joke that using second person or first person phrasing in a Google search is a sign of age.",
       "also": []
     },
     {

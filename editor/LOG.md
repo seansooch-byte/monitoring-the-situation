@@ -9043,3 +9043,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; three ids joined the watch list, plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T09:30Z
+- Captures read: 0905Z on 11-29. Last read: 0905Z.
+- X's check: 0905Z 16 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (1 missing 1800Z on 11-28; mismatches 1600Z, 0008Z, 0400Z). Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 31 items in the file, 31 on the front (0 new, 2 dropped). Dropped past 36 hours: Elon Musk's Grok Bots post, the Google search joke. Capture field moved to 0905Z. Quiet: medicine, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Fabrizio Romano's Pochettino and Mourinho quotes (account already on the pulse in sports); IGN GTA 6 posts, PopCrave anniversary posts, billboard Mike Love post, Mario Nawfal clips and FearedBuck tax clip (small, or account or topic already on the pulse); the RT and Nawfal pork sandwich posts (private individuals); the cryptorover post (crypto promotion).
+- Requests: none added or removed; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
