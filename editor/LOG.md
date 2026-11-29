@@ -9163,3 +9163,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list rebuilt (4 ids joined, 7 left), plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-29T21:35Z
+- Captures read: 2100Z on 11-29. Last read: 2100Z.
+- X's check: 2100Z 101 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 45 items (3 new, 3 dropped). New: Andrew Curran on an Anthropic cryptanalysis claim (ai), Tim Sweeney on AI companies (ai), Nayib Bukele's Haitian Creole video (world). Dropped: Ryan Day clip, Alex Hillary clip, Polymarket "Undo refresh" (small now). Capture field moved to 2100Z.
+- Added: none. Updated: 2026-11-25-ai-labs-cryptography-rumour-aaronson (29 Nov claim, unconfirmed; correction line added). The other live stories were not rechecked this pass.
+- Left out: Kanekoa Ben Hu and USAID Wuhan posts (unconfirmed); IK Sirius title (could not confirm by search, sports full); KimKatieUSA ICE jet bridge (old content, people named); Nissan Epstein post (insults); PlayStation (ads). For a story pass: Bukele and the Haiti gangs, Sweeney's "Anthropic nerfing" claim.
+- Requests: none added or removed; watch list rebuilt (67 ids), plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. One npm test run failed on a pulse line over 320 characters; I shortened it and it passed 162 of 162.
