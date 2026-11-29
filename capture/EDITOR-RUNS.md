@@ -1044,3 +1044,4 @@ One line per editor pass, written by /workspace/pipeline/editor-pass.sh from Cla
 | 2026-11-29T1913Z | EDITOR-BRIEF-PULSE.md | ok | 35 | 8m47s | 0.56 | 62/9255/1389635/47538 | none |
 | 2026-11-29T2008Z | EDITOR-BRIEF-PULSE.md | ok | 2 | 0m3s | 0.66 | 6/248/121269/1103 | none |
 | 2026-11-29T2108Z | EDITOR-BRIEF.md | ok | 41 | 12m6s | 0.83 | 74/11704/1964827/57672 | none |
+| 2026-11-29T2212Z | EDITOR-BRIEF-PULSE.md | ok | 1 | 0m1s | 0.77 | 4/127/70153/940 | none |
