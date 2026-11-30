@@ -9233,3 +9233,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list already held every pulse post, plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T04:35Z
+- Captures read: 0407Z on 11-30. Last read: 0407Z.
+- X's check: 0407Z 34 confirmed, 0 missing, 1 mismatched (2127135606161424718, bennyjohnson USAID Files post), 0 withheld. Older runs unchanged.
+- Pulse: 45 items (3 new, 4 dropped). New: Polymarket on a reported 7.5 Aleutian quake with Osint613 attached (disaster); SpaceX on Cygnus XL separation (science); GMCNews24 on Brazil and the Israeli embassy (world, unchecked). Dropped: Shrek and Netanyahu (older than 36 hours), Bernie Sanders (older, politics already has three), Vinod_MIT (lowest on a crowded ai desk). Capture field moved to 0407Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Benny Johnson USAID Files post (X mismatch); Juszczyk/Emmanwori (alleged threats, unchecked); Jeudy fine post and Seahawks ref post (sports full); Kobeissi Trump on Nvidia (business has two, smaller); old_content posts. For a story pass: the Musk USAID claims, the Brazil embassy claim, the Alaska quake and tsunami warning, the Trump remarks on Nvidia.
+- Requests: none added or removed; watch list rebuilt (pulse, recent story posts, pinned), plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

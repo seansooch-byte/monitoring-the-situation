@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-30T03:14:55Z",
-  "capture": "2026-11-30T0303Z",
+  "updated_at": "2026-11-30T04:18:27Z",
+  "capture": "2026-11-30T0407Z",
   "items": [
     {
       "id": "2126731809543311456",
@@ -31,14 +31,6 @@
       "also": []
     },
     {
-      "id": "2126710228506779999",
-      "desk": "world",
-      "line": "Benjamin Netanyahu, in a long Hebrew post, says he will accept Gadi Eisenkot serving first as prime minister in a unity government, with himself as alternate prime minister, and asks for talks. Euronews describes it as an offer, with the two due to meet on Sunday; see the story.",
-      "also": [
-        "2126712640819147256"
-      ]
-    },
-    {
       "id": "2126773042454151310",
       "desk": "gaming",
       "line": "ShiinaBR, a Fortnite news account, posts that Fortnite chapters are ending in December. It quotes a line saying \"the epic conclusion of all Fortnite Chapters begins December 5.\" Not checked here.",
@@ -63,19 +55,6 @@
       "also": [
         "2126803467662426393"
       ]
-    },
-    {
-      "id": "2126709714193186938",
-      "desk": "entertainment",
-      "line": "The Shrek account posts a 10-second video with the words \"Whole swamp pulled up for this one.\" DiscussingFilm, a film news account, says in a post attached here that this is the new teaser for \"Shrek 5\", in theaters June 30, 2027.",
-      "also": [
-        "2126712265676054887"
-      ]
-    },
-    {
-      "id": "2126739410506977330",
-      "desk": "politics",
-      "line": "Bernie Sanders posts a long essay saying four Nobel Prize-winning economists called the explosion of extreme wealth the major social fact of our time, at a summit in Paris. He calls for a wealth tax on billionaires, Medicare for All and a $20 minimum wage. Not checked here."
     },
     {
       "id": "2126888340381110486",
@@ -271,15 +250,29 @@
       "line": "JoshuaBarzon posts the one-line question \"How useless is your college degree?\" with a link. I could not see what the link shows."
     },
     {
-      "id": "2127039884200468856",
-      "desk": "ai",
-      "line": "An account named Vinod_MIT says talk on social media about AI labs breaking cryptography is in some cases blown up and in others flat out wrong, and starts a thread on putting cryptography on firmer foundations. It does not say which claims it means.",
-      "also": []
-    },
-    {
       "id": "2127171763662639494",
       "desk": "ai",
       "line": "WatcherGuru, a markets and news account, says Elon Musk says he heard a leading AI lab cracked RSA-2048 encryption. xAI, the company behind Grok, which gathers this page's posts, is Musk's. Nothing here confirms the claim. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127241745305882858",
+      "desk": "disaster",
+      "line": "Osint613, an open-source intelligence account, says a 7.5-magnitude earthquake has hit Alaska’s Aleutian Islands and that a tsunami warning was issued, attributing the warning to the USGS. Polymarket posts the same quake as a reported event. Not checked here.",
+      "also": [
+        "2127242966968442904"
+      ]
+    },
+    {
+      "id": "2127071288443244762",
+      "desk": "science",
+      "line": "SpaceX says Cygnus XL has separated from its Falcon 9 and is expected to reach the International Space Station for capture on Tuesday, December 1 at 2:35 a.m. ET.",
+      "also": []
+    },
+    {
+      "id": "2127081038921060582",
+      "desk": "world",
+      "line": "GMCNews24, a news account, says Brazil has closed the Israeli embassy and expelled the Israeli ambassador. Not checked here.",
       "also": []
     }
   ]
