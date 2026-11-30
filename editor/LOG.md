@@ -9243,3 +9243,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list rebuilt (pulse, recent story posts, pinned), plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T05:15Z
+- Captures read: 0500Z on 11-30. Last read: 0500Z.
+- X's check: 0500Z 107 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (0407Z still has 1 mismatched, 2127135606161424718, bennyjohnson USAID Files post).
+- Pulse: 45 items (1 new, 1 dropped). New: GOT7 BASE on Mark Tuan's reported wedding letter (music). Dropped: GMCNews24 on Brazil and the Israeli embassy (smallest on the page). Nothing is older than 36 hours yet. Capture field moved to 0500Z. The build holds back one post under the one-account rule (elonmusk).
+- Added: none. Updated: none (pulse pass).
+- Left out: Juszczyk/Emmanwori video (alleged remarks about a private person, unchecked); Real_jaeflex movie clip (point unclear); GTA 6 tip and Zara Larsson posts (smaller, desks covered); no-desk posts; Watson injury posts (sports has three); MidnightLeaksHQ election claim (unchecked, small). For a story pass: the Musk USAID claims, the Alaska quake, the Watson injury.
+- Requests: none added or removed; watch list swapped (1 in, 1 out), plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
