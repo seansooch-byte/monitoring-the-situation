@@ -9253,3 +9253,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list swapped (1 in, 1 out), plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T06:10Z
+- Captures read: 0559Z on 11-30. Last read: 0559Z.
+- X's check: 0559Z 19 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (0407Z still has 1 mismatched, 2127135606161424718, bennyjohnson USAID Files post).
+- Pulse: 42 items (3 new, 6 dropped). Dropped as older than 36 hours: airlinevideos LAX quake, cb_doge, NoLimitGains, TMZ, xmuse_, siyahsancakx. New: sweis on the Cryptography Incident Review Group link (tech), PolymarketMoney on 23-hour US stock trading (markets, unchecked), awkwardgoogle on the 1960 CBS documentary (ideas). Capture field moved to 0559Z. Nothing in 0559Z was larger than the smallest items kept.
+- Added: none. Updated: none (pulse pass).
+- Left out: Cumon54321 clip (point unclear); Harry Styles fan and Mississauga mall posts (private individuals); Juszczyk/Emmanwori (alleged remarks about a private person, unchecked); EchoCast_ Optimus story (names a private person, unchecked); smartboynerd Focker edits (media undescribed, point unclear). For a story pass: the 23-hour US trading claim, the Musk Google account post, the Musk USAID claims, the Alaska quake, the Watson injury.
+- Requests: none added or removed (none answered); watch list 3 in, 5 out, plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
