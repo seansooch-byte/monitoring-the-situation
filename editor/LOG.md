@@ -9293,3 +9293,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 1 in, 3 out, plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T10:15Z
+- Captures read: 1002Z on 11-30. Last read: 1002Z.
+- X's check: 1002Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (0407Z still has 1 mismatched, 2127135606161424718, bennyjohnson USAID Files post). Build warns of 3 story-cited posts withheld or missing on X (2116569280900706479, 2117537320392130634, 2119523308580511928); old stories, not touched in a pulse pass.
+- Pulse: 36 items (5 new, 7 dropped). Dropped as older than 36 hours: PolitlcsUK, Romano Palmeiras, Demis Hassabis, Pulcys, Elon KarenBench, Michael Dell, PolymarketMoney. New: GTAVI_Countdown on a GTA 6 police-evasion clip (gaming, unchecked); Romano on the Premier League referee statement (sports); Market_Mind_ billionaires video (business, video unseen); Reuters AI listings headline (markets); Reuters Ebola psychology piece (medicine). The build holds back two posts under the one-account rule (popbase, reuters). Capture field moved to 1002Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: CollinRugg balcony fall (flagged private individual); Cumon54321 clip (point unclear from its words); alphafox braces post (private people, unchecked); Man City Arsenal statement (image unseen, link to Romano post not stated); Schefter and RapSheet Rodgers posts (Schultz already shows it); mattblively Juszczyk (sports has three); more Elon Musk posts (account holds one place); Iran data-center post (aggregator, small). For a story pass: the Watson injury, the Musk USAID claims, the Spain election result, the Premier League penalty statement.
+- Requests: none added or removed; watch list 5 in, 7 out, plan rebuilt for 11Z.
+- Shipped: commit c1c5d913 pushed; log added in a follow-up commit; see report for the ship result.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
