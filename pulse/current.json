@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-30T08:06:13Z",
-  "capture": "2026-11-30T0758Z",
+  "updated_at": "2026-11-30T09:10:10Z",
+  "capture": "2026-11-30T0902Z",
   "items": [
     {
       "id": "2127108490225475952",
@@ -72,12 +72,6 @@
       "also": []
     },
     {
-      "id": "2126776666038899155",
-      "desk": "defense",
-      "line": "deadlyweapns, a defense video account, posts a clip it says shows a THAAD interceptor destroying a warhead from space with no explosive. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127062347877355599",
       "desk": "sports",
       "line": "Jordan Schultz, a sports reporter, posts his reporting on Aaron Rodgers and Mike McCarthy, citing more than 15 sources. He says Rodgers spent weeks telling McCarthy things had to change, and lists habits including being late and dozing off. The post is cut off. Not checked here.",
@@ -106,12 +100,6 @@
       "line": "Formula 1's official account says Kimi Antonelli wins the Qatar Grand Prix. In an attached post it calls it win number 10 of the season for him."
     },
     {
-      "id": "2126779239013757363",
-      "desk": "medicine",
-      "line": "Tedros Adhanom Ghebreyesus says he has just returned from Cuba, saddened by what he saw in hospitals, and urges the US to lift its sanctions \"for their sake\". Those are his claims and are not checked here.",
-      "also": []
-    },
-    {
       "id": "2126904055368950266",
       "desk": "life",
       "line": "Complex posts a quote it attributes to the actor Nia Long: \"If I text you & you take a day to reply, I'm never talking to you again.\"",
@@ -127,12 +115,6 @@
       "id": "2126800841780638024",
       "desk": "business",
       "line": "Michael Dell says over 90% of the 25 million investment accounts he and his wife Susan funded remain unclaimed, and asks parents to claim their child's account. He says the money is invested in the S&P 500. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126777023741776041",
-      "desk": "offbeat",
-      "line": "Polymarket posts that a former U.S. weapons contractor, named as Gary Moshier, warns that aliens are preparing to colonize Earth. The post offers no evidence. Not checked here.",
       "also": []
     },
     {
@@ -249,6 +231,12 @@
       "id": "2127307943888519576",
       "desk": "entertainment",
       "line": "DiscussingFilm, a film news account, posts a 30-second video it calls a first look at Sam Heughan as Berric in “The Lord of the Rings: The Hunt for Gollum”. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127309770281693688",
+      "desk": "gaming",
+      "line": "Culture Crave, a pop culture account, says a senior cinematic designer at CD Projekt Red is in \"disbelief\" at how complex and advanced Grand Theft Auto 6 is. It quotes him calling it a \"very humbling and eye opening experience\" and \"like looking into the future of gamedev\". Not checked here.",
       "also": []
     }
   ]

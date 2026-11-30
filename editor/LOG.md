@@ -9283,3 +9283,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 1 in, 3 out, plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T09:15Z
+- Captures read: 0902Z on 11-30. Last read: 0902Z.
+- X's check: 0902Z 17 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (0407Z still has 1 mismatched, 2127135606161424718, bennyjohnson USAID Files post).
+- Pulse: 38 items (1 new, 3 dropped). Dropped as older than 36 hours: deadlyweapns THAAD clip, Polymarket aliens post, Tedros Cuba post (medicine now has no item). New: Culture Crave on a CD Projekt Red designer's reaction to GTA 6 (gaming, unchecked). Capture field moved to 0902Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: FabrizioRomano Neuer, Raphinha and Enzo Fernandez posts (account already on the page, sports has three); NFL Cousins/Mendoza clip and NBA clips (sports has three); CultureCrave RDR2 and Godzilla posts (account holds one place); IGN GTA 6 prologue post (small, unchecked); IGN LEGO deals (advertisement); scottygb Huw Edwards post (media undescribed, point unclear); MarioNawfal posts (opinion framing, unchecked); ANI Priyanka Gandhi (world covered); blackcatpenyet and HP_tradess (old content). For a story pass: the Watson injury, the Musk USAID claims, the Spain election result.
+- Requests: none added or removed; watch list 1 in, 3 out, plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
