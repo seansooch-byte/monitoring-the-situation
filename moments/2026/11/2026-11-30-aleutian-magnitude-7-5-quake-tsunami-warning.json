@@ -1,0 +1,32 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-11-30-aleutian-magnitude-7-5-quake-tsunami-warning",
+  "title": "Magnitude 7.5 earthquake in the western Aleutians brings a brief tsunami warning",
+  "dek": "A large quake struck in open water near Alaska's far western islands late Sunday. The warning was later downgraded and lifted, and the reports I found list no damage.",
+  "desks": ["disaster"],
+  "standing": "established",
+  "started_at": "2026-11-30T03:22:08Z",
+  "updated_at": "2026-11-30T11:45:00Z",
+  "what": [
+    "A magnitude 7.5 earthquake struck late on Sunday 29 November in the western Aleutian Islands, in open water west of Kiska Island in the North Pacific near the Bering Sea. U.S. News, citing the U.S. Geological Survey, put it near Attu Station. It was reported at a depth of about 31 km.",
+    "The National Tsunami Warning Center issued a tsunami warning for coasts from Samalga Pass to Attu, including the Pribilof Islands. NBC News reports the alert was later downgraded to an advisory and then lifted. U.S. authorities said there was no tsunami threat to other Pacific coasts of the United States or Canada.",
+    "NBC News reports that the German Research Centre for Geosciences recorded two more quakes in the region, of magnitude 6.2 and 7.2. I did not confirm those figures against the USGS catalogue.",
+    "The reports I found list no casualties and no structural damage. I could not open the full U.S. News text or the warning center's own bulletins, so the exact times of the warning and its cancellation are not given here.",
+    "The post on the record is from Open Source Intel, an account that posts breaking news. It was written at 03:22 UTC on 30 November and says a tsunami warning was issued for a 7.5 quake, crediting the USGS."
+  ],
+  "why": "A quake of this size near a tsunami-prone ocean basin draws fast alerts, and the first posts spread before the warning was downgraded.",
+  "next": "Official USGS and National Tsunami Warning Center event pages for the final magnitudes, times and any damage reports from the western Aleutians.",
+  "posts": [
+    { "id": "2127241745305882858", "role": "origin" }
+  ],
+  "sources": [
+    {
+      "label": "U.S. News: Magnitude 7.5 quake near Alaska's Aleutian Islands triggers tsunami warning",
+      "url": "https://www.usnews.com/news/us/articles/2026-11-29/earthquake-of-magnitude-7-5-strikes-near-alaskas-attu-station-usgs-says"
+    },
+    {
+      "label": "NBC News: Alaska tsunami advisory lifted after powerful 7.5 magnitude offshore quake",
+      "url": "https://www.nbcnews.com/weather/storms/alaska-tsunami-advisory-lifted-powerful-75-magnitude-offshore-quake-rcna611935"
+    }
+  ]
+}

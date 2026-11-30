@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-30T10:10:48Z",
-  "capture": "2026-11-30T1002Z",
+  "updated_at": "2026-11-30T11:50:00Z",
+  "capture": "2026-11-30T1102Z",
   "items": [
     {
       "id": "2127108490225475952",
@@ -37,12 +37,6 @@
       "id": "2126986366311616909",
       "desk": "entertainment",
       "line": "The official account of 07th Expansion, in Japanese, announces that a new animation of “Umineko no Naku Koro ni” has been decided, and asks fans to wait for more news. The post is in Japanese.",
-      "also": []
-    },
-    {
-      "id": "2126815531189596363",
-      "desk": "tech",
-      "line": "itsnoahd, a developer account, says his Google account was banned. In a later post he says it is tied to Antigravity use. Not checked here.",
       "also": []
     },
     {
@@ -142,7 +136,7 @@
     {
       "id": "2127241745305882858",
       "desk": "disaster",
-      "line": "Osint613, an open-source intelligence account, says a 7.5-magnitude earthquake has hit Alaska’s Aleutian Islands and that a tsunami warning was issued, attributing the warning to the USGS. Polymarket posts the same quake as a reported event. Not checked here.",
+      "line": "Open Source Intel, a news account, says a 7.5-magnitude earthquake hit Alaska's Aleutian Islands and a tsunami warning was issued, crediting the USGS. U.S. News and NBC News report the quake and say the warning was later lifted; see the story.",
       "also": [
         "2127242966968442904"
       ]

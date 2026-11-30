@@ -9303,3 +9303,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 5 in, 7 out, plan rebuilt for 11Z.
 - Shipped: commit c1c5d913 pushed; log added in a follow-up commit; see report for the ship result.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T11:50Z
+- Captures read: 1102Z on 11-30. Last read: 1102Z.
+- X's check: 1102Z 10 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (0407Z still has 1 mismatched, 2127135606161424718, bennyjohnson USAID Files post).
+- Pulse: 35 items (0 new, 1 dropped: itsnoahd, 36 hours old). The Osint613 quake line now points to the story and no longer says unchecked. Capture field moved to 1102Z.
+- Added: 2026-11-30-aleutian-magnitude-7-5-quake-tsunami-warning (disaster). Updated: none (the Spain election story already holds the 99.8% count; I found nothing newer).
+- Left out: Rezaei on the Vance letter (Osint613 quote only; outside reports I found date from late October and do not carry the quote); Musk USAID claims, Watson injury, Premier League penalty statement, Rodgers split (not researched this pass).
+- Requests: added r-2026-11-30-01 (official posts on the quake). Watch list rebuilt from the pulse, story posts and the pinned post; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

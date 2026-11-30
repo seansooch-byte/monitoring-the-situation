@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-11-30T10:10:52Z",
+  "updated_at": "2026-11-30T11:50:00Z",
   "requests": [
     {
       "id": "r-2026-11-28-01",
@@ -43,6 +43,12 @@
       "kind": "search",
       "post": null,
       "ask": "Posts from Anthropic, Take-Two, Rockstar or GitHub about the takedown of 3,007 GTA 6 PC port repositories, and posts showing the frame rate of the builds."
+    },
+    {
+      "id": "r-2026-11-30-01",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from the USGS, the National Tsunami Warning Center or the National Weather Service Alaska offices about the 29 November magnitude 7.5 earthquake in the western Aleutians, and posts from Aleutian communities about damage or shaking."
     }
   ]
 }
