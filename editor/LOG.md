@@ -9413,3 +9413,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 2 out, 4 in, plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T23:25Z
+- Captures read: 2307Z on 11-30 (119 posts). Last read: 2307Z.
+- X's check: 2307Z 113 confirmed, 1 missing (2127415882028831062, doubleed_, not on the pulse), 0 mismatched, 0 withheld. Still mismatched: 1900Z 2127281471224209498 and 2127471084027150383; 2001Z 1 (not on the pulse); 0407Z 2127135606161424718. The build still warns about three older stories citing a missing or withheld post (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 36 items (1 new, 1 dropped). New: Home Office on tightening the crossbow law (world). Dropped: the 07th Expansion Umineko announcement (older than 36 hours). The build holds 3 items off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Juszczyk on a player and his wife, Harry Styles balcony fall (private people); Broncos coach death (private family named); Haaland, Man City, sschadenffreude, messedupfoods and Musk "Self-Awareness Day" posts (point not clear from the words); Politics UK clip of Burnham on the BBC (aggregator, one clip). For a story pass: the UK crossbow licensing plan (check the Home Office and GOV.UK), the Kobeissi Anthropic encryption claim, USAID claims wave.
+- Requests: none added or removed; watch list 1 out, 1 in, plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
