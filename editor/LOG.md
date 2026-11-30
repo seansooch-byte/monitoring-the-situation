@@ -9373,3 +9373,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list rebuilt (8 in, 13 out), plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T19:40Z
+- Captures read: 1900Z on 11-30 (full run, 117 posts, 34 reads). Last read: 1900Z.
+- X's check: 1900Z 111 confirmed, 2 mismatched, 0 missing, 0 withheld. Mismatched: 2127281471224209498 (BalioStudio) and 2127471084027150383 (NFLMemes), both differences in special characters or spacing, neither used. 0407Z still has 1 mismatched, 2127135606161424718. The build still warns about four older stories citing a missing or withheld post (2026-10-08-planet-candidate-ai-tools, 2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 36 items (2 new, 0 dropped; the oldest are about 35 hours old and go next pass). New: Musk on the X iOS video dwell-time bug (internet), DiscussingFilm on the Fortnite map (gaming). The build holds 5 items off the front under the one-account rule (Musk, DiscussingFilm, PopBase, WatcherGuru, Reuters).
+- Added: none. Updated: none (pulse pass).
+- Left out: Google's statement on account suspensions (names a private person's account); the Harry Styles balcony fall (private individual); Juszczyk on a player's comments about his wife (names a private person); the Broncos coach's death (private family named); the Colossus 2 post (Musk already holds the front). For a story pass: the Google account suspension dispute with Sweeney and Musk, the USAID claims wave, Daniel Jones to the Falcons.
+- Requests: none added or removed; watch list +2, plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
