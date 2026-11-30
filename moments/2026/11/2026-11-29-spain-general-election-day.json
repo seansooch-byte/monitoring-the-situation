@@ -1,22 +1,23 @@
 {
   "schema": "mts.moment/1",
   "id": "2026-11-29-spain-general-election-day",
-  "title": "Spain votes: People's Party first, short of a majority on its own",
-  "dek": "Pedro Sánchez called the vote after parliament rejected his housing measures. With 99.8% of votes counted, the People's Party leads and would need Vox to reach a majority.",
+  "title": "Spain votes: People's Party first, short of a majority; Sánchez quits as Socialist leader",
+  "dek": "Pedro Sánchez called the vote after parliament rejected his housing measures. The People's Party won the most seats and would need Vox to reach a majority. On Monday Sánchez said he is stepping down as Socialist leader.",
   "desks": [
     "world"
   ],
   "standing": "developing",
   "started_at": "2026-11-29T10:05:00Z",
-  "updated_at": "2026-11-30T02:30:00Z",
+  "updated_at": "2026-11-30T16:30:00Z",
   "what": [
     "Spain holds a general election on Sunday 29 November 2026. Al Jazeera reported on 5 October that Prime Minister Pedro Sánchez called it after parliament rejected his minority government's housing relief measures. He said he wanted \"a much larger progressive majority in Parliament.\"",
     "The Star (Malaysia) reported on 9 November that polls had the conservative People's Party (PP) well ahead of Sánchez's Socialists and probably needing the far-right Vox party to govern.",
-    "Publico.es, with 99.8% of votes counted, showed PP on 134 of the 350 seats, the Socialists (PSOE) on 116 and Vox on 52, with turnout at 79.53%. A majority is 176. PP and Vox together would hold 186. The count is provisional, and I did not check it against the interior ministry's own page. El Español quotes PP leader Alberto Núñez Feijóo saying \"Spain has spoken clearly\" and that PP will \"govern for all.\" I did not find a statement from Sánchez.",
+    "Publico.es, with 99.99% of votes counted, showed the People's Party (PP) on 134 of the 350 seats, the Socialists (PSOE) on 116 and Vox on 52, with turnout at 79.52%. A majority is 176. Outlook India reports PP on 132 seats with the same totals for the others. I could not reconcile the two PP figures and did not check either against the interior ministry's own page. On either count PP and Vox together are above 176. El Español quotes PP leader Alberto Núñez Feijóo saying \"Spain has spoken clearly\" and that PP will \"govern for all.\"",
+    "On Monday 30 November Outlook India and Saudi Gazette reported that Sánchez resigned as leader of the Socialist Party and will not take up his seat in parliament. Outlook India reports he stays acting prime minister, with limited powers, until a new government forms. It quotes him: \"Today, I am taking the first step so that this great party ... can rise to its feet once again.\" Posts calling him \"ex-PM\" or saying he \"loses office\" go further than those reports: he has not left the post of prime minister yet.",
     "The post on the record is from Mario Nawfal, an account that posts world news. It carries a clip of Sánchez, from RT, saying the day is when Spain \"decides what future it wants for the next 4 years.\" The post was written before the result. Nawfal calls him \"soon to be ex-PM\" and adds that voters who do not want to be \"overrun with illegal immigrants\" should not vote for him. Both are the account's own view, not reported fact."
   ],
   "why": "A change of government in a large EU country would matter across Europe, and the vote is being read through housing, immigration and the rise of the right.",
-  "next": "The final official count, whether Feijóo seeks a deal with Vox or others, and the date parliament votes on a prime minister.",
+  "next": "The official count, whether Feijóo seeks a deal with Vox or others, who leads the Socialists, and the date parliament votes on a prime minister.",
   "posts": [
     {
       "id": "2126980739539280195",
@@ -39,12 +40,24 @@
     {
       "label": "El Español: Elecciones generales 29-N 2026",
       "url": "https://www.elespanol.com/elecciones/generales/"
+    },
+    {
+      "label": "Outlook India: Pedro Sánchez resigns as Socialist Party leader after Spain election defeat",
+      "url": "https://www.outlookindia.com/international/pedro-sanchez-resigns-socialist-party-leader-spain-election"
+    },
+    {
+      "label": "Saudi Gazette: Pedro Sánchez resigns as leader of Spain's Socialist party after election defeat",
+      "url": "https://saudigazette.com.sa/article/666634/world/pedro-sanchez-resigns-as-leader-of-spains-socialist-party-after-election-defeat"
     }
   ],
   "corrections": [
     {
       "at": "2026-11-30T02:30:00Z",
       "text": "Added the provisional result. The earlier text said no result had been found."
+    },
+    {
+      "at": "2026-11-30T16:30:00Z",
+      "text": "Added Sánchez's resignation as party leader on 30 November and a second seat count for PP. The turnout figure is now 79.52% and the count 99.99%."
     }
   ]
 }

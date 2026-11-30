@@ -2,23 +2,48 @@
   "schema": "mts.moment/1",
   "id": "2026-11-28-netanyahu-offers-eisenkot-first-turn",
   "title": "Netanyahu offers to let Eisenkot serve first as prime minister in a unity government",
-  "dek": "Israel's prime minister proposed a rotation deal on Saturday. The two men are due to meet on Sunday. Eisenkot has until 6 December to form a government.",
-  "desks": ["world", "politics"],
+  "dek": "Israel's prime minister proposed a rotation deal on Saturday. The two men met on Sunday and reports say no deal came out of it. Eisenkot has until 6 December to form a government.",
+  "desks": [
+    "world",
+    "politics"
+  ],
   "standing": "developing",
   "started_at": "2026-11-28T16:19:00Z",
-  "updated_at": "2026-11-28T21:30:00Z",
+  "updated_at": "2026-11-30T16:40:00Z",
   "what": [
     "Euronews reports that on Saturday 28 November 2026 Benjamin Netanyahu said he was willing to let Gadi Eisenkot serve as prime minister first under a power-sharing agreement, with Netanyahu as alternate prime minister. It quotes him: \"my responsibility as a leader requires me to set everything aside... and agree to Gadi Eisenkot serving as prime minister first.\"",
     "Euronews says Eisenkot answered by calling for immediate talks and inviting Netanyahu to a hotel in Herzliya. The two are due to meet at 10 a.m. local time on Sunday. Euronews says neither bloc won a majority in October's election and that Eisenkot has until 6 December to form a government.",
+    "The Jerusalem Post reports the two met for two hours on Sunday 29 November. It says Netanyahu told Eisenkot that any rotation would start in several months and would be \"one year each\", which is not the same as the Saturday offer of Eisenkot going first. The Times of Israel reports, citing a report it says Likud denies, that Eisenkot rejected an alternating-year plan and countered with three years for himself and one for Netanyahu. I could not confirm those terms from either man's own statement.",
+    "The Jerusalem Post says a joint statement described the talks as substantive, with both sides trying to bridge significant gaps. It says Eisenkot's office said \"We will be with the Jewish majority\" and that no further talks were expected after the meeting. Before the meeting Eisenkot had said he would test Likud's seriousness over 24 hours.",
     "Reactions reported by Euronews: Finance Minister Bezalel Smotrich called the offer genuine and sincere. Yair Lapid called it \"another transparent con by a serial fraudster\". Yair Golan urged that the election result be respected and a government formed without Netanyahu.",
     "The post that started the thread says Netanyahu \"agrees to form a unity government\". Euronews describes an offer and a meeting. No deal had been reported when this was written. I could not open Netanyahu's own statement."
   ],
   "why": "A prime minister offering to step back to second place is rare, and the headline version of it, that a deal was agreed, spread faster than the account of an offer awaiting an answer.",
-  "next": "The outcome of Sunday's meeting, and whether Eisenkot presents a government before 6 December.",
+  "next": "Whether talks resume, and whether Eisenkot presents a government before 6 December.",
   "posts": [
-    { "id": "2126712640819147256", "role": "origin" }
+    {
+      "id": "2126712640819147256",
+      "role": "origin"
+    }
   ],
   "sources": [
-    { "label": "Euronews: Netanyahu and Eisenkot agree to meet for coalition talks on Sunday", "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government" }
+    {
+      "label": "Euronews: Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
+      "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
+    },
+    {
+      "label": "Jerusalem Post: Netanyahu, Eisenkot meet as unity government talks enter critical stage",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916431"
+    },
+    {
+      "label": "Times of Israel: Netanyahu proposed alternating year-by-year rotation with Eisenkot, who rejected offer; Likud denies it - report",
+      "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-proposed-alternating-year-by-year-rotation-with-eisenkot-who-rejected-offer-likud-denies-it-report/"
+    }
+  ],
+  "corrections": [
+    {
+      "at": "2026-11-30T16:40:00Z",
+      "text": "Added the outcome of the Sunday 29 November meeting, as reported by the Jerusalem Post and the Times of Israel."
+    }
   ]
 }

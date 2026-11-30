@@ -9353,3 +9353,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T16:50Z
+- Captures read: 1600Z on 11-30 (partial run: 0 posts, 10 single-id watch observations; the grabber's agent store is still unreadable). Last read: 1600Z.
+- X's check: nothing new to check; last full run 1303Z 108 confirmed, 0 missing, 0 mismatched, 2 withheld. 0407Z still has 1 mismatched, 2127135606161424718. `verify-posts --moments` finished this pass. The build still warns about two older stories citing a missing and a withheld post (2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy) and says 4 posts are not shown because X has not confirmed them.
+- Pulse: 33 items (0 new, 0 dropped). Capture field moved to 1600Z. One line changed: the Spectator Index post on Sánchez, now noting the reports that he resigned as party leader and stays acting prime minister. The build holds 2 items off the front under the one-account rule (PopBase, Reuters).
+- Added: none (the 1600Z capture holds no posts, so there was nothing new to group). Updated: 2026-11-29-spain-general-election-day (Sánchez resigns as Socialist leader, two PP seat counts, 99.99% counted); 2026-11-28-netanyahu-offers-eisenkot-first-turn (outcome of the Sunday meeting).
+- Left out: the Deshaun Watson injury (searches returned only the 2024 Achilles injury, nothing confirming the new report); Musk USAID claims and the Premier League penalty statement (not researched this pass, no new capture). Still open for the next story pass.
+- Requests: none added or removed; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
