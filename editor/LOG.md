@@ -9203,3 +9203,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list rebuilt (Fox UFO post left, Clash Report joined), plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T01:30Z
+- Captures read: 0106Z on 11-30. Last read: 0106Z.
+- X's check: 0106Z 108 confirmed, 0 missing, 0 mismatched, 1 withheld (Longerbysome 2127065440824209882, not used). Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 46 items (2 new, 1 dropped). New: Kick_Champ GTA 6 train clip (gaming); JoshuaBarzon college degree question (life). Dropped: worldlibertyfi WLFI (older than 36 hours). Capture field moved to 0106Z. The build holds back one post under the one-account rule (elonmusk).
+- Added: none. Updated: none (pulse pass).
+- Left out: Netflix "The Body" (promotion); stoolpresidente (ad); Harry Styles fan fall, Mississauga mall posts, zhangdahui5 (private individuals); Ben Stiller USAID posts (unconfirmed); Vanessa Bryant/LeBron, Cal firing (sports full); old_content posts. For a story pass: the Musk USAID and RSA claims, the Spanish election result.
+- Requests: none added or removed; watch list rebuilt (WLFI left, two joined), plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
