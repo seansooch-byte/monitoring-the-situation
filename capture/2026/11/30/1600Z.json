@@ -1,0 +1,168 @@
+{
+ "schema": "mts.capture/1",
+ "run": {
+  "id": "2026-11-30T1600Z",
+  "started_at": "2026-11-30T16:00:00Z",
+  "finished_at": "2026-11-30T16:01:00Z",
+  "status": "partial",
+  "reason": "Day run 2026-11-30T1600Z (11:00 AM EST Nov 30), seventeenth run of the 2026-11-30 X day. requests/plan.json for_run 2026-11-30T16Z (written 2026-11-30T15:06:15Z, day band, 41 reads listed, allowance 42) is current; its watch list held all 47 requests/watch.json ids, none left out. The agent store is still unreadable from the shell (timeout ls of the store assets folder hung at 16:00Z and a direct head of a store file was killed after 8 s at 16:01Z), so no batch reads were spent: as in the 1403Z and 1503Z runs, ids 24-33 of the re-read list (all requests/watch.json ids, the next ones after the 10 observed at 1503Z) were read with single-id get_posts_by_id reads (post.fields public_metrics, inline results) and only ids and counts were transcribed. 10 watch observations, all live. 10 X reads (554 left before, 544 after). All other sweeps skipped; TALLY.json unchanged. A full capture needs the store folder readable from the shell again.",
+  "grabber": {
+   "agent": "grokbot",
+   "model": null,
+   "method": "x MCP namespace (get_posts_by_id with post.fields public_metrics, one read per id), inline results"
+  },
+  "requests_rev": "f70dd1d661aca7a37d63a36134b93ff5335d5786",
+  "reads": 10,
+  "reads_left": 544,
+  "plan": "2026-11-30T16Z"
+ },
+ "sweeps": [
+  {
+   "id": "watch",
+   "kind": "watch",
+   "desk": null,
+   "method": "get_posts_by_id (x MCP namespace, post.fields public_metrics), one read per id, inline results, for ids 24-33 of the 800 on the re-read list of requests/plan.json for_run 2026-11-30T16Z (which holds all 47 requests/watch.json ids); ids and counts transcribed",
+   "window_hours": null,
+   "status": "partial",
+   "reason": "The agent store, where batch outputs spill, is still unreadable from the shell (ls hangs, file reads hang), so batch reads were not spent. 10 of 800 ids observed (ids 24-33, all watch.json ids, all live); 790 left out this run, including 37 of the 47 requests/watch.json ids (ids 1-23, observed at 1403Z and 1503Z, and ids 34-47).",
+   "post_ids": [
+    "2127242966968442904",
+    "2127071288443244762",
+    "2127134211010142398",
+    "2126956656768799014",
+    "2127266371847200768",
+    "2126950546586378541",
+    "2127307943888519576",
+    "2127309770281693688",
+    "2127097786118414482",
+    "2127115052696195224"
+   ]
+  }
+ ],
+ "trends": [],
+ "posts": [],
+ "observations": [
+  {
+   "id": "2127242966968442904",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 272882,
+   "likes": 4326,
+   "reposts": 465,
+   "quotes": 63,
+   "replies": 101,
+   "bookmarks": 211,
+   "approx": false
+  },
+  {
+   "id": "2127071288443244762",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 1011917,
+   "likes": 7669,
+   "reposts": 837,
+   "quotes": 79,
+   "replies": 239,
+   "bookmarks": 192,
+   "approx": false
+  },
+  {
+   "id": "2127134211010142398",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 6706912,
+   "likes": 165080,
+   "reposts": 35973,
+   "quotes": 24168,
+   "replies": 1642,
+   "bookmarks": 7942,
+   "approx": false
+  },
+  {
+   "id": "2126956656768799014",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 6716525,
+   "likes": 11310,
+   "reposts": 1433,
+   "quotes": 1663,
+   "replies": 802,
+   "bookmarks": 6595,
+   "approx": false
+  },
+  {
+   "id": "2127266371847200768",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 638656,
+   "likes": 71269,
+   "reposts": 9751,
+   "quotes": 352,
+   "replies": 339,
+   "bookmarks": 1205,
+   "approx": false
+  },
+  {
+   "id": "2126950546586378541",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 558557,
+   "likes": 804,
+   "reposts": 77,
+   "quotes": 12,
+   "replies": 30,
+   "bookmarks": 245,
+   "approx": false
+  },
+  {
+   "id": "2127307943888519576",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 559119,
+   "likes": 6149,
+   "reposts": 424,
+   "quotes": 70,
+   "replies": 110,
+   "bookmarks": 531,
+   "approx": false
+  },
+  {
+   "id": "2127309770281693688",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 176803,
+   "likes": 11903,
+   "reposts": 457,
+   "quotes": 50,
+   "replies": 81,
+   "bookmarks": 668,
+   "approx": false
+  },
+  {
+   "id": "2127097786118414482",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 8840242,
+   "likes": 88763,
+   "reposts": 3687,
+   "quotes": 592,
+   "replies": 412,
+   "bookmarks": 28073,
+   "approx": false
+  },
+  {
+   "id": "2127115052696195224",
+   "at": "2026-11-30T16:01:00Z",
+   "state": "live",
+   "views": 5316269,
+   "likes": 53781,
+   "reposts": 4016,
+   "quotes": 1153,
+   "replies": 2357,
+   "bookmarks": 1597,
+   "approx": false
+  }
+ ],
+ "context": [],
+ "answers": []
+}
