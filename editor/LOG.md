@@ -9273,3 +9273,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 2 in, 2 out, plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T08:15Z
+- Captures read: 0758Z on 11-30. Last read: 0758Z.
+- X's check: 0758Z 15 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (0407Z still has 1 mismatched, 2127135606161424718, bennyjohnson USAID Files post).
+- Pulse: 40 items (1 new, 3 dropped). Dropped as older than 36 hours: ShiinaBR, HYPEX, Kick_Champ (gaming now has one item). New: DiscussingFilm on the Sam Heughan first look in the Hunt for Gollum (entertainment, unchecked). Capture field moved to 0758Z. The build holds back two posts under the one-account rule (elonmusk, PopBase).
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk "Hire Grok @Bot" (third post from the account; involves xAI); SpaceX launch post (account already on the page); MarioNawfal Jensen Huang post (opinion framing, unchecked); ANI Priyanka Gandhi, Reuters wires and crypto posts (small, desks covered). For a story pass: the Watson injury, the Musk USAID claims.
+- Requests: none added or removed; watch list 1 in, 3 out, plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
