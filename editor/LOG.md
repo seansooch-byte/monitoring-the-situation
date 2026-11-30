@@ -9263,3 +9263,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed (none answered); watch list 3 in, 5 out, plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T07:15Z
+- Captures read: 0707Z on 11-30. Last read: 0707Z.
+- X's check: 0707Z 22 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged (0407Z still has 1 mismatched, 2127135606161424718, bennyjohnson USAID Files post).
+- Pulse: 42 items (2 new, 2 dropped). Dropped as older than 36 hours: NEXTA Trump clip, realdoiezen. New: PopBase on Ms. Rachel's birthday (internet; the build holds it off the front page under the one-account rule, so it stands on the internet desk page); Eng_china5 on a $10 Trump head for car cameras (offbeat, unchecked). Capture field moved to 0707Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: RT_Visual tiger bath clip (unknown person, point partly unclear); F1, SportsCenter Watson and NFL clips (sports has three); old_content posts (MLB, NFL, Variety); GuntherEagleman and biancoresearch (small, unchecked); billboard, IGN, PopCrave items (small). For a story pass: the Watson injury, the Sanders data center claim.
+- Requests: none added or removed; watch list 2 in, 2 out, plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

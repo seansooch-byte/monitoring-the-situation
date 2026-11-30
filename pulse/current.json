@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-30T06:06:07Z",
-  "capture": "2026-11-30T0559Z",
+  "updated_at": "2026-11-30T07:13:28Z",
+  "capture": "2026-11-30T0707Z",
   "items": [
     {
       "id": "2127108490225475952",
@@ -45,18 +45,6 @@
       "id": "2126893489006797243",
       "desk": "science",
       "line": "Elon Musk, quoting another post, says the Russians reached orbit first, but only Americans have walked on the Moon. The post he quotes is not shown here, and his claim is not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126745440091578645",
-      "desk": "politics",
-      "line": "NEXTA, a news account, posts a clip it captions as Donald Trump saying \"111 missiles were launched at us by the Islamic Republic of Japan\". Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126756550706450691",
-      "desk": "internet",
-      "line": "A user called realdoiezen asks, in a one-line text post, why English has no neutral word for a niece or nephew.",
       "also": []
     },
     {
@@ -261,6 +249,18 @@
       "id": "2126845441388220500",
       "desk": "ideas",
       "line": "The account Interesting things says CBS broadcast one of the most devastating documentaries in American history on November 25, 1960, the day after Thanksgiving. The post links to a clip and does not name the film.",
+      "also": []
+    },
+    {
+      "id": "2127266371847200768",
+      "desk": "internet",
+      "line": "PopBase, a pop culture account, posts a birthday note for Ms. Rachel, the YouTuber, saying she turns 44. It describes her educational series and says she has raised $50,000 for Save the Children and advocated for children in Gaza. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2126950546586378541",
+      "desk": "offbeat",
+      "line": "Eng_china5, an account that posts about China, says a Chinese seller is offering a $10 plastic Trump head that clips in front of a car camera and makes the car think the US President is driving at 80 km/h. Not checked here.",
       "also": []
     }
   ]
