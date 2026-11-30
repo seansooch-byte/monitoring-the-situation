@@ -9383,3 +9383,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list +2, plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T20:20Z
+- Captures read: 2001Z on 11-30 (134 posts). Last read: 2001Z.
+- X's check: 2001Z 130 confirmed, 0 missing, 1 mismatched, 0 withheld. The mismatch is not on the pulse. 1900Z still has 2 mismatched (2127281471224209498, 2127471084027150383), 0407Z 1 (2127135606161424718). The build still warns about older stories citing a missing or withheld post (2026-10-08-planet-candidate-ai-tools, 2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 36 items (2 new, 2 dropped). New: antoniotabet on a voice chatbot asked to repeat the letter A (ai, in Portuguese); the official Star Wars account's Starfighter post (entertainment, replacing DiscussingFilm's post of the same trailer). Dropped: the Eng_china5 Trump head post (older than 36 hours) and the DiscussingFilm trailer post. The build holds 4 items off the front under the one-account rule (Musk, PopBase, WatcherGuru, Reuters).
+- Added: none. Updated: none (pulse pass).
+- Left out: Harry Styles balcony fall (private individual); Juszczyk on a player's comments about his wife (names a private person); Haaland Instagram, the Man City statement, and the sschadenffreude, messedupfoods and Musk "Self-Awareness Day" posts (point not clear from the words, no media description). For a story pass: the claim that an AI lab cracked RSA-2048 (Musk "heard from a few people"), the USAID claims wave, the Watson injury.
+- Requests: none added or removed; watch list 2 out, 2 in, plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

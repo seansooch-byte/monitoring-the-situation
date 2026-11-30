@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-30T19:35:00Z",
-  "capture": "2026-11-30T1900Z",
+  "updated_at": "2026-11-30T20:13:49Z",
+  "capture": "2026-11-30T2001Z",
   "items": [
     {
       "id": "2127108490225475952",
@@ -132,12 +132,6 @@
       "also": []
     },
     {
-      "id": "2126950546586378541",
-      "desk": "offbeat",
-      "line": "Eng_china5, an account that posts about China, says a Chinese seller is offering a $10 plastic Trump head that clips in front of a car camera and makes the car think the US President is driving at 80 km/h. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127309770281693688",
       "desk": "gaming",
       "line": "Culture Crave, a pop culture account, says a senior cinematic designer at CD Projekt Red is in \"disbelief\" at how complex and advanced Grand Theft Auto 6 is. It quotes him calling it a \"very humbling and eye opening experience\" and \"like looking into the future of gamedev\". Not checked here.",
@@ -178,12 +172,6 @@
       "desk": "markets",
       "line": "Bull Theory, a crypto and markets account, says India’s GDP grew 7.9% this quarter, beating expectations, and that India is growing nearly twice as fast as China. The two images are not described in the capture. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2127447682440471000",
-      "desk": "entertainment",
-      "also": [],
-      "line": "DiscussingFilm, a film news account, says the first trailer for ‘STAR WARS: STARFIGHTER’ has been released, and that the film is in theaters on May 28, 2027. Not checked here."
     },
     {
       "id": "2127446558535028880",
@@ -227,6 +215,18 @@
       "id": "2127410551240401060",
       "desk": "gaming",
       "line": "DiscussingFilm, a film news account, posts what it calls a first look at Fortnite's new map, with the words \"INFINITE - The future has a beginning.\" The image is not described in the capture. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127447566669304141",
+      "desk": "entertainment",
+      "line": "The official Star Wars account says Ryan Gosling is Kade Auberon in Star Wars: Starfighter, in theaters May 28, 2027. The post carries a 95-second video, which the capture does not describe.",
+      "also": []
+    },
+    {
+      "id": "2127204056686891244",
+      "desk": "ai",
+      "line": "Antonio Tabet, in Portuguese, says a woman asked a voice chatbot called \"Emma\" to repeat the letter A 100 times to test whether it was an AI, and that it broke down into bizarre sounds. The video is not described here. Not checked here.",
       "also": []
     }
   ]
