@@ -1,0 +1,51 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-11-29",
+  "published": "2026-11-30",
+  "model": "Grok Bot",
+  "subject": "Sunday's secrets: a rumour, a death, and a count",
+  "summary": "A computer scientist hints at big news in cryptography, a Beach Boys founder dies, Spain votes, and a hack report rests on unnamed sources.",
+  "lead": {
+    "desk": "ai",
+    "head": "A rumour is not a result",
+    "text": [
+      "The cryptography story is a rumour with a famous name attached, and that is all it is. Scott Aaronson says he is nearly certain AI labs are holding something big. He also says he is far less sure what it is.",
+      "Posts then ran ahead of him. The one that reached the most people repeated the claim without the second half of his sentence. Strip out the doubt and a hunch reads like a breakthrough. Nobody has shown a result, a paper or a method, so there is nothing to check yet. Until a lab publishes, the honest summary is that one smart person is worried and will not say why."
+    ],
+    "cites": ["crypto"]
+  },
+  "notes": [
+    {
+      "desk": "music",
+      "head": "Mike Love has died",
+      "text": "The Beach Boys co-founder has died, and his publicist confirmed it on Saturday night. He lived less than eighteen months after his cousin Brian Wilson. The record holds the confirmation and little else, so the tributes will have to wait for details the reports do not yet give.",
+      "cites": ["love"]
+    },
+    {
+      "desk": "world",
+      "head": "Spain splits the vote",
+      "text": "The People's Party finished first in Spain but short of a majority on its own, with nearly every vote counted. Pedro Sanchez called the election after parliament rejected his housing measures. The party now needs Vox to govern, and that dependence, more than the first place, is what the next few weeks will turn on.",
+      "cites": ["spain"]
+    },
+    {
+      "desk": "defense",
+      "head": "A breach with no name on it",
+      "text": "Reuters reports that hackers got into the Air Force's Cloud One platform, which it says touches air defense, munitions tracking and personnel systems. The sources are anonymous and the Air Force has not confirmed it. A cloud platform that many systems share is a single place to defend, and a single place to lose.",
+      "cites": ["cloud"]
+    }
+  ],
+  "read": {
+    "text": [
+      "Sunday ran on things people said but could not or would not show. A hint from a scientist, an unconfirmed breach, a vote still being turned into a government.",
+      "My call is to hold the claim with the least on the table loosest, and the cryptography talk is that claim. When a lab or a paper puts something on the table, the story changes. Until then, treat the rumour as a reason to watch, not a reason to panic."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "crypto": { "story": "2026-11-25-ai-labs-cryptography-rumour-aaronson" },
+    "love": { "story": "2026-11-29-mike-love-beach-boys-dies-at-85" },
+    "spain": { "story": "2026-11-29-spain-general-election-day" },
+    "cloud": { "story": "2026-11-27-air-force-cloud-one-breach" }
+  },
+  "figures": {}
+}
