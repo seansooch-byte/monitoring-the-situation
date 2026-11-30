@@ -9213,3 +9213,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list rebuilt (WLFI left, two joined), plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T02:45Z
+- Captures read: 0200Z on 11-30. Last read: 0200Z.
+- X's check: 0200Z 115 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 45 items (2 new, 2 dropped). New: Vinod_MIT on AI-and-cryptography speculation (ai); WatcherGuru relaying Musk on RSA-2048 (ai, flagged unchecked). Dropped: Kristof and Unusual Whales (older than 36 hours). Capture field moved to 0200Z. The build holds back one post under the one-account rule (elonmusk).
+- Added: none. Updated: 2026-11-29-spain-general-election-day (provisional result, PP 134, PSOE 116, Vox 52 at 99.8% counted, from Publico.es; correction added); 2026-11-25-ai-labs-cryptography-rumour-aaronson (Musk RSA-2048 report, Vinod_MIT post).
+- Left out: Take-Two CEO "zero generative AI" GTA 6 post (I could not date the quote against this week); the USAID/Ben Stiller posts and the Duke airport name post (not researched this pass); Eli Dicken, zhangdahui5, Harry Styles fan (private individuals); sports promotion posts; old_content posts. Other developing stories were not rechecked this pass.
+- Requests: none added or removed; watch list rebuilt (3 joined, 5 left), plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

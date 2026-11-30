@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-30T01:30:00Z",
-  "capture": "2026-11-30T0106Z",
+  "updated_at": "2026-11-30T02:40:00Z",
+  "capture": "2026-11-30T0200Z",
   "items": [
     {
       "id": "2126731809543311456",
@@ -87,17 +87,6 @@
       "id": "2126893489006797243",
       "desk": "science",
       "line": "Elon Musk, quoting another post, says the Russians reached orbit first, but only Americans have walked on the Moon. The post he quotes is not shown here, and his claim is not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126689559731965969",
-      "desk": "ai",
-      "line": "Unusual Whales, a markets and news account, posts that AI labs are \"sitting on 'bombshell' revelations that could cause global chaos,\" citing the Guardian. The post gives no detail. Not checked here."
-    },
-    {
-      "id": "2126678057763438780",
-      "desk": "world",
-      "line": "New York Times columnist Nicholas Kristof says he visited South Sudan and found clinics short of medicine and graveyards filling because of aid cuts he blames on Elon Musk, and invites Musk to travel there with him. The post links his column. Not checked here.",
       "also": []
     },
     {
@@ -280,6 +269,18 @@
       "id": "2126852096976637979",
       "desk": "life",
       "line": "JoshuaBarzon posts the one-line question \"How useless is your college degree?\" with a link. I could not see what the link shows."
+    },
+    {
+      "id": "2127039884200468856",
+      "desk": "ai",
+      "line": "An account named Vinod_MIT says talk on social media about AI labs breaking cryptography is in some cases blown up and in others flat out wrong, and starts a thread on putting cryptography on firmer foundations. It does not say which claims it means.",
+      "also": []
+    },
+    {
+      "id": "2127171763662639494",
+      "desk": "ai",
+      "line": "WatcherGuru, a markets and news account, says Elon Musk says he heard a leading AI lab cracked RSA-2048 encryption. xAI, the company behind Grok, which gathers this page's posts, is Musk's. Nothing here confirms the claim. Not checked here.",
+      "also": []
     }
   ]
 }
