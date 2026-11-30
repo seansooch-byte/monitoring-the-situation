@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-11-30T20:13:57Z",
+  "updated_at": "2026-11-30T21:13:11Z",
   "requests": [
     {
       "id": "r-2026-11-28-01",
@@ -45,10 +45,10 @@
       "ask": "Posts from Anthropic, Take-Two, Rockstar or GitHub about the takedown of 3,007 GTA 6 PC port repositories, and posts showing the frame rate of the builds."
     },
     {
-      "id": "r-2026-11-30-01",
+      "id": "r-2026-11-30-02",
       "kind": "search",
       "post": null,
-      "ask": "Posts from the USGS, the National Tsunami Warning Center or the National Weather Service Alaska offices about the 29 November magnitude 7.5 earthquake in the western Aleutians, and posts from Aleutian communities about damage or shaking."
+      "ask": "Posts from Google or Google staff about the Google account suspensions and the SMS verification change due 1 December, and posts from public figures or companies (not private individuals) reporting other suspensions since 28 November."
     }
   ]
 }

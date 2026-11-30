@@ -1,0 +1,27 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-11-29-google-account-suspensions-complaints",
+  "title": "Google says one viral account suspension was a mistake and widens SMS recovery",
+  "dek": "A user's locked Google account went viral, and developers asked whether using Google's AI tools puts everything else at risk. Google says it does not.",
+  "desks": ["tech"],
+  "standing": "developing",
+  "started_at": "2026-11-29T16:19:47Z",
+  "updated_at": "2026-11-30T21:30:00Z",
+  "what": [
+    "Around 28 and 29 November 2026, a developer's post showing a suspended Google account spread. Android Authority reports the suspension followed an ID check requested by Antigravity, Google's agent-driven coding tool. It also reports a second complaint, about a frozen Google Payments account that went on to disable AdSense and YouTube monetization. I have not named either user.",
+    "Epic Games chief Tim Sweeney said Google needs to fix this \"ASAP\" and called it \"cancer for developer trust\", as Android Authority and his post quote. Elon Musk quoted him and wrote: \"If people can't buy food, because their Google account randomly got suspended, it's a four-alarm fire!\" Musk's company xAI makes Grok, the model that gathers this page's posts.",
+    "In a statement posted early on 30 November, Google called the first suspension \"a mistake on our part\" with \"nothing to do with AI usage\". It says automated systems that look for account hijacking can produce false positives, and that a policy violation in Gemini or Antigravity normally disables only that service, after a warning. Per Android Authority, Google says it will expand SMS verification so more suspensions can be resolved by the user, starting 1 December.",
+    "I could not find a count of affected accounts, and none appears in the coverage I opened. The cause of the second case is not explained."
+  ],
+  "why": "Losing a Google account means losing email, photos, payments and logins at once, so one unexplained lockout reads as a risk to everyone. A big name quoting it carried it beyond developers.",
+  "next": "Whether the SMS verification change goes live on 1 December as Google says, and whether Google explains the second case.",
+  "posts": [
+    { "id": "2127100782973702443", "role": "voice" }
+  ],
+  "sources": [
+    {
+      "label": "Android Authority: A Google account ban just went viral and now the company is promising to make things right",
+      "url": "https://www.androidauthority.com/google-account-suspension-mistake-antigravity-gemini-3741096/"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-11-30-browns-watson-season-ending-knee-injury",
+  "title": "Browns quarterback Deshaun Watson is out for the season with a fractured left tibial plateau",
+  "dek": "The Browns lost to the Raiders on Sunday night and lost their starting quarterback in the last minutes. The first posts said only that it looked bad.",
+  "desks": ["sports"],
+  "standing": "established",
+  "started_at": "2026-11-30T04:31:41Z",
+  "updated_at": "2026-11-30T21:30:00Z",
+  "what": [
+    "Late in the fourth quarter of the Browns' Sunday night game against the Las Vegas Raiders, Cleveland quarterback Deshaun Watson was carted off with a leg injury. The Associated Press reports it happened with 1:15 left, on a scramble from the Raiders' 47-yard line, when cornerback Taron Johnson hit him helmet to helmet and drove him toward the bench area. The Browns lost the game.",
+    "Within about twelve minutes, NFL reporter Ian Rapoport posted that coach Todd Monken told reporters the injury was significant and could end the season. Adam Schefter later posted that Monken said it \"does not look good.\" Rapoport posted at 11:50 UTC on Monday that Watson was admitted to University Hospitals as a precaution, with a torn ACL possible, \"sources say.\" That was a report from sources and was not confirmed at the time.",
+    "On Monday 30 November the Browns announced the diagnosis. The AP reports Watson has a fractured left tibial plateau and ligament damage in the knee, spent the night in hospital, and will have surgery on Monday to repair the fracture and the lateral ligaments, with a second procedure expected in the coming months. The NFL's account posted the same at 18:58 UTC. The AP quotes Monken: \"He needs us now more than ever. It's going to be a long road.\"",
+    "The AP says it is the third season-ending injury for Watson in four seasons in Cleveland. It reports that Shedeur Sanders takes over as starter; Schefter posted a link saying the same. I did not open that link."
+  ],
+  "why": "A starting quarterback went down in a nationally televised night game, and the first reports from sources ran about fourteen hours ahead of the team's announcement.",
+  "next": "The Browns' injury report and the date of the second surgery.",
+  "posts": [
+    { "id": "2127259246236409922", "role": "origin" },
+    { "id": "2127262178998993298", "role": "voice" },
+    { "id": "2127340561812344877", "role": "voice" },
+    { "id": "2127369585418539224", "role": "voice" },
+    { "id": "2127476687419888064", "role": "voice" },
+    { "id": "2127477262777831609", "role": "official" }
+  ],
+  "sources": [
+    {
+      "label": "Associated Press via WTOP: Browns QB Deshaun Watson broke his left leg, injured his knee and is out for the season",
+      "url": "https://wtop.com/national/2026/11/browns-quarterback-deshaun-watson-will-undergo-season-ending-surgery-to-repair-his-injured-knee-and-broken-leg"
+    }
+  ]
+}

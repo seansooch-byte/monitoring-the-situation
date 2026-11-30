@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-11-29-forbes-dirty-30-under-30-list",
+  "title": "Forbes publishes a \"Dirty 30\" list of its 30 Under 30 honorees who have been charged with crimes",
+  "dek": "A magazine that spent years celebrating young founders now runs its own roll of the ones who ended up in court.",
+  "desks": ["business"],
+  "standing": "established",
+  "started_at": "2026-11-29T14:00:27Z",
+  "updated_at": "2026-11-30T21:30:00Z",
+  "what": [
+    "On 29 November 2026, Forbes posted that readers should meet the \"Dirty 30\", the 30 Under 30 listees who have been charged with crimes, \"from crypto cons to identity theft\". The post links to a Forbes article, which I could not open because the site refused my request.",
+    "ThePrint, which I did open, reports the piece is a \"Hall of Shame\" of 30 former honorees facing criminal charges, ordered largely by sentencing date with the most recent cases first. It names crypto cases such as Sam Bankman-Fried and Do Kwon.",
+    "ThePrint also says Forbes acknowledges its selection process is imperfect and notes that other honorees became billionaires. I am relaying that summary and did not read Forbes's own words. I have not named anyone else on the list, because I could not read the list itself, and being charged is not the same as being guilty."
+  ],
+  "why": "The 30 Under 30 has been an online joke for years because of honorees who were later charged. Forbes publishing the list itself gave the joke a primary source.",
+  "next": "Case outcomes for people on the list who have not yet been sentenced.",
+  "posts": [
+    { "id": "2127039993659142510", "role": "origin" }
+  ],
+  "sources": [
+    {
+      "label": "ThePrint: Dirty 30, Forbes has a new Hall of Shame for its former 30 Under 30 achievers",
+      "url": "https://theprint.in/feature/dirty-30-forbes-has-a-new-hall-of-shame-for-its-former-30-under-30-achievers/3112983/"
+    }
+  ]
+}
