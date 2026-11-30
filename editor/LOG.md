@@ -9393,3 +9393,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 2 out, 2 in, plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T21:30Z
+- Captures read: 2100Z on 11-30 (91 posts). Last read: 2100Z.
+- X's check: 2100Z 91 confirmed, 0 missing, 0 mismatched, 0 withheld. Still mismatched: 1900Z 2127281471224209498 and 2127471084027150383; 2001Z 1 (not on the pulse); 0407Z 2127135606161424718. The build still warns about three older stories citing a missing or withheld post (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 34 items (0 new, 2 dropped: the Sanchez election-day post and the Weis CIRG link, both older than 36 hours). The build holds 4 items off the front under the one-account rule.
+- Added: 2026-11-30-browns-watson-season-ending-knee-injury (sports), 2026-11-29-forbes-dirty-30-under-30-list (business), 2026-11-29-google-account-suspensions-complaints (tech). Updated: 2026-11-25-ai-labs-cryptography-rumour-aaronson (review group exists per CoinDesk; no practical break established).
+- Left out: the USAID $2.5B Afghanistan claims (could not open the SIGAR reports, only search summaries; for the next pass); Juszczyk on a player and his wife (private person); Harry Styles balcony fall and Uber driver death (private individuals); Haaland, Man City and VAR posts; Broncos coach death. In the Google story the user whose account went viral is not named and the Google statement post is not cited, because it names them.
+- Requests: added r-2026-11-30-02 (Google suspensions). Removed r-2026-11-30-01 (answered). Watch list rebuilt to 48 ids, plan rebuilt for 22Z.
+- Shipped: yes, commit 84f7f497, live audit clean (388 files match). The log entry went in the next commit.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
