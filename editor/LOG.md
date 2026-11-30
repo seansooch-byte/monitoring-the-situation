@@ -9343,3 +9343,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 0 in, 2 out, plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T15:10Z
+- Captures read: 1503Z on 11-30 (partial run: 0 posts, 10 single-id watch observations; the grabber's agent store is still unreadable, see #845). Last read: 1503Z.
+- X's check: nothing new to check ("every captured post has already been checked"); last full run 1303Z 108 confirmed, 0 missing, 0 mismatched, 2 withheld. 0407Z still has 1 mismatched, 2127135606161424718. The build still warns about two older stories citing a missing and a withheld post (2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 33 items (0 new, 0 dropped: the oldest is about 35 hours old). Capture field moved to 1503Z. The build holds 2 items off the front under the one-account rule (PopBase, Reuters).
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new, since the 1503Z capture holds no posts. For a story pass: the Watson injury, the Musk USAID claims, the Premier League penalty statement, Sanchez stepping down.
+- Requests: none added or removed; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
