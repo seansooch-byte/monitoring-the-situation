@@ -1,24 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-30T16:30:00Z",
-  "capture": "2026-11-30T1600Z",
+  "updated_at": "2026-11-30T18:40:00Z",
+  "capture": "2026-11-30T1805Z",
   "items": [
     {
       "id": "2127108490225475952",
       "desk": "defense",
       "line": "Clash Report, a news account, says Ukraine's Air Force has released its first official video of the Saab 340 radar plane donated by Sweden, and that Swedish Gripen fighters are due to arrive from early 2027. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126888340381110486",
-      "desk": "music",
-      "line": "Variety reports that Mike Love, co-founder of the Beach Boys, has died at 85. CBS News, citing his publicist, carries the same news.",
-      "also": []
-    },
-    {
-      "id": "2126893489006797243",
-      "desk": "science",
-      "line": "Elon Musk, quoting another post, says the Russians reached orbit first, but only Americans have walked on the Moon. The post he quotes is not shown here, and his claim is not checked here.",
       "also": []
     },
     {
@@ -43,7 +31,9 @@
       "id": "2127062347877355599",
       "desk": "sports",
       "line": "Jordan Schultz, a sports reporter, posts his reporting on Aaron Rodgers and Mike McCarthy, citing more than 15 sources. He says Rodgers spent weeks telling McCarthy things had to change, and lists habits including being late and dozing off. The post is cut off. Not checked here.",
-      "also": []
+      "also": [
+        "2127018403151945894"
+      ]
     },
     {
       "id": "2127041347140112509",
@@ -54,24 +44,12 @@
       "line": "Sean Parnell says \"the Department\" has no record of a Central Command report \"on this subject\" and told the Washington Post so before it published. SpaceX, in an attached post, says a Post story is false, says it has no evidence Starlink was used by Iranian forces, and asks for a retraction. Not checked here."
     },
     {
-      "id": "2126917259289641354",
-      "desk": "world",
-      "line": "Rahul Gandhi, a leader in India's INDIA bloc, says he and other bloc leaders are going to Chennai to ask M. K. Stalin and the DMK to oppose the delimitation constitutional amendment bills. He says an expansion to 850 seats would \"finish democracy in India\". Those are his claims and are not checked here.",
-      "also": []
-    },
-    {
       "id": "2127092153419780241",
       "desk": "sports",
       "also": [
         "2127094100838998406"
       ],
       "line": "Formula 1's official account says Kimi Antonelli wins the Qatar Grand Prix. In an attached post it calls it win number 10 of the season for him."
-    },
-    {
-      "id": "2126904055368950266",
-      "desk": "life",
-      "line": "Complex posts a quote it attributes to the actor Nia Long: \"If I text you & you take a day to reply, I'm never talking to you again.\"",
-      "also": []
     },
     {
       "id": "2127127873802911864",
@@ -160,12 +138,6 @@
       "also": []
     },
     {
-      "id": "2127307943888519576",
-      "desk": "entertainment",
-      "line": "DiscussingFilm, a film news account, posts a 30-second video it calls a first look at Sam Heughan as Berric in “The Lord of the Rings: The Hunt for Gollum”. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127309770281693688",
       "desk": "gaming",
       "line": "Culture Crave, a pop culture account, says a senior cinematic designer at CD Projekt Red is in \"disbelief\" at how complex and advanced Grand Theft Auto 6 is. It quotes him calling it a \"very humbling and eye opening experience\" and \"like looking into the future of gamedev\". Not checked here.",
@@ -206,6 +178,44 @@
       "desk": "markets",
       "line": "Bull Theory, a crypto and markets account, says India’s GDP grew 7.9% this quarter, beating expectations, and that India is growing nearly twice as fast as China. The two images are not described in the capture. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2127447682440471000",
+      "desk": "entertainment",
+      "also": [],
+      "line": "DiscussingFilm, a film news account, says the first trailer for ‘STAR WARS: STARFIGHTER’ has been released, and that the film is in theaters on May 28, 2027. Not checked here."
+    },
+    {
+      "id": "2127446558535028880",
+      "desk": "science",
+      "also": [
+        "2127032329948541208"
+      ],
+      "line": "Elon Musk says SpaceX was offered eminent domain and declined to use it or to apply pressure tactics to homeowners to sell. He is quoting a long post about SpaceX buying homes in Boca Chica Village. His claim is not checked here."
+    },
+    {
+      "id": "2127154666928496751",
+      "desk": "disaster",
+      "also": [],
+      "line": "BBC News (World) says this video shows a Delta Air Lines flight aborting its landing at LAX on Saturday as a 5.0 magnitude earthquake hit Los Angeles, after the air traffic controller told it to abort."
+    },
+    {
+      "id": "2127372088453525872",
+      "desk": "politics",
+      "also": [],
+      "line": "Wall Street Apes, an account that posts viral news, says USAID sent $2.5 billion to Taliban-run Afghanistan in 2022 to 2024, much of it through UN agencies, and that USAID hid who received $1.76 billion of it. These are its figures and are not checked here."
+    },
+    {
+      "id": "2127345666401968528",
+      "desk": "markets",
+      "also": [],
+      "line": "Watcher Guru, a markets and news account, says Binance will launch 24/7 trading of tokenized Hong Kong stocks and ETFs using USDC on December 1. Not checked here."
+    },
+    {
+      "id": "2127340561812344877",
+      "desk": "sports",
+      "also": [],
+      "line": "Adam Schefter, an NFL reporter, says Browns quarterback Deshaun Watson suffered a significant left knee injury that left him hospitalized. He quotes coach Todd Monken as saying it “does not look good”. Not checked here."
     }
   ]
 }

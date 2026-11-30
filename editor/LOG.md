@@ -9363,3 +9363,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T18:45Z
+- Captures read: 1805Z on 11-30 (full run, 69 posts; the 17Z slot was missed and the grabber's store is readable again). Last read: 1805Z.
+- X's check: 1805Z 64 confirmed, 0 missing, 0 mismatched, 0 withheld. 0407Z still has 1 mismatched, 2127135606161424718. The build still warns about four older stories citing a missing or withheld post (2026-10-08-planet-candidate-ai-tools, 2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 34 items (6 new, 5 dropped: four older than 36 hours, and the Gollum post replaced by the Star Wars trailer post from the same account). New: Star Wars Starfighter trailer, Musk on eminent domain (with the long post he quotes), BBC on the LAX flight during the earthquake, Wall Street Apes on USAID and Afghanistan, Binance tokenized Hong Kong stocks, Schefter on Deshaun Watson. Schefter's Rodgers post attached to the Schultz item. The build holds 3 items off the front under the one-account rule (PopBase, WatcherGuru, Reuters).
+- Added: none. Updated: none (pulse pass).
+- Left out: the Harry Styles balcony fall and the Uber driver death (flagged as private individuals); Haaland Instagram and the Man City statement (point not clear from the post). For a story pass: the USAID claims wave, Rodgers and the Steelers, Watson injury (still unconfirmed outside X), the Sarkozy conspiracy ruling, De Luca and Abdy to Netflix.
+- Requests: none added or removed; watch list rebuilt (8 in, 13 out), plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
