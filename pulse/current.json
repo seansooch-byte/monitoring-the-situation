@@ -1,33 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-30T09:10:10Z",
-  "capture": "2026-11-30T0902Z",
+  "updated_at": "2026-11-30T10:10:48Z",
+  "capture": "2026-11-30T1002Z",
   "items": [
     {
       "id": "2127108490225475952",
       "desk": "defense",
       "line": "Clash Report, a news account, says Ukraine's Air Force has released its first official video of the Saab 340 radar plane donated by Sweden, and that Swedish Gripen fighters are due to arrive from early 2027. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2126796857158373441",
-      "desk": "world",
-      "line": "PolitlcsUK, an account that posts UK political news, says the Government will officially announce that people who watch Netflix, Amazon Prime Video, Disney+ and other streaming services must pay the £180 annual BBC licence fee. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2126799855758844039",
-      "desk": "sports",
-      "line": "Fabrizio Romano, a football transfer reporter, announces that Palmeiras have won the 2026 Copa Libertadores, beating Estudiantes.",
-      "also": []
-    },
-    {
-      "id": "2126802664591958209",
-      "desk": "ai",
-      "line": "Demis Hassabis says, replying to another post, that he thinks a \"hall monitor\"-type AI would be useful to keep track of a swarm of AI systems and keep it within bounds. Elon Musk quotes it with a line of his own.",
-      "also": [
-        "2126803467662426393"
-      ]
     },
     {
       "id": "2126888340381110486",
@@ -51,12 +31,6 @@
       "id": "2126962006410293604",
       "desk": "world",
       "line": "Pedro Sánchez, Spain’s prime minister, says in Spanish that today is election day and Spain decides the future it wants for the next four years. He urges people to turn out and vote.",
-      "also": []
-    },
-    {
-      "id": "2126801523371889012",
-      "desk": "gaming",
-      "line": "Pulcys, a gaming account, posts a video it says shows a GTA 6 player finding a glitch that lets him enter Mandy’s house. Not checked here.",
       "also": []
     },
     {
@@ -103,18 +77,6 @@
       "id": "2126904055368950266",
       "desk": "life",
       "line": "Complex posts a quote it attributes to the actor Nia Long: \"If I text you & you take a day to reply, I'm never talking to you again.\"",
-      "also": []
-    },
-    {
-      "id": "2126787897961648383",
-      "desk": "ai",
-      "line": "Elon Musk suggests someone should build a \"KarenBench\" for AI, to measure how much of a Karen any given super intelligence is.",
-      "also": []
-    },
-    {
-      "id": "2126800841780638024",
-      "desk": "business",
-      "line": "Michael Dell says over 90% of the 25 million investment accounts he and his wife Susan funded remain unclaimed, and asks parents to claim their child's account. He says the money is invested in the S&P 500. Not checked here.",
       "also": []
     },
     {
@@ -204,12 +166,6 @@
       "also": []
     },
     {
-      "id": "2126789214855733426",
-      "desk": "markets",
-      "line": "Polymarket Money, an account that tracks prediction markets, says US stocks will trade 23 hours a day, five days a week, starting December 6. It names no source. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2126845441388220500",
       "desk": "ideas",
       "line": "The account Interesting things says CBS broadcast one of the most devastating documentaries in American history on November 25, 1960, the day after Thanksgiving. The post links to a clip and does not name the film.",
@@ -238,6 +194,36 @@
       "desk": "gaming",
       "line": "Culture Crave, a pop culture account, says a senior cinematic designer at CD Projekt Red is in \"disbelief\" at how complex and advanced Grand Theft Auto 6 is. It quotes him calling it a \"very humbling and eye opening experience\" and \"like looking into the future of gamedev\". Not checked here.",
       "also": []
+    },
+    {
+      "id": "2127097786118414482",
+      "desk": "gaming",
+      "also": [],
+      "line": "GTAVI_Countdown, a GTA 6 fan account, posts a two-minute video it says shows a new method to lose the police after a robbery in GTA 6, inspired by the film The Place Beyond the Pines. It credits a Reddit user. Not checked here."
+    },
+    {
+      "id": "2127115052696195224",
+      "desk": "sports",
+      "also": [],
+      "line": "Fabrizio Romano, a football transfer reporter, says a Premier League statement shows the referee and the VAR official both called for no penalty. He quotes the referee as saying \"I don't think it's deliberate\". The post does not name the match."
+    },
+    {
+      "id": "2126858936594964724",
+      "desk": "business",
+      "also": [],
+      "line": "Market_Mind_, a markets account, posts an 87-second video titled \"Where The World's Billionaires Live\". I could not see what the video shows. Not checked here."
+    },
+    {
+      "id": "2127331841178751456",
+      "desk": "markets",
+      "also": [],
+      "line": "Reuters reports that listings of giant AI companies are undercutting a key source of support for US stocks. I could see only the headline and not the article."
+    },
+    {
+      "id": "2127330564751409491",
+      "desk": "medicine",
+      "also": [],
+      "line": "Reuters reports that health workers in the Democratic Republic of Congo say the psychological toll of Ebola can overwhelm patients already struggling with physical symptoms. Reuters calls this the largest and deadliest Ebola outbreak on record there."
     }
   ]
 }
