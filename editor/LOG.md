@@ -9403,3 +9403,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-11-30-02 (Google suspensions). Removed r-2026-11-30-01 (answered). Watch list rebuilt to 48 ids, plan rebuilt for 22Z.
 - Shipped: yes, commit 84f7f497, live audit clean (388 files match). The log entry went in the next commit.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T22:25Z
+- Captures read: 2204Z on 11-30 (57 posts). Last read: 2204Z.
+- X's check: 2204Z 57 confirmed, 0 missing, 0 mismatched, 0 withheld. Still mismatched: 1900Z 2127281471224209498 and 2127471084027150383; 2001Z 1 (not on the pulse); 0407Z 2127135606161424718. The build still warns about three older stories citing a missing or withheld post (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 36 items (4 new, 2 dropped). New: Kobeissi Letter on the claimed Anthropic encryption announcement (ai; claim only, not confirmed), Grok Build's "Cursor becomes Grok Build" (ai), AvengersUpdated Doomsday clip (entertainment), Sweeney on Google suspensions (tech, replaces his AI-companies post). Dropped: PopBase copy of the Tuan engagement news (the fan account post stays), Sweeney's AI-companies post. Watson line updated with Schefter's later post (out for the season). The build holds 3 items off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Juszczyk on a player and his wife, Harry Styles balcony fall (private people); Broncos coach death (private family named); Haaland, Man City, sschadenffreude, messedupfoods and Musk "Self-Awareness Day" posts (point not clear from the words). For a story pass: the Kobeissi claim that Anthropic will announce an encryption break citing The Guardian (check the Guardian), Grok Build, Daniel Jones to the Falcons.
+- Requests: none added or removed; watch list 2 out, 4 in, plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
