@@ -9223,3 +9223,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list rebuilt (3 joined, 5 left), plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T03:20Z
+- Captures read: 0303Z on 11-30. Last read: 0303Z.
+- X's check: 0303Z 109 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 45 items (0 new, 0 dropped). Capture field moved to 0303Z. Nothing new in 0303Z beat what is on the page, and every item is still inside 36 hours. The build holds back one post under the one-account rule (elonmusk).
+- Added: none. Updated: none (pulse pass).
+- Left out: Juszczyk/Emmanwori quote post (alleged threats, swearing, unchecked); Cousins/Penix moment, Burleson and Suzuki contract posts (sports desk already has three, smaller); Cumon54321 clip (point unclear from its words); Harry Styles fan, Mississauga mall posts, zhangdahui5, saritavictoriag (private individuals); old_content posts. For a story pass: the Musk USAID and RSA claims.
+- Requests: none added or removed; watch list already held every pulse post, plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
