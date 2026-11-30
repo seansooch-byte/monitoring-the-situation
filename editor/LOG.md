@@ -9323,3 +9323,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 2 in, 0 out, plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-11-30T13:25Z
+- Captures read: 1303Z on 11-30. Last read: 1303Z.
+- X's check: 1303Z 108 confirmed, 0 missing, 0 mismatched, 2 withheld. Older runs unchanged (0407Z still has 1 mismatched, 2127135606161424718, bennyjohnson USAID Files post). The build also warns that two older stories cite a post X lacks or withholds (2026-11-03-us-strike-qeshm-island, 2117537320392130634 missing; 2026-11-08-nvidia-board-probes-huang-china-spy, 2119523308580511928 withheld).
+- Pulse: 35 items (0 new, 2 dropped: beewIw and Interesting things, past 36 hours). Capture field moved to 1303Z. The build holds 2 items off the front under the one-account rule (PopBase, Reuters).
+- Added: none. Updated: none (pulse pass).
+- Left out: Schefter and RapSheet on the Watson knee injury, Romano posts on Maresca, Flick and Ronaldo Jr (sports has three, account holds one place); Musk "Hire Grok" (account holds one place); nanathdagoat clip (point unclear); Jasonred2020 on Spain (aimed at a nationality). For a story pass: the Watson injury, the Musk USAID claims, the Premier League penalty statement, Sanchez stepping down.
+- Requests: none added or removed; watch list 0 in, 2 out, plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
