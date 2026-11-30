@@ -9193,3 +9193,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list rebuilt (GTAVI_mana left, PopBase joined), plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. The .tmp-load.cjs scratch file is gone; the tree was clean at start.
+
+## 2026-11-30T00:20Z
+- Captures read: 0003Z on 11-30. Last read: 0003Z.
+- X's check: 0003Z 57 confirmed, 0 missing, 0 mismatched, 0 withheld. Older runs unchanged. Build warns of the same three older story-cited posts X has not confirmed.
+- Pulse: 45 items (1 new, 1 dropped). New: Clash Report on Ukraine's Saab 340 radar plane video (defense). Dropped: Fox News US UFO files (older than 36 hours). Capture field moved to 0003Z. The build holds back one post under the one-account rule (elonmusk).
+- Added: none. Updated: none (pulse pass).
+- Left out: Complex "NASA Jupiter" post (point unclear, looks like fiction); WatcherGuru and scottmelker on the Musk RSA claim (ai full, unconfirmed); NFL Stevenson clip, Schefter, On3 Cal firing (sports full); Riley_Gaines on Purdy (sports full); Eli Dicken post (a named private person); old_content posts. For a story pass: the Spanish election result (Visegrad24, Sanchez) and the Musk RSA claim.
+- Requests: none added or removed; watch list rebuilt (Fox UFO post left, Clash Report joined), plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
