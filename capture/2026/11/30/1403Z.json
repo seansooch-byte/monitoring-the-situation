@@ -1,0 +1,467 @@
+{
+ "schema": "mts.capture/1",
+ "run": {
+  "id": "2026-11-30T1403Z",
+  "started_at": "2026-11-30T14:03:00Z",
+  "finished_at": "2026-11-30T14:10:00Z",
+  "status": "partial",
+  "reason": "Day run 2026-11-30T1403Z (9:03 AM EST Nov 30), fifteenth run of the 2026-11-30 X day. requests/plan.json for_run 2026-11-30T14Z (written 2026-11-30T13:18:51Z, day band, 41 reads listed, allowance 42) is current; its watch list held all 49 requests/watch.json ids, none left out. The first four watch batches (get_posts_by_ids, 100 each, 14:04Z) were read, but their outputs spill to the agent store and the shell could no longer read that folder (ls of /cursor/stores/user/grok-bot/agents/0af959d5.../assets/ returned 'Resource temporarily unavailable' or hung from about 14:05Z; the store fuse process had restarted at 13:54Z). As in the Nov 18-20 spill runs, only ids and counts were transcribed (no text, names or media retyped): the first three posts of batch 1 (visible in the inline preview) and ids 4-13 of the re-read list by single-id get_posts_by_id reads (inline), 13 watch observations, all live. 14 X reads (578 left before, 564 after); 4 batch reads gave only 3 usable observations. All other sweeps skipped; TALLY.json unchanged. A full capture needs the store folder readable from the shell again.",
+  "grabber": {
+   "agent": "grokbot",
+   "model": null,
+   "method": "x MCP namespace (get_posts_by_ids batches, then get_posts_by_id with post.fields public_metrics), inline results"
+  },
+  "requests_rev": "9e1f87110b3e33e60ab83d101c34c9a66ddb6e3a",
+  "reads": 14,
+  "reads_left": 564,
+  "plan": "2026-11-30T14Z"
+ },
+ "sweeps": [
+  {
+   "id": "watch",
+   "kind": "watch",
+   "desk": null,
+   "method": "get_posts_by_ids (x MCP namespace), 4 batches of 100 (ids 1-400 of the 800 on the re-read list of requests/plan.json for_run 2026-11-30T14Z, which holds all 49 requests/watch.json ids); only the first three posts of batch 1 could be read back, so ids 4-13 were re-read with get_posts_by_id (post.fields public_metrics), one read per id, inline results; ids and counts transcribed",
+   "window_hours": null,
+   "status": "partial",
+   "reason": "The four batch outputs (14:04Z) spilled to the agent store, which the shell could no longer read (ls returns 'Resource temporarily unavailable' or hangs; the store fuse restarted at 13:54Z). 13 of 800 ids observed (ids 1-13, all watch.json ids, all live); 787 left out this run, including 36 of the 49 requests/watch.json ids (the posts in published stories).",
+   "post_ids": [
+    "2024917454301065480",
+    "2127108490225475952",
+    "2126888340381110486",
+    "2126893489006797243",
+    "2127061613651915028",
+    "2126962006410293604",
+    "2126986366311616909",
+    "2127062347877355599",
+    "2127041347140112509",
+    "2127083559101853960",
+    "2126917259289641354",
+    "2127092153419780241",
+    "2127094100838998406"
+   ]
+  },
+  {
+   "id": "desk.politics",
+   "kind": "desk",
+   "desk": "politics",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.world",
+   "kind": "desk",
+   "desk": "world",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.justice",
+   "kind": "desk",
+   "desk": "justice",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.markets",
+   "kind": "desk",
+   "desk": "markets",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.ai",
+   "kind": "desk",
+   "desk": "ai",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.tech",
+   "kind": "desk",
+   "desk": "tech",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.medicine",
+   "kind": "desk",
+   "desk": "medicine",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.entertainment",
+   "kind": "desk",
+   "desk": "entertainment",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.music",
+   "kind": "desk",
+   "desk": "music",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.gaming",
+   "kind": "desk",
+   "desk": "gaming",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.sports",
+   "kind": "desk",
+   "desk": "sports",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.internet",
+   "kind": "desk",
+   "desk": "internet",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.offbeat",
+   "kind": "desk",
+   "desk": "offbeat",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "volume.world",
+   "kind": "volume",
+   "desk": "world",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "volume.entertainment",
+   "kind": "volume",
+   "desk": "entertainment",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "volume.music",
+   "kind": "volume",
+   "desk": "music",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "volume.gaming",
+   "kind": "volume",
+   "desk": "gaming",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "volume.ideas",
+   "kind": "volume",
+   "desk": "ideas",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "trends.us",
+   "kind": "trends",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "trends.ww",
+   "kind": "trends",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.news",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.money",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.science",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "viral.global",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "rising.global",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "context.top",
+   "kind": "context",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (the agent store folder became unreadable from the shell at about 14:05Z; batch outputs spill there), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  }
+ ],
+ "trends": [],
+ "posts": [],
+ "observations": [
+  {
+   "id": "2024917454301065480",
+   "at": "2026-11-30T14:04:00Z",
+   "state": "live",
+   "views": 39484527,
+   "likes": 253441,
+   "reposts": 19134,
+   "quotes": 1050,
+   "replies": 8525,
+   "bookmarks": 16191,
+   "approx": false
+  },
+  {
+   "id": "2127108490225475952",
+   "at": "2026-11-30T14:04:00Z",
+   "state": "live",
+   "views": 39413,
+   "likes": 332,
+   "reposts": 41,
+   "quotes": 2,
+   "replies": 6,
+   "bookmarks": 25,
+   "approx": false
+  },
+  {
+   "id": "2126888340381110486",
+   "at": "2026-11-30T14:04:00Z",
+   "state": "live",
+   "views": 1148172,
+   "likes": 9523,
+   "reposts": 2079,
+   "quotes": 1211,
+   "replies": 287,
+   "bookmarks": 670,
+   "approx": false
+  },
+  {
+   "id": "2126893489006797243",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 2149865,
+   "likes": 18873,
+   "reposts": 1351,
+   "quotes": 241,
+   "replies": 2361,
+   "bookmarks": 850,
+   "approx": false
+  },
+  {
+   "id": "2127061613651915028",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 739466,
+   "likes": 2008,
+   "reposts": 301,
+   "quotes": 31,
+   "replies": 162,
+   "bookmarks": 93,
+   "approx": false
+  },
+  {
+   "id": "2126962006410293604",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 1220118,
+   "likes": 41534,
+   "reposts": 8346,
+   "quotes": 617,
+   "replies": 7980,
+   "bookmarks": 736,
+   "approx": false
+  },
+  {
+   "id": "2126986366311616909",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 7020141,
+   "likes": 80394,
+   "reposts": 40446,
+   "quotes": 12277,
+   "replies": 1144,
+   "bookmarks": 9287,
+   "approx": false
+  },
+  {
+   "id": "2127062347877355599",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 11341111,
+   "likes": 66936,
+   "reposts": 7771,
+   "quotes": 1836,
+   "replies": 3032,
+   "bookmarks": 14175,
+   "approx": false
+  },
+  {
+   "id": "2127041347140112509",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 1501342,
+   "likes": 10244,
+   "reposts": 1788,
+   "quotes": 171,
+   "replies": 597,
+   "bookmarks": 433,
+   "approx": false
+  },
+  {
+   "id": "2127083559101853960",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 1832864,
+   "likes": 27321,
+   "reposts": 4495,
+   "quotes": 578,
+   "replies": 1464,
+   "bookmarks": 1552,
+   "approx": false
+  },
+  {
+   "id": "2126917259289641354",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 6419001,
+   "likes": 57110,
+   "reposts": 12035,
+   "quotes": 2341,
+   "replies": 5265,
+   "bookmarks": 1635,
+   "approx": false
+  },
+  {
+   "id": "2127092153419780241",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 651888,
+   "likes": 35257,
+   "reposts": 5517,
+   "quotes": 751,
+   "replies": 406,
+   "bookmarks": 342,
+   "approx": false
+  },
+  {
+   "id": "2127094100838998406",
+   "at": "2026-11-30T14:09:00Z",
+   "state": "live",
+   "views": 219998,
+   "likes": 4274,
+   "reposts": 916,
+   "quotes": 51,
+   "replies": 45,
+   "bookmarks": 88,
+   "approx": false
+  }
+ ],
+ "context": [],
+ "answers": []
+}
