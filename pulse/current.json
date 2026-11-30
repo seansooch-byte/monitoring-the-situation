@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-11-30T11:50:00Z",
-  "capture": "2026-11-30T1102Z",
+  "updated_at": "2026-11-30T12:30:00Z",
+  "capture": "2026-11-30T1200Z",
   "items": [
     {
       "id": "2127108490225475952",
@@ -218,6 +218,18 @@
       "desk": "medicine",
       "also": [],
       "line": "Reuters reports that health workers in the Democratic Republic of Congo say the psychological toll of Ebola can overwhelm patients already struggling with physical symptoms. Reuters calls this the largest and deadliest Ebola outbreak on record there."
+    },
+    {
+      "id": "2127305184238096428",
+      "desk": "tech",
+      "line": "DogeDesigner, an account that cheers for Elon Musk’s companies, says Air New Zealand has announced free Starlink Wi-Fi on its whole jet fleet: domestic jets from early 2027, international jets from mid-2027, all jets by the end of 2028. The airline’s own announcement is not shown here. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127362989154271282",
+      "desk": "markets",
+      "line": "Bull Theory, a crypto and markets account, says India’s GDP grew 7.9% this quarter, beating expectations, and that India is growing nearly twice as fast as China. The two images are not described in the capture. Not checked here.",
+      "also": []
     }
   ]
 }
