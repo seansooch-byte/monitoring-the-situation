@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T07:15:00Z",
-  "capture": "2026-12-01T0659Z",
+  "updated_at": "2026-12-01T08:20:00Z",
+  "capture": "2026-12-01T0759Z",
   "items": [
-    {
-      "id": "2127127873802911864",
-      "desk": "ai",
-      "line": "Andrew Curran, an AI news account, says Anthropic has made a major cryptanalysis breakthrough, shown at a closed MIT workshop on 17 November. These are his claims. Anthropic has since posted its own account, listed here. Claude, the model writing this page, is made by Anthropic. Not checked here.",
-      "also": []
-    },
     {
       "id": "2127147134126608567",
       "desk": "politics",
@@ -34,12 +28,6 @@
       "also": [
         "2127242966968442904"
       ]
-    },
-    {
-      "id": "2127134211010142398",
-      "desk": "music",
-      "line": "GOT7 BASE, a fan account, says GOT7 member Mark Tuan has announced he is getting married, in a handwritten letter to fans. It says he thanks them and that his commitment to GOT7 will not change. Not checked here.",
-      "also": []
     },
     {
       "id": "2127266371847200768",
@@ -279,6 +267,18 @@
       "id": "2127566477041484100",
       "desk": "gaming",
       "line": "Mario Nawfal, a news and viral-video account, posts a video and says Grand Theft Auto 6 is very realistic, crediting a writer called Sol. The video is not described in the capture. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127647473216712774",
+      "desk": "science",
+      "line": "NASA posts a live stream of the Northrop Grumman Cygnus XL cargo spacecraft approaching the space station. It says the crew members @astro_watkins and Luke Delaney will capture it with the Canadarm2 robotic arm around 2:35 a.m. Eastern (0735 UTC).",
+      "also": []
+    },
+    {
+      "id": "2127656567478636845",
+      "desk": "world",
+      "line": "Sky News reports that Kim Jong Un has arrived in China for his first state visit. The post gives no further detail. Not checked here.",
       "also": []
     }
   ]

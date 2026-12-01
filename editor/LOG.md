@@ -9503,3 +9503,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 2 in, 2 out, plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T08:20Z
+- Captures read: 0759Z on 12-01 (27 posts). Last read: 0759Z.
+- X's check: 0759Z 27 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing and mismatches unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 45 items (2 new, 2 dropped). New: NASA live stream of the Cygnus XL approach (science), Sky News on Kim Jong Un arriving in China (world, unchecked). Dropped for age: Andrew Curran on the Anthropic claim and GOT7 BASE on Mark Tuan. The build holds 8 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: elonmusk posts on USAID and Africa deaths (claim unconfirmed, Musk already holds places); WatcherGuru and AshCrypto on Sberbank crypto trading (WatcherGuru holds markets places, unchecked); Burry short list (investment figures, unchecked); SpaceX and Golden Dome (Cointelegraph, small). For a story pass: Kim Jong Un state visit to China, SpaceX cut from Golden Dome contest (Bloomberg), Sberbank crypto trades.
+- Requests: none open; watch list 2 in, 1 out (Curran stays: a live story cites it), plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
