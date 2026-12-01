@@ -9563,3 +9563,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 5 out, 4 in, plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T15:45Z
+- Captures read: 1506Z on 12-01 (89 posts). Last read: 1506Z.
+- X's check: 1506Z 82 confirmed, 0 missing, 1 mismatched (not on the pulse, not cited). Earlier missing and mismatches unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 44 items (1 new, 1 dropped). New: ANI on the Lok Sabha passing the Delimitation (Second) Bill. Dropped: Billboard on The Strokes (smallest). The build holds 3 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: SpaceXSI post on Nvidia space compute (account unverified, no follower data, not checked); Bridgerton Yule Log (entertainment full); NCP resignation (not researched); Maresca quotes (same account as the Wilcox item); mother arrest post (private individual flag). For a story pass: Nvidia and SpaceX space compute; Delimitation Bill and the Nagpur airport MP episode; Estonia border claim unchecked.
+- Requests: none filed or removed.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

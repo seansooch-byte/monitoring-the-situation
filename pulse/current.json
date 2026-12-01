@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T14:40:00Z",
-  "capture": "2026-12-01T1407Z",
+  "updated_at": "2026-12-01T15:40:00Z",
+  "capture": "2026-12-01T1506Z",
   "items": [
     {
       "id": "2127266371847200768",
@@ -219,11 +219,6 @@
       "line": "Open Source Intel, a news account, posts a breakdown of Israel’s deadlocked election and says Gadi Eisenkot’s camp aims to have a government sworn in on 2 December, with a vote not yet confirmed. It argues a minority government could pass with Ra’am voting yes and the Joint List abstaining. Not checked here."
     },
     {
-      "id": "2127689592757195260",
-      "desk": "music",
-      "line": "Billboard reports that The Strokes have announced two UK headline shows for summer 2027."
-    },
-    {
       "id": "2127703275827077338",
       "desk": "entertainment",
       "line": "AnimeTV, a Japanese anime news account, posts a new trailer for One-Punch Man Season 3 Part 2 and says it is scheduled for January 9, 2027."
@@ -266,6 +261,12 @@
       "id": "2127704886653407658",
       "desk": "world",
       "line": "CNN Breaking News reports that a UN investigation found Israel committed war crimes in Lebanon this year, citing forcible transfer of people in the south and drone strikes on civilians such as rescue workers. The post links CNN’s story. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127753684406988858",
+      "desk": "world",
+      "line": "ANI, an Indian news agency, reports that the Lok Sabha passed the Delimitation (Second) Bill, 2026, with 363 ayes and 166 noes.",
       "also": []
     }
   ]
