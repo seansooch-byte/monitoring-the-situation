@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T04:35:00Z",
-  "capture": "2026-12-01T0407Z",
+  "updated_at": "2026-12-01T05:35:00Z",
+  "capture": "2026-12-01T0500Z",
   "items": [
     {
       "id": "2127108490225475952",
@@ -174,14 +174,6 @@
       "line": "AvengersUpdated, a fan news account, posts what it calls a new look at Thor, Cyclops and Gambit against the Sentinels in “Avengers: Doomsday”. The clip is about three seconds long and the capture does not describe it. Not checked here."
     },
     {
-      "id": "2127075055427563708",
-      "desk": "tech",
-      "also": [
-        "2127253022636130380"
-      ],
-      "line": "Tim Sweeney, head of Epic Games, says Google needs to fix this “ASAP”. Google's Sundar Pichai replies that automated account security signals, not Antigravity usage, caused a temporary lockdown that is resolved, and that SMS verification will expand. See the story on Google account suspensions."
-    },
-    {
       "id": "2127373253391839596",
       "desk": "world",
       "line": "The UK Home Office says it is tightening the law on crossbows: it will stop new crossbows being sold and require existing owners to pass police checks and get a licence. Not checked here.",
@@ -198,12 +190,6 @@
       "desk": "music",
       "also": [],
       "line": "Spotify says 2026 Wrapped drops soon. The post carries five images without descriptions."
-    },
-    {
-      "id": "2127075274085007580",
-      "desk": "politics",
-      "line": "Katie Miller posts a 39-second video with a caption in quotation marks that says USAID work is something to be proud of and lists cuts, including $10 million for male circumcisions in Mozambique. The caption does not say who is speaking. Not checked here.",
-      "also": []
     },
     {
       "id": "2127542852108341283",
@@ -283,6 +269,24 @@
       "id": "2127500145604338031",
       "desk": "justice",
       "line": "BBC News says Rihanna has spoken for the first time about the \"terrifying\" drive-by shooting at her home. The linked BBC story is titled \"Rihanna speaks out about shooting at her home in first comments\".",
+      "also": []
+    },
+    {
+      "id": "2127544302318526551",
+      "desk": "politics",
+      "line": "Townhall, a news site, posts a video in which it says House Democratic leader Hakeem Jeffries tells a reporter he will vote no on the congressional stock trading ban bill. Townhall frames the reporter as surprised. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127341873895498094",
+      "desk": "sports",
+      "line": "The Premier League says two new members will join its Hall of Fame in 2026. The post does not name them in its text.",
+      "also": []
+    },
+    {
+      "id": "2127429111945785626",
+      "desk": "entertainment",
+      "line": "DiscussingFilm, a film news account, says a giant sandworm has been placed on top of a KFC in Los Angeles to promote Dune: Part 3. Not checked here.",
       "also": []
     }
   ]

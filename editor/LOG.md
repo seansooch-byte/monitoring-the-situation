@@ -9473,3 +9473,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 6 out, 8 in, plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T05:40Z
+- Captures read: 0500Z on 12-01 (75 posts). Last read: 0500Z.
+- X's check: 0500Z 75 confirmed, 0 missing, 3 mismatched (NFL posts, none on the pulse), 3 withheld by X (none on the pulse). Earlier missing and mismatches unchanged. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 46 items (3 new, 2 dropped). New: Townhall on Jeffries and the stock trading ban (politics, unchecked), Premier League Hall of Fame (sports), DiscussingFilm on the Dune sandworm (entertainment, unchecked). Dropped for age: two posts from 29 Nov 16:19Z. The build holds 9 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Varoufakis on Spain (long opinion with predictions; world already full); Ms. Rachel clip (contested video, pile-on); jaydotverse and kianamaiart (point not clear from the words); Lena Headey and GTA 6 kiss rumour (suggestive or unconfirmed gossip about named people); GadSaad (slur). For a story pass: Spain government talks and Vox, Jeffries and the stock ban bill.
+- Requests: none open; watch list 3 in, 4 out, plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
