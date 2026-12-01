@@ -1,0 +1,8190 @@
+{
+ "schema": "mts.capture/1",
+ "run": {
+  "id": "2026-12-01T0659Z",
+  "started_at": "2026-12-01T06:59:00Z",
+  "finished_at": "2026-12-01T07:05:52Z",
+  "status": "partial",
+  "reason": "Overnight run 2026-12-01T0659Z / 1:59 AM EST Dec 1 (07Z slot, started 06:59Z), eighth run of the 2026-12-01 X day. Plan: requests/plan.json for_run 2026-12-01T07Z (written 2026-12-01T06:14:59Z, from 71 captures 2026-11-28T0659Z to 2026-12-01T0603Z), current, not regenerated (763 left; overnight band, 18 reads listed, allowance 20; screen, desks life/ideas/science/business/disaster/defense/offbeat/gaming/music/medicine/tech/ai/markets/justice/world, rising.global, context.top and viral.global cut by the plan), executed in order. Its watch list holds all 57 requests/watch.json ids, so no watch.json id was left out and no extra watch reads were needed. 20 X reads this run (763 left before, 743 left today after). Watch: 400 of 400 returned. no pulse- or story-cited post missing or changed words; 1 truncation-only diffs where note_tweet filled truncated text or entities were unescaped or a trailing t.co link was dropped (0 of them cited); 0 uncited text change(s) (0 cited). 4 due desks read (politics, entertainment, sports, internet). Volume: sports recorded, 167 full hours (2026-11-24T08:00Z to 2026-12-01T07:00Z), sum matches X's total. Defense, internet, life and offbeat volume not recorded: the first count reads used a 2026-11-24T07:00Z start that X rejected (older than 7 days at read time; 5 wasted reads), the defense retry failed with an X request error, and the rest were left for the next run to stay inside the allowance. Sensors culture/sports/online read. Trends US and WW (max_trends 50; 50 US, 50 WW returned). viral.global, rising.global and context.top cut by the plan (overnight band), so no quote or repost streams were read and capture/TALLY.json is unchanged. Screen also cut by the plan and not run (the plan's 18 reads were used as listed), so referenced origins without an author record in this run's reads are not recorded. No trend-name streams (plan).  account cap dropped {\"IGN\": 5, \"MarioNawfal\": 4, \"NFL\": 2}.  Desks checked against contract/desks.json scope and not_here; reference-only posts given a desk where one fits. Media descriptions not filled this run (partial).",
+  "grabber": {
+   "agent": "grokbot",
+   "model": null,
+   "method": "x MCP namespace (get_posts_by_ids, search_posts_all, get_trends_by_woeid, get_posts_counts_recent)"
+  },
+  "requests_rev": "ef4473de68fe98c84053f52b181fb9c0f945e1fc",
+  "reads": 20,
+  "reads_left": 743,
+  "plan": "2026-12-01T06Z"
+ },
+ "sweeps": [
+  {
+   "id": "watch",
+   "kind": "watch",
+   "desk": null,
+   "method": "get_posts_by_ids of the re-read list of requests/plan.json (for_run 2026-12-01T07Z, written 2026-12-01T06:14:59Z, current for this slot, not regenerated) (it lists all 57 requests/watch.json ids, so none were left out), in its order and in batches of 100 (400 ids, 4 reads); 400 of 400 returned, 0 unavailable.",
+   "window_hours": null,
+   "status": "ok",
+   "reason": null,
+   "post_ids": [
+    "2024917454301065480",
+    "2127094100838998406",
+    "2127127873802911864",
+    "2127147134126608567",
+    "2127143049385894317",
+    "2127171763662639494",
+    "2127241745305882858",
+    "2127242966968442904",
+    "2127134211010142398",
+    "2127266371847200768",
+    "2127309770281693688",
+    "2127115052696195224",
+    "2127331841178751456",
+    "2127305184238096428",
+    "2127362989154271282",
+    "2127446558535028880",
+    "2127032329948541208",
+    "2127154666928496751",
+    "2127372088453525872",
+    "2127345666401968528",
+    "2127340561812344877",
+    "2127476687419888064",
+    "2127138886363279411",
+    "2127410551240401060",
+    "2127447566669304141",
+    "2127204056686891244",
+    "2127470300136964424",
+    "2127208267428372922",
+    "2127373253391839596",
+    "2127538548119339339",
+    "2127402534432374976",
+    "2127542852108341283",
+    "2127551838623031703",
+    "2127578427347935430",
+    "2127580978201629081",
+    "2127589652513133005",
+    "2127589402922602813",
+    "2127448738801303697",
+    "2127492784877715604",
+    "2127482061002797276",
+    "2127466889102369017",
+    "2127522403723153419",
+    "2127522230670340272",
+    "2127500145604338031",
+    "2127544302318526551",
+    "2127341873895498094",
+    "2127429111945785626",
+    "2127039993659142510",
+    "2127100782973702443",
+    "2126980739539280195",
+    "2127259246236409922",
+    "2127262178998993298",
+    "2127369585418539224",
+    "2127477262777831609",
+    "2127631207278264579",
+    "2127621430355349548",
+    "2127631975569903791",
+    "1970110961286861243",
+    "2072337799303270420",
+    "2033984283921010811",
+    "1915163202234835311",
+    "2124618819947941917",
+    "1704978816748388811",
+    "1874322651029844111",
+    "2123051596385071495",
+    "2127475880180257149",
+    "2127447215928975729",
+    "2127440959676043738",
+    "2127244734825472204",
+    "2127410279730278632",
+    "2127241223542837479",
+    "2127222400731283472",
+    "2127487826472144927",
+    "2104554235924815900",
+    "1904107446312030389",
+    "2127594768712573139",
+    "2090805223023387023",
+    "2127420166590083522",
+    "2127551213524992053",
+    "2127475305874895161",
+    "2127440018331533621",
+    "2127250035004064062",
+    "2124119868639445092",
+    "2127440020805918823",
+    "2067322220452421929",
+    "2127501089398481234",
+    "2127424300793856415",
+    "2127579720359289338",
+    "2127296576175706571",
+    "2127281430606565396",
+    "2124126266131701890",
+    "2127404330689196466",
+    "2127365425054802348",
+    "2127479313461019112",
+    "1730454405999178146",
+    "2127271479897461110",
+    "2104555957569077633",
+    "2127538602351415324",
+    "2127545900398428592",
+    "2127384819797750209",
+    "2127436944980516938",
+    "2127471774711378207",
+    "2127498312592810274",
+    "2113287576954052968",
+    "2127529258163855617",
+    "2127265578570371385",
+    "2127290214330900909",
+    "2127481062670397814",
+    "1933173076474143168",
+    "2104555009127956836",
+    "2127306682875117736",
+    "2127563127843897372",
+    "2110611652349690348",
+    "2127273899008168321",
+    "2121347583138275748",
+    "2127404378780815740",
+    "2127538185156571489",
+    "2127475125599551503",
+    "2127595006886031595",
+    "2127444717419860327",
+    "2127558525115322722",
+    "2127530969746055596",
+    "2127612043104772134",
+    "2127355639034777601",
+    "2127369148590158100",
+    "2127367688431223021",
+    "2127258361368633468",
+    "2127318837699715466",
+    "2127492603222663403",
+    "2127574788407529751",
+    "2127280033500692532",
+    "2127519353809813597",
+    "2127470694967681400",
+    "2127539040295792864",
+    "2127436391324016726",
+    "2127595149291106722",
+    "2127437727440437380",
+    "2127521804717838336",
+    "2127448849643983316",
+    "2127526104084922678",
+    "2127525317589831874",
+    "2127462726825804173",
+    "2127423379342856399",
+    "2127597293746765839",
+    "2127444389135782092",
+    "2127538419999899727",
+    "2127426619333898623",
+    "2127380978998071627",
+    "2127520702483890349",
+    "2127471011499057568",
+    "2127437682565366127",
+    "2127538959286686034",
+    "2127491489479700835",
+    "2127538163627262033",
+    "2127462245621997885",
+    "2127509304102023630",
+    "2127409699893219555",
+    "2127384987926475138",
+    "2127546593238749397",
+    "2127587935323291678",
+    "2127534395896574192",
+    "2127506624575164548",
+    "2127326903941939428",
+    "2127508343187194328",
+    "2127356979689476269",
+    "2127348305441292329",
+    "2127495775026565176",
+    "2127595096699011419",
+    "2127601655344779525",
+    "2127596156373152108",
+    "2127566924670472207",
+    "2127368931111235713",
+    "2127388604343464103",
+    "2127581852580118783",
+    "2127355496948552033",
+    "2127384827649487205",
+    "2127583177174884583",
+    "2127430852724560168",
+    "2127483494259359950",
+    "2127310749982969994",
+    "2127556143463686386",
+    "2127479530386600008",
+    "2127368526600208544",
+    "2127315353747575003",
+    "2127599819791167666",
+    "2127474305755644081",
+    "2104329109719458148",
+    "2127480076090462466",
+    "2127558732087447839",
+    "2127434700344180801",
+    "2127426641378894202",
+    "2127458478839255271",
+    "2127441831676015086",
+    "2127388138620531041",
+    "2127382605007896930",
+    "2127502839773908999",
+    "2127400389180072154",
+    "2127319344330031336",
+    "2127355900226589180",
+    "2127452847008801162",
+    "2127339215461495270",
+    "2127525207652876418",
+    "2127536422194475375",
+    "2127294379366748539",
+    "2127531132942266706",
+    "2114000271592317167",
+    "2127396003162849649",
+    "2127423350469214566",
+    "2127534005994344454",
+    "2127577792560701904",
+    "2127395035125830116",
+    "2127456729663422501",
+    "2127516244438057220",
+    "2127588163908747471",
+    "2127473571450822880",
+    "2127387184206688552",
+    "2127423035372146721",
+    "2127444545658884382",
+    "2127265981643030976",
+    "2127522783811035336",
+    "2127254553783623796",
+    "2127500414056870002",
+    "2127571042151579893",
+    "2127547059448213904",
+    "2127229836850786634",
+    "2127562388111073587",
+    "2127329996876423649",
+    "2127261156960260142",
+    "2127311778090500519",
+    "2127521060048228715",
+    "2127612141633159175",
+    "2127485965874901289",
+    "2127554575620002027",
+    "2127565350661145064",
+    "2127430138702803046",
+    "2127417168920711267",
+    "2127512847542599754",
+    "2127571929372754116",
+    "2127413781848559852",
+    "2127230826693713993",
+    "2054716401051467972",
+    "1891900023861915928",
+    "2127518401971319070",
+    "2127364205535752529",
+    "2127424965695648229",
+    "2127434398622765302",
+    "2127613638269940102",
+    "2127341630281875773",
+    "2127534840136585575",
+    "2127500664926306719",
+    "2127319085255888922",
+    "2127526303377027343",
+    "2127550719410782587",
+    "2127560408995389934",
+    "2127434669973197104",
+    "2127433449887703271",
+    "2127473317078511805",
+    "2127442527573745721",
+    "2127434302782837214",
+    "2127222061890420750",
+    "2127569096795639849",
+    "2127570677725106505",
+    "2127373062894993889",
+    "2127576679430156458",
+    "2127612131889889287",
+    "2127572939516023098",
+    "2127450588204171497",
+    "2127430511857684982",
+    "2127547662958477819",
+    "2127379618621460927",
+    "2127337571881783486",
+    "2127546804564627466",
+    "2127360298961256553",
+    "2127440310682972265",
+    "2127588904484167739",
+    "2127554508582715413",
+    "2127549006301774334",
+    "2127442881577369800",
+    "2127266608620134710",
+    "2127587057413300650",
+    "2127501669923459327",
+    "2127594449215574274",
+    "2127461616379957601",
+    "2127547403138187269",
+    "2127382372396015880",
+    "2127549732444594675",
+    "2127550420881170501",
+    "2127445272905060565",
+    "2127478635304980791",
+    "2127488981688623156",
+    "2127527174353625297",
+    "2127543466402140616",
+    "2127303072586387734",
+    "2127593692487733490",
+    "2127574595246973153",
+    "2127574638192697476",
+    "2127514201606267339",
+    "2127377220108705855",
+    "2127593285548175781",
+    "2127617802743710025",
+    "2127555551051563162",
+    "2127476748090540091",
+    "2127555232553164961",
+    "2127576202600919186",
+    "2127416185868460170",
+    "2127418379979956621",
+    "2127491823056871537",
+    "2127540920614625747",
+    "2127417378266816670",
+    "2127487227458666790",
+    "2127556639402422579",
+    "2127629263994315046",
+    "2127480280545898894",
+    "2127510112021667948",
+    "2127570898882605222",
+    "2127477907735957625",
+    "2127561907963887673",
+    "2127550322994295150",
+    "2127291884267778355",
+    "2127569924025720899",
+    "2127350218069073978",
+    "2127558707659903438",
+    "2127571323106865392",
+    "2127390145066205686",
+    "2127615434547704006",
+    "2127579237771292844",
+    "2127568176208851170",
+    "2127598816824054000",
+    "2127224711998488886",
+    "2127548818325393619",
+    "2127353118035968351",
+    "2127389892087062637",
+    "2127548702503977448",
+    "2127633342866792948",
+    "2127515092728402074",
+    "2127480606913401059",
+    "2127550295853158445",
+    "2127567423012307047",
+    "2127576167200838104",
+    "2127494478353035635",
+    "2127623367327191190",
+    "2127611432384496041",
+    "2127355396092199047",
+    "2127618810483970336",
+    "2127430417800159487",
+    "2127265462715392055",
+    "2127288368967127076",
+    "2127540058123284892",
+    "2127631309665169522",
+    "2127220709902745749",
+    "2127412207914987766",
+    "2127610741134074190",
+    "2127626270489895026",
+    "2127569141372797031",
+    "2127629612347744594",
+    "2127471766381433023",
+    "2127521049096966450",
+    "2127614684962431439",
+    "2127525012579987513",
+    "2127394027678871874",
+    "2127395274750660775",
+    "2127562043741933809",
+    "2127517489978556887",
+    "2127523651985838390",
+    "2127583625197629494",
+    "2127297369087545558",
+    "2127571581245542652",
+    "2127268887553253388",
+    "2127600111823819114",
+    "2127442455305793610",
+    "2021073334876909698",
+    "2127614802331935026",
+    "2127562783084429743",
+    "2127456392475005197",
+    "1995190808233025867",
+    "2127356400607342873",
+    "2127595817016168453",
+    "2127604053588742626",
+    "2127436100692304115",
+    "2127388490589667651",
+    "2127578230181986676",
+    "2127592706662601198",
+    "2127587493029494879",
+    "2127568618728669213",
+    "2127605324593123759",
+    "2127641488100380886",
+    "2127588376689992107",
+    "2127420086583431603",
+    "2121556468088660200",
+    "2127576087307632774",
+    "2127438557707174090",
+    "2127607866701828323",
+    "2127234507006968020",
+    "2127527590357569633",
+    "2127405034887626869",
+    "2127569050129883528",
+    "2127427284378210669",
+    "2127604883213648050",
+    "2127606249248219338",
+    "2127591267634696496"
+   ]
+  },
+  {
+   "id": "trends.us",
+   "kind": "trends",
+   "desk": null,
+   "method": "get_trends_by_woeid 23424977 max 50",
+   "window_hours": null,
+   "status": "ok",
+   "reason": null,
+   "post_ids": [
+    "2127612043104772134",
+    "2127550719410782587",
+    "2127612131889889287",
+    "2127617802743710025",
+    "2127618191597973884",
+    "2127618877500825680",
+    "2127617802743710025",
+    "2127620359126204589",
+    "2127630758743363929",
+    "2127617802743710025",
+    "2127620359126204589",
+    "2127630758743363929",
+    "2127617802743710025",
+    "2127620359126204589",
+    "2127630758743363929",
+    "2127594768712573139",
+    "2127595096699011419",
+    "2127617802743710025",
+    "2127613638269940102",
+    "2127614684962431439",
+    "2127589402922602813",
+    "2127589652513133005",
+    "2127579720359289338",
+    "2127574595246973153",
+    "2127617802743710025",
+    "2127618191597973884",
+    "2127610741134074190",
+    "2127612043104772134",
+    "2127492784877715604",
+    "2127576202600919186",
+    "2127032329948541208",
+    "2127538548119339339",
+    "2127556143463686386",
+    "2127115052696195224",
+    "2127646878317580735",
+    "2127650149891740037",
+    "2127587057413300650",
+    "2127635008383058159",
+    "2127382605007896930"
+   ]
+  },
+  {
+   "id": "trends.ww",
+   "kind": "trends",
+   "desk": null,
+   "method": "get_trends_by_woeid 1 max 50",
+   "window_hours": null,
+   "status": "ok",
+   "reason": null,
+   "post_ids": [
+    "2127612043104772134",
+    "2127550719410782587",
+    "2127612131889889287",
+    "2127617802743710025",
+    "2127618191597973884",
+    "2127618877500825680",
+    "2127617802743710025",
+    "2127620359126204589",
+    "2127630758743363929",
+    "2127614802331935026"
+   ]
+  },
+  {
+   "id": "viral.global",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run: cut by the plan (overnight band, requests/plan.json cut list)",
+   "window_hours": 24,
+   "status": "skipped",
+   "reason": "cut by the plan (overnight band)",
+   "post_ids": []
+  },
+  {
+   "id": "rising.global",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run: cut by the plan (overnight band, requests/plan.json cut list)",
+   "window_hours": 6,
+   "status": "skipped",
+   "reason": "cut by the plan (overnight band)",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.news",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run: rotation, culture/sports/online this run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "rotation: culture/sports/online this run",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.money",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run: rotation, culture/sports/online this run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "rotation: culture/sports/online this run",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.science",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run: rotation, culture/sports/online this run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "rotation: culture/sports/online this run",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.culture",
+   "kind": "discovery",
+   "desk": null,
+   "method": "search_posts_all (from:PopBase OR from:PopCrave OR from:CultureCrave OR from:DiscussingFilm OR from:superTV247 OR from:scottygb OR from:IGN OR from:Dexerto OR from:flolikethis OR from:chaovampz OR from:HYBE_LABELS OR from:billboard OR from:Wuthering_Waves OR from:Nintendo OR from:PlayStation OR from:wahalaondirocks) -is:reply, newest first, 25; sensor posts and the origins they point at, screened by floor/pace",
+   "window_hours": null,
+   "status": "ok",
+   "reason": null,
+   "post_ids": [
+    "2127646097019695531",
+    "2127628764515582417",
+    "2127633342866792948",
+    "2127629010796466474",
+    "2127631388203454777",
+    "2127625240750559337",
+    "2127629015976407551",
+    "2127632790753513504",
+    "2127621256656625777"
+   ]
+  },
+  {
+   "id": "sensors.sports",
+   "kind": "discovery",
+   "desk": null,
+   "method": "search_posts_all (from:NFL OR from:NFLMemes OR from:RapSheet OR from:AdamSchefter OR from:ShamsCharania OR from:MLB OR from:SportsCenter OR from:BleacherReport OR from:espnW OR from:stephenasmith OR from:barstoolsports OR from:FearedBuck OR from:TotalProSports OR from:Underdog OR from:FabrizioRomano) -is:reply, newest first, 25; sensor posts and the origins they point at, screened by floor/pace",
+   "window_hours": null,
+   "status": "ok",
+   "reason": null,
+   "post_ids": [
+    "2127646878317580735",
+    "2127650149891740037",
+    "2127623367327191190",
+    "2127634431263351178",
+    "2127626886285066728",
+    "2127617802743710025",
+    "2127620359126204589",
+    "2127630758743363929",
+    "2127618191597973884",
+    "2127635008383058159",
+    "2127618877500825680"
+   ]
+  },
+  {
+   "id": "sensors.online",
+   "kind": "discovery",
+   "desk": null,
+   "method": "search_posts_all (from:SinClipd OR from:Clipdyz OR from:DramaAlert OR from:NoContextHumans OR from:crazyclipsonly OR from:interesting_aIl OR from:AMAZlNGNATURE OR from:insanevideos OR from:MarioNawfal OR from:SomaKazima2 OR from:IAmLilRico OR from:lyricsmotions OR from:kenyasgossips OR from:hayasaka_aryan OR from:TheNairobiTimez) -is:reply, newest first, 25; sensor posts and the origins they point at, screened by floor/pace",
+   "window_hours": null,
+   "status": "ok",
+   "reason": null,
+   "post_ids": [
+    "2127566477041484100",
+    "2127477473625481398",
+    "2127594785292550649",
+    "2127574638192697476",
+    "2127544123540295875",
+    "2127638316887793859"
+   ]
+  },
+  {
+   "id": "desk.politics",
+   "kind": "desk",
+   "desk": "politics",
+   "method": "search_posts_all (Trump OR \"White House\" OR Congress OR Senate OR Democrats OR Republicans OR GOP OR \"Supreme Court\" OR election OR governor) lang:en is:retweet -is:reply, newest first, 25; reposted origins screened by desk floor/pace; keep at most five best",
+   "window_hours": 24,
+   "status": "ok",
+   "reason": null,
+   "post_ids": []
+  },
+  {
+   "id": "desk.entertainment",
+   "kind": "desk",
+   "desk": "entertainment",
+   "method": "search_posts_all (movie OR film OR trailer OR \"box office\" OR Netflix OR \"TV show\" OR episode OR season OR anime OR actor OR actress OR celebrity) lang:en is:retweet -is:reply, newest first, 25; reposted origins screened by desk floor/pace; keep at most five best",
+   "window_hours": 24,
+   "status": "ok",
+   "reason": null,
+   "post_ids": [
+    "2127476144928677968"
+   ]
+  },
+  {
+   "id": "desk.sports",
+   "kind": "desk",
+   "desk": "sports",
+   "method": "search_posts_all (NFL OR NBA OR MLB OR NHL OR WNBA OR UFC OR \"Premier League\" OR soccer OR touchdown OR playoffs OR \"home run\" OR F1 OR golf OR tennis) lang:en is:retweet -is:reply, newest first, 25; reposted origins screened by desk floor/pace; keep at most five best",
+   "window_hours": 24,
+   "status": "ok",
+   "reason": null,
+   "post_ids": [
+    "2127437556216111254",
+    "2127570334060544414",
+    "2127609161232085231"
+   ]
+  },
+  {
+   "id": "desk.internet",
+   "kind": "desk",
+   "desk": "internet",
+   "method": "search_posts_all (meme OR memes OR streamer OR stream OR Twitch OR Kick OR YouTuber OR TikTok OR influencer OR podcast OR fandom OR \"main character\") lang:en is:retweet -is:reply, newest first, 25; reposted origins screened by desk floor/pace; keep at most five best",
+   "window_hours": 24,
+   "status": "ok",
+   "reason": null,
+   "post_ids": [
+    "2127445272905060565"
+   ]
+  },
+  {
+   "id": "volume.desks",
+   "kind": "volume",
+   "desk": null,
+   "method": "get_posts_counts_recent granularity hour, `<standing query> lang:en`, start_time 2026-11-24T08:00:00Z, end_time 2026-12-01T07:00:00Z (167 full hours ending at the run hour, read after 07:02Z), for sports only (plan item 7); plan items 6, 8, 9, 10 (defense, internet, life, offbeat) not recorded: the first five count reads used a 2026-11-24T07:00Z start that X rejected as older than 7 days (5 wasted reads), and the retried defense read failed (X request error), so internet/life/offbeat were left for the next run to stay within the allowance of 20",
+   "window_hours": null,
+   "status": "partial",
+   "reason": "defense, internet, life and offbeat series not recorded (wasted reads on a stale start_time, then an X request error)",
+   "post_ids": []
+  }
+ ],
+ "trends": [
+  {
+   "region": "US",
+   "rank": 1,
+   "name": "Baker",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127612043104772134",
+    "2127550719410782587",
+    "2127612131889889287"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 2,
+   "name": "#WWERaw",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 3,
+   "name": "#KeepPounding",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 4,
+   "name": "Panthers",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127617802743710025",
+    "2127618191597973884",
+    "2127618877500825680"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 5,
+   "name": "Chuba",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127617802743710025",
+    "2127620359126204589",
+    "2127630758743363929"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 6,
+   "name": "Chuba",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127617802743710025",
+    "2127620359126204589",
+    "2127630758743363929"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 7,
+   "name": "Chuba",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127617802743710025",
+    "2127620359126204589",
+    "2127630758743363929"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 8,
+   "name": "Todd Bowles",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 9,
+   "name": "Coker",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127594768712573139",
+    "2127595096699011419",
+    "2127617802743710025"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 10,
+   "name": "Bryce",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127613638269940102",
+    "2127614684962431439"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 11,
+   "name": "#WINTERxPoloRalphLauren",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 12,
+   "name": "Haloti Ngata",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127589402922602813",
+    "2127589652513133005",
+    "2127579720359289338"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 13,
+   "name": "#랄프로렌_윈터",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 14,
+   "name": "Sabonis",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 15,
+   "name": "Blumenthal",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127574595246973153"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 16,
+   "name": "Cabby",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 17,
+   "name": "Devers",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 18,
+   "name": "Sengun",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 19,
+   "name": "#CARvsTB",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 20,
+   "name": "NFC South",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127617802743710025",
+    "2127618191597973884"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 21,
+   "name": "Gabe Vincent",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 22,
+   "name": "Buccaneers",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127610741134074190"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 23,
+   "name": "LAUSD",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 24,
+   "name": "Happy New Month",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 25,
+   "name": "Etienne",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 26,
+   "name": "Waller",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 27,
+   "name": "Gainwell",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 28,
+   "name": "Dodson",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127612043104772134"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 29,
+   "name": "Godwin",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 30,
+   "name": "Rockets",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 31,
+   "name": "Tampa Bay",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 32,
+   "name": "Will Lee",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 33,
+   "name": "Zion",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 34,
+   "name": "South Sudan",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127492784877715604"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 35,
+   "name": "Alondra",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 36,
+   "name": "Yailin",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 37,
+   "name": "Volpe",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 38,
+   "name": "hoshi",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 39,
+   "name": "Evero",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 40,
+   "name": "Rucker",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 41,
+   "name": "Oswald",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127576202600919186"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 42,
+   "name": "Valu",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127032329948541208",
+    "2127538548119339339",
+    "2127556143463686386"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 43,
+   "name": "Roman",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127115052696195224",
+    "2127646878317580735",
+    "2127650149891740037"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 44,
+   "name": "Caballero",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127587057413300650"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 45,
+   "name": "Marcus Spears",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127635008383058159"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 46,
+   "name": "Fishback",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 47,
+   "name": "Tez Johnson",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 48,
+   "name": "Doug Christie",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "US",
+   "rank": 49,
+   "name": "Otis",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127382605007896930"
+   ]
+  },
+  {
+   "region": "US",
+   "rank": 50,
+   "name": "Licht",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 1,
+   "name": "#ドキドキ3ブリンガーくじ",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 2,
+   "name": "ゼンゼロ生放送",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 3,
+   "name": "Happy New Month",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 4,
+   "name": "#ดูมันดิการกุศล2026",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 5,
+   "name": "ホームドア",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 6,
+   "name": "COUNTDOWN AT CENTRALWORLD",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 7,
+   "name": "流行語大賞",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 8,
+   "name": "りくりゅう",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 9,
+   "name": "#リンドヴェルヌ・サンブリンガー",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 10,
+   "name": "#ドラキナ・サンブリンガー",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 11,
+   "name": "#エルダ・サンブリンガー",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 12,
+   "name": "May December",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 13,
+   "name": "事前DL",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 14,
+   "name": "TFO RAINY RELOVE",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 15,
+   "name": "年間大賞",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 16,
+   "name": "ZEENUNEW ZON SHARING LOVE",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 17,
+   "name": "赤玉スイートワインキングサイズ",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 18,
+   "name": "REBECCA X THE HOUSE OF ZEEKR",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 19,
+   "name": "Baker",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127612043104772134",
+    "2127550719410782587",
+    "2127612131889889287"
+   ]
+  },
+  {
+   "region": "WW",
+   "rank": 20,
+   "name": "KNP OHAE FAMILY OF JOY",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 21,
+   "name": "YouTubeハイライト",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 22,
+   "name": "Gautam Gambhir",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 23,
+   "name": "タロット見太郎のラブ",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 24,
+   "name": "Diskon 99% Produk Beauty",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 25,
+   "name": "ごろごろ派",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 26,
+   "name": "सीमा सुरक्षा",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 27,
+   "name": "メードリン",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 28,
+   "name": "TTP BB SPREAD HAPPINESS",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 29,
+   "name": "Bantu Ringankan Beban",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 30,
+   "name": "hoshi",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 31,
+   "name": "Israel Reyes",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 32,
+   "name": "からあげクン黄金チキン味",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 33,
+   "name": "Kita Cinta Papua",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 34,
+   "name": "消費税1",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 35,
+   "name": "Panthers",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127617802743710025",
+    "2127618191597973884",
+    "2127618877500825680"
+   ]
+  },
+  {
+   "region": "WW",
+   "rank": 36,
+   "name": "Chuba",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127617802743710025",
+    "2127620359126204589",
+    "2127630758743363929"
+   ]
+  },
+  {
+   "region": "WW",
+   "rank": 37,
+   "name": "映画の日",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 38,
+   "name": "NakakadisMAYA KAYO GMA",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 39,
+   "name": "Bucs",
+   "post_count": null,
+   "story": null,
+   "post_ids": [
+    "2127614802331935026"
+   ]
+  },
+  {
+   "region": "WW",
+   "rank": 40,
+   "name": "馬喰町駅",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 41,
+   "name": "トップ10",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 42,
+   "name": "काल भैरव",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 43,
+   "name": "Todd Bowles",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 44,
+   "name": "Ending AIDS",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 45,
+   "name": "अभिजीत गंगोपाध्याय",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 46,
+   "name": "中国籍の張雨軒容疑者",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 47,
+   "name": "一口ちょうだい選手権",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 48,
+   "name": "#UHA味覚糖年末特大福袋2026",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 49,
+   "name": "#DMDCHARITY",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  },
+  {
+   "region": "WW",
+   "rank": 50,
+   "name": "#CTWxPuinoonBintCountdown",
+   "post_count": null,
+   "story": null,
+   "post_ids": []
+  }
+ ],
+ "posts": [
+  {
+   "id": "2127437556216111254",
+   "url": "https://x.com/NBA/status/2127437556216111254",
+   "created_at": "2026-11-30T16:20:13.000Z",
+   "lang": "en",
+   "text": "Steph arriving with Riley, Ryan, and Canon last night 🥹 https://t.co/LeBip6yS89",
+   "author": {
+    "handle": "NBA",
+    "name": "NBA",
+    "followers": 47004064,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": null,
+   "topic": null,
+   "lead": "desk.sports origin; pointed at by 2 posts read this run"
+  },
+  {
+   "id": "2127570334060544414",
+   "url": "https://x.com/NBA/status/2127570334060544414",
+   "created_at": "2026-12-01T01:07:50.000Z",
+   "lang": "en",
+   "text": "KD lost his shoe while rising up for the shot 😅\n\nHe's got 10 early... The West #2 and #3 teams are battling on Peacock and NBCSN! https://t.co/7TS3AkvCOs",
+   "author": {
+    "handle": "NBA",
+    "name": "NBA",
+    "followers": 47004064,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": null,
+   "topic": null,
+   "lead": "desk.sports origin"
+  },
+  {
+   "id": "2127609161232085231",
+   "url": "https://x.com/MLFootball/status/2127609161232085231",
+   "created_at": "2026-12-01T03:42:07.000Z",
+   "lang": "en",
+   "text": "HEARTBREAKING: Sam Ngata, the eldest son of the late #NFL icon Haloti Ngata, shared this emotional throwback video from his childhood.\n\nSam is set to sign with Oregon on Wednesday, following in his dads footsteps.\n\n“Ain’t no way you gone man”\n\nHis dad would be so proud of him 🥹 https://t.co/QQK3n8VPNB",
+   "author": {
+    "handle": "MLFootball",
+    "name": "MLFootball",
+    "followers": 526352,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": "nfl",
+   "topic": null,
+   "lead": "desk.sports origin"
+  },
+  {
+   "id": "2127646097019695531",
+   "url": "https://x.com/PopBase/status/2127646097019695531",
+   "created_at": "2026-12-01T06:08:53.000Z",
+   "lang": null,
+   "text": "Daily Mail US has deleted a tweet with headline calling Reggie Absolom a “woke child actor” following his comment about JK Rowling:\n\n“Woke child actor, 14, attended multiple auditions for new Harry Potter series... then publicly denounced JK Rowling when he didn't get cast” https://t.co/bHCAkwhd6G",
+   "author": {
+    "handle": "PopBase",
+    "name": "Pop Base",
+    "followers": 7481249,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    },
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "entertainment",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.culture; about 139178 views an hour"
+  },
+  {
+   "id": "2127628764515582417",
+   "url": "https://x.com/PopCrave/status/2127628764515582417",
+   "created_at": "2026-12-01T05:00:01.000Z",
+   "lang": null,
+   "text": "Today is December 1st. https://t.co/UJKxfBfAVD",
+   "author": {
+    "handle": "PopCrave",
+    "name": "Pop Crave",
+    "followers": 7890196,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "internet",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.culture; about 50422 views an hour"
+  },
+  {
+   "id": "2127629010796466474",
+   "url": "https://x.com/PopCrave/status/2127629010796466474",
+   "created_at": "2026-12-01T05:01:00.000Z",
+   "lang": null,
+   "text": "Happy 23rd birthday to the talented Robert Irwin. https://t.co/lxeMudJHIG",
+   "author": {
+    "handle": "PopCrave",
+    "name": "Pop Crave",
+    "followers": 7890196,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    },
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "entertainment",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.culture; about 25331 views an hour"
+  },
+  {
+   "id": "2127631388203454777",
+   "url": "https://x.com/PopCrave/status/2127631388203454777",
+   "created_at": "2026-12-01T05:10:27.000Z",
+   "lang": null,
+   "text": "Hunter Schafer stuns on ‘The Tonight Show Starring Jimmy Fallon.’ https://t.co/bZBcD4EkOY",
+   "author": {
+    "handle": "PopCrave",
+    "name": "Pop Crave",
+    "followers": 7890196,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "entertainment",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.culture"
+  },
+  {
+   "id": "2127625240750559337",
+   "url": "https://x.com/IGN/status/2127625240750559337",
+   "created_at": "2026-12-01T04:46:01.000Z",
+   "lang": null,
+   "text": "James Gunn and Peter Safran's last day as the bosses of DC is today, so how well did they do in the job? https://t.co/oxUbyihVl8 https://t.co/BL1DV0ptqY",
+   "author": {
+    "handle": "IGN",
+    "name": "IGN",
+    "followers": 10374974,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "entertainment",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.culture"
+  },
+  {
+   "id": "2127629015976407551",
+   "url": "https://x.com/IGN/status/2127629015976407551",
+   "created_at": "2026-12-01T05:01:01.000Z",
+   "lang": null,
+   "text": "A wife sent World of Warcraft Forever players to kill her husband's character because he was staying up too late. https://t.co/IAhuAgeHmG https://t.co/b9SBaijItq",
+   "author": {
+    "handle": "IGN",
+    "name": "IGN",
+    "followers": 10374974,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "gaming",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.culture"
+  },
+  {
+   "id": "2127632790753513504",
+   "url": "https://x.com/IGN/status/2127632790753513504",
+   "created_at": "2026-12-01T05:16:01.000Z",
+   "lang": null,
+   "text": "Theories about a potential sequel to LA Noire are continuing to heat up after fans identified an interesting distinction within GTA 6's credits. https://t.co/7GbPUOcT34 https://t.co/LxD6Rj943H",
+   "author": {
+    "handle": "IGN",
+    "name": "IGN",
+    "followers": 10374974,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "gaming",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.culture"
+  },
+  {
+   "id": "2127621256656625777",
+   "url": "https://x.com/billboard/status/2127621256656625777",
+   "created_at": "2026-12-01T04:30:11.000Z",
+   "lang": null,
+   "text": "Beach Boys Singer Mike Love’s Cause of Death Revealed\nhttps://t.co/ubD4DpqBWb",
+   "author": {
+    "handle": "billboard",
+    "name": "billboard",
+    "followers": 16833589,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "music",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.culture"
+  },
+  {
+   "id": "2127646878317580735",
+   "url": "https://x.com/FabrizioRomano/status/2127646878317580735",
+   "created_at": "2026-12-01T06:12:00.000Z",
+   "lang": "en",
+   "text": "🚨 Cristiano Ronaldo and his son playing together at Al Nassr: more than a dream. 💭 https://t.co/MSucelllIb",
+   "author": {
+    "handle": "FabrizioRomano",
+    "name": "Fabrizio Romano",
+    "followers": 29140244,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "video",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.sports; about 564032 views an hour"
+  },
+  {
+   "id": "2127650149891740037",
+   "url": "https://x.com/FabrizioRomano/status/2127650149891740037",
+   "created_at": "2026-12-01T06:25:00.000Z",
+   "lang": "ht",
+   "text": "🔵🔴 Gavi: “I will be always a Barça fan, for my whole life”.\n\n“I became a Barça fan watching the best team in history, the Barça of Xavi, Iniesta and the others”.\n\n“That’s when I fell in love with Barça”. https://t.co/vBELCfLvKL",
+   "author": {
+    "handle": "FabrizioRomano",
+    "name": "Fabrizio Romano",
+    "followers": 29140244,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [
+    "non_english"
+   ],
+   "desk": "sports",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.sports; about 607196 views an hour"
+  },
+  {
+   "id": "2127634431263351178",
+   "url": "https://x.com/SportsCenter/status/2127634431263351178",
+   "created_at": "2026-12-01T05:22:32.000Z",
+   "lang": "fi",
+   "text": "Scott Van Pelt pays tribute to former NFL DT Haloti Ngata ❤️ https://t.co/g2srre3ZmS",
+   "author": {
+    "handle": "SportsCenter",
+    "name": "SportsCenter",
+    "followers": 41969326,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "video",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [
+    "non_english"
+   ],
+   "desk": "sports",
+   "beat": "nfl",
+   "topic": null,
+   "lead": "sensors.sports; about 86297 views an hour"
+  },
+  {
+   "id": "2127626886285066728",
+   "url": "https://x.com/barstoolsports/status/2127626886285066728",
+   "created_at": "2026-12-01T04:52:33.000Z",
+   "lang": "en",
+   "text": "Believe it or not… this fan was roommates with Thunder HC Mark Daigneault at UConn\n\n\"He doesn't drink. He doesn't smoke pot. He's stone sober when he's doing that. He's one of one. He's an original. He's a character.\" https://t.co/XF5NNo0kfL https://t.co/e6Qs4PATYf",
+   "author": {
+    "handle": "barstoolsports",
+    "name": "Barstool Sports",
+    "followers": 6915324,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "video",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": "2126778077833470030",
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": "combat",
+   "topic": null,
+   "lead": "sensors.sports; about 64673 views an hour",
+   "media_source": "2127543375188419051"
+  },
+  {
+   "id": "2127620359126204589",
+   "url": "https://x.com/NFL/status/2127620359126204589",
+   "created_at": "2026-12-01T04:26:37.000Z",
+   "lang": "en",
+   "text": "Chuba Hubbard's last 3 games:\n\n🔥 172 total yards, 2 TDs\n🔥 120 rushing yards, 2 TDs\n🔥 198 rushing yards, 3 TDs https://t.co/5yLiR3I3qZ",
+   "author": {
+    "handle": "NFL",
+    "name": "NFL",
+    "followers": 36922650,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.sports; about 43377 views an hour"
+  },
+  {
+   "id": "2127630758743363929",
+   "url": "https://x.com/SportsCenter/status/2127630758743363929",
+   "created_at": "2026-12-01T05:07:57.000Z",
+   "lang": "en",
+   "text": "“Whether it’s one carry, five carries, 25 [carries] I just want to help my team win.”\n\nChuba Hubbard sat with @notthefakeSVP after his 220 yard, 3 TD game on Monday Night Football 😤 https://t.co/1aVTlUHOvh",
+   "author": {
+    "handle": "SportsCenter",
+    "name": "SportsCenter",
+    "followers": 41969326,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "video",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.sports; about 55160 views an hour"
+  },
+  {
+   "id": "2127618191597973884",
+   "url": "https://x.com/NFL/status/2127618191597973884",
+   "created_at": "2026-12-01T04:18:00.000Z",
+   "lang": "en",
+   "text": "FINAL: The @Panthers increase their NFC South lead with a commanding road win! https://t.co/smKUa0SfkO",
+   "author": {
+    "handle": "NFL",
+    "name": "NFL",
+    "followers": 36922650,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": "combat",
+   "topic": null,
+   "lead": "sensors.sports; about 36712 views an hour"
+  },
+  {
+   "id": "2127635008383058159",
+   "url": "https://x.com/barstoolsports/status/2127635008383058159",
+   "created_at": "2026-12-01T05:24:50.000Z",
+   "lang": "en",
+   "text": "Marcus Spears couldn’t believe what he was hearing  https://t.co/NL23Nrrk8V",
+   "author": {
+    "handle": "barstoolsports",
+    "name": "Barstool Sports",
+    "followers": 6915324,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "video",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.sports; about 61447 views an hour",
+   "media_source": "2127615208227312069"
+  },
+  {
+   "id": "2127618877500825680",
+   "url": "https://x.com/NFL/status/2127618877500825680",
+   "created_at": "2026-12-01T04:20:44.000Z",
+   "lang": "en",
+   "text": "A pair of @Panthers went off on MNF ‼️ https://t.co/MboTbc3yhM",
+   "author": {
+    "handle": "NFL",
+    "name": "NFL",
+    "followers": 36922650,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    },
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "sports",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.sports; about 36555 views an hour"
+  },
+  {
+   "id": "2127566477041484100",
+   "url": "https://x.com/MarioNawfal/status/2127566477041484100",
+   "created_at": "2026-12-01T00:52:31.000Z",
+   "lang": "en",
+   "text": "HOLY SHIT, GTA 6 IS SO REALISTIC! 🤯\n\nWriter: Sol\n https://t.co/loWyfgcUMw",
+   "author": {
+    "handle": "MarioNawfal",
+    "name": "Mario Nawfal",
+    "followers": 3991468,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "video",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "gaming",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.online",
+   "media_source": "2127353979348898218"
+  },
+  {
+   "id": "2127594785292550649",
+   "url": "https://x.com/MarioNawfal/status/2127594785292550649",
+   "created_at": "2026-12-01T02:45:00.000Z",
+   "lang": "en",
+   "text": "Gonna cost an arm and a leg to fill that tank 🤑\n\nWriter: Marie https://t.co/KXyrfNMc7D",
+   "author": {
+    "handle": "MarioNawfal",
+    "name": "Mario Nawfal",
+    "followers": 3991468,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "video",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "offbeat",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.online",
+   "media_source": "2127475231761760568"
+  },
+  {
+   "id": "2127544123540295875",
+   "url": "https://x.com/MarioNawfal/status/2127544123540295875",
+   "created_at": "2026-11-30T23:23:41.000Z",
+   "lang": "en",
+   "text": "🚨🇺🇸🇮🇱 NVIDIA goes ALL IN on Israel with 200,000+ AI chips in massive expansion\n\nThe company is teaming up with Crusoe, Highrise AI, Nebius, and SDS AI to build powerful AI data centers.\n\nThey plan to install over 200,000 advanced AI chips across Israel. SDS AI aims to add 100,000 by 2029, while Nebius has secured over 200 megawatts of power capacity for its data centers.\n\nWork is already underway. The facilities will open in stages through 2030.\n\nThe goal is to give Israeli companies the computing power to develop AI without relying on facilities overseas.\n\nNVIDIA says the expansion could help advance cybersecurity, healthcare, robotics, and other industries.\n\nIsrael could soon rival the world's BIGGEST AI hubs.\n\nSources: NVIDIA, Reuters / Writer: Marie",
+   "author": {
+    "handle": "MarioNawfal",
+    "name": "Mario Nawfal",
+    "followers": 3991468,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "business",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.online"
+  },
+  {
+   "id": "2127638316887793859",
+   "url": "https://x.com/AMAZlNGNATURE/status/2127638316887793859",
+   "created_at": "2026-12-01T05:37:59.000Z",
+   "lang": "en",
+   "text": "GTA 6 features a heartbreaking detail where dogs stay by their owners after they are killed\n\nThe dogs wait for their owners to wake up and eventually start howling https://t.co/fZRZ3BcmMf",
+   "author": {
+    "handle": "AMAZlNGNATURE",
+    "name": "Nature is Amazing ☘️",
+    "followers": 6201234,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    },
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "gaming",
+   "beat": null,
+   "topic": null,
+   "lead": "sensors.online; about 25199 views an hour"
+  },
+  {
+   "id": "2118750257995456785",
+   "url": "https://x.com/netflix/status/2118750257995456785",
+   "created_at": "2026-11-06T17:00:00.000Z",
+   "lang": "en",
+   "text": "Nobody Wants This Season 4 is coming 💍 https://t.co/dsIB68EdlF",
+   "author": {
+    "handle": "netflix",
+    "name": "Netflix",
+    "followers": 29319670,
+    "verified": "blue",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "video",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [
+    "old_content"
+   ],
+   "desk": "entertainment",
+   "beat": null,
+   "topic": null,
+   "lead": "pointed at by 2 posts read this run; origin more than 7 days older than a post that pointed to it"
+  },
+  {
+   "id": "2127456729663422501",
+   "url": "https://x.com/cb_doge/status/2127456729663422501",
+   "created_at": "2026-11-30T17:36:25.000Z",
+   "lang": "en",
+   "text": "USAID was supposed to help Haiti after the 2010 earthquake. Instead, a 2018 analysis of federal spending data shows most of the money never left the United States.\n\nSince 2010, USAID disbursed at least $2.13 billion in contracts and grants for Haiti. Of that total:\n\n• Only 2.2% went to Haiti.\n\n• Nearly 57% went to contractors based inside the DC Beltway (Washington DC, Maryland, and Virginia)",
+   "author": {
+    "handle": "cb_doge",
+    "name": "DogeDesigner",
+    "followers": 1902430,
+    "verified": "none",
+    "kind": "unknown"
+   },
+   "media": [
+    {
+     "type": "photo",
+     "description": null,
+     "alt": null,
+     "duration_s": null,
+     "link_url": null,
+     "link_title": null
+    }
+   ],
+   "reply_to": null,
+   "quotes": null,
+   "note": null,
+   "flags": [],
+   "desk": "politics",
+   "beat": null,
+   "topic": null,
+   "lead": null
+  }
+ ],
+ "observations": [
+  {
+   "id": "2024917454301065480",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 39484567,
+   "likes": 253353,
+   "reposts": 19115,
+   "quotes": 1050,
+   "replies": 8524,
+   "bookmarks": 16190,
+   "approx": false
+  },
+  {
+   "id": "2127094100838998406",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 230897,
+   "likes": 4595,
+   "reposts": 943,
+   "quotes": 52,
+   "replies": 46,
+   "bookmarks": 89,
+   "approx": false
+  },
+  {
+   "id": "2127127873802911864",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 5432744,
+   "likes": 16665,
+   "reposts": 2844,
+   "quotes": 1235,
+   "replies": 855,
+   "bookmarks": 12293,
+   "approx": false
+  },
+  {
+   "id": "2127147134126608567",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 8397324,
+   "likes": 91456,
+   "reposts": 6401,
+   "quotes": 2571,
+   "replies": 1954,
+   "bookmarks": 2515,
+   "approx": false
+  },
+  {
+   "id": "2127143049385894317",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1681743,
+   "likes": 42819,
+   "reposts": 3638,
+   "quotes": 2062,
+   "replies": 530,
+   "bookmarks": 2315,
+   "approx": false
+  },
+  {
+   "id": "2127171763662639494",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2164662,
+   "likes": 15291,
+   "reposts": 1743,
+   "quotes": 573,
+   "replies": 849,
+   "bookmarks": 1969,
+   "approx": false
+  },
+  {
+   "id": "2127241745305882858",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 80432,
+   "likes": 816,
+   "reposts": 132,
+   "quotes": 13,
+   "replies": 12,
+   "bookmarks": 30,
+   "approx": false
+  },
+  {
+   "id": "2127242966968442904",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 290436,
+   "likes": 4423,
+   "reposts": 473,
+   "quotes": 63,
+   "replies": 97,
+   "bookmarks": 212,
+   "approx": false
+  },
+  {
+   "id": "2127134211010142398",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 7180064,
+   "likes": 167460,
+   "reposts": 36307,
+   "quotes": 24353,
+   "replies": 1678,
+   "bookmarks": 7950,
+   "approx": false
+  },
+  {
+   "id": "2127266371847200768",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 971706,
+   "likes": 92057,
+   "reposts": 12810,
+   "quotes": 502,
+   "replies": 508,
+   "bookmarks": 1629,
+   "approx": false
+  },
+  {
+   "id": "2127309770281693688",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 374922,
+   "likes": 21539,
+   "reposts": 818,
+   "quotes": 108,
+   "replies": 125,
+   "bookmarks": 1249,
+   "approx": false
+  },
+  {
+   "id": "2127115052696195224",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 6007051,
+   "likes": 59978,
+   "reposts": 4367,
+   "quotes": 1178,
+   "replies": 2481,
+   "bookmarks": 1761,
+   "approx": false
+  },
+  {
+   "id": "2127331841178751456",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 50956,
+   "likes": 30,
+   "reposts": 7,
+   "quotes": 3,
+   "replies": 17,
+   "bookmarks": 2,
+   "approx": false
+  },
+  {
+   "id": "2127305184238096428",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 490924,
+   "likes": 2705,
+   "reposts": 372,
+   "quotes": 36,
+   "replies": 206,
+   "bookmarks": 81,
+   "approx": false
+  },
+  {
+   "id": "2127362989154271282",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 443064,
+   "likes": 13534,
+   "reposts": 1623,
+   "quotes": 169,
+   "replies": 325,
+   "bookmarks": 598,
+   "approx": false
+  },
+  {
+   "id": "2127446558535028880",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 5932996,
+   "likes": 77856,
+   "reposts": 6510,
+   "quotes": 366,
+   "replies": 2648,
+   "bookmarks": 3611,
+   "approx": false
+  },
+  {
+   "id": "2127032329948541208",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 9149184,
+   "likes": 65566,
+   "reposts": 7417,
+   "quotes": 490,
+   "replies": 1378,
+   "bookmarks": 5896,
+   "approx": false
+  },
+  {
+   "id": "2127154666928496751",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 959881,
+   "likes": 2438,
+   "reposts": 437,
+   "quotes": 33,
+   "replies": 79,
+   "bookmarks": 308,
+   "approx": false
+  },
+  {
+   "id": "2127372088453525872",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1843931,
+   "likes": 7761,
+   "reposts": 2762,
+   "quotes": 385,
+   "replies": 552,
+   "bookmarks": 1016,
+   "approx": false
+  },
+  {
+   "id": "2127345666401968528",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 367476,
+   "likes": 3439,
+   "reposts": 360,
+   "quotes": 68,
+   "replies": 283,
+   "bookmarks": 134,
+   "approx": false
+  },
+  {
+   "id": "2127340561812344877",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 4246068,
+   "likes": 3423,
+   "reposts": 234,
+   "quotes": 149,
+   "replies": 151,
+   "bookmarks": 115,
+   "approx": false
+  },
+  {
+   "id": "2127476687419888064",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1279209,
+   "likes": 4904,
+   "reposts": 459,
+   "quotes": 337,
+   "replies": 316,
+   "bookmarks": 194,
+   "approx": false
+  },
+  {
+   "id": "2127138886363279411",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 7495412,
+   "likes": 63378,
+   "reposts": 3538,
+   "quotes": 482,
+   "replies": 2955,
+   "bookmarks": 1352,
+   "approx": false
+  },
+  {
+   "id": "2127410551240401060",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1128574,
+   "likes": 29587,
+   "reposts": 1097,
+   "quotes": 240,
+   "replies": 213,
+   "bookmarks": 2456,
+   "approx": false
+  },
+  {
+   "id": "2127447566669304141",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 16995329,
+   "likes": 147325,
+   "reposts": 22692,
+   "quotes": 10931,
+   "replies": 2621,
+   "bookmarks": 21589,
+   "approx": false
+  },
+  {
+   "id": "2127204056686891244",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 44046393,
+   "likes": 62136,
+   "reposts": 5702,
+   "quotes": 3720,
+   "replies": 2,
+   "bookmarks": 20845,
+   "approx": false
+  },
+  {
+   "id": "2127470300136964424",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 5110050,
+   "likes": 30871,
+   "reposts": 2846,
+   "quotes": 2870,
+   "replies": 2132,
+   "bookmarks": 5202,
+   "approx": false
+  },
+  {
+   "id": "2127208267428372922",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 5390046,
+   "likes": 32100,
+   "reposts": 2504,
+   "quotes": 785,
+   "replies": 283,
+   "bookmarks": 5308,
+   "approx": false
+  },
+  {
+   "id": "2127373253391839596",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 6246555,
+   "likes": 7497,
+   "reposts": 887,
+   "quotes": 4999,
+   "replies": 11452,
+   "bookmarks": 4086,
+   "approx": false
+  },
+  {
+   "id": "2127538548119339339",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 5211791,
+   "likes": 33157,
+   "reposts": 5451,
+   "quotes": 2501,
+   "replies": 1952,
+   "bookmarks": 12193,
+   "approx": false
+  },
+  {
+   "id": "2127402534432374976",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 10063307,
+   "likes": 150489,
+   "reposts": 13057,
+   "quotes": 9795,
+   "replies": 1754,
+   "bookmarks": 5159,
+   "approx": false
+  },
+  {
+   "id": "2127542852108341283",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 103067,
+   "likes": 8284,
+   "reposts": 2206,
+   "quotes": 74,
+   "replies": 150,
+   "bookmarks": 198,
+   "approx": false
+  },
+  {
+   "id": "2127551838623031703",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 199828,
+   "likes": 3010,
+   "reposts": 483,
+   "quotes": 43,
+   "replies": 149,
+   "bookmarks": 114,
+   "approx": false
+  },
+  {
+   "id": "2127578427347935430",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 59033,
+   "likes": 211,
+   "reposts": 83,
+   "quotes": 7,
+   "replies": 92,
+   "bookmarks": 11,
+   "approx": false
+  },
+  {
+   "id": "2127580978201629081",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 45658,
+   "likes": 11,
+   "reposts": 2,
+   "quotes": 1,
+   "replies": 8,
+   "bookmarks": 2,
+   "approx": false
+  },
+  {
+   "id": "2127589652513133005",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1643809,
+   "likes": 1460,
+   "reposts": 114,
+   "quotes": 39,
+   "replies": 179,
+   "bookmarks": 147,
+   "approx": false
+  },
+  {
+   "id": "2127589402922602813",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2232841,
+   "likes": 10942,
+   "reposts": 930,
+   "quotes": 420,
+   "replies": 354,
+   "bookmarks": 281,
+   "approx": false
+  },
+  {
+   "id": "2127448738801303697",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 5517586,
+   "likes": 46661,
+   "reposts": 6827,
+   "quotes": 2715,
+   "replies": 627,
+   "bookmarks": 3960,
+   "approx": false
+  },
+  {
+   "id": "2127492784877715604",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2298750,
+   "likes": 2997,
+   "reposts": 594,
+   "quotes": 1291,
+   "replies": 23358,
+   "bookmarks": 643,
+   "approx": false
+  },
+  {
+   "id": "2127482061002797276",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 976707,
+   "likes": 2905,
+   "reposts": 959,
+   "quotes": 1941,
+   "replies": 7295,
+   "bookmarks": 819,
+   "approx": false
+  },
+  {
+   "id": "2127466889102369017",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2361672,
+   "likes": 33556,
+   "reposts": 1446,
+   "quotes": 1539,
+   "replies": 2151,
+   "bookmarks": 1011,
+   "approx": false
+  },
+  {
+   "id": "2127522403723153419",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1548412,
+   "likes": 10152,
+   "reposts": 988,
+   "quotes": 646,
+   "replies": 912,
+   "bookmarks": 1401,
+   "approx": false
+  },
+  {
+   "id": "2127522230670340272",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1565425,
+   "likes": 40152,
+   "reposts": 3724,
+   "quotes": 4786,
+   "replies": 634,
+   "bookmarks": 1884,
+   "approx": false
+  },
+  {
+   "id": "2127500145604338031",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 436859,
+   "likes": 211,
+   "reposts": 39,
+   "quotes": 0,
+   "replies": 28,
+   "bookmarks": 18,
+   "approx": false
+  },
+  {
+   "id": "2127544302318526551",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 654982,
+   "likes": 4742,
+   "reposts": 1223,
+   "quotes": 234,
+   "replies": 818,
+   "bookmarks": 875,
+   "approx": false
+  },
+  {
+   "id": "2127341873895498094",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1154226,
+   "likes": 9008,
+   "reposts": 387,
+   "quotes": 53,
+   "replies": 323,
+   "bookmarks": 117,
+   "approx": false
+  },
+  {
+   "id": "2127429111945785626",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1643680,
+   "likes": 43228,
+   "reposts": 2483,
+   "quotes": 713,
+   "replies": 504,
+   "bookmarks": 2629,
+   "approx": false
+  },
+  {
+   "id": "2127039993659142510",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 8728359,
+   "likes": 6032,
+   "reposts": 1014,
+   "quotes": 603,
+   "replies": 650,
+   "bookmarks": 2200,
+   "approx": false
+  },
+  {
+   "id": "2127100782973702443",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 5203028,
+   "likes": 38347,
+   "reposts": 3463,
+   "quotes": 394,
+   "replies": 2359,
+   "bookmarks": 2582,
+   "approx": false
+  },
+  {
+   "id": "2126980739539280195",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 106002,
+   "likes": 1091,
+   "reposts": 187,
+   "quotes": 7,
+   "replies": 119,
+   "bookmarks": 26,
+   "approx": false
+  },
+  {
+   "id": "2127259246236409922",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1067868,
+   "likes": 4912,
+   "reposts": 244,
+   "quotes": 219,
+   "replies": 324,
+   "bookmarks": 175,
+   "approx": false
+  },
+  {
+   "id": "2127262178998993298",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 989498,
+   "likes": 5518,
+   "reposts": 398,
+   "quotes": 303,
+   "replies": 254,
+   "bookmarks": 157,
+   "approx": false
+  },
+  {
+   "id": "2127369585418539224",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 594635,
+   "likes": 3253,
+   "reposts": 273,
+   "quotes": 110,
+   "replies": 132,
+   "bookmarks": 66,
+   "approx": false
+  },
+  {
+   "id": "2127477262777831609",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 372053,
+   "likes": 7317,
+   "reposts": 543,
+   "quotes": 201,
+   "replies": 200,
+   "bookmarks": 167,
+   "approx": false
+  },
+  {
+   "id": "2127631207278264579",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 160504,
+   "likes": 2591,
+   "reposts": 214,
+   "quotes": 75,
+   "replies": 191,
+   "bookmarks": 311,
+   "approx": false
+  },
+  {
+   "id": "2127621430355349548",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 28274,
+   "likes": 120,
+   "reposts": 12,
+   "quotes": 1,
+   "replies": 24,
+   "bookmarks": 7,
+   "approx": false
+  },
+  {
+   "id": "2127631975569903791",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 115160,
+   "likes": 679,
+   "reposts": 71,
+   "quotes": 59,
+   "replies": 81,
+   "bookmarks": 138,
+   "approx": false
+  },
+  {
+   "id": "1970110961286861243",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 10323941,
+   "likes": 49088,
+   "reposts": 13400,
+   "quotes": 7744,
+   "replies": 2029,
+   "bookmarks": 5648,
+   "approx": false
+  },
+  {
+   "id": "2072337799303270420",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 9642128,
+   "likes": 40357,
+   "reposts": 764,
+   "quotes": 290,
+   "replies": 2649,
+   "bookmarks": 1324,
+   "approx": false
+  },
+  {
+   "id": "2033984283921010811",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 8492545,
+   "likes": 23690,
+   "reposts": 1298,
+   "quotes": 132,
+   "replies": 425,
+   "bookmarks": 5742,
+   "approx": false
+  },
+  {
+   "id": "1915163202234835311",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 8050699,
+   "likes": 33143,
+   "reposts": 1735,
+   "quotes": 2769,
+   "replies": 200,
+   "bookmarks": 1345,
+   "approx": false
+  },
+  {
+   "id": "2124618819947941917",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 7251196,
+   "likes": 7769,
+   "reposts": 1997,
+   "quotes": 779,
+   "replies": 851,
+   "bookmarks": 1830,
+   "approx": false
+  },
+  {
+   "id": "1704978816748388811",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 5513146,
+   "likes": 1236,
+   "reposts": 83,
+   "quotes": 119,
+   "replies": 16,
+   "bookmarks": 3858,
+   "approx": false
+  },
+  {
+   "id": "1874322651029844111",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 4891078,
+   "likes": 445,
+   "reposts": 18,
+   "quotes": 16,
+   "replies": 9,
+   "bookmarks": 572,
+   "approx": false
+  },
+  {
+   "id": "2123051596385071495",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 4624782,
+   "likes": 5279,
+   "reposts": 574,
+   "quotes": 46,
+   "replies": 14,
+   "bookmarks": 1330,
+   "approx": false
+  },
+  {
+   "id": "2127475880180257149",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 3418329,
+   "likes": 19187,
+   "reposts": 503,
+   "quotes": 1298,
+   "replies": 965,
+   "bookmarks": 2060,
+   "approx": false
+  },
+  {
+   "id": "2127447215928975729",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 3294939,
+   "likes": 44114,
+   "reposts": 5875,
+   "quotes": 902,
+   "replies": 2134,
+   "bookmarks": 19995,
+   "approx": false
+  },
+  {
+   "id": "2127440959676043738",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 3288977,
+   "likes": 6117,
+   "reposts": 458,
+   "quotes": 181,
+   "replies": 471,
+   "bookmarks": 1272,
+   "approx": false
+  },
+  {
+   "id": "2127244734825472204",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2933462,
+   "likes": 152256,
+   "reposts": 5724,
+   "quotes": 70,
+   "replies": 167,
+   "bookmarks": 15925,
+   "approx": false
+  },
+  {
+   "id": "2127410279730278632",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2839833,
+   "likes": 97800,
+   "reposts": 6591,
+   "quotes": 57,
+   "replies": 320,
+   "bookmarks": 2822,
+   "approx": false
+  },
+  {
+   "id": "2127241223542837479",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2784615,
+   "likes": 39863,
+   "reposts": 5311,
+   "quotes": 318,
+   "replies": 227,
+   "bookmarks": 1625,
+   "approx": false
+  },
+  {
+   "id": "2127222400731283472",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2696969,
+   "likes": 10428,
+   "reposts": 942,
+   "quotes": 500,
+   "replies": 1449,
+   "bookmarks": 875,
+   "approx": false
+  },
+  {
+   "id": "2127487826472144927",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2553833,
+   "likes": 13877,
+   "reposts": 347,
+   "quotes": 46,
+   "replies": 163,
+   "bookmarks": 2152,
+   "approx": false
+  },
+  {
+   "id": "2104554235924815900",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2279771,
+   "likes": 34352,
+   "reposts": 4816,
+   "quotes": 738,
+   "replies": 795,
+   "bookmarks": 2012,
+   "approx": false
+  },
+  {
+   "id": "1904107446312030389",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2209241,
+   "likes": 29861,
+   "reposts": 2474,
+   "quotes": 1476,
+   "replies": 690,
+   "bookmarks": 7464,
+   "approx": false
+  },
+  {
+   "id": "2127594768712573139",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2294615,
+   "likes": 1128,
+   "reposts": 72,
+   "quotes": 62,
+   "replies": 68,
+   "bookmarks": 56,
+   "approx": false
+  },
+  {
+   "id": "2090805223023387023",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2282086,
+   "likes": 48,
+   "reposts": 4,
+   "quotes": 0,
+   "replies": 2,
+   "bookmarks": 48,
+   "approx": false
+  },
+  {
+   "id": "2127420166590083522",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2077012,
+   "likes": 29346,
+   "reposts": 638,
+   "quotes": 103,
+   "replies": 58,
+   "bookmarks": 2475,
+   "approx": false
+  },
+  {
+   "id": "2127551213524992053",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2072872,
+   "likes": 57003,
+   "reposts": 9627,
+   "quotes": 3422,
+   "replies": 444,
+   "bookmarks": 19584,
+   "approx": false
+  },
+  {
+   "id": "2127475305874895161",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1907794,
+   "likes": 4944,
+   "reposts": 258,
+   "quotes": 405,
+   "replies": 730,
+   "bookmarks": 887,
+   "approx": false
+  },
+  {
+   "id": "2127440018331533621",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 2197701,
+   "likes": 6767,
+   "reposts": 192,
+   "quotes": 122,
+   "replies": 134,
+   "bookmarks": 2960,
+   "approx": false
+  },
+  {
+   "id": "2127250035004064062",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1786775,
+   "likes": 58290,
+   "reposts": 5229,
+   "quotes": 266,
+   "replies": 321,
+   "bookmarks": 5568,
+   "approx": false
+  },
+  {
+   "id": "2124119868639445092",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1766956,
+   "likes": 13787,
+   "reposts": 1371,
+   "quotes": 85,
+   "replies": 60,
+   "bookmarks": 4122,
+   "approx": false
+  },
+  {
+   "id": "2127440020805918823",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1800048,
+   "likes": 21158,
+   "reposts": 1210,
+   "quotes": 248,
+   "replies": 389,
+   "bookmarks": 5630,
+   "approx": false
+  },
+  {
+   "id": "2067322220452421929",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1676065,
+   "likes": 31645,
+   "reposts": 3755,
+   "quotes": 242,
+   "replies": 68,
+   "bookmarks": 3310,
+   "approx": false
+  },
+  {
+   "id": "2127501089398481234",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1745745,
+   "likes": 55256,
+   "reposts": 7795,
+   "quotes": 631,
+   "replies": 348,
+   "bookmarks": 7223,
+   "approx": false
+  },
+  {
+   "id": "2127424300793856415",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1710403,
+   "likes": 7305,
+   "reposts": 81,
+   "quotes": 45,
+   "replies": 66,
+   "bookmarks": 1341,
+   "approx": false
+  },
+  {
+   "id": "2127579720359289338",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1595866,
+   "likes": 21300,
+   "reposts": 2679,
+   "quotes": 1964,
+   "replies": 827,
+   "bookmarks": 529,
+   "approx": false
+  },
+  {
+   "id": "2127296576175706571",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1608361,
+   "likes": 9796,
+   "reposts": 528,
+   "quotes": 78,
+   "replies": 65,
+   "bookmarks": 1879,
+   "approx": false
+  },
+  {
+   "id": "2127281430606565396",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1395223,
+   "likes": 15369,
+   "reposts": 780,
+   "quotes": 174,
+   "replies": 459,
+   "bookmarks": 757,
+   "approx": false
+  },
+  {
+   "id": "2124126266131701890",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1336536,
+   "likes": 40840,
+   "reposts": 7885,
+   "quotes": 188,
+   "replies": 1370,
+   "bookmarks": 6852,
+   "approx": false
+  },
+  {
+   "id": "2127404330689196466",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1282280,
+   "likes": 26573,
+   "reposts": 1353,
+   "quotes": 276,
+   "replies": 218,
+   "bookmarks": 2044,
+   "approx": false
+  },
+  {
+   "id": "2127365425054802348",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1253752,
+   "likes": 1619,
+   "reposts": 112,
+   "quotes": 52,
+   "replies": 25,
+   "bookmarks": 1538,
+   "approx": false
+  },
+  {
+   "id": "2127479313461019112",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1191763,
+   "likes": 7803,
+   "reposts": 452,
+   "quotes": 171,
+   "replies": 191,
+   "bookmarks": 312,
+   "approx": false
+  },
+  {
+   "id": "1730454405999178146",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1155626,
+   "likes": 6702,
+   "reposts": 2270,
+   "quotes": 71,
+   "replies": 27,
+   "bookmarks": 165,
+   "approx": false
+  },
+  {
+   "id": "2127271479897461110",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1167076,
+   "likes": 139544,
+   "reposts": 14226,
+   "quotes": 594,
+   "replies": 592,
+   "bookmarks": 4877,
+   "approx": false
+  },
+  {
+   "id": "2104555957569077633",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1103001,
+   "likes": 15483,
+   "reposts": 1318,
+   "quotes": 86,
+   "replies": 412,
+   "bookmarks": 485,
+   "approx": false
+  },
+  {
+   "id": "2127538602351415324",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1112859,
+   "likes": 5590,
+   "reposts": 227,
+   "quotes": 373,
+   "replies": 443,
+   "bookmarks": 95,
+   "approx": false
+  },
+  {
+   "id": "2127545900398428592",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1092134,
+   "likes": 1288,
+   "reposts": 79,
+   "quotes": 97,
+   "replies": 173,
+   "bookmarks": 32,
+   "approx": false
+  },
+  {
+   "id": "2127384819797750209",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1076593,
+   "likes": 38060,
+   "reposts": 1442,
+   "quotes": 112,
+   "replies": 202,
+   "bookmarks": 3415,
+   "approx": false
+  },
+  {
+   "id": "2127436944980516938",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1067796,
+   "likes": 10148,
+   "reposts": 2268,
+   "quotes": 448,
+   "replies": 3024,
+   "bookmarks": 1238,
+   "approx": false
+  },
+  {
+   "id": "2127471774711378207",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1055252,
+   "likes": 65275,
+   "reposts": 5318,
+   "quotes": 94,
+   "replies": 151,
+   "bookmarks": 14589,
+   "approx": false
+  },
+  {
+   "id": "2127498312592810274",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 1039594,
+   "likes": 5693,
+   "reposts": 278,
+   "quotes": 27,
+   "replies": 172,
+   "bookmarks": 561,
+   "approx": false
+  },
+  {
+   "id": "2113287576954052968",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 987289,
+   "likes": 11762,
+   "reposts": 797,
+   "quotes": 17,
+   "replies": 324,
+   "bookmarks": 942,
+   "approx": false
+  },
+  {
+   "id": "2127529258163855617",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 983403,
+   "likes": 1259,
+   "reposts": 72,
+   "quotes": 15,
+   "replies": 89,
+   "bookmarks": 19,
+   "approx": false
+  },
+  {
+   "id": "2127265578570371385",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 954085,
+   "likes": 69038,
+   "reposts": 4214,
+   "quotes": 252,
+   "replies": 198,
+   "bookmarks": 7245,
+   "approx": false
+  },
+  {
+   "id": "2127290214330900909",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 958981,
+   "likes": 43,
+   "reposts": 7,
+   "quotes": 924,
+   "replies": 162,
+   "bookmarks": 164,
+   "approx": false
+  },
+  {
+   "id": "2127481062670397814",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 965083,
+   "likes": 7337,
+   "reposts": 443,
+   "quotes": 53,
+   "replies": 215,
+   "bookmarks": 1810,
+   "approx": false
+  },
+  {
+   "id": "1933173076474143168",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 895281,
+   "likes": 15789,
+   "reposts": 4096,
+   "quotes": 75,
+   "replies": 202,
+   "bookmarks": 696,
+   "approx": false
+  },
+  {
+   "id": "2104555009127956836",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 892354,
+   "likes": 10985,
+   "reposts": 1286,
+   "quotes": 94,
+   "replies": 299,
+   "bookmarks": 390,
+   "approx": false
+  },
+  {
+   "id": "2127306682875117736",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 915717,
+   "likes": 9679,
+   "reposts": 620,
+   "quotes": 20,
+   "replies": 58,
+   "bookmarks": 4161,
+   "approx": false
+  },
+  {
+   "id": "2127563127843897372",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 911388,
+   "likes": 43481,
+   "reposts": 4109,
+   "quotes": 357,
+   "replies": 200,
+   "bookmarks": 4355,
+   "approx": false
+  },
+  {
+   "id": "2110611652349690348",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 775549,
+   "likes": 15528,
+   "reposts": 11181,
+   "quotes": 1381,
+   "replies": 584,
+   "bookmarks": 739,
+   "approx": false
+  },
+  {
+   "id": "2127273899008168321",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 822169,
+   "likes": 92443,
+   "reposts": 5370,
+   "quotes": 157,
+   "replies": 78,
+   "bookmarks": 4951,
+   "approx": false
+  },
+  {
+   "id": "2121347583138275748",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 717626,
+   "likes": 4331,
+   "reposts": 1379,
+   "quotes": 16,
+   "replies": 6,
+   "bookmarks": 554,
+   "approx": false
+  },
+  {
+   "id": "2127404378780815740",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 728345,
+   "likes": 1078,
+   "reposts": 132,
+   "quotes": 2387,
+   "replies": 391,
+   "bookmarks": 502,
+   "approx": false
+  },
+  {
+   "id": "2127538185156571489",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 751119,
+   "likes": 6385,
+   "reposts": 637,
+   "quotes": 552,
+   "replies": 300,
+   "bookmarks": 1020,
+   "approx": false
+  },
+  {
+   "id": "2127475125599551503",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 722294,
+   "likes": 4479,
+   "reposts": 39,
+   "quotes": 197,
+   "replies": 356,
+   "bookmarks": 1043,
+   "approx": false
+  },
+  {
+   "id": "2127595006886031595",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 672937,
+   "likes": 3372,
+   "reposts": 43,
+   "quotes": 17,
+   "replies": 66,
+   "bookmarks": 89,
+   "approx": false
+  },
+  {
+   "id": "2127444717419860327",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 676895,
+   "likes": 7761,
+   "reposts": 301,
+   "quotes": 6,
+   "replies": 6,
+   "bookmarks": 1648,
+   "approx": false
+  },
+  {
+   "id": "2127558525115322722",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 647879,
+   "likes": 2325,
+   "reposts": 439,
+   "quotes": 189,
+   "replies": 987,
+   "bookmarks": 204,
+   "approx": false
+  },
+  {
+   "id": "2127530969746055596",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 643052,
+   "likes": 14370,
+   "reposts": 1415,
+   "quotes": 68,
+   "replies": 467,
+   "bookmarks": 504,
+   "approx": false
+  },
+  {
+   "id": "2127612043104772134",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 653550,
+   "likes": 1075,
+   "reposts": 165,
+   "quotes": 93,
+   "replies": 116,
+   "bookmarks": 41,
+   "approx": false
+  },
+  {
+   "id": "2127355639034777601",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 641502,
+   "likes": 10512,
+   "reposts": 2396,
+   "quotes": 270,
+   "replies": 826,
+   "bookmarks": 4481,
+   "approx": false
+  },
+  {
+   "id": "2127369148590158100",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 635448,
+   "likes": 26555,
+   "reposts": 4575,
+   "quotes": 651,
+   "replies": 44,
+   "bookmarks": 2259,
+   "approx": false
+  },
+  {
+   "id": "2127367688431223021",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 603889,
+   "likes": 12741,
+   "reposts": 852,
+   "quotes": 99,
+   "replies": 177,
+   "bookmarks": 2347,
+   "approx": false
+  },
+  {
+   "id": "2127258361368633468",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 574955,
+   "likes": 10951,
+   "reposts": 1964,
+   "quotes": 99,
+   "replies": 66,
+   "bookmarks": 1565,
+   "approx": false
+  },
+  {
+   "id": "2127318837699715466",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 561548,
+   "likes": 6904,
+   "reposts": 610,
+   "quotes": 61,
+   "replies": 118,
+   "bookmarks": 1328,
+   "approx": false
+  },
+  {
+   "id": "2127492603222663403",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 557070,
+   "likes": 773,
+   "reposts": 75,
+   "quotes": 78,
+   "replies": 448,
+   "bookmarks": 258,
+   "approx": false
+  },
+  {
+   "id": "2127574788407529751",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 594801,
+   "likes": 6467,
+   "reposts": 431,
+   "quotes": 288,
+   "replies": 117,
+   "bookmarks": 1032,
+   "approx": false
+  },
+  {
+   "id": "2127280033500692532",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 535186,
+   "likes": 53994,
+   "reposts": 2869,
+   "quotes": 13,
+   "replies": 317,
+   "bookmarks": 929,
+   "approx": false
+  },
+  {
+   "id": "2127519353809813597",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 547219,
+   "likes": 33362,
+   "reposts": 2473,
+   "quotes": 352,
+   "replies": 165,
+   "bookmarks": 2753,
+   "approx": false
+  },
+  {
+   "id": "2127470694967681400",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 546914,
+   "likes": 15121,
+   "reposts": 3690,
+   "quotes": 135,
+   "replies": 1124,
+   "bookmarks": 1339,
+   "approx": false
+  },
+  {
+   "id": "2127539040295792864",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 564740,
+   "likes": 11475,
+   "reposts": 3346,
+   "quotes": 236,
+   "replies": 431,
+   "bookmarks": 2349,
+   "approx": false
+  },
+  {
+   "id": "2127436391324016726",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 540637,
+   "likes": 5235,
+   "reposts": 463,
+   "quotes": 128,
+   "replies": 120,
+   "bookmarks": 1140,
+   "approx": false
+  },
+  {
+   "id": "2127595149291106722",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 536964,
+   "likes": 1574,
+   "reposts": 3,
+   "quotes": 3,
+   "replies": 11,
+   "bookmarks": 47,
+   "approx": false
+  },
+  {
+   "id": "2127437727440437380",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 564323,
+   "likes": 21579,
+   "reposts": 3844,
+   "quotes": 210,
+   "replies": 106,
+   "bookmarks": 204,
+   "approx": false
+  },
+  {
+   "id": "2127521804717838336",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 521074,
+   "likes": 10824,
+   "reposts": 1884,
+   "quotes": 485,
+   "replies": 111,
+   "bookmarks": 1839,
+   "approx": false
+  },
+  {
+   "id": "2127448849643983316",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 501347,
+   "likes": 1911,
+   "reposts": 352,
+   "quotes": 146,
+   "replies": 422,
+   "bookmarks": 288,
+   "approx": false
+  },
+  {
+   "id": "2127526104084922678",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 495713,
+   "likes": 6050,
+   "reposts": 747,
+   "quotes": 79,
+   "replies": 950,
+   "bookmarks": 503,
+   "approx": false
+  },
+  {
+   "id": "2127525317589831874",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 530274,
+   "likes": 14847,
+   "reposts": 472,
+   "quotes": 15,
+   "replies": 120,
+   "bookmarks": 838,
+   "approx": false
+  },
+  {
+   "id": "2127462726825804173",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 472948,
+   "likes": 752,
+   "reposts": 179,
+   "quotes": 176,
+   "replies": 602,
+   "bookmarks": 185,
+   "approx": false
+  },
+  {
+   "id": "2127423379342856399",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 483564,
+   "likes": 6782,
+   "reposts": 1919,
+   "quotes": 271,
+   "replies": 346,
+   "bookmarks": 3586,
+   "approx": false
+  },
+  {
+   "id": "2127597293746765839",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 496078,
+   "likes": 5552,
+   "reposts": 743,
+   "quotes": 244,
+   "replies": 368,
+   "bookmarks": 477,
+   "approx": false
+  },
+  {
+   "id": "2127444389135782092",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 466075,
+   "likes": 4320,
+   "reposts": 237,
+   "quotes": 34,
+   "replies": 43,
+   "bookmarks": 641,
+   "approx": false
+  },
+  {
+   "id": "2127538419999899727",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 486148,
+   "likes": 2794,
+   "reposts": 96,
+   "quotes": 91,
+   "replies": 237,
+   "bookmarks": 582,
+   "approx": false
+  },
+  {
+   "id": "2127426619333898623",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 437490,
+   "likes": 22438,
+   "reposts": 1152,
+   "quotes": 13,
+   "replies": 153,
+   "bookmarks": 289,
+   "approx": false
+  },
+  {
+   "id": "2127380978998071627",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 421416,
+   "likes": 682,
+   "reposts": 164,
+   "quotes": 20,
+   "replies": 95,
+   "bookmarks": 705,
+   "approx": false
+  },
+  {
+   "id": "2127520702483890349",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 451502,
+   "likes": 3975,
+   "reposts": 258,
+   "quotes": 15,
+   "replies": 46,
+   "bookmarks": 476,
+   "approx": false
+  },
+  {
+   "id": "2127471011499057568",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 475827,
+   "likes": 7287,
+   "reposts": 2139,
+   "quotes": 80,
+   "replies": 463,
+   "bookmarks": 930,
+   "approx": false
+  },
+  {
+   "id": "2127437682565366127",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 436827,
+   "likes": 69306,
+   "reposts": 14263,
+   "quotes": 385,
+   "replies": 46,
+   "bookmarks": 1742,
+   "approx": false
+  },
+  {
+   "id": "2127538959286686034",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 409885,
+   "likes": 2161,
+   "reposts": 112,
+   "quotes": 176,
+   "replies": 240,
+   "bookmarks": 45,
+   "approx": false
+  },
+  {
+   "id": "2127491489479700835",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 422155,
+   "likes": 21964,
+   "reposts": 933,
+   "quotes": 97,
+   "replies": 219,
+   "bookmarks": 617,
+   "approx": false
+  },
+  {
+   "id": "2127538163627262033",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 433276,
+   "likes": 3553,
+   "reposts": 347,
+   "quotes": 115,
+   "replies": 48,
+   "bookmarks": 690,
+   "approx": false
+  },
+  {
+   "id": "2127462245621997885",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 440416,
+   "likes": 71216,
+   "reposts": 7153,
+   "quotes": 60,
+   "replies": 32,
+   "bookmarks": 1782,
+   "approx": false
+  },
+  {
+   "id": "2127509304102023630",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 528492,
+   "likes": 53956,
+   "reposts": 11997,
+   "quotes": 1016,
+   "replies": 102,
+   "bookmarks": 2018,
+   "approx": false
+  },
+  {
+   "id": "2127409699893219555",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 450781,
+   "likes": 6422,
+   "reposts": 1528,
+   "quotes": 317,
+   "replies": 7,
+   "bookmarks": 313,
+   "approx": false
+  },
+  {
+   "id": "2127384987926475138",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 435851,
+   "likes": 489,
+   "reposts": 32,
+   "quotes": 57,
+   "replies": 1063,
+   "bookmarks": 201,
+   "approx": false
+  },
+  {
+   "id": "2127546593238749397",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 394984,
+   "likes": 2600,
+   "reposts": 184,
+   "quotes": 71,
+   "replies": 53,
+   "bookmarks": 29,
+   "approx": false
+  },
+  {
+   "id": "2127587935323291678",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 393763,
+   "likes": 10025,
+   "reposts": 874,
+   "quotes": 289,
+   "replies": 165,
+   "bookmarks": 183,
+   "approx": false
+  },
+  {
+   "id": "2127534395896574192",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 410507,
+   "likes": 1458,
+   "reposts": 85,
+   "quotes": 149,
+   "replies": 353,
+   "bookmarks": 94,
+   "approx": false
+  },
+  {
+   "id": "2127506624575164548",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 378020,
+   "likes": 12781,
+   "reposts": 963,
+   "quotes": 16,
+   "replies": 314,
+   "bookmarks": 720,
+   "approx": false
+  },
+  {
+   "id": "2127326903941939428",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 405415,
+   "likes": 2793,
+   "reposts": 207,
+   "quotes": 14,
+   "replies": 13,
+   "bookmarks": 982,
+   "approx": false
+  },
+  {
+   "id": "2127508343187194328",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 385141,
+   "likes": 55912,
+   "reposts": 4499,
+   "quotes": 7,
+   "replies": 27,
+   "bookmarks": 2403,
+   "approx": false
+  },
+  {
+   "id": "2127356979689476269",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 359808,
+   "likes": 2932,
+   "reposts": 216,
+   "quotes": 28,
+   "replies": 56,
+   "bookmarks": 111,
+   "approx": false
+  },
+  {
+   "id": "2127348305441292329",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 365417,
+   "likes": 32761,
+   "reposts": 1859,
+   "quotes": 13,
+   "replies": 24,
+   "bookmarks": 1767,
+   "approx": false
+  },
+  {
+   "id": "2127495775026565176",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 369897,
+   "likes": 1652,
+   "reposts": 179,
+   "quotes": 18,
+   "replies": 96,
+   "bookmarks": 441,
+   "approx": false
+  },
+  {
+   "id": "2127595096699011419",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 364274,
+   "likes": 1017,
+   "reposts": 13,
+   "quotes": 15,
+   "replies": 25,
+   "bookmarks": 39,
+   "approx": false
+  },
+  {
+   "id": "2127601655344779525",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 375886,
+   "likes": 11080,
+   "reposts": 319,
+   "quotes": 30,
+   "replies": 224,
+   "bookmarks": 966,
+   "approx": false
+  },
+  {
+   "id": "2127596156373152108",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 364184,
+   "likes": 17671,
+   "reposts": 2035,
+   "quotes": 329,
+   "replies": 267,
+   "bookmarks": 311,
+   "approx": false
+  },
+  {
+   "id": "2127566924670472207",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 355556,
+   "likes": 15129,
+   "reposts": 693,
+   "quotes": 114,
+   "replies": 94,
+   "bookmarks": 1553,
+   "approx": false
+  },
+  {
+   "id": "2127368931111235713",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 338462,
+   "likes": 750,
+   "reposts": 67,
+   "quotes": 5,
+   "replies": 59,
+   "bookmarks": 306,
+   "approx": false
+  },
+  {
+   "id": "2127388604343464103",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 346808,
+   "likes": 30766,
+   "reposts": 3336,
+   "quotes": 8,
+   "replies": 60,
+   "bookmarks": 17527,
+   "approx": false
+  },
+  {
+   "id": "2127581852580118783",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 332512,
+   "likes": 700,
+   "reposts": 96,
+   "quotes": 19,
+   "replies": 25,
+   "bookmarks": 26,
+   "approx": false
+  },
+  {
+   "id": "2127355496948552033",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 336463,
+   "likes": 325,
+   "reposts": 27,
+   "quotes": 330,
+   "replies": 200,
+   "bookmarks": 132,
+   "approx": false
+  },
+  {
+   "id": "2127384827649487205",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 324685,
+   "likes": 9355,
+   "reposts": 3055,
+   "quotes": 119,
+   "replies": 85,
+   "bookmarks": 1877,
+   "approx": false
+  },
+  {
+   "id": "2127583177174884583",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 322572,
+   "likes": 780,
+   "reposts": 73,
+   "quotes": 16,
+   "replies": 35,
+   "bookmarks": 25,
+   "approx": false
+  },
+  {
+   "id": "2127430852724560168",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 320197,
+   "likes": 11173,
+   "reposts": 251,
+   "quotes": 22,
+   "replies": 114,
+   "bookmarks": 272,
+   "approx": false
+  },
+  {
+   "id": "2127483494259359950",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 312428,
+   "likes": 4591,
+   "reposts": 392,
+   "quotes": 46,
+   "replies": 31,
+   "bookmarks": 384,
+   "approx": false
+  },
+  {
+   "id": "2127310749982969994",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 308885,
+   "likes": 3665,
+   "reposts": 458,
+   "quotes": 34,
+   "replies": 149,
+   "bookmarks": 772,
+   "approx": false
+  },
+  {
+   "id": "2127556143463686386",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 327563,
+   "likes": 10730,
+   "reposts": 793,
+   "quotes": 502,
+   "replies": 179,
+   "bookmarks": 553,
+   "approx": false
+  },
+  {
+   "id": "2127479530386600008",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 309240,
+   "likes": 7184,
+   "reposts": 1285,
+   "quotes": 245,
+   "replies": 4091,
+   "bookmarks": 96,
+   "approx": false
+  },
+  {
+   "id": "2127368526600208544",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 314756,
+   "likes": 27446,
+   "reposts": 557,
+   "quotes": 29,
+   "replies": 780,
+   "bookmarks": 140,
+   "approx": false
+  },
+  {
+   "id": "2127315353747575003",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 299003,
+   "likes": 4906,
+   "reposts": 180,
+   "quotes": 16,
+   "replies": 216,
+   "bookmarks": 863,
+   "approx": false
+  },
+  {
+   "id": "2127599819791167666",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 337313,
+   "likes": 11060,
+   "reposts": 704,
+   "quotes": 189,
+   "replies": 94,
+   "bookmarks": 2030,
+   "approx": false
+  },
+  {
+   "id": "2127474305755644081",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 304419,
+   "likes": 8083,
+   "reposts": 710,
+   "quotes": 14,
+   "replies": 28,
+   "bookmarks": 828,
+   "approx": false
+  },
+  {
+   "id": "2104329109719458148",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 287467,
+   "likes": 10842,
+   "reposts": 758,
+   "quotes": 29,
+   "replies": 16,
+   "bookmarks": 472,
+   "approx": false
+  },
+  {
+   "id": "2127480076090462466",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 322643,
+   "likes": 18887,
+   "reposts": 4409,
+   "quotes": 139,
+   "replies": 55,
+   "bookmarks": 1551,
+   "approx": false
+  },
+  {
+   "id": "2127558732087447839",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 288856,
+   "likes": 15165,
+   "reposts": 1331,
+   "quotes": 145,
+   "replies": 62,
+   "bookmarks": 1284,
+   "approx": false
+  },
+  {
+   "id": "2127434700344180801",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 281946,
+   "likes": 1765,
+   "reposts": 450,
+   "quotes": 17,
+   "replies": 81,
+   "bookmarks": 108,
+   "approx": false
+  },
+  {
+   "id": "2127426641378894202",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 279773,
+   "likes": 3577,
+   "reposts": 488,
+   "quotes": 123,
+   "replies": 340,
+   "bookmarks": 1209,
+   "approx": false
+  },
+  {
+   "id": "2127458478839255271",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 281001,
+   "likes": 50309,
+   "reposts": 3206,
+   "quotes": 82,
+   "replies": 107,
+   "bookmarks": 870,
+   "approx": false
+  },
+  {
+   "id": "2127441831676015086",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 267062,
+   "likes": 21010,
+   "reposts": 5794,
+   "quotes": 133,
+   "replies": 576,
+   "bookmarks": 754,
+   "approx": false
+  },
+  {
+   "id": "2127388138620531041",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 268096,
+   "likes": 9134,
+   "reposts": 807,
+   "quotes": 127,
+   "replies": 85,
+   "bookmarks": 215,
+   "approx": false
+  },
+  {
+   "id": "2127382605007896930",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 274699,
+   "likes": 11181,
+   "reposts": 2706,
+   "quotes": 112,
+   "replies": 508,
+   "bookmarks": 1683,
+   "approx": false
+  },
+  {
+   "id": "2127502839773908999",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 273940,
+   "likes": 23644,
+   "reposts": 3914,
+   "quotes": 22,
+   "replies": 40,
+   "bookmarks": 5937,
+   "approx": false
+  },
+  {
+   "id": "2127400389180072154",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 274827,
+   "likes": 10349,
+   "reposts": 265,
+   "quotes": 11,
+   "replies": 38,
+   "bookmarks": 462,
+   "approx": false
+  },
+  {
+   "id": "2127319344330031336",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 259120,
+   "likes": 15666,
+   "reposts": 1062,
+   "quotes": 10,
+   "replies": 23,
+   "bookmarks": 1491,
+   "approx": false
+  },
+  {
+   "id": "2127355900226589180",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 261220,
+   "likes": 31268,
+   "reposts": 3047,
+   "quotes": 136,
+   "replies": 63,
+   "bookmarks": 1186,
+   "approx": false
+  },
+  {
+   "id": "2127452847008801162",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 267439,
+   "likes": 28461,
+   "reposts": 2523,
+   "quotes": 32,
+   "replies": 101,
+   "bookmarks": 541,
+   "approx": false
+  },
+  {
+   "id": "2127339215461495270",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 252773,
+   "likes": 18266,
+   "reposts": 3052,
+   "quotes": 163,
+   "replies": 86,
+   "bookmarks": 868,
+   "approx": false
+  },
+  {
+   "id": "2127525207652876418",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 277241,
+   "likes": 9551,
+   "reposts": 2011,
+   "quotes": 359,
+   "replies": 512,
+   "bookmarks": 601,
+   "approx": false
+  },
+  {
+   "id": "2127536422194475375",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 258512,
+   "likes": 4371,
+   "reposts": 276,
+   "quotes": 17,
+   "replies": 76,
+   "bookmarks": 57,
+   "approx": false
+  },
+  {
+   "id": "2127294379366748539",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 266906,
+   "likes": 28748,
+   "reposts": 865,
+   "quotes": 23,
+   "replies": 162,
+   "bookmarks": 687,
+   "approx": false
+  },
+  {
+   "id": "2127531132942266706",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 253986,
+   "likes": 12691,
+   "reposts": 434,
+   "quotes": 72,
+   "replies": 292,
+   "bookmarks": 990,
+   "approx": false
+  },
+  {
+   "id": "2114000271592317167",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 239043,
+   "likes": 395,
+   "reposts": 381,
+   "quotes": 44,
+   "replies": 23,
+   "bookmarks": 30,
+   "approx": false
+  },
+  {
+   "id": "2127396003162849649",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 427174,
+   "likes": 14093,
+   "reposts": 3395,
+   "quotes": 126,
+   "replies": 36,
+   "bookmarks": 2583,
+   "approx": false
+  },
+  {
+   "id": "2127423350469214566",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 247859,
+   "likes": 6690,
+   "reposts": 948,
+   "quotes": 44,
+   "replies": 111,
+   "bookmarks": 1394,
+   "approx": false
+  },
+  {
+   "id": "2127534005994344454",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 256792,
+   "likes": 1618,
+   "reposts": 222,
+   "quotes": 65,
+   "replies": 135,
+   "bookmarks": 627,
+   "approx": false
+  },
+  {
+   "id": "2127577792560701904",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 245124,
+   "likes": 4403,
+   "reposts": 296,
+   "quotes": 27,
+   "replies": 59,
+   "bookmarks": 243,
+   "approx": false
+  },
+  {
+   "id": "2127395035125830116",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 241941,
+   "likes": 16297,
+   "reposts": 1367,
+   "quotes": 41,
+   "replies": 72,
+   "bookmarks": 2621,
+   "approx": false
+  },
+  {
+   "id": "2127456729663422501",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 274317,
+   "likes": 4706,
+   "reposts": 1849,
+   "quotes": 189,
+   "replies": 348,
+   "bookmarks": 516,
+   "approx": false
+  },
+  {
+   "id": "2127516244438057220",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 228883,
+   "likes": 2791,
+   "reposts": 378,
+   "quotes": 145,
+   "replies": 103,
+   "bookmarks": 59,
+   "approx": false
+  },
+  {
+   "id": "2127588163908747471",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 228399,
+   "likes": 3856,
+   "reposts": 167,
+   "quotes": 1,
+   "replies": 12,
+   "bookmarks": 160,
+   "approx": false
+  },
+  {
+   "id": "2127473571450822880",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 250745,
+   "likes": 6287,
+   "reposts": 803,
+   "quotes": 79,
+   "replies": 124,
+   "bookmarks": 1051,
+   "approx": false
+  },
+  {
+   "id": "2127387184206688552",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 229476,
+   "likes": 2583,
+   "reposts": 266,
+   "quotes": 16,
+   "replies": 15,
+   "bookmarks": 1739,
+   "approx": false
+  },
+  {
+   "id": "2127423035372146721",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 234757,
+   "likes": 25691,
+   "reposts": 1230,
+   "quotes": 4,
+   "replies": 15,
+   "bookmarks": 1675,
+   "approx": false
+  },
+  {
+   "id": "2127444545658884382",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 225733,
+   "likes": 1793,
+   "reposts": 107,
+   "quotes": 4,
+   "replies": 23,
+   "bookmarks": 60,
+   "approx": false
+  },
+  {
+   "id": "2127265981643030976",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 217931,
+   "likes": 26235,
+   "reposts": 1934,
+   "quotes": 17,
+   "replies": 37,
+   "bookmarks": 235,
+   "approx": false
+  },
+  {
+   "id": "2127522783811035336",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 238761,
+   "likes": 8557,
+   "reposts": 287,
+   "quotes": 7,
+   "replies": 16,
+   "bookmarks": 567,
+   "approx": false
+  },
+  {
+   "id": "2127254553783623796",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 216448,
+   "likes": 9238,
+   "reposts": 810,
+   "quotes": 30,
+   "replies": 116,
+   "bookmarks": 2121,
+   "approx": false
+  },
+  {
+   "id": "2127500414056870002",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 224261,
+   "likes": 14530,
+   "reposts": 1552,
+   "quotes": 119,
+   "replies": 351,
+   "bookmarks": 581,
+   "approx": false
+  },
+  {
+   "id": "2127571042151579893",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 227242,
+   "likes": 5668,
+   "reposts": 1299,
+   "quotes": 199,
+   "replies": 1606,
+   "bookmarks": 320,
+   "approx": false
+  },
+  {
+   "id": "2127547059448213904",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 227828,
+   "likes": 21509,
+   "reposts": 3136,
+   "quotes": 36,
+   "replies": 126,
+   "bookmarks": 4638,
+   "approx": false
+  },
+  {
+   "id": "2127229836850786634",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 201394,
+   "likes": 1885,
+   "reposts": 74,
+   "quotes": 26,
+   "replies": 91,
+   "bookmarks": 232,
+   "approx": false
+  },
+  {
+   "id": "2127562388111073587",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 224486,
+   "likes": 1763,
+   "reposts": 79,
+   "quotes": 3,
+   "replies": 43,
+   "bookmarks": 775,
+   "approx": false
+  },
+  {
+   "id": "2127329996876423649",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 207542,
+   "likes": 30807,
+   "reposts": 1898,
+   "quotes": 156,
+   "replies": 7,
+   "bookmarks": 1258,
+   "approx": false
+  },
+  {
+   "id": "2127261156960260142",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 195692,
+   "likes": 22510,
+   "reposts": 2242,
+   "quotes": 24,
+   "replies": 85,
+   "bookmarks": 590,
+   "approx": false
+  },
+  {
+   "id": "2127311778090500519",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 220208,
+   "likes": 20106,
+   "reposts": 3752,
+   "quotes": 320,
+   "replies": 20,
+   "bookmarks": 1464,
+   "approx": false
+  },
+  {
+   "id": "2127521060048228715",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 192537,
+   "likes": 3531,
+   "reposts": 192,
+   "quotes": 82,
+   "replies": 190,
+   "bookmarks": 216,
+   "approx": false
+  },
+  {
+   "id": "2127612141633159175",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 233323,
+   "likes": 8311,
+   "reposts": 586,
+   "quotes": 63,
+   "replies": 76,
+   "bookmarks": 694,
+   "approx": false
+  },
+  {
+   "id": "2127485965874901289",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 196377,
+   "likes": 3937,
+   "reposts": 363,
+   "quotes": 30,
+   "replies": 19,
+   "bookmarks": 509,
+   "approx": false
+  },
+  {
+   "id": "2127554575620002027",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 184323,
+   "likes": 1736,
+   "reposts": 190,
+   "quotes": 43,
+   "replies": 48,
+   "bookmarks": 32,
+   "approx": false
+  },
+  {
+   "id": "2127565350661145064",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 182323,
+   "likes": 82,
+   "reposts": 27,
+   "quotes": 1,
+   "replies": 15,
+   "bookmarks": 22,
+   "approx": false
+  },
+  {
+   "id": "2127430138702803046",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 183343,
+   "likes": 8314,
+   "reposts": 1337,
+   "quotes": 160,
+   "replies": 122,
+   "bookmarks": 324,
+   "approx": false
+  },
+  {
+   "id": "2127417168920711267",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 185713,
+   "likes": 13755,
+   "reposts": 697,
+   "quotes": 28,
+   "replies": 48,
+   "bookmarks": 1047,
+   "approx": false
+  },
+  {
+   "id": "2127512847542599754",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 184538,
+   "likes": 18215,
+   "reposts": 1364,
+   "quotes": 25,
+   "replies": 47,
+   "bookmarks": 1334,
+   "approx": false
+  },
+  {
+   "id": "2127571929372754116",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 185301,
+   "likes": 7014,
+   "reposts": 803,
+   "quotes": 276,
+   "replies": 89,
+   "bookmarks": 489,
+   "approx": false
+  },
+  {
+   "id": "2127413781848559852",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 186692,
+   "likes": 20474,
+   "reposts": 4720,
+   "quotes": 276,
+   "replies": 44,
+   "bookmarks": 854,
+   "approx": false
+  },
+  {
+   "id": "2127230826693713993",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 173713,
+   "likes": 701,
+   "reposts": 29,
+   "quotes": 3,
+   "replies": 33,
+   "bookmarks": 194,
+   "approx": false
+  },
+  {
+   "id": "2054716401051467972",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 172943,
+   "likes": 3974,
+   "reposts": 587,
+   "quotes": 33,
+   "replies": 3,
+   "bookmarks": 379,
+   "approx": false
+  },
+  {
+   "id": "1891900023861915928",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 180981,
+   "likes": 617,
+   "reposts": 143,
+   "quotes": 6,
+   "replies": 25,
+   "bookmarks": 107,
+   "approx": false
+  },
+  {
+   "id": "2127518401971319070",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 175318,
+   "likes": 3565,
+   "reposts": 881,
+   "quotes": 40,
+   "replies": 191,
+   "bookmarks": 245,
+   "approx": false
+  },
+  {
+   "id": "2127364205535752529",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 176681,
+   "likes": 5029,
+   "reposts": 1701,
+   "quotes": 335,
+   "replies": 75,
+   "bookmarks": 175,
+   "approx": false
+  },
+  {
+   "id": "2127424965695648229",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 172074,
+   "likes": 3725,
+   "reposts": 717,
+   "quotes": 98,
+   "replies": 63,
+   "bookmarks": 87,
+   "approx": false
+  },
+  {
+   "id": "2127434398622765302",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 207995,
+   "likes": 6936,
+   "reposts": 634,
+   "quotes": 185,
+   "replies": 60,
+   "bookmarks": 450,
+   "approx": false
+  },
+  {
+   "id": "2127613638269940102",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 187812,
+   "likes": 1743,
+   "reposts": 153,
+   "quotes": 44,
+   "replies": 61,
+   "bookmarks": 72,
+   "approx": false
+  },
+  {
+   "id": "2127341630281875773",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 174041,
+   "likes": 926,
+   "reposts": 121,
+   "quotes": 32,
+   "replies": 33,
+   "bookmarks": 922,
+   "approx": false
+  },
+  {
+   "id": "2127534840136585575",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 167372,
+   "likes": 1860,
+   "reposts": 131,
+   "quotes": 7,
+   "replies": 26,
+   "bookmarks": 59,
+   "approx": false
+  },
+  {
+   "id": "2127500664926306719",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 168973,
+   "likes": 1555,
+   "reposts": 109,
+   "quotes": 7,
+   "replies": 8,
+   "bookmarks": 59,
+   "approx": false
+  },
+  {
+   "id": "2127319085255888922",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 167317,
+   "likes": 1963,
+   "reposts": 161,
+   "quotes": 38,
+   "replies": 38,
+   "bookmarks": 424,
+   "approx": false
+  },
+  {
+   "id": "2127526303377027343",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 198933,
+   "likes": 5807,
+   "reposts": 1233,
+   "quotes": 33,
+   "replies": 162,
+   "bookmarks": 1508,
+   "approx": false
+  },
+  {
+   "id": "2127550719410782587",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 162341,
+   "likes": 537,
+   "reposts": 59,
+   "quotes": 6,
+   "replies": 30,
+   "bookmarks": 17,
+   "approx": false
+  },
+  {
+   "id": "2127560408995389934",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 165030,
+   "likes": 8438,
+   "reposts": 621,
+   "quotes": 54,
+   "replies": 47,
+   "bookmarks": 713,
+   "approx": false
+  },
+  {
+   "id": "2127434669973197104",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 159283,
+   "likes": 17423,
+   "reposts": 4225,
+   "quotes": 43,
+   "replies": 188,
+   "bookmarks": 208,
+   "approx": false
+  },
+  {
+   "id": "2127433449887703271",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 159688,
+   "likes": 10599,
+   "reposts": 1040,
+   "quotes": 177,
+   "replies": 88,
+   "bookmarks": 295,
+   "approx": false
+  },
+  {
+   "id": "2127473317078511805",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 157577,
+   "likes": 73,
+   "reposts": 6,
+   "quotes": 36,
+   "replies": 43,
+   "bookmarks": 24,
+   "approx": false
+  },
+  {
+   "id": "2127442527573745721",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 155738,
+   "likes": 10976,
+   "reposts": 1021,
+   "quotes": 82,
+   "replies": 133,
+   "bookmarks": 275,
+   "approx": false
+  },
+  {
+   "id": "2127434302782837214",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 164654,
+   "likes": 750,
+   "reposts": 43,
+   "quotes": 103,
+   "replies": 401,
+   "bookmarks": 200,
+   "approx": false
+  },
+  {
+   "id": "2127222061890420750",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 151989,
+   "likes": 10074,
+   "reposts": 363,
+   "quotes": 4,
+   "replies": 22,
+   "bookmarks": 395,
+   "approx": false
+  },
+  {
+   "id": "2127569096795639849",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 158156,
+   "likes": 2286,
+   "reposts": 89,
+   "quotes": 189,
+   "replies": 379,
+   "bookmarks": 134,
+   "approx": false
+  },
+  {
+   "id": "2127570677725106505",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 164649,
+   "likes": 1318,
+   "reposts": 33,
+   "quotes": 6,
+   "replies": 30,
+   "bookmarks": 65,
+   "approx": false
+  },
+  {
+   "id": "2127373062894993889",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 149853,
+   "likes": 6264,
+   "reposts": 331,
+   "quotes": 93,
+   "replies": 76,
+   "bookmarks": 274,
+   "approx": false
+  },
+  {
+   "id": "2127576679430156458",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 154681,
+   "likes": 3515,
+   "reposts": 578,
+   "quotes": 178,
+   "replies": 325,
+   "bookmarks": 397,
+   "approx": false
+  },
+  {
+   "id": "2127612131889889287",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 158286,
+   "likes": 1388,
+   "reposts": 50,
+   "quotes": 29,
+   "replies": 114,
+   "bookmarks": 33,
+   "approx": false
+  },
+  {
+   "id": "2127572939516023098",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 175863,
+   "likes": 2052,
+   "reposts": 55,
+   "quotes": 2,
+   "replies": 23,
+   "bookmarks": 643,
+   "approx": false
+  },
+  {
+   "id": "2127450588204171497",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 157463,
+   "likes": 24731,
+   "reposts": 2056,
+   "quotes": 83,
+   "replies": 41,
+   "bookmarks": 703,
+   "approx": false
+  },
+  {
+   "id": "2127430511857684982",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 156625,
+   "likes": 2428,
+   "reposts": 223,
+   "quotes": 7,
+   "replies": 43,
+   "bookmarks": 5078,
+   "approx": false
+  },
+  {
+   "id": "2127547662958477819",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 150611,
+   "likes": 1063,
+   "reposts": 105,
+   "quotes": 95,
+   "replies": 131,
+   "bookmarks": 346,
+   "approx": false
+  },
+  {
+   "id": "2127379618621460927",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 146078,
+   "likes": 15497,
+   "reposts": 4647,
+   "quotes": 275,
+   "replies": 85,
+   "bookmarks": 458,
+   "approx": false
+  },
+  {
+   "id": "2127337571881783486",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 142725,
+   "likes": 19383,
+   "reposts": 1204,
+   "quotes": 4,
+   "replies": 1,
+   "bookmarks": 206,
+   "approx": false
+  },
+  {
+   "id": "2127546804564627466",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 154892,
+   "likes": 581,
+   "reposts": 67,
+   "quotes": 21,
+   "replies": 38,
+   "bookmarks": 161,
+   "approx": false
+  },
+  {
+   "id": "2127360298961256553",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 142957,
+   "likes": 17668,
+   "reposts": 543,
+   "quotes": 4,
+   "replies": 25,
+   "bookmarks": 738,
+   "approx": false
+  },
+  {
+   "id": "2127440310682972265",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 142696,
+   "likes": 9618,
+   "reposts": 1178,
+   "quotes": 62,
+   "replies": 26,
+   "bookmarks": 502,
+   "approx": false
+  },
+  {
+   "id": "2127588904484167739",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 168309,
+   "likes": 93,
+   "reposts": 32,
+   "quotes": 0,
+   "replies": 18,
+   "bookmarks": 32,
+   "approx": false
+  },
+  {
+   "id": "2127554508582715413",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 147603,
+   "likes": 10674,
+   "reposts": 2189,
+   "quotes": 32,
+   "replies": 29,
+   "bookmarks": 373,
+   "approx": false
+  },
+  {
+   "id": "2127549006301774334",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 138665,
+   "likes": 606,
+   "reposts": 51,
+   "quotes": 1,
+   "replies": 22,
+   "bookmarks": 16,
+   "approx": false
+  },
+  {
+   "id": "2127442881577369800",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 143971,
+   "likes": 19661,
+   "reposts": 2362,
+   "quotes": 31,
+   "replies": 120,
+   "bookmarks": 173,
+   "approx": false
+  },
+  {
+   "id": "2127266608620134710",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 138030,
+   "likes": 2837,
+   "reposts": 470,
+   "quotes": 158,
+   "replies": 44,
+   "bookmarks": 151,
+   "approx": false
+  },
+  {
+   "id": "2127587057413300650",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 143964,
+   "likes": 2161,
+   "reposts": 256,
+   "quotes": 70,
+   "replies": 54,
+   "bookmarks": 48,
+   "approx": false
+  },
+  {
+   "id": "2127501669923459327",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 135696,
+   "likes": 5723,
+   "reposts": 538,
+   "quotes": 151,
+   "replies": 425,
+   "bookmarks": 65,
+   "approx": false
+  },
+  {
+   "id": "2127594449215574274",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 161596,
+   "likes": 128,
+   "reposts": 47,
+   "quotes": 6,
+   "replies": 24,
+   "bookmarks": 40,
+   "approx": false
+  },
+  {
+   "id": "2127461616379957601",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 131587,
+   "likes": 795,
+   "reposts": 39,
+   "quotes": 4,
+   "replies": 22,
+   "bookmarks": 96,
+   "approx": false
+  },
+  {
+   "id": "2127547403138187269",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 138646,
+   "likes": 3491,
+   "reposts": 102,
+   "quotes": 6,
+   "replies": 25,
+   "bookmarks": 410,
+   "approx": false
+  },
+  {
+   "id": "2127382372396015880",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 130401,
+   "likes": 9809,
+   "reposts": 3219,
+   "quotes": 473,
+   "replies": 2725,
+   "bookmarks": 366,
+   "approx": false
+  },
+  {
+   "id": "2127549732444594675",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 134984,
+   "likes": 2111,
+   "reposts": 505,
+   "quotes": 90,
+   "replies": 126,
+   "bookmarks": 606,
+   "approx": false
+  },
+  {
+   "id": "2127550420881170501",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 125490,
+   "likes": 215,
+   "reposts": 6,
+   "quotes": 5,
+   "replies": 12,
+   "bookmarks": 32,
+   "approx": false
+  },
+  {
+   "id": "2127445272905060565",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 129382,
+   "likes": 16484,
+   "reposts": 3229,
+   "quotes": 39,
+   "replies": 33,
+   "bookmarks": 195,
+   "approx": false
+  },
+  {
+   "id": "2127478635304980791",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 126908,
+   "likes": 5161,
+   "reposts": 1499,
+   "quotes": 110,
+   "replies": 79,
+   "bookmarks": 262,
+   "approx": false
+  },
+  {
+   "id": "2127488981688623156",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 124525,
+   "likes": 8892,
+   "reposts": 587,
+   "quotes": 16,
+   "replies": 25,
+   "bookmarks": 248,
+   "approx": false
+  },
+  {
+   "id": "2127527174353625297",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 120737,
+   "likes": 6133,
+   "reposts": 597,
+   "quotes": 72,
+   "replies": 194,
+   "bookmarks": 557,
+   "approx": false
+  },
+  {
+   "id": "2127543466402140616",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 132728,
+   "likes": 5008,
+   "reposts": 445,
+   "quotes": 22,
+   "replies": 17,
+   "bookmarks": 1302,
+   "approx": false
+  },
+  {
+   "id": "2127303072586387734",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 133498,
+   "likes": 16829,
+   "reposts": 2393,
+   "quotes": 22,
+   "replies": 27,
+   "bookmarks": 869,
+   "approx": false
+  },
+  {
+   "id": "2127593692487733490",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 120738,
+   "likes": 1917,
+   "reposts": 279,
+   "quotes": 13,
+   "replies": 46,
+   "bookmarks": 83,
+   "approx": false
+  },
+  {
+   "id": "2127574595246973153",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 121349,
+   "likes": 5050,
+   "reposts": 1939,
+   "quotes": 223,
+   "replies": 1062,
+   "bookmarks": 333,
+   "approx": false
+  },
+  {
+   "id": "2127574638192697476",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 124970,
+   "likes": 1587,
+   "reposts": 260,
+   "quotes": 46,
+   "replies": 298,
+   "bookmarks": 99,
+   "approx": false
+  },
+  {
+   "id": "2127514201606267339",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 114097,
+   "likes": 2493,
+   "reposts": 153,
+   "quotes": 43,
+   "replies": 73,
+   "bookmarks": 108,
+   "approx": false
+  },
+  {
+   "id": "2127377220108705855",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 110615,
+   "likes": 31242,
+   "reposts": 3460,
+   "quotes": 21,
+   "replies": 10,
+   "bookmarks": 2168,
+   "approx": false
+  },
+  {
+   "id": "2127593285548175781",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 118470,
+   "likes": 285,
+   "reposts": 48,
+   "quotes": 31,
+   "replies": 90,
+   "bookmarks": 75,
+   "approx": false
+  },
+  {
+   "id": "2127617802743710025",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 115669,
+   "likes": 1243,
+   "reposts": 219,
+   "quotes": 20,
+   "replies": 43,
+   "bookmarks": 24,
+   "approx": false
+  },
+  {
+   "id": "2127555551051563162",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 113496,
+   "likes": 8665,
+   "reposts": 3414,
+   "quotes": 100,
+   "replies": 219,
+   "bookmarks": 443,
+   "approx": false
+  },
+  {
+   "id": "2127476748090540091",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 108422,
+   "likes": 14457,
+   "reposts": 1907,
+   "quotes": 10,
+   "replies": 26,
+   "bookmarks": 1478,
+   "approx": false
+  },
+  {
+   "id": "2127555232553164961",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 111121,
+   "likes": 2107,
+   "reposts": 174,
+   "quotes": 8,
+   "replies": 31,
+   "bookmarks": 127,
+   "approx": false
+  },
+  {
+   "id": "2127576202600919186",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 108965,
+   "likes": 225,
+   "reposts": 34,
+   "quotes": 5,
+   "replies": 35,
+   "bookmarks": 38,
+   "approx": false
+  },
+  {
+   "id": "2127416185868460170",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 100802,
+   "likes": 17075,
+   "reposts": 1505,
+   "quotes": 6,
+   "replies": 22,
+   "bookmarks": 614,
+   "approx": false
+  },
+  {
+   "id": "2127418379979956621",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 95920,
+   "likes": 6112,
+   "reposts": 1769,
+   "quotes": 379,
+   "replies": 17,
+   "bookmarks": 190,
+   "approx": false
+  },
+  {
+   "id": "2127491823056871537",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 100707,
+   "likes": 3709,
+   "reposts": 785,
+   "quotes": 9,
+   "replies": 39,
+   "bookmarks": 82,
+   "approx": false
+  },
+  {
+   "id": "2127540920614625747",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 95730,
+   "likes": 538,
+   "reposts": 10,
+   "quotes": 58,
+   "replies": 238,
+   "bookmarks": 76,
+   "approx": false
+  },
+  {
+   "id": "2127417378266816670",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 95755,
+   "likes": 4870,
+   "reposts": 1979,
+   "quotes": 76,
+   "replies": 80,
+   "bookmarks": 2352,
+   "approx": false
+  },
+  {
+   "id": "2127487227458666790",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 92844,
+   "likes": 7686,
+   "reposts": 315,
+   "quotes": 2,
+   "replies": 21,
+   "bookmarks": 279,
+   "approx": false
+  },
+  {
+   "id": "2127556639402422579",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 89107,
+   "likes": 136,
+   "reposts": 3,
+   "quotes": 11,
+   "replies": 44,
+   "bookmarks": 15,
+   "approx": false
+  },
+  {
+   "id": "2127629263994315046",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 115065,
+   "likes": 2353,
+   "reposts": 279,
+   "quotes": 59,
+   "replies": 137,
+   "bookmarks": 404,
+   "approx": false
+  },
+  {
+   "id": "2127480280545898894",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 86800,
+   "likes": 1104,
+   "reposts": 144,
+   "quotes": 15,
+   "replies": 76,
+   "bookmarks": 168,
+   "approx": false
+  },
+  {
+   "id": "2127510112021667948",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 108535,
+   "likes": 14709,
+   "reposts": 1580,
+   "quotes": 5,
+   "replies": 23,
+   "bookmarks": 1671,
+   "approx": false
+  },
+  {
+   "id": "2127570898882605222",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 103462,
+   "likes": 2550,
+   "reposts": 719,
+   "quotes": 22,
+   "replies": 30,
+   "bookmarks": 522,
+   "approx": false
+  },
+  {
+   "id": "2127477907735957625",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 83947,
+   "likes": 1259,
+   "reposts": 248,
+   "quotes": 20,
+   "replies": 196,
+   "bookmarks": 25,
+   "approx": false
+  },
+  {
+   "id": "2127561907963887673",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 96478,
+   "likes": 671,
+   "reposts": 87,
+   "quotes": 36,
+   "replies": 50,
+   "bookmarks": 87,
+   "approx": false
+  },
+  {
+   "id": "2127550322994295150",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 87266,
+   "likes": 2934,
+   "reposts": 662,
+   "quotes": 62,
+   "replies": 396,
+   "bookmarks": 257,
+   "approx": false
+  },
+  {
+   "id": "2127291884267778355",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 83036,
+   "likes": 2110,
+   "reposts": 262,
+   "quotes": 191,
+   "replies": 238,
+   "bookmarks": 85,
+   "approx": false
+  },
+  {
+   "id": "2127569924025720899",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 103299,
+   "likes": 3374,
+   "reposts": 340,
+   "quotes": 61,
+   "replies": 96,
+   "bookmarks": 109,
+   "approx": false
+  },
+  {
+   "id": "2127350218069073978",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 85653,
+   "likes": 16589,
+   "reposts": 1524,
+   "quotes": 9,
+   "replies": 27,
+   "bookmarks": 203,
+   "approx": false
+  },
+  {
+   "id": "2127558707659903438",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 92968,
+   "likes": 4585,
+   "reposts": 594,
+   "quotes": 75,
+   "replies": 62,
+   "bookmarks": 131,
+   "approx": false
+  },
+  {
+   "id": "2127571323106865392",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 98456,
+   "likes": 732,
+   "reposts": 23,
+   "quotes": 0,
+   "replies": 26,
+   "bookmarks": 89,
+   "approx": false
+  },
+  {
+   "id": "2127390145066205686",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 79555,
+   "likes": 463,
+   "reposts": 26,
+   "quotes": 2,
+   "replies": 12,
+   "bookmarks": 323,
+   "approx": false
+  },
+  {
+   "id": "2127615434547704006",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 110382,
+   "likes": 367,
+   "reposts": 37,
+   "quotes": 13,
+   "replies": 15,
+   "bookmarks": 20,
+   "approx": false
+  },
+  {
+   "id": "2127579237771292844",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 96511,
+   "likes": 1327,
+   "reposts": 92,
+   "quotes": 18,
+   "replies": 123,
+   "bookmarks": 45,
+   "approx": false
+  },
+  {
+   "id": "2127568176208851170",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 83288,
+   "likes": 597,
+   "reposts": 44,
+   "quotes": 6,
+   "replies": 6,
+   "bookmarks": 100,
+   "approx": false
+  },
+  {
+   "id": "2127598816824054000",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 177164,
+   "likes": 5701,
+   "reposts": 234,
+   "quotes": 79,
+   "replies": 98,
+   "bookmarks": 657,
+   "approx": false
+  },
+  {
+   "id": "2127224711998488886",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 76424,
+   "likes": 3389,
+   "reposts": 25,
+   "quotes": 0,
+   "replies": 17,
+   "bookmarks": 7,
+   "approx": false
+  },
+  {
+   "id": "2127548818325393619",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 82621,
+   "likes": 1879,
+   "reposts": 322,
+   "quotes": 39,
+   "replies": 112,
+   "bookmarks": 66,
+   "approx": false
+  },
+  {
+   "id": "2127353118035968351",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 80292,
+   "likes": 2676,
+   "reposts": 754,
+   "quotes": 9,
+   "replies": 22,
+   "bookmarks": 115,
+   "approx": false
+  },
+  {
+   "id": "2127389892087062637",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 83530,
+   "likes": 1380,
+   "reposts": 470,
+   "quotes": 31,
+   "replies": 62,
+   "bookmarks": 196,
+   "approx": false
+  },
+  {
+   "id": "2127548702503977448",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 77443,
+   "likes": 8931,
+   "reposts": 1149,
+   "quotes": 27,
+   "replies": 337,
+   "bookmarks": 72,
+   "approx": false
+  },
+  {
+   "id": "2127633342866792948",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 89622,
+   "likes": 588,
+   "reposts": 52,
+   "quotes": 4,
+   "replies": 36,
+   "bookmarks": 89,
+   "approx": false
+  },
+  {
+   "id": "2127515092728402074",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 78805,
+   "likes": 4088,
+   "reposts": 1135,
+   "quotes": 65,
+   "replies": 121,
+   "bookmarks": 321,
+   "approx": false
+  },
+  {
+   "id": "2127480606913401059",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 72187,
+   "likes": 2002,
+   "reposts": 58,
+   "quotes": 2,
+   "replies": 42,
+   "bookmarks": 89,
+   "approx": false
+  },
+  {
+   "id": "2127550295853158445",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 93789,
+   "likes": 181,
+   "reposts": 8,
+   "quotes": 1,
+   "replies": 1,
+   "bookmarks": 18,
+   "approx": false
+  },
+  {
+   "id": "2127567423012307047",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 83593,
+   "likes": 5065,
+   "reposts": 252,
+   "quotes": 8,
+   "replies": 24,
+   "bookmarks": 94,
+   "approx": false
+  },
+  {
+   "id": "2127576167200838104",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 86209,
+   "likes": 1817,
+   "reposts": 108,
+   "quotes": 14,
+   "replies": 53,
+   "bookmarks": 146,
+   "approx": false
+  },
+  {
+   "id": "2127494478353035635",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 80832,
+   "likes": 6989,
+   "reposts": 880,
+   "quotes": 16,
+   "replies": 27,
+   "bookmarks": 660,
+   "approx": false
+  },
+  {
+   "id": "2127623367327191190",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 160097,
+   "likes": 599,
+   "reposts": 50,
+   "quotes": 93,
+   "replies": 324,
+   "bookmarks": 72,
+   "approx": false
+  },
+  {
+   "id": "2127611432384496041",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 201703,
+   "likes": 851,
+   "reposts": 59,
+   "quotes": 2,
+   "replies": 87,
+   "bookmarks": 191,
+   "approx": false
+  },
+  {
+   "id": "2127355396092199047",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 68095,
+   "likes": 3949,
+   "reposts": 464,
+   "quotes": 38,
+   "replies": 13,
+   "bookmarks": 59,
+   "approx": false
+  },
+  {
+   "id": "2127618810483970336",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 64738,
+   "likes": 83,
+   "reposts": 44,
+   "quotes": 11,
+   "replies": 13,
+   "bookmarks": 22,
+   "approx": false
+  },
+  {
+   "id": "2127430417800159487",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 63949,
+   "likes": 13478,
+   "reposts": 3588,
+   "quotes": 39,
+   "replies": 44,
+   "bookmarks": 248,
+   "approx": false
+  },
+  {
+   "id": "2127265462715392055",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 60068,
+   "likes": 5892,
+   "reposts": 1521,
+   "quotes": 44,
+   "replies": 3,
+   "bookmarks": 391,
+   "approx": false
+  },
+  {
+   "id": "2127288368967127076",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 61244,
+   "likes": 3108,
+   "reposts": 706,
+   "quotes": 15,
+   "replies": 28,
+   "bookmarks": 158,
+   "approx": false
+  },
+  {
+   "id": "2127540058123284892",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 61654,
+   "likes": 682,
+   "reposts": 157,
+   "quotes": 7,
+   "replies": 26,
+   "bookmarks": 18,
+   "approx": false
+  },
+  {
+   "id": "2127631309665169522",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 104994,
+   "likes": 30,
+   "reposts": 5,
+   "quotes": 4,
+   "replies": 22,
+   "bookmarks": 4,
+   "approx": false
+  },
+  {
+   "id": "2127220709902745749",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 64880,
+   "likes": 3747,
+   "reposts": 670,
+   "quotes": 29,
+   "replies": 20,
+   "bookmarks": 416,
+   "approx": false
+  },
+  {
+   "id": "2127412207914987766",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 61463,
+   "likes": 1045,
+   "reposts": 126,
+   "quotes": 26,
+   "replies": 83,
+   "bookmarks": 122,
+   "approx": false
+  },
+  {
+   "id": "2127610741134074190",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 64665,
+   "likes": 13,
+   "reposts": 0,
+   "quotes": 0,
+   "replies": 0,
+   "bookmarks": 2,
+   "approx": false
+  },
+  {
+   "id": "2127626270489895026",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 81741,
+   "likes": 80,
+   "reposts": 28,
+   "quotes": 13,
+   "replies": 15,
+   "bookmarks": 12,
+   "approx": false
+  },
+  {
+   "id": "2127569141372797031",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 61613,
+   "likes": 490,
+   "reposts": 41,
+   "quotes": 10,
+   "replies": 22,
+   "bookmarks": 52,
+   "approx": false
+  },
+  {
+   "id": "2127629612347744594",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 68129,
+   "likes": 1069,
+   "reposts": 120,
+   "quotes": 29,
+   "replies": 109,
+   "bookmarks": 50,
+   "approx": false
+  },
+  {
+   "id": "2127471766381433023",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 183567,
+   "likes": 5033,
+   "reposts": 441,
+   "quotes": 67,
+   "replies": 38,
+   "bookmarks": 727,
+   "approx": false
+  },
+  {
+   "id": "2127521049096966450",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 61192,
+   "likes": 3169,
+   "reposts": 58,
+   "quotes": 0,
+   "replies": 17,
+   "bookmarks": 1043,
+   "approx": false
+  },
+  {
+   "id": "2127614684962431439",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 62147,
+   "likes": 1483,
+   "reposts": 73,
+   "quotes": 4,
+   "replies": 19,
+   "bookmarks": 25,
+   "approx": false
+  },
+  {
+   "id": "2127525012579987513",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 107779,
+   "likes": 16676,
+   "reposts": 2384,
+   "quotes": 37,
+   "replies": 23,
+   "bookmarks": 1011,
+   "approx": false
+  },
+  {
+   "id": "2127394027678871874",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 55292,
+   "likes": 2821,
+   "reposts": 472,
+   "quotes": 174,
+   "replies": 9,
+   "bookmarks": 350,
+   "approx": false
+  },
+  {
+   "id": "2127395274750660775",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 54723,
+   "likes": 13530,
+   "reposts": 493,
+   "quotes": 2,
+   "replies": 8,
+   "bookmarks": 2886,
+   "approx": false
+  },
+  {
+   "id": "2127562043741933809",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 57806,
+   "likes": 605,
+   "reposts": 67,
+   "quotes": 4,
+   "replies": 14,
+   "bookmarks": 338,
+   "approx": false
+  },
+  {
+   "id": "2127517489978556887",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 55097,
+   "likes": 8529,
+   "reposts": 2390,
+   "quotes": 36,
+   "replies": 176,
+   "bookmarks": 141,
+   "approx": false
+  },
+  {
+   "id": "2127523651985838390",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 54848,
+   "likes": 3805,
+   "reposts": 774,
+   "quotes": 78,
+   "replies": 98,
+   "bookmarks": 300,
+   "approx": false
+  },
+  {
+   "id": "2127583625197629494",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 66184,
+   "likes": 2477,
+   "reposts": 79,
+   "quotes": 14,
+   "replies": 43,
+   "bookmarks": 138,
+   "approx": false
+  },
+  {
+   "id": "2127297369087545558",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 51073,
+   "likes": 7757,
+   "reposts": 394,
+   "quotes": 2,
+   "replies": 22,
+   "bookmarks": 127,
+   "approx": false
+  },
+  {
+   "id": "2127571581245542652",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 53982,
+   "likes": 579,
+   "reposts": 126,
+   "quotes": 6,
+   "replies": 19,
+   "bookmarks": 13,
+   "approx": false
+  },
+  {
+   "id": "2127268887553253388",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 49674,
+   "likes": 2526,
+   "reposts": 327,
+   "quotes": 4,
+   "replies": 21,
+   "bookmarks": 532,
+   "approx": false
+  },
+  {
+   "id": "2127600111823819114",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 79451,
+   "likes": 3628,
+   "reposts": 260,
+   "quotes": 24,
+   "replies": 45,
+   "bookmarks": 311,
+   "approx": false
+  },
+  {
+   "id": "2127442455305793610",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 50470,
+   "likes": 19,
+   "reposts": 1,
+   "quotes": 2,
+   "replies": 1,
+   "bookmarks": 4,
+   "approx": false
+  },
+  {
+   "id": "2021073334876909698",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 50398,
+   "likes": 1519,
+   "reposts": 78,
+   "quotes": 7,
+   "replies": 13,
+   "bookmarks": 35,
+   "approx": false
+  },
+  {
+   "id": "2127614802331935026",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 57367,
+   "likes": 249,
+   "reposts": 3,
+   "quotes": 1,
+   "replies": 16,
+   "bookmarks": 14,
+   "approx": false
+  },
+  {
+   "id": "2127562783084429743",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 63927,
+   "likes": 377,
+   "reposts": 92,
+   "quotes": 16,
+   "replies": 50,
+   "bookmarks": 37,
+   "approx": false
+  },
+  {
+   "id": "2127456392475005197",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 79098,
+   "likes": 8229,
+   "reposts": 821,
+   "quotes": 76,
+   "replies": 64,
+   "bookmarks": 257,
+   "approx": false
+  },
+  {
+   "id": "1995190808233025867",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 46734,
+   "likes": 11,
+   "reposts": 1,
+   "quotes": 0,
+   "replies": 1,
+   "bookmarks": 2,
+   "approx": false
+  },
+  {
+   "id": "2127356400607342873",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 46326,
+   "likes": 5382,
+   "reposts": 719,
+   "quotes": 12,
+   "replies": 4,
+   "bookmarks": 111,
+   "approx": false
+  },
+  {
+   "id": "2127595817016168453",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 59823,
+   "likes": 542,
+   "reposts": 47,
+   "quotes": 10,
+   "replies": 56,
+   "bookmarks": 28,
+   "approx": false
+  },
+  {
+   "id": "2127604053588742626",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 62002,
+   "likes": 320,
+   "reposts": 42,
+   "quotes": 4,
+   "replies": 17,
+   "bookmarks": 46,
+   "approx": false
+  },
+  {
+   "id": "2127436100692304115",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 43830,
+   "likes": 2516,
+   "reposts": 485,
+   "quotes": 16,
+   "replies": 4,
+   "bookmarks": 328,
+   "approx": false
+  },
+  {
+   "id": "2127388490589667651",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 43882,
+   "likes": 1200,
+   "reposts": 144,
+   "quotes": 0,
+   "replies": 0,
+   "bookmarks": 688,
+   "approx": false
+  },
+  {
+   "id": "2127578230181986676",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 43598,
+   "likes": 286,
+   "reposts": 21,
+   "quotes": 5,
+   "replies": 66,
+   "bookmarks": 16,
+   "approx": false
+  },
+  {
+   "id": "2127592706662601198",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 47156,
+   "likes": 1727,
+   "reposts": 482,
+   "quotes": 6,
+   "replies": 58,
+   "bookmarks": 37,
+   "approx": false
+  },
+  {
+   "id": "2127587493029494879",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 48209,
+   "likes": 766,
+   "reposts": 76,
+   "quotes": 5,
+   "replies": 33,
+   "bookmarks": 76,
+   "approx": false
+  },
+  {
+   "id": "2127568618728669213",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 67966,
+   "likes": 1541,
+   "reposts": 224,
+   "quotes": 11,
+   "replies": 5,
+   "bookmarks": 192,
+   "approx": false
+  },
+  {
+   "id": "2127605324593123759",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 53829,
+   "likes": 1771,
+   "reposts": 233,
+   "quotes": 24,
+   "replies": 42,
+   "bookmarks": 263,
+   "approx": false
+  },
+  {
+   "id": "2127641488100380886",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 72329,
+   "likes": 525,
+   "reposts": 63,
+   "quotes": 5,
+   "replies": 43,
+   "bookmarks": 50,
+   "approx": false
+  },
+  {
+   "id": "2127588376689992107",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 47742,
+   "likes": 71,
+   "reposts": 6,
+   "quotes": 1,
+   "replies": 5,
+   "bookmarks": 18,
+   "approx": false
+  },
+  {
+   "id": "2127420086583431603",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 37900,
+   "likes": 2093,
+   "reposts": 471,
+   "quotes": 13,
+   "replies": 95,
+   "bookmarks": 33,
+   "approx": false
+  },
+  {
+   "id": "2121556468088660200",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 37953,
+   "likes": 162,
+   "reposts": 24,
+   "quotes": 4,
+   "replies": 13,
+   "bookmarks": 19,
+   "approx": false
+  },
+  {
+   "id": "2127576087307632774",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 38753,
+   "likes": 2073,
+   "reposts": 668,
+   "quotes": 21,
+   "replies": 65,
+   "bookmarks": 85,
+   "approx": false
+  },
+  {
+   "id": "2127438557707174090",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 38062,
+   "likes": 4654,
+   "reposts": 242,
+   "quotes": 3,
+   "replies": 2,
+   "bookmarks": 106,
+   "approx": false
+  },
+  {
+   "id": "2127607866701828323",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 43735,
+   "likes": 275,
+   "reposts": 60,
+   "quotes": 7,
+   "replies": 21,
+   "bookmarks": 31,
+   "approx": false
+  },
+  {
+   "id": "2127234507006968020",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 34162,
+   "likes": 3243,
+   "reposts": 158,
+   "quotes": 68,
+   "replies": 49,
+   "bookmarks": 83,
+   "approx": false
+  },
+  {
+   "id": "2127527590357569633",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 38411,
+   "likes": 1604,
+   "reposts": 122,
+   "quotes": 1,
+   "replies": 15,
+   "bookmarks": 53,
+   "approx": false
+  },
+  {
+   "id": "2127405034887626869",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 33431,
+   "likes": 3031,
+   "reposts": 1021,
+   "quotes": 31,
+   "replies": 146,
+   "bookmarks": 51,
+   "approx": false
+  },
+  {
+   "id": "2127569050129883528",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 37433,
+   "likes": 1169,
+   "reposts": 107,
+   "quotes": 8,
+   "replies": 10,
+   "bookmarks": 53,
+   "approx": false
+  },
+  {
+   "id": "2127427284378210669",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 32931,
+   "likes": 4655,
+   "reposts": 824,
+   "quotes": 24,
+   "replies": 127,
+   "bookmarks": 30,
+   "approx": false
+  },
+  {
+   "id": "2127604883213648050",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 36886,
+   "likes": 60,
+   "reposts": 23,
+   "quotes": 5,
+   "replies": 4,
+   "bookmarks": 4,
+   "approx": false
+  },
+  {
+   "id": "2127606249248219338",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 37378,
+   "likes": 35,
+   "reposts": 14,
+   "quotes": 5,
+   "replies": 14,
+   "bookmarks": 5,
+   "approx": false
+  },
+  {
+   "id": "2127591267634696496",
+   "at": "2026-12-01T07:01:00Z",
+   "state": "live",
+   "views": 43355,
+   "likes": 161,
+   "reposts": 15,
+   "quotes": 5,
+   "replies": 15,
+   "bookmarks": 13,
+   "approx": false
+  },
+  {
+   "id": "2127476144928677968",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 3731562,
+   "likes": 32991,
+   "reposts": 1400,
+   "quotes": 955,
+   "replies": 395,
+   "bookmarks": 8346,
+   "approx": false
+  },
+  {
+   "id": "2127437556216111254",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 1095535,
+   "likes": 9327,
+   "reposts": 424,
+   "quotes": 43,
+   "replies": 97,
+   "bookmarks": 332,
+   "approx": false
+  },
+  {
+   "id": "2127570334060544414",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 134108,
+   "likes": 404,
+   "reposts": 46,
+   "quotes": 3,
+   "replies": 42,
+   "bookmarks": 20,
+   "approx": false
+  },
+  {
+   "id": "2127609161232085231",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 59142,
+   "likes": 1962,
+   "reposts": 143,
+   "quotes": 12,
+   "replies": 8,
+   "bookmarks": 82,
+   "approx": false
+  },
+  {
+   "id": "2127646097019695531",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 125531,
+   "likes": 2734,
+   "reposts": 97,
+   "quotes": 24,
+   "replies": 52,
+   "bookmarks": 223,
+   "approx": false
+  },
+  {
+   "id": "2127628764515582417",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 103352,
+   "likes": 10513,
+   "reposts": 1733,
+   "quotes": 120,
+   "replies": 85,
+   "bookmarks": 222,
+   "approx": false
+  },
+  {
+   "id": "2127629010796466474",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 51508,
+   "likes": 2509,
+   "reposts": 119,
+   "quotes": 23,
+   "replies": 25,
+   "bookmarks": 96,
+   "approx": false
+  },
+  {
+   "id": "2127631388203454777",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 33097,
+   "likes": 1017,
+   "reposts": 47,
+   "quotes": 3,
+   "replies": 22,
+   "bookmarks": 29,
+   "approx": false
+  },
+  {
+   "id": "2127625240750559337",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 25706,
+   "likes": 74,
+   "reposts": 7,
+   "quotes": 2,
+   "replies": 18,
+   "bookmarks": 4,
+   "approx": false
+  },
+  {
+   "id": "2127629015976407551",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 22953,
+   "likes": 85,
+   "reposts": 7,
+   "quotes": 2,
+   "replies": 17,
+   "bookmarks": 8,
+   "approx": false
+  },
+  {
+   "id": "2127632790753513504",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 22851,
+   "likes": 139,
+   "reposts": 12,
+   "quotes": 4,
+   "replies": 13,
+   "bookmarks": 25,
+   "approx": false
+  },
+  {
+   "id": "2127621256656625777",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 12474,
+   "likes": 4,
+   "reposts": 2,
+   "quotes": 0,
+   "replies": 0,
+   "bookmarks": 1,
+   "approx": false
+  },
+  {
+   "id": "2127646878317580735",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 479428,
+   "likes": 8612,
+   "reposts": 714,
+   "quotes": 41,
+   "replies": 266,
+   "bookmarks": 200,
+   "approx": false
+  },
+  {
+   "id": "2127650149891740037",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 384558,
+   "likes": 5710,
+   "reposts": 356,
+   "quotes": 25,
+   "replies": 127,
+   "bookmarks": 37,
+   "approx": false
+  },
+  {
+   "id": "2127634431263351178",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 144500,
+   "likes": 3132,
+   "reposts": 444,
+   "quotes": 9,
+   "replies": 16,
+   "bookmarks": 162,
+   "approx": false
+  },
+  {
+   "id": "2127626886285066728",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 140610,
+   "likes": 1288,
+   "reposts": 27,
+   "quotes": 3,
+   "replies": 10,
+   "bookmarks": 163,
+   "approx": false
+  },
+  {
+   "id": "2127620359126204589",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 113059,
+   "likes": 3820,
+   "reposts": 436,
+   "quotes": 41,
+   "replies": 41,
+   "bookmarks": 63,
+   "approx": false
+  },
+  {
+   "id": "2127630758743363929",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 105770,
+   "likes": 434,
+   "reposts": 45,
+   "quotes": 3,
+   "replies": 23,
+   "bookmarks": 26,
+   "approx": false
+  },
+  {
+   "id": "2127618191597973884",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 100960,
+   "likes": 2780,
+   "reposts": 432,
+   "quotes": 42,
+   "replies": 72,
+   "bookmarks": 52,
+   "approx": false
+  },
+  {
+   "id": "2127635008383058159",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 100535,
+   "likes": 1612,
+   "reposts": 59,
+   "quotes": 7,
+   "replies": 23,
+   "bookmarks": 249,
+   "approx": false
+  },
+  {
+   "id": "2127618877500825680",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 98861,
+   "likes": 2048,
+   "reposts": 318,
+   "quotes": 16,
+   "replies": 23,
+   "bookmarks": 32,
+   "approx": false
+  },
+  {
+   "id": "2127566477041484100",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 2169666,
+   "likes": 3015,
+   "reposts": 62,
+   "quotes": 4,
+   "replies": 95,
+   "bookmarks": 474,
+   "approx": false
+  },
+  {
+   "id": "2127477473625481398",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 1932245,
+   "likes": 46913,
+   "reposts": 1360,
+   "quotes": 208,
+   "replies": 347,
+   "bookmarks": 3124,
+   "approx": false
+  },
+  {
+   "id": "2127594785292550649",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 217736,
+   "likes": 1106,
+   "reposts": 94,
+   "quotes": 16,
+   "replies": 109,
+   "bookmarks": 284,
+   "approx": false
+  },
+  {
+   "id": "2127544123540295875",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 75367,
+   "likes": 654,
+   "reposts": 123,
+   "quotes": 23,
+   "replies": 165,
+   "bookmarks": 112,
+   "approx": false
+  },
+  {
+   "id": "2127638316887793859",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 35706,
+   "likes": 207,
+   "reposts": 18,
+   "quotes": 1,
+   "replies": 11,
+   "bookmarks": 17,
+   "approx": false
+  },
+  {
+   "id": "2118750257995456785",
+   "at": "2026-12-01T07:03:00Z",
+   "state": "live",
+   "views": 950556,
+   "likes": 7997,
+   "reposts": 623,
+   "quotes": 337,
+   "replies": 169,
+   "bookmarks": 386,
+   "approx": false
+  }
+ ],
+ "context": [],
+ "answers": [],
+ "volume": [
+  {
+   "key": "desk.sports",
+   "desk": "sports",
+   "query": "(NFL OR NBA OR MLB OR NHL OR WNBA OR UFC OR \"Premier League\" OR soccer OR touchdown OR playoffs OR \"home run\" OR F1 OR golf OR tennis) lang:en",
+   "granularity": "hour",
+   "points": [
+    {
+     "start": "2026-11-24T08:00:00Z",
+     "count": 8655
+    },
+    {
+     "start": "2026-11-24T09:00:00Z",
+     "count": 7633
+    },
+    {
+     "start": "2026-11-24T10:00:00Z",
+     "count": 8029
+    },
+    {
+     "start": "2026-11-24T11:00:00Z",
+     "count": 9491
+    },
+    {
+     "start": "2026-11-24T12:00:00Z",
+     "count": 11287
+    },
+    {
+     "start": "2026-11-24T13:00:00Z",
+     "count": 12361
+    },
+    {
+     "start": "2026-11-24T14:00:00Z",
+     "count": 13863
+    },
+    {
+     "start": "2026-11-24T15:00:00Z",
+     "count": 19605
+    },
+    {
+     "start": "2026-11-24T16:00:00Z",
+     "count": 18978
+    },
+    {
+     "start": "2026-11-24T17:00:00Z",
+     "count": 17517
+    },
+    {
+     "start": "2026-11-24T18:00:00Z",
+     "count": 16118
+    },
+    {
+     "start": "2026-11-24T19:00:00Z",
+     "count": 16724
+    },
+    {
+     "start": "2026-11-24T20:00:00Z",
+     "count": 15512
+    },
+    {
+     "start": "2026-11-24T21:00:00Z",
+     "count": 15700
+    },
+    {
+     "start": "2026-11-24T22:00:00Z",
+     "count": 15758
+    },
+    {
+     "start": "2026-11-24T23:00:00Z",
+     "count": 14735
+    },
+    {
+     "start": "2026-11-25T00:00:00Z",
+     "count": 12865
+    },
+    {
+     "start": "2026-11-25T01:00:00Z",
+     "count": 13304
+    },
+    {
+     "start": "2026-11-25T02:00:00Z",
+     "count": 12943
+    },
+    {
+     "start": "2026-11-25T03:00:00Z",
+     "count": 12732
+    },
+    {
+     "start": "2026-11-25T04:00:00Z",
+     "count": 11548
+    },
+    {
+     "start": "2026-11-25T05:00:00Z",
+     "count": 11181
+    },
+    {
+     "start": "2026-11-25T06:00:00Z",
+     "count": 8378
+    },
+    {
+     "start": "2026-11-25T07:00:00Z",
+     "count": 7027
+    },
+    {
+     "start": "2026-11-25T08:00:00Z",
+     "count": 6497
+    },
+    {
+     "start": "2026-11-25T09:00:00Z",
+     "count": 7211
+    },
+    {
+     "start": "2026-11-25T10:00:00Z",
+     "count": 7046
+    },
+    {
+     "start": "2026-11-25T11:00:00Z",
+     "count": 8071
+    },
+    {
+     "start": "2026-11-25T12:00:00Z",
+     "count": 9393
+    },
+    {
+     "start": "2026-11-25T13:00:00Z",
+     "count": 11398
+    },
+    {
+     "start": "2026-11-25T14:00:00Z",
+     "count": 13089
+    },
+    {
+     "start": "2026-11-25T15:00:00Z",
+     "count": 15953
+    },
+    {
+     "start": "2026-11-25T16:00:00Z",
+     "count": 16842
+    },
+    {
+     "start": "2026-11-25T17:00:00Z",
+     "count": 17757
+    },
+    {
+     "start": "2026-11-25T18:00:00Z",
+     "count": 17209
+    },
+    {
+     "start": "2026-11-25T19:00:00Z",
+     "count": 19087
+    },
+    {
+     "start": "2026-11-25T20:00:00Z",
+     "count": 20756
+    },
+    {
+     "start": "2026-11-25T21:00:00Z",
+     "count": 19084
+    },
+    {
+     "start": "2026-11-25T22:00:00Z",
+     "count": 19429
+    },
+    {
+     "start": "2026-11-25T23:00:00Z",
+     "count": 17778
+    },
+    {
+     "start": "2026-11-26T00:00:00Z",
+     "count": 17930
+    },
+    {
+     "start": "2026-11-26T01:00:00Z",
+     "count": 17593
+    },
+    {
+     "start": "2026-11-26T02:00:00Z",
+     "count": 20233
+    },
+    {
+     "start": "2026-11-26T03:00:00Z",
+     "count": 22105
+    },
+    {
+     "start": "2026-11-26T04:00:00Z",
+     "count": 18618
+    },
+    {
+     "start": "2026-11-26T05:00:00Z",
+     "count": 13729
+    },
+    {
+     "start": "2026-11-26T06:00:00Z",
+     "count": 11168
+    },
+    {
+     "start": "2026-11-26T07:00:00Z",
+     "count": 10002
+    },
+    {
+     "start": "2026-11-26T08:00:00Z",
+     "count": 9119
+    },
+    {
+     "start": "2026-11-26T09:00:00Z",
+     "count": 10499
+    },
+    {
+     "start": "2026-11-26T10:00:00Z",
+     "count": 10486
+    },
+    {
+     "start": "2026-11-26T11:00:00Z",
+     "count": 10447
+    },
+    {
+     "start": "2026-11-26T12:00:00Z",
+     "count": 11017
+    },
+    {
+     "start": "2026-11-26T13:00:00Z",
+     "count": 12603
+    },
+    {
+     "start": "2026-11-26T14:00:00Z",
+     "count": 15151
+    },
+    {
+     "start": "2026-11-26T15:00:00Z",
+     "count": 17216
+    },
+    {
+     "start": "2026-11-26T16:00:00Z",
+     "count": 17250
+    },
+    {
+     "start": "2026-11-26T17:00:00Z",
+     "count": 17415
+    },
+    {
+     "start": "2026-11-26T18:00:00Z",
+     "count": 17323
+    },
+    {
+     "start": "2026-11-26T19:00:00Z",
+     "count": 18343
+    },
+    {
+     "start": "2026-11-26T20:00:00Z",
+     "count": 20162
+    },
+    {
+     "start": "2026-11-26T21:00:00Z",
+     "count": 29077
+    },
+    {
+     "start": "2026-11-26T22:00:00Z",
+     "count": 21447
+    },
+    {
+     "start": "2026-11-26T23:00:00Z",
+     "count": 18688
+    },
+    {
+     "start": "2026-11-27T00:00:00Z",
+     "count": 17944
+    },
+    {
+     "start": "2026-11-27T01:00:00Z",
+     "count": 32198
+    },
+    {
+     "start": "2026-11-27T02:00:00Z",
+     "count": 26316
+    },
+    {
+     "start": "2026-11-27T03:00:00Z",
+     "count": 19917
+    },
+    {
+     "start": "2026-11-27T04:00:00Z",
+     "count": 31959
+    },
+    {
+     "start": "2026-11-27T05:00:00Z",
+     "count": 17957
+    },
+    {
+     "start": "2026-11-27T06:00:00Z",
+     "count": 11863
+    },
+    {
+     "start": "2026-11-27T07:00:00Z",
+     "count": 10291
+    },
+    {
+     "start": "2026-11-27T08:00:00Z",
+     "count": 9161
+    },
+    {
+     "start": "2026-11-27T09:00:00Z",
+     "count": 8431
+    },
+    {
+     "start": "2026-11-27T10:00:00Z",
+     "count": 8956
+    },
+    {
+     "start": "2026-11-27T11:00:00Z",
+     "count": 10808
+    },
+    {
+     "start": "2026-11-27T12:00:00Z",
+     "count": 14209
+    },
+    {
+     "start": "2026-11-27T13:00:00Z",
+     "count": 16377
+    },
+    {
+     "start": "2026-11-27T14:00:00Z",
+     "count": 17983
+    },
+    {
+     "start": "2026-11-27T15:00:00Z",
+     "count": 18899
+    },
+    {
+     "start": "2026-11-27T16:00:00Z",
+     "count": 19988
+    },
+    {
+     "start": "2026-11-27T17:00:00Z",
+     "count": 22134
+    },
+    {
+     "start": "2026-11-27T18:00:00Z",
+     "count": 20708
+    },
+    {
+     "start": "2026-11-27T19:00:00Z",
+     "count": 18668
+    },
+    {
+     "start": "2026-11-27T20:00:00Z",
+     "count": 20351
+    },
+    {
+     "start": "2026-11-27T21:00:00Z",
+     "count": 24025
+    },
+    {
+     "start": "2026-11-27T22:00:00Z",
+     "count": 25984
+    },
+    {
+     "start": "2026-11-27T23:00:00Z",
+     "count": 21396
+    },
+    {
+     "start": "2026-11-28T00:00:00Z",
+     "count": 17538
+    },
+    {
+     "start": "2026-11-28T01:00:00Z",
+     "count": 16224
+    },
+    {
+     "start": "2026-11-28T02:00:00Z",
+     "count": 16351
+    },
+    {
+     "start": "2026-11-28T03:00:00Z",
+     "count": 21466
+    },
+    {
+     "start": "2026-11-28T04:00:00Z",
+     "count": 16950
+    },
+    {
+     "start": "2026-11-28T05:00:00Z",
+     "count": 16677
+    },
+    {
+     "start": "2026-11-28T06:00:00Z",
+     "count": 12258
+    },
+    {
+     "start": "2026-11-28T07:00:00Z",
+     "count": 9755
+    },
+    {
+     "start": "2026-11-28T08:00:00Z",
+     "count": 9075
+    },
+    {
+     "start": "2026-11-28T09:00:00Z",
+     "count": 8512
+    },
+    {
+     "start": "2026-11-28T10:00:00Z",
+     "count": 8471
+    },
+    {
+     "start": "2026-11-28T11:00:00Z",
+     "count": 8883
+    },
+    {
+     "start": "2026-11-28T12:00:00Z",
+     "count": 10212
+    },
+    {
+     "start": "2026-11-28T13:00:00Z",
+     "count": 12823
+    },
+    {
+     "start": "2026-11-28T14:00:00Z",
+     "count": 15460
+    },
+    {
+     "start": "2026-11-28T15:00:00Z",
+     "count": 21898
+    },
+    {
+     "start": "2026-11-28T16:00:00Z",
+     "count": 25814
+    },
+    {
+     "start": "2026-11-28T17:00:00Z",
+     "count": 30966
+    },
+    {
+     "start": "2026-11-28T18:00:00Z",
+     "count": 24574
+    },
+    {
+     "start": "2026-11-28T19:00:00Z",
+     "count": 25193
+    },
+    {
+     "start": "2026-11-28T20:00:00Z",
+     "count": 23968
+    },
+    {
+     "start": "2026-11-28T21:00:00Z",
+     "count": 19976
+    },
+    {
+     "start": "2026-11-28T22:00:00Z",
+     "count": 19890
+    },
+    {
+     "start": "2026-11-28T23:00:00Z",
+     "count": 17761
+    },
+    {
+     "start": "2026-11-29T00:00:00Z",
+     "count": 15933
+    },
+    {
+     "start": "2026-11-29T01:00:00Z",
+     "count": 15936
+    },
+    {
+     "start": "2026-11-29T02:00:00Z",
+     "count": 15739
+    },
+    {
+     "start": "2026-11-29T03:00:00Z",
+     "count": 15707
+    },
+    {
+     "start": "2026-11-29T04:00:00Z",
+     "count": 18041
+    },
+    {
+     "start": "2026-11-29T05:00:00Z",
+     "count": 12805
+    },
+    {
+     "start": "2026-11-29T06:00:00Z",
+     "count": 9992
+    },
+    {
+     "start": "2026-11-29T07:00:00Z",
+     "count": 8450
+    },
+    {
+     "start": "2026-11-29T08:00:00Z",
+     "count": 8923
+    },
+    {
+     "start": "2026-11-29T09:00:00Z",
+     "count": 8207
+    },
+    {
+     "start": "2026-11-29T10:00:00Z",
+     "count": 8408
+    },
+    {
+     "start": "2026-11-29T11:00:00Z",
+     "count": 9066
+    },
+    {
+     "start": "2026-11-29T12:00:00Z",
+     "count": 11530
+    },
+    {
+     "start": "2026-11-29T13:00:00Z",
+     "count": 13674
+    },
+    {
+     "start": "2026-11-29T14:00:00Z",
+     "count": 17010
+    },
+    {
+     "start": "2026-11-29T15:00:00Z",
+     "count": 21164
+    },
+    {
+     "start": "2026-11-29T16:00:00Z",
+     "count": 24470
+    },
+    {
+     "start": "2026-11-29T17:00:00Z",
+     "count": 29707
+    },
+    {
+     "start": "2026-11-29T18:00:00Z",
+     "count": 43069
+    },
+    {
+     "start": "2026-11-29T19:00:00Z",
+     "count": 40441
+    },
+    {
+     "start": "2026-11-29T20:00:00Z",
+     "count": 31848
+    },
+    {
+     "start": "2026-11-29T21:00:00Z",
+     "count": 31531
+    },
+    {
+     "start": "2026-11-29T22:00:00Z",
+     "count": 27529
+    },
+    {
+     "start": "2026-11-29T23:00:00Z",
+     "count": 25214
+    },
+    {
+     "start": "2026-11-30T00:00:00Z",
+     "count": 25973
+    },
+    {
+     "start": "2026-11-30T01:00:00Z",
+     "count": 20279
+    },
+    {
+     "start": "2026-11-30T02:00:00Z",
+     "count": 21089
+    },
+    {
+     "start": "2026-11-30T03:00:00Z",
+     "count": 19871
+    },
+    {
+     "start": "2026-11-30T04:00:00Z",
+     "count": 19850
+    },
+    {
+     "start": "2026-11-30T05:00:00Z",
+     "count": 14358
+    },
+    {
+     "start": "2026-11-30T06:00:00Z",
+     "count": 11781
+    },
+    {
+     "start": "2026-11-30T07:00:00Z",
+     "count": 10550
+    },
+    {
+     "start": "2026-11-30T08:00:00Z",
+     "count": 9330
+    },
+    {
+     "start": "2026-11-30T09:00:00Z",
+     "count": 10284
+    },
+    {
+     "start": "2026-11-30T10:00:00Z",
+     "count": 10141
+    },
+    {
+     "start": "2026-11-30T11:00:00Z",
+     "count": 10841
+    },
+    {
+     "start": "2026-11-30T12:00:00Z",
+     "count": 12360
+    },
+    {
+     "start": "2026-11-30T13:00:00Z",
+     "count": 14300
+    },
+    {
+     "start": "2026-11-30T14:00:00Z",
+     "count": 16762
+    },
+    {
+     "start": "2026-11-30T15:00:00Z",
+     "count": 18493
+    },
+    {
+     "start": "2026-11-30T16:00:00Z",
+     "count": 19099
+    },
+    {
+     "start": "2026-11-30T17:00:00Z",
+     "count": 18017
+    },
+    {
+     "start": "2026-11-30T18:00:00Z",
+     "count": 18536
+    },
+    {
+     "start": "2026-11-30T19:00:00Z",
+     "count": 18422
+    },
+    {
+     "start": "2026-11-30T20:00:00Z",
+     "count": 19133
+    },
+    {
+     "start": "2026-11-30T21:00:00Z",
+     "count": 19122
+    },
+    {
+     "start": "2026-11-30T22:00:00Z",
+     "count": 19165
+    },
+    {
+     "start": "2026-11-30T23:00:00Z",
+     "count": 17376
+    },
+    {
+     "start": "2026-12-01T00:00:00Z",
+     "count": 15846
+    },
+    {
+     "start": "2026-12-01T01:00:00Z",
+     "count": 15216
+    },
+    {
+     "start": "2026-12-01T02:00:00Z",
+     "count": 18091
+    },
+    {
+     "start": "2026-12-01T03:00:00Z",
+     "count": 19523
+    },
+    {
+     "start": "2026-12-01T04:00:00Z",
+     "count": 15623
+    },
+    {
+     "start": "2026-12-01T05:00:00Z",
+     "count": 11400
+    },
+    {
+     "start": "2026-12-01T06:00:00Z",
+     "count": 9035
+    }
+   ]
+  }
+ ]
+}
