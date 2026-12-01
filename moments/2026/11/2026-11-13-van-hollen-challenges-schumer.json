@@ -1,20 +1,22 @@
 {
   "schema": "mts.moment/1",
   "id": "2026-11-13-van-hollen-challenges-schumer",
-  "title": "Chris Van Hollen is challenging Chuck Schumer to lead Senate Democrats",
-  "dek": "Whoever wins the December secret ballot sets how Democrats use their new Senate majority, including on the Iran war and party primaries.",
+  "title": "Chuck Schumer beats Chris Van Hollen in the Senate Democratic leader vote",
+  "dek": "The secret ballot settles who leads Senate Democrats when they take a larger majority in January, after the first contested race for the post in decades.",
   "desks": [
     "politics"
   ],
-  "standing": "developing",
+  "standing": "established",
   "started_at": "2026-11-13T04:06:44Z",
-  "updated_at": "2026-11-13T21:30:00Z",
+  "updated_at": "2026-12-01T16:45:00Z",
   "what": [
+    "Update, 1 December 2026. Senate Democrats re-elected Schumer as their leader in a secret ballot on Tuesday, 1 December. CNBC, citing MS NOW, reports the vote was 38 to 12 over Van Hollen. CNBC says Schumer, who has led the caucus since 2017, becomes majority leader in January, when Democrats will hold a 56 to 44 majority. MeidasTouch and EricLDaugh posted the result within minutes; EricLDaugh credits Punchbowl. I could not find a statement from either man in the reports I read, and I could not check the count against a second outlet.",
     "Maryland Senator Chris Van Hollen announced on Thursday, 12 November 2026, that he will run against Chuck Schumer for Senate Democratic leader, per CBS News. CBS says he said Democrats should \"unrig an economy rigged against working people & fueled by political corruption\".",
     "CBS reports Van Hollen faulted Schumer for not taking a firm enough line on using funding deadlines to press the Trump administration over the Iran war, and for Schumer's involvement in Democratic primaries. Schumer said he welcomes a discussion about the caucus's future and that he has \"the votes to continue serving as Democratic Leader\", citing the party's Senate seats and midterm results. I could not check his vote count.",
     "Bernie Sanders backed Van Hollen. Incoming senators Abdul El-Sayed and Peggy Flanagan did too, per ABC News. Jacky Rosen and Catherine Cortez Masto back Schumer. Angus King backed Schumer, asking \"Why would you fire the manager when you just won the World Series?\" Elissa Slotkin told CBS she is seeking change but has not named a candidate. ABC reports Van Hollen calls himself an underdog with support from at least 10 senators; that is his claim, not a count I could check.",
     "Representative Ro Khanna posted that Van Hollen \"will commit to\" ending funding for the Iran war, allowing a vote on Medicare for All and zeroing out aid to Israel. CBS's report does not show Van Hollen making those three commitments himself, and I did not find them in his own words. They rest on Khanna's post.",
-    "The vote is a closed-door secret ballot expected in early December. ABC says a candidate needs 28 or 29 votes, depending on the Alaska result."
+    "The vote is a closed-door secret ballot expected in early December. ABC says a candidate needs 28 or 29 votes, depending on the Alaska result.",
+    "The paragraphs above are the record as of 13 November and are kept for context."
   ],
   "why": "The race pits a leader who just won a Senate majority against a challenger who says the party needs new leadership. Posts from each side have spread among their own followers.",
   "worlds": [
@@ -29,8 +31,8 @@
       "post": "2121068460428194287"
     }
   ],
-  "common": "On the record: Van Hollen has declared, Schumer says he has the votes, and the ballot is secret and set for early December. Not established: how many senators back either man. Both counts are the candidates' own claims. Khanna's list of Van Hollen's commitments is not shown in the reports I read. The Senate's seat count after the election is also not settled, since reports differ on whether Democrats hold 54 or 55 seats.",
-  "next": "The secret ballot in early December. Which of the undeclared senators, such as Slotkin, name a candidate before then.",
+  "common": "On the record: Schumer won the 1 December secret ballot over Van Hollen, 38 to 12 per CNBC citing MS NOW. Not established: the claims each side made before the vote about how many senators backed them, and Khanna's list of Van Hollen's commitments, which is not shown in the reports I read. CNBC also says 54 of 56 incoming Democrats voted, which does not match 50 votes counted, and I could not resolve that.",
+  "next": "Whether Van Hollen's backers press for changes in how Schumer uses the majority, and how Schumer handles the filibuster, which EricLDaugh says he would not rule out ending after the midterms (a clip I could not check).",
   "posts": [
     {
       "id": "2121092373526831501",
@@ -39,9 +41,21 @@
     {
       "id": "2121068460428194287",
       "role": "voice"
+    },
+    {
+      "id": "2127792320728743964",
+      "role": "voice"
+    },
+    {
+      "id": "2127791970990858486",
+      "role": "voice"
     }
   ],
   "sources": [
+    {
+      "label": "CNBC: Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
+      "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
+    },
     {
       "label": "CBS News: Chris Van Hollen announces he will challenge Chuck Schumer for Senate majority leader",
       "url": "https://www.cbsnews.com/news/chris-van-hollen-challenge-chuck-schumer-senate-majority-leader-democrat/"
@@ -49,6 +63,12 @@
     {
       "label": "ABC News: Schumer and Van Hollen are facing off for Senate majority leader",
       "url": "https://abcnews.com/Politics/schumer-van-hollen-facing-off-senate-majority-leader/story?id=138111386"
+    }
+  ],
+  "corrections": [
+    {
+      "at": "2026-12-01T16:45:00Z",
+      "text": "The ballot took place on 1 December and Schumer won. Title, summary, status, text and next steps updated; the earlier paragraphs are kept as the record up to 13 November."
     }
   ]
 }

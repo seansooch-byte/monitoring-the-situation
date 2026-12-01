@@ -9573,3 +9573,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T16:50Z
+- Captures read: 1601Z on 12-01 (52 posts). Last read: 1601Z.
+- X's check: 1601Z 49 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 45 items (4 new, 3 dropped). New: MeidasTouch on Schumer's re-election, Visegrad 24 on Huang's closed hearing, MarioNawfal on the Trump and Eisenkot call, Sky News on the south London meningitis cluster. Dropped (smallest): Sky News Kim post, Reuters Spain protest, Osint613 Eisenkot breakdown. The build holds 4 posts off the front under the one-account rule.
+- Added: none. Updated: 2026-11-13-van-hollen-challenges-schumer (vote held, Schumer won; now established), 2026-11-08-nvidia-board-probes-huang-china-spy (1 December closed hearing, from posts).
+- Left out: the Lok Sabha Delimitation Bill (my search found only April 2026 reports of a different bill that failed, so I could not confirm the post); Mike Johnson on Epstein, Melania foster-children event, Cursor to Grok Build, Hormuz ship fire posts (not researched, for a story pass); UN report on Lebanon and FAA settlement (still unresearched); the name of the woman in the Huang story (private person).
+- Requests: none filed or removed; watch list updated for the new pulse and story posts, plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

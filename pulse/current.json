@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T15:40:00Z",
-  "capture": "2026-12-01T1506Z",
+  "updated_at": "2026-12-01T16:45:00Z",
+  "capture": "2026-12-01T1601Z",
   "items": [
     {
       "id": "2127266371847200768",
@@ -104,12 +104,6 @@
       "also": []
     },
     {
-      "id": "2127578427347935430",
-      "desk": "world",
-      "line": "Reuters reports that protesters gathered in a main square in Barcelona after the People's Party won Spain's election and Vox surged. Reuters says they objected to possible rollbacks of social and migration rights.",
-      "also": []
-    },
-    {
       "id": "2127589652513133005",
       "desk": "sports",
       "line": "Ian Rapoport links a full story on the death of former NFL defensive tackle Haloti Ngata. Adam Schefter, attached, reports that Ngata died Monday at 42, according to his agent. Not checked here.",
@@ -208,17 +202,6 @@
       "also": []
     },
     {
-      "id": "2127656567478636845",
-      "desk": "world",
-      "line": "Sky News reports that Kim Jong Un has arrived in China for his first state visit. The post gives no further detail. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127692457999564900",
-      "desk": "world",
-      "line": "Open Source Intel, a news account, posts a breakdown of Israel’s deadlocked election and says Gadi Eisenkot’s camp aims to have a government sworn in on 2 December, with a vote not yet confirmed. It argues a minority government could pass with Ra’am voting yes and the Joint List abstaining. Not checked here."
-    },
-    {
       "id": "2127703275827077338",
       "desk": "entertainment",
       "line": "AnimeTV, a Japanese anime news account, posts a new trailer for One-Punch Man Season 3 Part 2 and says it is scheduled for January 9, 2027."
@@ -268,6 +251,26 @@
       "desk": "world",
       "line": "ANI, an Indian news agency, reports that the Lok Sabha passed the Delimitation (Second) Bill, 2026, with 363 ayes and 166 noes.",
       "also": []
+    },
+    {
+      "id": "2127792320728743964",
+      "desk": "politics",
+      "line": "MeidasTouch, a progressive news and commentary account, says it is told that Chuck Schumer has been re-elected Senate Democratic leader. A story here has the vote and its sources."
+    },
+    {
+      "id": "2127789867232849920",
+      "desk": "business",
+      "line": "Visegrad 24, a news account, says Jensen Huang is testifying in closed House hearings after his reinstatement as Nvidia CEO, and lists what it calls quotes from his prepared statements, including that he does not believe the woman he had an affair with is a Chinese spy. Not checked here."
+    },
+    {
+      "id": "2127768687855686095",
+      "desk": "world",
+      "line": "Mario Nawfal, a news and viral-video account, says, citing Axios reporter Barak Ravid, that Trump and Gadi Eisenkot spoke by phone for ten minutes and that Trump called him \"a good man\". Not checked here."
+    },
+    {
+      "id": "2127788906246508897",
+      "desk": "medicine",
+      "line": "Sky News reports that the UK Health Security Agency has reported a small cluster of suspected and confirmed meningitis cases in south London. The post gives no further detail."
     }
   ]
 }
