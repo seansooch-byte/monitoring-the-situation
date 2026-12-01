@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T21:40:00Z",
-  "capture": "2026-12-01T2101Z",
+  "updated_at": "2026-12-01T22:25:00Z",
+  "capture": "2026-12-01T2207Z",
   "items": [
     {
       "id": "2127362989154271282",
@@ -22,20 +22,6 @@
       "desk": "politics",
       "also": [],
       "line": "Wall Street Apes, an account that posts viral news, says USAID sent $2.5 billion to Taliban-run Afghanistan in 2022 to 2024, much of it through UN agencies, and that USAID hid who received $1.76 billion of it. These are its figures and are not checked here."
-    },
-    {
-      "id": "2127345666401968528",
-      "desk": "markets",
-      "also": [],
-      "line": "Watcher Guru, a markets and news account, says Binance will launch 24/7 trading of tokenized Hong Kong stocks and ETFs using USDC on December 1. Not checked here."
-    },
-    {
-      "id": "2127340561812344877",
-      "desk": "sports",
-      "also": [
-        "2127476687419888064"
-      ],
-      "line": "Adam Schefter, an NFL reporter, says Browns quarterback Deshaun Watson suffered a significant left knee injury and was hospitalized. In a later post he says Watson is out for the season with a fractured left tibial plateau and ligament damage. Not checked here."
     },
     {
       "id": "2127410551240401060",
@@ -193,12 +179,6 @@
       "line": "Science Girl posts a video and says a sheepdog rounds up a flock in under two minutes. The video has no description. Not checked here."
     },
     {
-      "id": "2127326405436559659",
-      "desk": "ai",
-      "line": "Bulvar Medya posts, in Turkish, an 80-second video and says an AI that was asked to repeat the letter A 100 times broke down. The video is not described in the capture. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127533181519696089",
       "desk": "gaming",
       "line": "Rockstar Games thanks fans for their support of Grand Theft Auto VI and says the game is up for the Players’ Voice award at The Game Awards. It says voting in round 1 closes at 9 p.m. ET tomorrow.",
@@ -274,6 +254,30 @@
       "id": "2127757423855145016",
       "desk": "defense",
       "line": "RT, a news account, says a Houthi sniper with a homemade rifle hit Saudi-backed troops and set moving vehicles on fire, and attaches a clip. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127828099622695164",
+      "desk": "ai",
+      "line": "Jeff Bezos says Ergo is a new open model from Amazon, with 1.1 trillion parameters and 55 billion active per token, that can be fine-tuned and used in commercial products. This is the first post of a thread of four. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127440018331533621",
+      "desk": "internet",
+      "line": "070guy posts a one-minute video and says it is a street interview with Elon Musk eight years ago, where he asks \"Wait is that a thing?\" The video is not described in the capture. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127792814163738690",
+      "desk": "disaster",
+      "line": "alertvault, an alerts account, says flash floods have hit Los Angeles as previously burned areas flow with several inches of rainwater. Its post carries a 17-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127728305617162482",
+      "desk": "ideas",
+      "line": "Pantone, the colour company, announces PANTONE 14-4812 Aqua Splash as its Color of the Year 2027, and describes it as a restorative blue-green inspired by open water.",
       "also": []
     }
   ]

@@ -9633,3 +9633,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +2 (Variety and James Woods on Caine), plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T22:30Z
+- Captures read: 2207Z on 12-01 (141 posts). Last read: 2207Z.
+- X's check: 2207Z 141 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). Earlier mismatches (1506Z, 1708Z, 1859Z) unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 46 items in the file (4 new, 3 dropped). New: Jeff Bezos on Amazon's Ergo model (ai; "Not checked here."); 070guy on an old Elon Musk street interview (internet); alertvault on Los Angeles flash floods (disaster, which had no item); Pantone Color of the Year (ideas, which had no item). Dropped: Schefter on Watson, Bulvar Medya AI video, Watcher Guru on Binance (past or at 36 hours). The build holds 2 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: the "youngest mother" post (concerns a real private person, claim unchecked); the Mbappe reply in Spanish (point unclear); mellowjnr_ and bibzyCarter (images undescribed, may show private people); Elon Musk's Kristof post (account already holds a place); Best Buy 4K discs (DiscussingFilm already holds a place); SpaceXSI compute in space (cannot tell from the capture whether it involves xAI; for a story pass); WORLDSTAR on the LA floods (media only).
+- Requests: none filed or removed; watch list 7 out, 4 in, plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
