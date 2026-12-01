@@ -9603,3 +9603,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out, 3 in, plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T19:15Z
+- Captures read: 1859Z on 12-01 (120 posts). Last read: 1859Z.
+- X's check: 1859Z 112 confirmed, 0 missing, 1 mismatched (not on the pulse, not cited). Earlier results unchanged. The build still warns about older stories citing a missing or withheld post (2117537320392130634, 2119523308580511928, 2116569280900706479).
+- Pulse: 44 items (1 new, 1 dropped). New: Peter Obi's clarification of his "master rigger" remark about the INEC chairman (world). Dropped: cb_doge on Air New Zealand Starlink (about 36 hours old). The build holds 3 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk "NYT is pure propaganda" (quotes a post not captured, point unclear; same account holds the science place); Schefter Chiefs-Bengals flex (same account); Belichick on Brady (sports full); JawaaniJaaneman and n6oflife6 (private individual flags); old_content posts (themichaelcaine 2025, ItsukiHere).
+- Requests: none filed or removed; watch list 1 out, 1 in, plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

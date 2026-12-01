@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T18:45:00Z",
-  "capture": "2026-12-01T1806Z",
+  "updated_at": "2026-12-01T19:15:00Z",
+  "capture": "2026-12-01T1859Z",
   "items": [
-    {
-      "id": "2127305184238096428",
-      "desk": "tech",
-      "line": "DogeDesigner, an account that cheers for Elon Musk’s companies, says Air New Zealand has announced free Starlink Wi-Fi on its whole jet fleet: domestic jets from early 2027, international jets from mid-2027, all jets by the end of 2028. The airline’s own announcement is not shown here. Not checked here.",
-      "also": []
-    },
     {
       "id": "2127362989154271282",
       "desk": "markets",
@@ -268,6 +262,12 @@
         "2127810198098079974",
         "2127808289085984848"
       ]
+    },
+    {
+      "id": "2127624741389218157",
+      "desk": "world",
+      "also": [],
+      "line": "Peter Obi says he is clarifying his earlier description of Nigeria’s electoral commission chairman as a \"master rigger\". He says he meant the institution and the failures of the 2023 election, not the person, and calls for talks with the chairman. The post is long. His account of what he meant is his own."
     }
   ]
 }
