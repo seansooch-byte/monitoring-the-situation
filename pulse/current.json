@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T08:20:00Z",
-  "capture": "2026-12-01T0759Z",
+  "updated_at": "2026-12-01T09:15:00Z",
+  "capture": "2026-12-01T0901Z",
   "items": [
-    {
-      "id": "2127147134126608567",
-      "desk": "politics",
-      "line": "The Spectator Index, an account that posts breaking news, says Spain’s Socialist prime minister Pedro Sánchez loses office after an election defeat. Reports on 30 November say he resigned as Socialist leader and stays acting prime minister. See the story on Spain’s election.",
-      "also": []
-    },
-    {
-      "id": "2127143049385894317",
-      "desk": "music",
-      "line": "chart data, an account that posts chart news, says the Grand Theft Auto VI soundtrack is now the highest-charting video game soundtrack of all time on the Billboard 200, ahead of ‘BTS WORLD’. Not checked here.",
-      "also": []
-    },
     {
       "id": "2127171763662639494",
       "desk": "ai",
@@ -92,12 +80,6 @@
         "2127476687419888064"
       ],
       "line": "Adam Schefter, an NFL reporter, says Browns quarterback Deshaun Watson suffered a significant left knee injury and was hospitalized. In a later post he says Watson is out for the season with a fractured left tibial plateau and ligament damage. Not checked here."
-    },
-    {
-      "id": "2127138886363279411",
-      "desk": "internet",
-      "line": "Elon Musk says X is fixing a bug in its software that caused video dwell time on iOS to be double-counted, and says this should reduce the amount of video \"slop\" users see. Not checked here.",
-      "also": []
     },
     {
       "id": "2127410551240401060",

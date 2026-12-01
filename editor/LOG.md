@@ -9513,3 +9513,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 2 in, 1 out (Curran stays: a live story cites it), plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T09:15Z
+- Captures read: 0901Z on 12-01 (14 posts). Last read: 0901Z.
+- X's check: 0901Z 14 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing and mismatches unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 42 items (0 new, 3 dropped). Dropped for age (36 hours): Spectator Index on Spain, chart data on the GTA VI soundtrack, Elon Musk on the iOS video dwell-time bug. The build holds 7 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: NBA on Kyrie Irving and Feng Minmin (sports full); Fabrizio Romano on Yamal and Pochettino (he holds his place); Mario Nawfal on AI opinion polling (small, ai full); Mario Nawfal on an arrest (private individual flag, and a child); PopBase and Billboard posts (small); Osint613 on the Gaza barrier (small, unchecked). For a story pass: Kim Jong Un in Beijing (AFP via Osint613).
+- Requests: none open; watch list unchanged, plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
