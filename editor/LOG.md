@@ -9623,3 +9623,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out, 2 in, plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T21:40Z
+- Captures read: 2101Z on 12-01 (108 posts). Last read: 2101Z.
+- X's check: 2101Z 108 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: only the Michael Caine item changed (line now cites RTE's report of the family statement and no longer says "Not checked here."). I did not rebuild the rest of the pulse from the 2101Z capture, so it stands at 45 items from 2001Z. The build holds 2 posts off the front under the one-account rule.
+- Added: 2026-12-01-michael-caine-dies-at-93 (entertainment). Updated: none. The Kim Jong Un story is unchanged: I found no readout of the talks.
+- Left out: Delimitation (Second) Bill passing the Lok Sabha (my search found only the April bill, which was withdrawn, and nothing on a second bill); the UKHSA measles cluster (no source found for the Sky News item); the alcohol study (no primary source found).
+- Requests: none filed or removed; watch list +2 (Variety and James Woods on Caine), plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
