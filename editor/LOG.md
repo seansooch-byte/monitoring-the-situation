@@ -9593,3 +9593,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 in, 2 out, plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T18:45Z
+- Captures read: 1806Z on 12-01 (135 posts). Last read: 1806Z.
+- X's check: 1806Z 129 confirmed, 0 missing, 0 mismatched, 1 withheld by X (not on the pulse, not cited). Earlier mismatches unchanged (1708Z: 1, not on the pulse). The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 44 items (1 new, 1 dropped). New: DiscussingFilm on Michael Caine's death, with TMZ and PopBase attached; my web search found no report outside X, so the line says so and "Not checked here." Dropped: DiscussingFilm on the Dune KFC sandworm (same account, smaller post). The build holds 3 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: DHSgov and knstories22 (private individual flags); MarioNawfal mother arrest (private individual flag); Bridgerton, Voltron and Spider-Verse trailers (entertainment full, same account). For a story pass: Michael Caine, if an outside source confirms; Delimitation Bill; Nvidia and SpaceX space compute.
+- Requests: none filed or removed; watch list 1 out, 3 in, plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

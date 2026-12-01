@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T17:45:00Z",
-  "capture": "2026-12-01T1708Z",
+  "updated_at": "2026-12-01T18:45:00Z",
+  "capture": "2026-12-01T1806Z",
   "items": [
     {
       "id": "2127305184238096428",
@@ -154,12 +154,6 @@
       "also": []
     },
     {
-      "id": "2127429111945785626",
-      "desk": "entertainment",
-      "line": "DiscussingFilm, a film news account, says a giant sandworm has been placed on top of a KFC in Los Angeles to promote Dune: Part 3. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127631207278264579",
       "desk": "science",
       "line": "rawsalerts, a news-alert account, posts that scientists have discovered mile-wide underground tunnels on the Moon. The post names no study or source. Not checked here.",
@@ -265,6 +259,15 @@
       "desk": "internet",
       "line": "Werkin posts a video, with a caption saying a YouTuber pulled the back seats out of a £35,000 Rolls-Royce Phantom he bought and found what earlier owners had left underneath. The clip has a voice asking how much money is in the car. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2127808258614383063",
+      "desk": "entertainment",
+      "line": "DiscussingFilm, a film news account, says Michael Caine has died at 93. PopBase and TMZ post the same news. I found no report outside X yet. Not checked here.",
+      "also": [
+        "2127810198098079974",
+        "2127808289085984848"
+      ]
     }
   ]
 }
