@@ -9583,3 +9583,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list updated for the new pulse and story posts, plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T17:50Z
+- Captures read: 1708Z on 12-01 (108 posts). Last read: 1708Z.
+- X's check: 1708Z 102 confirmed, 0 missing, 1 mismatched (not on the pulse, not cited). Earlier missing and mismatches unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2117537320392130634, 2119523308580511928, 2116569280900706479).
+- Pulse: 44 items (1 new, 2 dropped). New: Werkin's Rolls-Royce Phantom clip (internet, which was empty). Dropped: PopBase on Ms. Rachel (over 36 hours old), CultureCrave on GTA VI (smallest). The build holds 3 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Broncos post on a coach's death (names his wife and two children); DiscussingFilm Voltron trailer (same account already holds the entertainment place); Netflix Bridgerton Yule Log (entertainment full); DHSgov and knstories22 (private individual flags); media-only clips whose point I could not work out (070guy, mellowjnr_). For a story pass: Voltron trailer; Delimitation Bill still unresearched.
+- Requests: none filed or removed; watch list 1 in, 2 out, plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

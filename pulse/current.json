@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T16:45:00Z",
-  "capture": "2026-12-01T1601Z",
+  "updated_at": "2026-12-01T17:45:00Z",
+  "capture": "2026-12-01T1708Z",
   "items": [
-    {
-      "id": "2127266371847200768",
-      "desk": "internet",
-      "line": "PopBase, a pop culture account, posts a birthday note for Ms. Rachel, the YouTuber, saying she turns 44. It describes her educational series and says she has raised $50,000 for Save the Children and advocated for children in Gaza. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127309770281693688",
-      "desk": "gaming",
-      "line": "Culture Crave, a pop culture account, says a senior cinematic designer at CD Projekt Red is in \"disbelief\" at how complex and advanced Grand Theft Auto 6 is. It quotes him calling it a \"very humbling and eye opening experience\" and \"like looking into the future of gamedev\". Not checked here.",
-      "also": []
-    },
     {
       "id": "2127305184238096428",
       "desk": "tech",
@@ -271,6 +259,12 @@
       "id": "2127788906246508897",
       "desk": "medicine",
       "line": "Sky News reports that the UK Health Security Agency has reported a small cluster of suspected and confirmed meningitis cases in south London. The post gives no further detail."
+    },
+    {
+      "id": "2127413766338089136",
+      "desk": "internet",
+      "line": "Werkin posts a video, with a caption saying a YouTuber pulled the back seats out of a £35,000 Rolls-Royce Phantom he bought and found what earlier owners had left underneath. The clip has a voice asking how much money is in the car. Not checked here.",
+      "also": []
     }
   ]
 }
