@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T13:19:17Z",
-  "capture": "2026-12-01T1307Z",
+  "updated_at": "2026-12-01T14:40:00Z",
+  "capture": "2026-12-01T1407Z",
   "items": [
-    {
-      "id": "2127241745305882858",
-      "desk": "disaster",
-      "line": "Open Source Intel, a news account, says a 7.5-magnitude earthquake hit Alaska's Aleutian Islands and a tsunami warning was issued, crediting the USGS. U.S. News and NBC News report the quake and say the warning was later lifted; see the story.",
-      "also": [
-        "2127242966968442904"
-      ]
-    },
     {
       "id": "2127266371847200768",
       "desk": "internet",
@@ -22,12 +14,6 @@
       "desk": "gaming",
       "line": "Culture Crave, a pop culture account, says a senior cinematic designer at CD Projekt Red is in \"disbelief\" at how complex and advanced Grand Theft Auto 6 is. It quotes him calling it a \"very humbling and eye opening experience\" and \"like looking into the future of gamedev\". Not checked here.",
       "also": []
-    },
-    {
-      "id": "2127331841178751456",
-      "desk": "markets",
-      "also": [],
-      "line": "Reuters reports that listings of giant AI companies are undercutting a key source of support for US stocks. I could see only the headline and not the article."
     },
     {
       "id": "2127305184238096428",
@@ -124,12 +110,6 @@
       "also": []
     },
     {
-      "id": "2127580978201629081",
-      "desk": "tech",
-      "line": "Reuters reports, citing sources, that Amazon and Microsoft cloud units will fall under new gatekeeper rules for big tech. The post gives only the headline; the details are not checked here.",
-      "also": []
-    },
-    {
       "id": "2127589652513133005",
       "desk": "sports",
       "line": "Ian Rapoport links a full story on the death of former NFL defensive tackle Haloti Ngata. Adam Schefter, attached, reports that Ngata died Monday at 42, according to his agent. Not checked here.",
@@ -204,12 +184,6 @@
       "also": []
     },
     {
-      "id": "2127621430355349548",
-      "desk": "business",
-      "line": "Cointelegraph, a crypto news outlet, says Bloomberg reports that Nvidia CEO Jensen Huang will not face House Intelligence Committee members at his closed-door hearing this week. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127631975569903791",
       "desk": "business",
       "line": "jukan05 says the Financial Times reports OpenAI is struggling to raise $20 billion, and asks who Sam Altman will turn to next. The reporting has not been checked here.",
@@ -268,6 +242,30 @@
       "id": "2127326405436559659",
       "desk": "ai",
       "line": "Bulvar Medya posts, in Turkish, an 80-second video and says an AI that was asked to repeat the letter A 100 times broke down. The video is not described in the capture. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127533181519696089",
+      "desk": "gaming",
+      "line": "Rockstar Games thanks fans for their support of Grand Theft Auto VI and says the game is up for the Players’ Voice award at The Game Awards. It says voting in round 1 closes at 9 p.m. ET tomorrow.",
+      "also": []
+    },
+    {
+      "id": "2127598572006744189",
+      "desk": "ai",
+      "line": "Varun Mohan says the terms of service for Antigravity (AGY) have been updated after feedback that the earlier ones caused confusion. He says a violation would affect only AGY access, with an appeal path, and not the user’s wider Google account. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127600587516871018",
+      "desk": "justice",
+      "line": "Jack, who posts as tracewoodgrains, says the FAA has settled a decade-old hiring lawsuit for $68 million and promised not to discriminate in hiring again. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127704886653407658",
+      "desk": "world",
+      "line": "CNN Breaking News reports that a UN investigation found Israel committed war crimes in Lebanon this year, citing forcible transfer of people in the south and drone strikes on civilians such as rescue workers. The post links CNN’s story. Not checked here.",
       "also": []
     }
   ]

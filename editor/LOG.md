@@ -9553,3 +9553,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list unchanged.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T14:40Z
+- Captures read: 1407Z on 12-01 (129 posts). Last read: 1407Z.
+- X's check: 1407Z 127 confirmed, 0 missing, 1 mismatched (not on the pulse, not cited). Earlier missing and mismatches unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 44 items (4 new, 4 dropped). New: Rockstar Games on GTA VI and the Players' Voice vote, Varun Mohan on the Antigravity terms update, tracewoodgrains on the FAA hiring settlement, CNN Breaking News on the UN report on Lebanon. Dropped: Open Source Intel earthquake post (nearly 36 hours old and small), Reuters AI listings, Reuters Amazon and Microsoft, Cointelegraph (all among the smallest). The build holds 3 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Disney's Gosling post (copy of the Star Wars account's post, already on the pulse); Haloti Ngata death post from MySportsUpdate (Rapoport's already holds it); DHSgov arrest post and knstories22 (private individual flags); Asra Nomani's post on bacha bazi (child sexual abuse topic, long, not researched); Estonia border (WarMonitor3, unchecked). For a story pass: UN report on Israel in Lebanon; India's Delimitation (Second) Bill passing the Lok Sabha (ANI); FAA settlement; Estonia border and Hormuz claims still unchecked.
+- Requests: none open; watch list 5 out, 4 in, plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
