@@ -9423,3 +9423,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 1 out, 1 in, plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T00:25Z
+- Captures read: 0007Z on 12-01 (135 posts). Last read: 0007Z.
+- X's check: 0007Z 131 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing 2127415882028831062 (2307Z, not on the pulse) and the older mismatches are unchanged. The build still warns about three older stories citing a missing or withheld post (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 37 items (3 new, 1 dropped). New: Anthropic's own post on its lattice cryptography papers (ai; its claims, attributed, with the Claude/Anthropic disclosure), Spotify on 2026 Wrapped (music), Pichai's reply on the Google lockdown (attached to Sweeney's item). Dropped: the Kobeissi claim post (now answered by Anthropic's own post). Curran line updated to point at Anthropic's account. The build holds 3 items off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: MidnightLeaksHQ "Trump declares war on the income tax" (aggregator, claim unconfirmed); DiscussingFilm Voltron and Polymarket Bluesky outage (aggregators); Juszczyk, Harry Styles balcony fall, Broncos coach death (private people). For a story pass: Anthropic lattice papers (check the papers and the outside cryptographers' statement), Google lockdown follow-up, the Trump income tax claim.
+- Requests: none added or removed; watch list 1 out, 3 in, plan rebuilt for 01Z.
+- Shipped: see report. The 2307Z deploy failed with a Cloudflare 503 (board #868); this ship also carries that commit.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
