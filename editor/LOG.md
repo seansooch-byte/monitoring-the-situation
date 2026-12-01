@@ -9523,3 +9523,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list unchanged, plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T10:20Z
+- Captures read: 1000Z on 12-01 (22 posts). Last read: 1000Z.
+- X's check: 1000Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing and mismatches unchanged; none on the pulse.
+- Pulse: 41 items (0 new, 1 dropped). Dropped for age (36 hours): BBC News (World) on the Delta flight video.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk Starlink schools post (no media description, point not clear, he holds places); Premier League and DiscussingFilm repeat posts (account already holds places); visegrad24 on Estonia border and Hormuz (unchecked, small); crypto posts from AshCrypto, cryptorover, Cointelegraph (small); Mario Nawfal arrest post (private individual flag, a child). For a story pass: Kim Jong Un in Beijing, Estonia closing its Russian border (visegrad24, unchecked), Hormuz missile claim, Israel election result (Osint613).
+- Requests: none open; watch list 6 out, 0 in (52 ids), plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
