@@ -9643,3 +9643,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 7 out, 4 in, plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T23:40Z
+- Captures read: 2306Z on 12-01 (104 posts). Last read: 2306Z.
+- X's check: 2306Z 104 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 44 items (0 new, 2 dropped). Dropped: Bull Theory on India's GDP (past 36 hours); Visegrad 24 on the Huang hearings (small, claims unchecked). The MeidasTouch Schumer item stays because a published story cites it. The build holds 2 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: NewsWire on the Schumer vote and the Ossoff abstention (the Van Hollen story already covers the vote); Kylian Mbappe's Spanish reply to La Razon (the post it answers is not captured, so the point is unclear); the Thousand Oaks flood clip and RT's shrimp clip (disaster and offbeat already shown); the Seahawks injured-reserve posts (sports already shown).
+- Requests: none filed or removed; watch list 2 out, plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

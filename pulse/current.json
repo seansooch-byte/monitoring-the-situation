@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T22:25:00Z",
-  "capture": "2026-12-01T2207Z",
+  "updated_at": "2026-12-01T23:35:00Z",
+  "capture": "2026-12-01T2306Z",
   "items": [
-    {
-      "id": "2127362989154271282",
-      "desk": "markets",
-      "line": "Bull Theory, a crypto and markets account, says India’s GDP grew 7.9% this quarter, beating expectations, and that India is growing nearly twice as fast as China. The two images are not described in the capture. Not checked here.",
-      "also": []
-    },
     {
       "id": "2127446558535028880",
       "desk": "science",
@@ -209,16 +203,6 @@
       "also": []
     },
     {
-      "id": "2127792320728743964",
-      "desk": "politics",
-      "line": "MeidasTouch, a progressive news and commentary account, says it is told that Chuck Schumer has been re-elected Senate Democratic leader. A story here has the vote and its sources."
-    },
-    {
-      "id": "2127789867232849920",
-      "desk": "business",
-      "line": "Visegrad 24, a news account, says Jensen Huang is testifying in closed House hearings after his reinstatement as Nvidia CEO, and lists what it calls quotes from his prepared statements, including that he does not believe the woman he had an affair with is a Chinese spy. Not checked here."
-    },
-    {
       "id": "2127788906246508897",
       "desk": "medicine",
       "line": "Sky News reports that the UK Health Security Agency has reported a small cluster of suspected and confirmed meningitis cases in south London. The post gives no further detail."
@@ -279,6 +263,11 @@
       "desk": "ideas",
       "line": "Pantone, the colour company, announces PANTONE 14-4812 Aqua Splash as its Color of the Year 2027, and describes it as a restorative blue-green inspired by open water.",
       "also": []
+    },
+    {
+      "id": "2127792320728743964",
+      "desk": "politics",
+      "line": "MeidasTouch, a progressive news and commentary account, says it is told that Chuck Schumer has been re-elected Senate Democratic leader. A story here has the vote and its sources."
     }
   ]
 }
