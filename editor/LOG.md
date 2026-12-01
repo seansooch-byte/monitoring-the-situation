@@ -9543,3 +9543,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 1 out, 4 in, plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T13:30Z
+- Captures read: 1208Z, 1307Z on 12-01 (48 and 102 posts). Last read: 1307Z.
+- X's check: 1208Z 45 confirmed, 0 missing, 2 mismatched (NFL 2127581729389187289, 2127588930015101236); 1307Z 93 confirmed, 0 missing, 4 mismatched (NFL 2127609012741116290, highup_ent 2127672002391732284, bts_bighit 2127719373037326404, Stray_Kids 2127719431967273412), 3 withheld (1602150042504204288, 1670904621106098177, 2127614215771095249). None on the pulse. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 44 items (1 new, 2 dropped, 1 swapped). Dropped for age (36 hours): Antonio Tabet on the repeat-the-letter-A chatbot video, AvengersUpdated on Thor and Cyclops. New: Bulvar Medya's copy of the A video (Turkish; the origin is aged out). Swapped: Fabrizio Romano's Gavi post for his larger Wilcox post (Manchester United). The build holds 6 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Broncos post on the death of coach Jamar Cain (names his wife and minor children); Natasha Awhad's NCP resignation (world full, not researched); Netflix Bridgerton Yule Log (entertainment full); Juszczyk and Emmanwori posts (comments about a player's wife). For a story pass: Hezbollah protests against a Lebanese cabinet decision (Osint613, unchecked); Nvidia and SpaceX space computer claim; Semafor on a possible US stake in Nvidia.
+- Requests: none filed or removed; watch list unchanged.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

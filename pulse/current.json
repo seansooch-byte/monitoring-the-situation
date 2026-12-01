@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T12:21:00Z",
-  "capture": "2026-12-01T1208Z",
+  "updated_at": "2026-12-01T13:19:17Z",
+  "capture": "2026-12-01T1307Z",
   "items": [
     {
       "id": "2127241745305882858",
@@ -82,22 +82,10 @@
       "also": []
     },
     {
-      "id": "2127204056686891244",
-      "desk": "ai",
-      "line": "Antonio Tabet, in Portuguese, says a woman asked a voice chatbot called \"Emma\" to repeat the letter A 100 times to test whether it was an AI, and that it broke down into bizarre sounds. The video is not described here. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127470300136964424",
       "desk": "ai",
       "also": [],
       "line": "Grok Build, an account for an xAI product, says that today Cursor becomes Grok Build and that it was rewritten from scratch and is 3 to 10 times faster. The post carries a video, which the capture does not describe. xAI makes Grok, which gathers this page’s posts. Not checked here."
-    },
-    {
-      "id": "2127208267428372922",
-      "desk": "entertainment",
-      "also": [],
-      "line": "AvengersUpdated, a fan news account, posts what it calls a new look at Thor, Cyclops and Gambit against the Sentinels in “Avengers: Doomsday”. The clip is about three seconds long and the capture does not describe it. Not checked here."
     },
     {
       "id": "2127373253391839596",
@@ -228,9 +216,9 @@
       "also": []
     },
     {
-      "id": "2127650149891740037",
+      "id": "2127737891652825152",
       "desk": "sports",
-      "line": "Fabrizio Romano, a football transfer reporter, quotes Barcelona midfielder Gavi as saying he will always be a Barça fan for his whole life. He says he became a fan watching the Barça of Xavi and Iniesta. Not checked here.",
+      "line": "Fabrizio Romano, a football transfer reporter, says Manchester United and director Jason Wilcox have parted ways with immediate effect, and that Wilcox had been under scrutiny for several weeks. He credits reporter Nathan Salt. Not checked here.",
       "also": []
     },
     {
@@ -275,6 +263,12 @@
       "id": "2127702684379586960",
       "desk": "offbeat",
       "line": "Science Girl posts a video and says a sheepdog rounds up a flock in under two minutes. The video has no description. Not checked here."
+    },
+    {
+      "id": "2127326405436559659",
+      "desk": "ai",
+      "line": "Bulvar Medya posts, in Turkish, an 80-second video and says an AI that was asked to repeat the letter A 100 times broke down. The video is not described in the capture. Not checked here.",
+      "also": []
     }
   ]
 }
