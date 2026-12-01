@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T01:24:00Z",
-  "capture": "2026-12-01T0107Z",
+  "updated_at": "2026-12-01T02:30:00Z",
+  "capture": "2026-12-01T0207Z",
   "items": [
     {
       "id": "2127108490225475952",
@@ -249,6 +249,36 @@
       "id": "2127068733994602764",
       "desk": "sports",
       "line": "Fotbollskanalen, a Swedish football outlet, posts in Swedish a 21-second highlights video and says IK Sirius has won its first Swedish championship, after the last round of the Allsvenskan.",
+      "also": []
+    },
+    {
+      "id": "2127542852108341283",
+      "desk": "world",
+      "line": "EricLDaugh posts a clip of Treasury Secretary Scott Bessent saying that Bank Sepah, an Iranian state-owned bank, has collapsed in the UK under sanctions and that more is coming. The post and the quote are Bessent and the poster speaking; I could not confirm the claim outside X. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127405034887626869",
+      "desk": "tech",
+      "line": "GuntherEagleman says SpaceX is demanding a retraction and apology from the Washington Post over its report that Iran used Starlink to attack American troops. The post says SpaceX denies it and the Pentagon has no record of the report, and that the Post stands by its story. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127551838623031703",
+      "desk": "medicine",
+      "line": "Health Secretary Robert F. Kennedy Jr. announces that Dr. Sara Brenner will soon become Acting Commissioner of the FDA, with Dr. Jeff Vacirca joining early next year as Deputy Commissioner for Drugs. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127578427347935430",
+      "desk": "world",
+      "line": "Reuters reports that protesters gathered in a main square in Barcelona after the People's Party won Spain's election and Vox surged. Reuters says they objected to possible rollbacks of social and migration rights.",
+      "also": []
+    },
+    {
+      "id": "2127580978201629081",
+      "desk": "tech",
+      "line": "Reuters reports, citing sources, that Amazon and Microsoft cloud units will fall under new gatekeeper rules for big tech. The post gives only the headline; the details are not checked here.",
       "also": []
     }
   ]

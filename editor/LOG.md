@@ -9443,3 +9443,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: removed all 8 open requests (r-2026-11-28-01 to -05, r-2026-11-29-01, -02, r-2026-11-30-02), each answered in a capture; none added. Watch list 0 out, 2 in, plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T02:30Z
+- Captures read: 0207Z on 12-01 (57 posts). Last read: 0207Z.
+- X's check: 0207Z 51 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing 2127415882028831062 and the older mismatches are unchanged. The build still warns about three older stories citing a missing or withheld post (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 44 items listed (5 new, 0 dropped). New: EricLDaugh on Bessent and Bank Sepah (world, unchecked), GuntherEagleman on SpaceX and the Washington Post (tech, unchecked), Kennedy on the FDA acting commissioner (medicine), Reuters on the Barcelona protest (world), Reuters on cloud units and gatekeeper rules (tech). The build holds 5 items off the front under the one-account rule.
+- Added: none. Updated: none. Story pass, but web search returned nothing current to confirm any of the new events, so no story was written.
+- Left out: Trier market arrest (names a private person; search found nothing); Haloti Ngata death (search found no report); Suno challenge (no story); Hugh Hefner/Epstein claim (unconfirmed, sexual); Trump Media bitcoin sale (unconfirmed). For the next story pass: Bank Sepah (Treasury/UK), SpaceX vs Washington Post, FDA leadership change (HHS), Spain election result and Barcelona protest (update the live election story), Ngata.
+- Requests: none open; watch list 5 in, plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: the web search tool returns mostly old results, which limits story research. Nothing else.
