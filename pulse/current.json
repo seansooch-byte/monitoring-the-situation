@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T02:30:00Z",
-  "capture": "2026-12-01T0207Z",
+  "updated_at": "2026-12-01T03:30:00Z",
+  "capture": "2026-12-01T0300Z",
   "items": [
     {
       "id": "2127108490225475952",
@@ -24,14 +24,6 @@
       ]
     },
     {
-      "id": "2127041347140112509",
-      "desk": "politics",
-      "also": [
-        "2127083559101853960"
-      ],
-      "line": "Sean Parnell says \"the Department\" has no record of a Central Command report \"on this subject\" and told the Washington Post so before it published. SpaceX, in an attached post, says a Post story is false, says it has no evidence Starlink was used by Iranian forces, and asks for a retraction. Not checked here."
-    },
-    {
       "id": "2127092153419780241",
       "desk": "sports",
       "also": [
@@ -46,21 +38,9 @@
       "also": []
     },
     {
-      "id": "2127053446708691197",
-      "desk": "world",
-      "line": "Salvadoran President Nayib Bukele posts a 102-second video with text in Haitian Creole. It appears to address armed gangs in Haiti, and mentions technicians he wants returned alive. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127147134126608567",
       "desk": "politics",
       "line": "The Spectator Index, an account that posts breaking news, says Spain’s Socialist prime minister Pedro Sánchez loses office after an election defeat. Reports on 30 November say he resigned as Socialist leader and stays acting prime minister. See the story on Spain’s election.",
-      "also": []
-    },
-    {
-      "id": "2127039993659142510",
-      "desk": "business",
-      "line": "Forbes says 30 people from its 30 Under 30 lists have been charged with crimes, from crypto cons to identity theft. The post links to its list and does not name them. Not checked here.",
       "also": []
     },
     {
@@ -280,6 +260,14 @@
       "desk": "tech",
       "line": "Reuters reports, citing sources, that Amazon and Microsoft cloud units will fall under new gatekeeper rules for big tech. The post gives only the headline; the details are not checked here.",
       "also": []
+    },
+    {
+      "id": "2127589652513133005",
+      "desk": "sports",
+      "line": "Ian Rapoport links a full story on the death of former NFL defensive tackle Haloti Ngata. Adam Schefter, attached, reports that Ngata died Monday at 42, according to his agent. Not checked here.",
+      "also": [
+        "2127589402922602813"
+      ]
     }
   ]
 }

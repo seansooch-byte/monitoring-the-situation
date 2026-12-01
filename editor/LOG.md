@@ -9453,3 +9453,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 5 in, plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: the web search tool returns mostly old results, which limits story research. Nothing else.
+
+## 2026-12-01T03:35Z
+- Captures read: 0300Z on 12-01 (95 posts). Last read: 0300Z.
+- X's check: 0300Z 84 confirmed, 0 missing, 3 mismatched (2127581852580118783, 2127583177174884583, 2127594768712573139, all NFL, stray character in the text; none on the pulse), 0 withheld. Earlier missing 2127415882028831062 and the older mismatches are unchanged. The build still warns about three older stories citing a missing or withheld post (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 42 items (1 new, 3 dropped). New: Rapoport on the death of Haloti Ngata, with Schefter's post attached (sports; reported and attributed, not checked here). Dropped for age: Forbes, Parnell, Bukele. The build holds 5 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: CNN on Anthropic pausing general release of new models (ai already holds its places; involves Anthropic, so a line would need the disclosure); Kimbal Musk quote (small); Melania Christmas tree, Gypsy Rose (point or sourcing thin). For a story pass: the Amodei essay and the pause (check the essay), Ngata (confirm outside X), Bank Sepah, SpaceX vs Washington Post.
+- Requests: none open; watch list 3 out, 2 in, plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
