@@ -9493,3 +9493,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 3 in, 5 out, plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T07:15Z
+- Captures read: 0659Z on 12-01 (26 posts). Last read: 0659Z.
+- X's check: 0659Z 25 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing and mismatches unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 45 items (2 new, 1 dropped). New: Fabrizio Romano quoting Gavi on Barça (sports), Mario Nawfal on a GTA 6 video (gaming, video not described, unchecked). Dropped for age: Fabrizio's Premier League VAR post. The build holds 8 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Steph Curry with his children, Ronaldo with his son, Reggie Absolom (minors); Daigneault roommate (private person); Ngata tributes (Rapoport holds the place); Chuba Hubbard and Panthers (sports full); Netflix post (older than 36 hours); IGN, PopCrave, Billboard, Mario fuel-tank clip, cb_doge USAID Haiti (small or point not clear). For a story pass: Ngata death.
+- Requests: none open; watch list 2 in, 2 out, plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

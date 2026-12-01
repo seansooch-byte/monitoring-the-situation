@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T06:40:00Z",
-  "capture": "2026-12-01T0603Z",
+  "updated_at": "2026-12-01T07:15:00Z",
+  "capture": "2026-12-01T0659Z",
   "items": [
     {
       "id": "2127127873802911864",
@@ -52,12 +52,6 @@
       "desk": "gaming",
       "line": "Culture Crave, a pop culture account, says a senior cinematic designer at CD Projekt Red is in \"disbelief\" at how complex and advanced Grand Theft Auto 6 is. It quotes him calling it a \"very humbling and eye opening experience\" and \"like looking into the future of gamedev\". Not checked here.",
       "also": []
-    },
-    {
-      "id": "2127115052696195224",
-      "desk": "sports",
-      "also": [],
-      "line": "Fabrizio Romano, a football transfer reporter, says a Premier League statement shows the referee and the VAR official both called for no penalty. He quotes the referee as saying \"I don't think it's deliberate\". The post does not name the match."
     },
     {
       "id": "2127331841178751456",
@@ -273,6 +267,18 @@
       "id": "2127631975569903791",
       "desk": "business",
       "line": "jukan05 says the Financial Times reports OpenAI is struggling to raise $20 billion, and asks who Sam Altman will turn to next. The reporting has not been checked here.",
+      "also": []
+    },
+    {
+      "id": "2127650149891740037",
+      "desk": "sports",
+      "line": "Fabrizio Romano, a football transfer reporter, quotes Barcelona midfielder Gavi as saying he will always be a Barça fan for his whole life. He says he became a fan watching the Barça of Xavi and Iniesta. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127566477041484100",
+      "desk": "gaming",
+      "line": "Mario Nawfal, a news and viral-video account, posts a video and says Grand Theft Auto 6 is very realistic, crediting a writer called Sol. The video is not described in the capture. Not checked here.",
       "also": []
     }
   ]
