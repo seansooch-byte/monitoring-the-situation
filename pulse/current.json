@@ -1,27 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T03:30:00Z",
-  "capture": "2026-12-01T0300Z",
+  "updated_at": "2026-12-01T04:35:00Z",
+  "capture": "2026-12-01T0407Z",
   "items": [
     {
       "id": "2127108490225475952",
       "desk": "defense",
       "line": "Clash Report, a news account, says Ukraine's Air Force has released its first official video of the Saab 340 radar plane donated by Sweden, and that Swedish Gripen fighters are due to arrive from early 2027. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2127061613651915028",
-      "desk": "science",
-      "line": "NASA says it is sending science, supplies and holiday cookies to the space station on Northrop Grumman's Cygnus XL cargo spacecraft, with liftoff scheduled for 10:47 a.m. ET (1547 UTC).",
-      "also": []
-    },
-    {
-      "id": "2127062347877355599",
-      "desk": "sports",
-      "line": "Jordan Schultz, a sports reporter, posts his reporting on Aaron Rodgers and Mike McCarthy, citing more than 15 sources. He says Rodgers spent weeks telling McCarthy things had to change, and lists habits including being late and dozing off. The post is cut off. Not checked here.",
-      "also": [
-        "2127018403151945894"
-      ]
     },
     {
       "id": "2127092153419780241",
@@ -62,12 +48,6 @@
       "also": [
         "2127242966968442904"
       ]
-    },
-    {
-      "id": "2127071288443244762",
-      "desk": "science",
-      "line": "SpaceX says Cygnus XL has separated from its Falcon 9 and is expected to reach the International Space Station for capture on Tuesday, December 1 at 2:35 a.m. ET.",
-      "also": []
     },
     {
       "id": "2127134211010142398",
@@ -226,12 +206,6 @@
       "also": []
     },
     {
-      "id": "2127068733994602764",
-      "desk": "sports",
-      "line": "Fotbollskanalen, a Swedish football outlet, posts in Swedish a 21-second highlights video and says IK Sirius has won its first Swedish championship, after the last round of the Allsvenskan.",
-      "also": []
-    },
-    {
       "id": "2127542852108341283",
       "desk": "world",
       "line": "EricLDaugh posts a clip of Treasury Secretary Scott Bessent saying that Bank Sepah, an Iranian state-owned bank, has collapsed in the UK under sanctions and that more is coming. The post and the quote are Bessent and the poster speaking; I could not confirm the claim outside X. Not checked here.",
@@ -268,6 +242,48 @@
       "also": [
         "2127589402922602813"
       ]
+    },
+    {
+      "id": "2127448738801303697",
+      "desk": "medicine",
+      "line": "COVID19_disease, an account that posts about the pandemic, says a man in Wuhan began to feel ill seven years ago today and became the first confirmed case of COVID-19. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127492784877715604",
+      "desk": "world",
+      "line": "Representative Pramila Jayapal says people in South Sudan lack antibiotics, running water and aspirin, and that mothers and children are dying, because Musk and Republicans cut humanitarian aid and USAID. She calls for the funds to be restored. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127482061002797276",
+      "desk": "world",
+      "line": "Nigeria's electoral commission, INEC, says it takes strong exception to presidential candidate Peter Obi calling its chairman a \"master rigger\". It cites its record on 20 elections and sets the presidential vote for 16 January 2027. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127466889102369017",
+      "desk": "tech",
+      "line": "Polymarket, a prediction market account, says Bluesky is having a major outage that affects dozens of users. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127522403723153419",
+      "desk": "markets",
+      "line": "Polymarket, a prediction market account, says Nvidia has announced a \"massive\" AI build-out in Israel, committing more than 200,000 Blackwell and Rubin GPUs. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127522230670340272",
+      "desk": "music",
+      "line": "PopBase, a pop culture account, says HITS Daily Double reports industry rumors of a new Taylor Swift tour in 2028. This is a rumor. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127500145604338031",
+      "desk": "justice",
+      "line": "BBC News says Rihanna has spoken for the first time about the \"terrifying\" drive-by shooting at her home. The linked BBC story is titled \"Rihanna speaks out about shooting at her home in first comments\".",
+      "also": []
     }
   ]
 }

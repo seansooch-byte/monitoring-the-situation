@@ -9463,3 +9463,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 3 out, 2 in, plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T04:35Z
+- Captures read: 0407Z on 12-01 (128 posts). Last read: 0407Z.
+- X's check: 0407Z 124 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and the missing 2127415882028831062 are unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 45 items (7 new, 4 dropped). New: COVID19_disease on the first case (medicine), Jayapal on South Sudan aid (world), INEC on Obi (world), Polymarket on the Bluesky outage (tech) and on Nvidia in Israel (markets), PopBase on the Swift tour rumor (music), BBC on Rihanna (justice). Dropped for age: NASA Cygnus XL, Schultz on Rodgers, SpaceX Cygnus separation, Sirius. The build holds 8 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Lil Baby arrest clip (crude quoted speech, nothing confirmed); Jamar Cain death, Juszczyk, Harry Styles balcony (private people); Bulvarpress Turkish clip, Haaland, Musk one-liners (point not clear); DiscussingFilm Starfighter, Voltron, Best Buy (aggregator or small); Kobeissi, CNN and Sacks on Anthropic (would need the disclosure; ai already full). For a story pass: Anthropic lattice papers and the pause, USAID claims wave, Nvidia Israel, Ngata, INEC and Obi.
+- Requests: none open; watch list 6 out, 8 in, plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
