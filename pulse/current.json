@@ -1,22 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T05:35:00Z",
-  "capture": "2026-12-01T0500Z",
+  "updated_at": "2026-12-01T06:40:00Z",
+  "capture": "2026-12-01T0603Z",
   "items": [
-    {
-      "id": "2127108490225475952",
-      "desk": "defense",
-      "line": "Clash Report, a news account, says Ukraine's Air Force has released its first official video of the Saab 340 radar plane donated by Sweden, and that Swedish Gripen fighters are due to arrive from early 2027. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127092153419780241",
-      "desk": "sports",
-      "also": [
-        "2127094100838998406"
-      ],
-      "line": "Formula 1's official account says Kimi Antonelli wins the Qatar Grand Prix. In an attached post it calls it win number 10 of the season for him."
-    },
     {
       "id": "2127127873802911864",
       "desk": "ai",
@@ -68,12 +54,6 @@
       "also": []
     },
     {
-      "id": "2127097786118414482",
-      "desk": "gaming",
-      "also": [],
-      "line": "GTAVI_Countdown, a GTA 6 fan account, posts a two-minute video it says shows a new method to lose the police after a robbery in GTA 6, inspired by the film The Place Beyond the Pines. It credits a Reddit user. Not checked here."
-    },
-    {
       "id": "2127115052696195224",
       "desk": "sports",
       "also": [],
@@ -84,12 +64,6 @@
       "desk": "markets",
       "also": [],
       "line": "Reuters reports that listings of giant AI companies are undercutting a key source of support for US stocks. I could see only the headline and not the article."
-    },
-    {
-      "id": "2127330564751409491",
-      "desk": "medicine",
-      "also": [],
-      "line": "Reuters reports that health workers in the Democratic Republic of Congo say the psychological toll of Ebola can overwhelm patients already struggling with physical symptoms. Reuters calls this the largest and deadliest Ebola outbreak on record there."
     },
     {
       "id": "2127305184238096428",
@@ -198,12 +172,6 @@
       "also": []
     },
     {
-      "id": "2127405034887626869",
-      "desk": "tech",
-      "line": "GuntherEagleman says SpaceX is demanding a retraction and apology from the Washington Post over its report that Iran used Starlink to attack American troops. The post says SpaceX denies it and the Pentagon has no record of the report, and that the Post stands by its story. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127551838623031703",
       "desk": "medicine",
       "line": "Health Secretary Robert F. Kennedy Jr. announces that Dr. Sara Brenner will soon become Acting Commissioner of the FDA, with Dr. Jeff Vacirca joining early next year as Deputy Commissioner for Drugs. Not checked here.",
@@ -287,6 +255,24 @@
       "id": "2127429111945785626",
       "desk": "entertainment",
       "line": "DiscussingFilm, a film news account, says a giant sandworm has been placed on top of a KFC in Los Angeles to promote Dune: Part 3. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127631207278264579",
+      "desk": "science",
+      "line": "rawsalerts, a news-alert account, posts that scientists have discovered mile-wide underground tunnels on the Moon. The post names no study or source. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127621430355349548",
+      "desk": "business",
+      "line": "Cointelegraph, a crypto news outlet, says Bloomberg reports that Nvidia CEO Jensen Huang will not face House Intelligence Committee members at his closed-door hearing this week. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127631975569903791",
+      "desk": "business",
+      "line": "jukan05 says the Financial Times reports OpenAI is struggling to raise $20 billion, and asks who Sam Altman will turn to next. The reporting has not been checked here.",
       "also": []
     }
   ]

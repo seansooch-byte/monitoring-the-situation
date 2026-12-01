@@ -9483,3 +9483,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 3 in, 4 out, plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T06:45Z
+- Captures read: 0603Z on 12-01 (19 posts). Last read: 0603Z.
+- X's check: 0603Z 19 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing and mismatches unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 44 items (3 new, 5 dropped). New: rawsalerts on Moon tunnels (science, no source named, unchecked), Cointelegraph on the Huang hearing (business), jukan05 on OpenAI fundraising (business, FT claim attributed). Dropped for age or size: GTA VI countdown, F1, clashreport, Gunther Eagleman, a Reuters medicine post. The build holds 8 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Reuters on the encryption claim and Nvidia (Reuters already holds places); Rashida Jones and Variety posts (small, DiscussingFilm holds its place); Bluesky outage by rawsalerts (Polymarket covers it); Russia nuclear manual (small, rawsalerts holds a place); Bitcoin month and ETF outflows (small); cb_doge USAID Haiti (figures cut off, unchecked). For a story pass: Canada network intrusion (unusual_whales, AI-enabled hacking claim), Apple v OpenAI trade secrets, Varsho deal, USAID claims wave.
+- Requests: none open; watch list 3 in, 5 out, plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
