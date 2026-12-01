@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T00:20:59Z",
-  "capture": "2026-12-01T0007Z",
+  "updated_at": "2026-12-01T01:24:00Z",
+  "capture": "2026-12-01T0107Z",
   "items": [
     {
       "id": "2127108490225475952",
@@ -238,6 +238,18 @@
       "desk": "music",
       "also": [],
       "line": "Spotify says 2026 Wrapped drops soon. The post carries five images without descriptions."
+    },
+    {
+      "id": "2127075274085007580",
+      "desk": "politics",
+      "line": "Katie Miller posts a 39-second video with a caption in quotation marks that says USAID work is something to be proud of and lists cuts, including $10 million for male circumcisions in Mozambique. The caption does not say who is speaking. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127068733994602764",
+      "desk": "sports",
+      "line": "Fotbollskanalen, a Swedish football outlet, posts in Swedish a 21-second highlights video and says IK Sirius has won its first Swedish championship, after the last round of the Allsvenskan.",
+      "also": []
     }
   ]
 }

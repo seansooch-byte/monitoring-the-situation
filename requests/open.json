@@ -1,54 +1,5 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-11-30T23:25:02Z",
-  "requests": [
-    {
-      "id": "r-2026-11-28-01",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from the Israeli military (IDF), COGAT or Israeli officials about the 27 November strike on a Doctors Without Borders (MSF) clinic in Gaza City, and any posts from independent outlets or Gaza officials describing the two men killed."
-    },
-    {
-      "id": "r-2026-11-28-02",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from the US Air Force, the Pentagon or Cyber Command responding to the Reuters report of a breach of the Cloud One platform."
-    },
-    {
-      "id": "r-2026-11-28-03",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from Quebec or Canadian officials, and from groups that challenged Bill 21, reacting to the 27 November Supreme Court of Canada ruling."
-    },
-    {
-      "id": "r-2026-11-28-04",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts defending Gavin Newsom's commutation of 548 California death sentences, from his office, from death penalty opponents or from his supporters, since 20 November."
-    },
-    {
-      "id": "r-2026-11-28-05",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from Netanyahu, Gadi Eisenkot or their parties about the 28 November rotation offer and the Sunday meeting, and any posts from the USGS or Caltech about the Manhattan Beach earthquake."
-    },
-    {
-      "id": "r-2026-11-29-01",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from the Anti-Defamation League, the Orthodox Union, the IMEU Policy Project or NBC about the NBC ad on US aid to Israel that aired during the SNL Thanksgiving special and will not be rerun."
-    },
-    {
-      "id": "r-2026-11-29-02",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from Anthropic, Take-Two, Rockstar or GitHub about the takedown of 3,007 GTA 6 PC port repositories, and posts showing the frame rate of the builds."
-    },
-    {
-      "id": "r-2026-11-30-02",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from Google or Google staff about the Google account suspensions and the SMS verification change due 1 December, and posts from public figures or companies (not private individuals) reporting other suspensions since 28 November."
-    }
-  ]
+  "updated_at": "2026-12-01T01:30:00Z",
+  "requests": []
 }

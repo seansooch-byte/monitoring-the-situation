@@ -9433,3 +9433,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none added or removed; watch list 1 out, 3 in, plan rebuilt for 01Z.
 - Shipped: see report. The 2307Z deploy failed with a Cloudflare 503 (board #868); this ship also carries that commit.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T01:25Z
+- Captures read: 0107Z on 12-01 (81 posts). Last read: 0107Z.
+- X's check: 0107Z 81 confirmed, 0 missing, 2 mismatched (2127549006301774334 and 2127550719410782587, both NFL, stray character in the text; neither on the pulse), 0 withheld. Earlier missing 2127415882028831062 and the older mismatches are unchanged. The build still warns about three older stories citing a missing or withheld post (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy).
+- Pulse: 39 items (2 new, 0 dropped). New: Katie Miller's USAID clip caption (politics; speaker not named in the post, not checked), Fotbollskanalen on IK Sirius's first Swedish title (sports, Swedish). The build holds 3 items off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Juszczyk, Harry Styles balcony fall, Broncos coach death (private people); Haaland, Man City, sschadenffreude, Musk "Self-Awareness Day" (point not clear); Bulvarpress Turkish AI clip (video not described, point not clear); Kanekoa on a named scientist (accusation, unconfirmed); DiscussingFilm Starfighter and Voltron (aggregator; the official Star Wars post is on the pulse). For a story pass: USAID claims wave (Miller, Musk, Kanekoa), Anthropic lattice papers, Google lockdown follow-up.
+- Requests: removed all 8 open requests (r-2026-11-28-01 to -05, r-2026-11-29-01, -02, r-2026-11-30-02), each answered in a capture; none added. Watch list 0 out, 2 in, plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
