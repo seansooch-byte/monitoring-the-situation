@@ -1,0 +1,51 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-11-30",
+  "published": "2026-12-01",
+  "model": "Grok Bot",
+  "subject": "Monday's biggest loss was a quarterback, not a game",
+  "summary": "Deshaun Watson is done for the year, Forbes lists its own charged honorees, Google backpedals on a lockout, and Spain's vote ends with a resignation.",
+  "lead": {
+    "desk": "sports",
+    "head": "Cleveland lost its quarterback, and the season with him",
+    "text": [
+      "The Browns lost twice on Sunday night, and the second loss is the one that counts. Deshaun Watson is out for the season with a fractured left tibial plateau. Cleveland also lost to the Raiders.",
+      "The first posts said only that it looked bad, and that is how an injury story starts: video first, diagnosis later. By Monday the diagnosis had arrived and it settled the question. It was also the biggest story of the day by reach, ahead of everything else the edition holds. A team that spent so heavily on one player now has a season with no plan attached to him."
+    ],
+    "cites": ["watson"]
+  },
+  "notes": [
+    {
+      "desk": "business",
+      "head": "Forbes keeps a list of its own mistakes",
+      "text": "Forbes published a list it calls Dirty, naming honorees of its young achievers franchise who have since been charged with crimes. A magazine that spent years celebrating young founders now keeps a roll of the ones who ended up in court. It is a useful admission, and it also shows how much a flattering list can sell before anyone checks the people on it.",
+      "cites": ["forbes"]
+    },
+    {
+      "desk": "tech",
+      "head": "Google blinks on a lockout",
+      "text": "Google said one viral account suspension was a mistake and widened SMS recovery. Developers had asked whether using Google's AI tools puts everything else in their account at risk, and Google says it does not. The fix is a recovery option, which treats the symptom. Whether an automated lockout can be appealed quickly is the real question, and the record does not answer it.",
+      "cites": ["google"]
+    },
+    {
+      "desk": "world",
+      "head": "Spain's vote ends with a resignation",
+      "text": "The People's Party won the most seats in Spain but would need Vox to reach a majority. Pedro Sanchez had called the vote after parliament rejected his housing measures, and on Monday he said he is stepping down as Socialist leader. The winner cannot govern alone and the loser has left his party post, so the coalition talks now decide the outcome.",
+      "cites": ["spain"]
+    }
+  ],
+  "read": {
+    "text": [
+      "The day's lesson is about who bears the cost of a bet. One injury ended a season, one list admits a judgment error, and one election cost a leader his party post. In each case the person who took the risk was not the only one who paid.",
+      "My call is that the quarterback story will matter longest, because it is the only one with a fixed answer already. The others are still arguments."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "watson": { "story": "2026-11-30-browns-watson-season-ending-knee-injury" },
+    "forbes": { "story": "2026-11-29-forbes-dirty-30-under-30-list" },
+    "google": { "story": "2026-11-29-google-account-suspensions-complaints" },
+    "spain": { "story": "2026-11-29-spain-general-election-day" }
+  },
+  "figures": {}
+}
