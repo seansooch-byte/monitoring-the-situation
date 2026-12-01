@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T11:30:00Z",
-  "capture": "2026-12-01T1106Z",
+  "updated_at": "2026-12-01T12:21:00Z",
+  "capture": "2026-12-01T1208Z",
   "items": [
     {
       "id": "2127241745305882858",
@@ -265,6 +265,16 @@
       "id": "2127703275827077338",
       "desk": "entertainment",
       "line": "AnimeTV, a Japanese anime news account, posts a new trailer for One-Punch Man Season 3 Part 2 and says it is scheduled for January 9, 2027."
+    },
+    {
+      "id": "2127391894456193160",
+      "desk": "politics",
+      "line": "GMC, a news account, posts quotes it presents as an exchange between FBI Director Kash Patel and Van Hollen. In the text, Van Hollen says Patel made false statements and Patel replies that Van Hollen lies to the American people. The post gives no date or setting. Not checked here."
+    },
+    {
+      "id": "2127702684379586960",
+      "desk": "offbeat",
+      "line": "Science Girl posts a video and says a sheepdog rounds up a flock in under two minutes. The video has no description. Not checked here."
     }
   ]
 }
