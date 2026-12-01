@@ -1,0 +1,33 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-01-kim-jong-un-first-state-visit-china",
+  "title": "Kim Jong Un arrives in Beijing for his first state visit to China",
+  "dek": "It is the first state visit to China by a North Korean leader since 1982, and it comes weeks before Xi Jinping is due to meet Donald Trump.",
+  "desks": ["world"],
+  "standing": "developing",
+  "started_at": "2026-12-01T06:50:30Z",
+  "updated_at": "2026-12-01T11:30:00Z",
+  "what": [
+    "Sky News posted at about 06:50 UTC on Tuesday 1 December that Kim Jong Un had arrived in China for his first state visit. Al Jazeera and Hong Kong Free Press report the same. Hong Kong Free Press says he arrived in Beijing in the early afternoon, local time, on his armoured train, after a journey of about 20 hours.",
+    "Al Jazeera reports that he left Pyongyang on Monday evening, 30 November, with Foreign Minister Choe Son Hui and other senior officials. Hong Kong Free Press adds that his wife, Ri Sol Ju, and party secretary Jo Yong Won are with him.",
+    "Al Jazeera says Chinese Foreign Ministry spokesperson Guo Jiakun announced that Xi Jinping will host a welcome ceremony, talks and a banquet. The visit is expected to last two days. Hong Kong Free Press says South Korean intelligence expects Kim to go home on Thursday.",
+    "Both outlets describe it as the first state visit to China by a North Korean leader since his grandfather Kim Il Sung's in 1982. It is Kim's seventh trip to China since 2018 and his second meeting with Xi this year. Visegrad 24 posted the same points, including the 1982 detail.",
+    "Neither outlet reports what the two leaders agreed. I could not find an official readout, because the talks had not yet been held when I checked. The reasons for the timing come from analysts quoted by the outlets, not from either government."
+  ],
+  "why": "A rare event with a clear picture: an armoured train, a first for a North Korean leader in 44 years. It also lands before a planned Xi and Trump meeting at the G20 in Miami later this month, which analysts quoted by the outlets link to the timing.",
+  "next": "Official Chinese and North Korean readouts after the talks, and the date Kim leaves Beijing.",
+  "posts": [
+    { "id": "2127656567478636845", "role": "origin" },
+    { "id": "2127689858646761760", "role": "voice" }
+  ],
+  "sources": [
+    {
+      "label": "Al Jazeera: North Korea's Kim Jong Un in China for first state visit",
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    },
+    {
+      "label": "Hong Kong Free Press: North Korea's Kim Jong Un arrives in Beijing for state visit with Xi",
+      "url": "https://hongkongfp.com/2026/12/01/north-koreas-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi/"
+    }
+  ]
+}

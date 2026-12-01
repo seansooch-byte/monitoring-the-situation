@@ -9533,3 +9533,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none open; watch list 6 out, 0 in (52 ids), plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T11:35Z
+- Captures read: 1106Z on 12-01 (23 posts). Last read: 1106Z.
+- X's check: 1106Z 23 confirmed, 0 missing, 1 mismatched (F1 pit stop post 2127370895840641403, whitespace-only text difference; not cited). Earlier missing and mismatches unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post.
+- Pulse: 43 items (3 new, 1 dropped for age: WatcherGuru on the RSA claim, 2127171763662639494). New: Osint613 on Israel's deadlocked election, Billboard on The Strokes, AnimeTV on One-Punch Man. The build holds 6 posts off the front under the one-account rule.
+- Added: 2026-12-01-kim-jong-un-first-state-visit-china (world). Updated: 2026-11-28-netanyahu-offers-eisenkot-first-turn (reported plan for a 2 December vote, with a correction line).
+- Left out: Channel 4 Huw Edwards documentary post (sensitive, not researched); NCP resignation post (not researched); Mario Nawfal arrest posts (private individual flag); F1 pit stop post (mismatch). For a story pass: whether the 2 December Israeli government vote happens; Estonia border and Hormuz claims still unchecked.
+- Requests: none open; watch list 1 out, 4 in, plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T10:20:00Z",
-  "capture": "2026-12-01T1000Z",
+  "updated_at": "2026-12-01T11:30:00Z",
+  "capture": "2026-12-01T1106Z",
   "items": [
-    {
-      "id": "2127171763662639494",
-      "desk": "ai",
-      "line": "WatcherGuru, a markets and news account, says Elon Musk says he heard a leading AI lab cracked RSA-2048 encryption. xAI, the company behind Grok, which gathers this page's posts, is Musk's. Nothing here confirms the claim. Not checked here.",
-      "also": []
-    },
     {
       "id": "2127241745305882858",
       "desk": "disaster",
@@ -256,6 +250,21 @@
       "desk": "world",
       "line": "Sky News reports that Kim Jong Un has arrived in China for his first state visit. The post gives no further detail. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2127692457999564900",
+      "desk": "world",
+      "line": "Open Source Intel, a news account, posts a breakdown of Israel’s deadlocked election and says Gadi Eisenkot’s camp aims to have a government sworn in on 2 December, with a vote not yet confirmed. It argues a minority government could pass with Ra’am voting yes and the Joint List abstaining. Not checked here."
+    },
+    {
+      "id": "2127689592757195260",
+      "desk": "music",
+      "line": "Billboard reports that The Strokes have announced two UK headline shows for summer 2027."
+    },
+    {
+      "id": "2127703275827077338",
+      "desk": "entertainment",
+      "line": "AnimeTV, a Japanese anime news account, posts a new trailer for One-Punch Man Season 3 Part 2 and says it is scheduled for January 9, 2027."
     }
   ]
 }
