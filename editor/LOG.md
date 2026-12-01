@@ -9613,3 +9613,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out, 1 in, plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-01T20:25Z
+- Captures read: 2001Z on 12-01 (66 posts). Last read: 2001Z.
+- X's check: 2001Z 66 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 45 items (2 new, 1 dropped). New: Kalshi on an alcohol and death-rate study (medicine; the post names no study, so "Not checked here."); RT on a Houthi sniper clip (defense, which had no item). Dropped: Mario Nawfal on the Trump-Eisenkot call (smallest). The build holds 2 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Kanekoa on the Washington Post Iran-Starlink story (attacks a named reporter, involves SpaceX, claims I cannot check); MySportsUpdate on Lamar Jackson's thumb and atrupar on the Aliyev rug (desks already shown); WORLDSTAR Los Angeles flooding (media only, small); the Kalshi replies and mattvanswol (private individual flags). For a story pass: the alcohol study if a primary source is found; the Washington Post and SpaceX Starlink dispute.
+- Requests: none filed or removed; watch list 1 out, 2 in, plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

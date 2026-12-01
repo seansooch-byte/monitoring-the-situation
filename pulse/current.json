@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T19:15:00Z",
-  "capture": "2026-12-01T1859Z",
+  "updated_at": "2026-12-01T20:25:00Z",
+  "capture": "2026-12-01T2001Z",
   "items": [
     {
       "id": "2127362989154271282",
@@ -239,11 +239,6 @@
       "line": "Visegrad 24, a news account, says Jensen Huang is testifying in closed House hearings after his reinstatement as Nvidia CEO, and lists what it calls quotes from his prepared statements, including that he does not believe the woman he had an affair with is a Chinese spy. Not checked here."
     },
     {
-      "id": "2127768687855686095",
-      "desk": "world",
-      "line": "Mario Nawfal, a news and viral-video account, says, citing Axios reporter Barak Ravid, that Trump and Gadi Eisenkot spoke by phone for ten minutes and that Trump called him \"a good man\". Not checked here."
-    },
-    {
       "id": "2127788906246508897",
       "desk": "medicine",
       "line": "Sky News reports that the UK Health Security Agency has reported a small cluster of suspected and confirmed meningitis cases in south London. The post gives no further detail."
@@ -268,6 +263,18 @@
       "desk": "world",
       "also": [],
       "line": "Peter Obi says he is clarifying his earlier description of Nigeria’s electoral commission chairman as a \"master rigger\". He says he meant the institution and the failures of the 2023 election, not the person, and calls for talks with the chairman. The post is long. His account of what he meant is his own."
+    },
+    {
+      "id": "2127804919600066649",
+      "desk": "medicine",
+      "line": "Kalshi, a prediction market, says a new study finds men who drink above the weekly alcohol limit have lower death rates than light drinkers. The post names no study. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127757423855145016",
+      "desk": "defense",
+      "line": "RT, a news account, says a Houthi sniper with a homemade rifle hit Saudi-backed troops and set moving vehicles on fire, and attaches a clip. Not checked here.",
+      "also": []
     }
   ]
 }
