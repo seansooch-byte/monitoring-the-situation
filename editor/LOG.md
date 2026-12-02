@@ -9723,3 +9723,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 10 out (the 3 dropped and 7 older), plan rebuilt for 08Z.
 - Shipped: yes, commit 751ca052, live audit clean.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T08:25Z
+- Captures read: 0804Z on 12-02 (20 posts). Last read: 0804Z.
+- X's check: 0804Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` did not finish after about 20 minutes and I stopped it; tests and build pass.
+- Pulse: 39 items (0 new, 1 dropped); file refreshed to capture 0804Z. Dropped (36 hours): Rep. Jayapal on South Sudan aid. Nothing in the new capture was large enough to show: the biggest new posts (Reuters on the John Wayne airport name, AshCrypto on Buffett) are well under the smallest items kept.
+- Added: none. Updated: none (pulse pass).
+- Left out: cryptorover and Cointelegraph market posts (small, claims unchecked); Osint613 posts on Rostov and Iran (small); Reuters on Gemini in classrooms (small).
+- Requests: none filed or removed; watch list 1 out (Jayapal), plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
