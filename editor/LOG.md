@@ -9862,3 +9862,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 in (Starlink post); plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T22:20Z
+- Captures read: 2207Z on 12-02 (137 posts). Last read: 2207Z.
+- X's check: 2207Z 137 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196, not on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 45 items, 44 shown (3 new, 3 dropped); file refreshed to capture 2207Z. Dropped (past 36 hours): animetv_jp, sciencegirl, cnnbrk. Added: NASA December sky post (science), NEXTA horse race clip (offbeat, marked not checked), vidjag hand-drawn world map (internet). The build holds one Elon Musk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: KMbappe (Spanish reply, unclear who it is about); Raion74_ wrestling clip (crude); CinemaaNow "2026 hasn't been kind" (point unclear); Ava_Williams_32 brick clip (shows private people); Netflix One Piece trailer (smaller than what stayed, desk full); valenxbt and spoilerbull (flagged private_individual); nicksortor Huang decoy claim (unconfirmed, for the next story pass).
+- Requests: none filed or removed; watch list 3 out, 3 in; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

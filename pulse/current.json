@@ -1,30 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T21:20:00Z",
-  "capture": "2026-12-02T2104Z",
+  "updated_at": "2026-12-02T22:20:00Z",
+  "capture": "2026-12-02T2207Z",
   "items": [
     {
       "id": "2127737891652825152",
       "desk": "sports",
       "line": "Fabrizio Romano, a football transfer reporter, says Manchester United and director Jason Wilcox have parted ways with immediate effect, and that Wilcox had been under scrutiny for several weeks. He credits reporter Nathan Salt. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127703275827077338",
-      "desk": "entertainment",
-      "line": "AnimeTV, a Japanese anime news account, posts a new trailer for One-Punch Man Season 3 Part 2 and says it is scheduled for January 9, 2027.",
-      "also": []
-    },
-    {
-      "id": "2127702684379586960",
-      "desk": "offbeat",
-      "line": "Science Girl posts a video and says a sheepdog rounds up a flock in under two minutes. The video has no description. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127704886653407658",
-      "desk": "world",
-      "line": "CNN Breaking News reports that a UN investigation found Israel committed war crimes in Lebanon this year, citing forcible transfer of people in the south and drone strikes on civilians such as rescue workers. The post links CNN’s story. Not checked here.",
       "also": []
     },
     {
@@ -274,6 +256,24 @@
       "id": "2127899959060222013",
       "desk": "science",
       "line": "Starlink, the satellite service run by SpaceX, says it is commanding about 1,000 satellites into a controlled deorbit, because it now requires every satellite to stay in continuous contact with the ground. I found no independent report yet. Not checked here."
+    },
+    {
+      "id": "2127855687975747659",
+      "desk": "science",
+      "line": "NASA lists what is up in the sky as the year ends: Earth gives the Europa Clipper spacecraft a boost, the Geminids meteor shower, and the winter solstice on Dec. 21. The post carries a video.",
+      "also": []
+    },
+    {
+      "id": "2128055320123765020",
+      "desk": "offbeat",
+      "line": "NEXTA, a news account, says a horse named \"Mr. Mmmmm\" won a race in Kentucky at 21/1 odds while the commentator stretched out its name. The post carries a video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128005824970908107",
+      "desk": "internet",
+      "line": "The account vidjag posts a picture of a world map it says it drew from memory and asks others to say what it missed.",
+      "also": []
     }
   ]
 }
