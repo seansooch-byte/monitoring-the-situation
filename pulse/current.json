@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T18:40:00Z",
-  "capture": "2026-12-02T1801Z",
+  "updated_at": "2026-12-02T19:20:00Z",
+  "capture": "2026-12-02T1904Z",
   "items": [
     {
       "id": "2127737891652825152",
@@ -114,12 +114,6 @@
       "id": "2127834863361565117",
       "desk": "internet",
       "line": "A video the poster labels \"Emo Trump\" and says is made with A.I. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127693943534219497",
-      "desk": "world",
-      "line": "BRICS News says a United Nations investigation has found that Israel committed war crimes in Lebanon. The post names no report and gives no detail. Not checked here.",
       "also": []
     },
     {
@@ -274,6 +268,12 @@
       "id": "2127933961632452863",
       "desk": "business",
       "line": "Bill Ackman posts a tribute to Warren Buffett, whom he calls the second most important man in his life. He includes a thank-you letter he says he sent Buffett in September 2025.",
+      "also": []
+    },
+    {
+      "id": "2128187525714108594",
+      "desk": "entertainment",
+      "line": "HBO Max posts a teaser for season 2 of I Love LA and says it premieres February 7 on HBO Max.",
       "also": []
     }
   ]
