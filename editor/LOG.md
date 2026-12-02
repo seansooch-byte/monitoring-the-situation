@@ -9763,3 +9763,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; Kobeissi's Buffett post added to the watch list; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T12:40Z
+- Captures read: 1201Z on 12-02 (58 posts). Last read: 1201Z.
+- X's check: 1201Z 58 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` was started and did not finish in time; I stopped it.
+- Pulse: 43 items (10 new, 4 dropped); file refreshed to capture 1201Z. Dropped (36 hours): SecKennedy, Townhall, Anthropic, Rockstar. Added: Elon Musk on the NYT (politics) and on Earth and space (science), SpaceXSI on NVIDIA (tech), sourceroomx on the 76ers arena (tech), investDRH flood video (disaster), SECNAV (defense), WatcherGuru on TRUMP coin (markets), PopBase on Ethel Cain (music), GTA6Alerts (gaming), PolitlcsUK on Nandy and the BBC fee (world). The build holds Elon's science post off the front page (one account). Quiet: life, offbeat, medicine, ideas, internet unchanged.
+- Added: none. Updated: none (pulse pass).
+- Left out: Mbappe (private relationship, non-English); the wrestling plot-twist post (crude); Tacit and Grok Bot (advertisements); Elon's Diablo post (Grok involved, unchecked); Nick Sortor's Maybach post (claim unchecked); Ms Rachel posts (religion and culture-war pile-on); offbeat clips of unknown people; Dexerto Uncrustables (business already has three); Netflix Yule Log and Bridgerton (account already holds a place). For the next story pass: Nasdaq and oil moves after Trump's Iran remarks, Huang and Khanna on Nvidia chips, Kristof column dispute over aid cuts.
+- Requests: none filed or removed; watch list 4 out (the dropped), 10 in; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

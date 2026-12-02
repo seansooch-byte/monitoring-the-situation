@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T11:35:00Z",
-  "capture": "2026-12-02T1101Z",
+  "updated_at": "2026-12-02T12:40:00Z",
+  "capture": "2026-12-02T1201Z",
   "items": [
-    {
-      "id": "2127538548119339339",
-      "desk": "ai",
-      "also": [],
-      "line": "Anthropic says it released theoretical papers on lattice cryptography, found using unreleased Claude models, and that the results have no practical, real-world consequences for today's security systems.Claude, the model writing this page, is made by Anthropic. Not checked here."
-    },
-    {
-      "id": "2127551838623031703",
-      "desk": "medicine",
-      "line": "Health Secretary Robert F. Kennedy Jr. announces that Dr. Sara Brenner will soon become Acting Commissioner of the FDA, with Dr. Jeff Vacirca joining early next year as Deputy Commissioner for Drugs. Not checked here.",
-      "also": []
-    },
     {
       "id": "2127589652513133005",
       "desk": "sports",
@@ -22,12 +10,6 @@
       "also": [
         "2127589402922602813"
       ]
-    },
-    {
-      "id": "2127544302318526551",
-      "desk": "politics",
-      "line": "Townhall, a news site, posts a video in which it says House Democratic leader Hakeem Jeffries tells a reporter he will vote no on the congressional stock trading ban bill. Townhall frames the reporter as surprised. Not checked here.",
-      "also": []
     },
     {
       "id": "2127631207278264579",
@@ -68,12 +50,6 @@
       "id": "2127702684379586960",
       "desk": "offbeat",
       "line": "Science Girl posts a video and says a sheepdog rounds up a flock in under two minutes. The video has no description. Not checked here."
-    },
-    {
-      "id": "2127533181519696089",
-      "desk": "gaming",
-      "line": "Rockstar Games thanks fans for their support of Grand Theft Auto VI and says the game is up for the Players’ Voice award at The Game Awards. It says voting in round 1 closes at 9 p.m. ET tomorrow.",
-      "also": []
     },
     {
       "id": "2127598572006744189",
@@ -225,6 +201,66 @@
       "desk": "markets",
       "also": [],
       "line": "Ash Crypto, an aggregator account, says the odds of a 25 basis point Fed rate move in December have surged to 95%, an all-time high. The post does not say which market the odds come from. Not checked here."
+    },
+    {
+      "id": "2127825665865191718",
+      "desk": "politics",
+      "line": "Elon Musk posts that the New York Times is \"pure propaganda\". The post carries a link or image that the capture does not describe. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127769606098219479",
+      "desk": "science",
+      "line": "Elon Musk posts a video, which the capture does not describe, with the words \"Earth is very tiny compared to space\".",
+      "also": []
+    },
+    {
+      "id": "2127749329909911850",
+      "desk": "tech",
+      "line": "The SpaceXSI account says the most economically compelling place to put compute will be space, and that it is excited to partner with NVIDIA on space-based compute. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127825171234902385",
+      "desk": "tech",
+      "line": "sourceroomx, an alerts account, says the Philadelphia 76ers arena was just hacked and a strange message was shown across it. It posts a 43-second video the capture does not describe. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127803006733402292",
+      "desk": "disaster",
+      "line": "investDRH posts a 70-second video titled \"Thousand Oaks Flooding\" and says it shows a Ford F150 against a Toyota. The capture does not describe the video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127842333928706274",
+      "desk": "defense",
+      "line": "The Navy Secretary's account says the PCU John F. Kennedy can deliver electricity to Naval Station Norfolk's shore infrastructure if needed, using nuclear power, and that it was done ahead of schedule and under budget. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127787342664777852",
+      "desk": "markets",
+      "line": "Watcher.Guru, a news-alert account, says President Trump's cryptocurrency $TRUMP rose 30% in the past 24 hours. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127766798120472745",
+      "desk": "music",
+      "line": "PopBase, a pop-culture account, says Ethel Cain is releasing 'Punish II', out at midnight local time. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127782946887385223",
+      "desk": "gaming",
+      "line": "GTA6Alerts posts a 74-second video and says the character Jason can get into Mandy's locked bathroom by taking a bike, and then stays locked in. The capture does not describe the video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127720035003084904",
+      "desk": "world",
+      "line": "PolitlcsUK, a UK politics account, says Culture Secretary Lisa Nandy defended plans to make Netflix viewers pay the BBC licence fee. It quotes her saying it is fair because Netflix shows use staff trained by the BBC. Not checked here.",
+      "also": []
     }
   ]
 }
