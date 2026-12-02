@@ -9793,3 +9793,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 2 out (the Ngata ids), 2 in; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T15:35Z
+- Captures read: 1508Z on 12-02 (88 posts). Last read: 1508Z.
+- X's check: 1508Z 87 confirmed, 0 missing, 1 mismatched (2128132076100559196, number_i_offic, a music post; not on the pulse), 0 withheld. Earlier results unchanged. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` was not run this pass.
+- Pulse: 48 items, 47 shown (4 new, 2 dropped); file refreshed to capture 1508Z. Dropped (36 hours): _mohansolo, tracewoodgrains. Added: Pontifex on Taybeh and Aboud (world), AdamSchefter on Jerry Jones and Schottenheimer (sports), tylerbowyer (life), DegenerateNews on Telegram (internet, not checked). The build holds one Elon Musk post off the front page (one account).
+- Added: none. Updated: none (pulse pass).
+- Left out: Raion74 wrestling post (crude); Elon "Funny" clip (no point from words); CinemaaNow and Film__Scoop (grief posts); tbenst and Grok Bot (advertisements); nicksortor Maybach (claim unchecked); Romano on Bellingham (account already holds a place); the Real Madrid reply posts (private individuals); Star2saint (old content, flagged). For the next story pass: Pope Leo on Taybeh, Schumer and Senate Democrats, Kristof column dispute, Huang and Nvidia chips.
+- Requests: none filed or removed; watch list 2 out (the dropped), 4 in; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

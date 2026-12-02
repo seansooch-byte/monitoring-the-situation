@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T14:45:00Z",
-  "capture": "2026-12-02T1407Z",
+  "updated_at": "2026-12-02T15:18:24Z",
+  "capture": "2026-12-02T1508Z",
   "items": [
     {
       "id": "2127631207278264579",
@@ -30,23 +30,13 @@
     {
       "id": "2127703275827077338",
       "desk": "entertainment",
-      "line": "AnimeTV, a Japanese anime news account, posts a new trailer for One-Punch Man Season 3 Part 2 and says it is scheduled for January 9, 2027."
+      "line": "AnimeTV, a Japanese anime news account, posts a new trailer for One-Punch Man Season 3 Part 2 and says it is scheduled for January 9, 2027.",
+      "also": []
     },
     {
       "id": "2127702684379586960",
       "desk": "offbeat",
-      "line": "Science Girl posts a video and says a sheepdog rounds up a flock in under two minutes. The video has no description. Not checked here."
-    },
-    {
-      "id": "2127598572006744189",
-      "desk": "ai",
-      "line": "Varun Mohan says the terms of service for Antigravity (AGY) have been updated after feedback that the earlier ones caused confusion. He says a violation would affect only AGY access, with an appeal path, and not the user’s wider Google account. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127600587516871018",
-      "desk": "justice",
-      "line": "Jack, who posts as tracewoodgrains, says the FAA has settled a decade-old hiring lawsuit for $68 million and promised not to discriminate in hiring again. Not checked here.",
+      "line": "Science Girl posts a video and says a sheepdog rounds up a flock in under two minutes. The video has no description. Not checked here.",
       "also": []
     },
     {
@@ -64,7 +54,8 @@
     {
       "id": "2127788906246508897",
       "desk": "medicine",
-      "line": "Sky News reports that the UK Health Security Agency has reported a small cluster of suspected and confirmed meningitis cases in south London. The post gives no further detail."
+      "line": "Sky News reports that the UK Health Security Agency has reported a small cluster of suspected and confirmed meningitis cases in south London. The post gives no further detail.",
+      "also": []
     },
     {
       "id": "2127808258614383063",
@@ -78,8 +69,8 @@
     {
       "id": "2127624741389218157",
       "desk": "world",
-      "also": [],
-      "line": "Peter Obi says he is clarifying his earlier description of Nigeria’s electoral commission chairman as a \"master rigger\". He says he meant the institution and the failures of the 2023 election, not the person, and calls for talks with the chairman. The post is long. His account of what he meant is his own."
+      "line": "Peter Obi says he is clarifying his earlier description of Nigeria’s electoral commission chairman as a \"master rigger\". He says he meant the institution and the failures of the 2023 election, not the person, and calls for talks with the chairman. The post is long. His account of what he meant is his own.",
+      "also": []
     },
     {
       "id": "2127804919600066649",
@@ -122,40 +113,44 @@
     {
       "id": "2127916696916922541",
       "desk": "sports",
-      "also": [],
-      "line": "Major League Baseball posts a letter from Commissioner Rob Manfred. Its text says the collective bargaining agreement expires tonight with no new deal and that MLB will start a lockout at 12:01 a.m. ET on December 2."
+      "line": "Major League Baseball posts a letter from Commissioner Rob Manfred. Its text says the collective bargaining agreement expires tonight with no new deal and that MLB will start a lockout at 12:01 a.m. ET on December 2.",
+      "also": []
     },
     {
       "id": "2127788853897670780",
       "desk": "politics",
-      "also": [],
-      "line": "Lisa Rubin says, in a letter obtained by MS NOW, the American Bar Association tells the Senate Judiciary Committee that Texas Supreme Court Justice James Sullivan is \"not qualified\" for a lifetime federal district court seat. The post opens a thread. Not checked here."
+      "line": "Lisa Rubin says, in a letter obtained by MS NOW, the American Bar Association tells the Senate Judiciary Committee that Texas Supreme Court Justice James Sullivan is \"not qualified\" for a lifetime federal district court seat. The post opens a thread. Not checked here.",
+      "also": []
     },
     {
       "id": "2127852153431900388",
       "desk": "justice",
-      "also": [],
-      "line": "Omar Suleiman says two mosques in Texas were burned down last night and blames reckless politicians for fuelling hate. The post carries four photos, which the capture does not describe. Not checked here."
+      "line": "Omar Suleiman says two mosques in Texas were burned down last night and blames reckless politicians for fuelling hate. The post carries four photos, which the capture does not describe. Not checked here.",
+      "also": []
     },
     {
       "id": "2127949752105099469",
       "desk": "politics",
-      "line": "Clip of Rep. Ro Khanna saying Nvidia chief Jensen Huang told lawmakers that someone at the White House, not the president, asked for a ballroom contribution. He says the contribution came while the administration was reviewing chip export policy. Not checked here."
+      "line": "Clip of Rep. Ro Khanna saying Nvidia chief Jensen Huang told lawmakers that someone at the White House, not the president, asked for a ballroom contribution. He says the contribution came while the administration was reviewing chip export policy. Not checked here.",
+      "also": []
     },
     {
       "id": "2127881664223474091",
       "desk": "music",
-      "line": "PopCrave says arenas around the world are teasing a world tour announcement tomorrow. The post does not say whose tour. Not checked here."
+      "line": "PopCrave says arenas around the world are teasing a world tour announcement tomorrow. The post does not say whose tour. Not checked here.",
+      "also": []
     },
     {
       "id": "2127834863361565117",
       "desk": "internet",
-      "line": "A video the poster labels \"Emo Trump\" and says is made with A.I. Not checked here."
+      "line": "A video the poster labels \"Emo Trump\" and says is made with A.I. Not checked here.",
+      "also": []
     },
     {
       "id": "2127693943534219497",
       "desk": "world",
-      "line": "BRICS News says a United Nations investigation has found that Israel committed war crimes in Lebanon. The post names no report and gives no detail. Not checked here."
+      "line": "BRICS News says a United Nations investigation has found that Israel committed war crimes in Lebanon. The post names no report and gives no detail. Not checked here.",
+      "also": []
     },
     {
       "id": "2127954901133304057",
@@ -168,25 +163,26 @@
     {
       "id": "2127824181286834628",
       "desk": "world",
-      "line": "The Rapid Response 47 account posts a clip of President Trump on Iran. In its quote he says the U.S. does not think it needs an agreement any longer because Iran has not lived up to what it is supposed to be doing. Not checked here."
+      "line": "The Rapid Response 47 account posts a clip of President Trump on Iran. In its quote he says the U.S. does not think it needs an agreement any longer because Iran has not lived up to what it is supposed to be doing. Not checked here.",
+      "also": []
     },
     {
       "id": "2127764659306385550",
       "desk": "entertainment",
-      "also": [],
-      "line": "Netflix announces that The Take, with Denzel Washington, Robert Pattinson and Daisy Edgar-Jones, premieres January 15. It describes a former Army captain recruited by a master thief to rob the richest bank in Manhattan. The post carries a video, which the capture does not describe."
+      "line": "Netflix announces that The Take, with Denzel Washington, Robert Pattinson and Daisy Edgar-Jones, premieres January 15. It describes a former Army captain recruited by a master thief to rob the richest bank in Manhattan. The post carries a video, which the capture does not describe.",
+      "also": []
     },
     {
       "id": "2127792077656510605",
       "desk": "politics",
-      "also": [],
-      "line": "NewsWire, a news aggregator account, says Democrats chose Schumer as Senate majority leader. The post gives no source. Not checked here."
+      "line": "NewsWire, a news aggregator account, says Democrats chose Schumer as Senate majority leader. The post gives no source. Not checked here.",
+      "also": []
     },
     {
       "id": "2128041042633175446",
       "desk": "markets",
-      "also": [],
-      "line": "Ash Crypto, an aggregator account, says the odds of a 25 basis point Fed rate move in December have surged to 95%, an all-time high. The post does not say which market the odds come from. Not checked here."
+      "line": "Ash Crypto, an aggregator account, says the odds of a 25 basis point Fed rate move in December have surged to 95%, an all-time high. The post does not say which market the odds come from. Not checked here.",
+      "also": []
     },
     {
       "id": "2127825665865191718",
@@ -276,6 +272,30 @@
       "id": "2128111943185526843",
       "desk": "music",
       "line": "BTS's official account announces a live viewing of its \"ARIRANG\" world tour show from Jakarta on December 29, with some territories showing it later. Tickets are through the link in the post.",
+      "also": []
+    },
+    {
+      "id": "2128111948604571830",
+      "desk": "world",
+      "line": "Pope Leo XIV says he is close to the Palestinian Christian communities of Taybeh and Aboud and a monastic community there, whose places of worship he says were attacked in recent days. He calls for religious freedom for Christians and all Palestinians. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128140862181802026",
+      "desk": "sports",
+      "line": "Adam Schefter reports that Cowboys owner Jerry Jones told a radio station that coach Brian Schottenheimer will coach this weekend and the rest of the season, and that the team will \"look and see\" after that.",
+      "also": []
+    },
+    {
+      "id": "2127799276118143487",
+      "desk": "life",
+      "line": "Tyler Bowyer, a political activist, says American men should focus on marriage, church, a career and raising a family, and should learn trades such as plumbing and woodworking to save money. It is his opinion, posted as a statement.",
+      "also": []
+    },
+    {
+      "id": "2128107253303476382",
+      "desk": "internet",
+      "line": "DEGEN NEWS, an aggregator account, says Telegram CEO Pavel Durov has announced a news feed inside Telegram that shows posts from different channels in one feed. The post carries a 44-second video. Not checked here.",
       "also": []
     }
   ]
