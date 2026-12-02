@@ -9653,3 +9653,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 2 out, plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T00:30Z
+- Captures read: 0006Z on 12-02 (49 posts). Last read: 0006Z.
+- X's check: 0006Z 49 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 43 items (2 new, 3 dropped). New: Reuters on Warren Buffett's death (with the Berkshire statement post in also); MLB's lockout letter. Dropped: WallStreetApes on USAID, UK Home Office on crossbows, Premier League Hall of Fame (all past 36 hours). The build holds 2 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Capitol "member down" post (single account's claim, unconfirmed); Kalshi's P.F. Chang's post (not a checkable claim); Smucker via Polymarket (account already holds a place); the replies to TheGNPE (private individuals). For the next story pass: Buffett's death and the MLB lockout.
+- Requests: none filed or removed; watch list 3 in, 3 out, plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

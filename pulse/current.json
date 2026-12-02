@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-01T23:35:00Z",
-  "capture": "2026-12-01T2306Z",
+  "updated_at": "2026-12-02T00:20:00Z",
+  "capture": "2026-12-02T0006Z",
   "items": [
     {
       "id": "2127446558535028880",
@@ -10,12 +10,6 @@
         "2127032329948541208"
       ],
       "line": "Elon Musk says SpaceX was offered eminent domain and declined to use it or to apply pressure tactics to homeowners to sell. He is quoting a long post about SpaceX buying homes in Boca Chica Village. His claim is not checked here."
-    },
-    {
-      "id": "2127372088453525872",
-      "desk": "politics",
-      "also": [],
-      "line": "Wall Street Apes, an account that posts viral news, says USAID sent $2.5 billion to Taliban-run Afghanistan in 2022 to 2024, much of it through UN agencies, and that USAID hid who received $1.76 billion of it. These are its figures and are not checked here."
     },
     {
       "id": "2127410551240401060",
@@ -34,12 +28,6 @@
       "desk": "ai",
       "also": [],
       "line": "Grok Build, an account for an xAI product, says that today Cursor becomes Grok Build and that it was rewritten from scratch and is 3 to 10 times faster. The post carries a video, which the capture does not describe. xAI makes Grok, which gathers this page’s posts. Not checked here."
-    },
-    {
-      "id": "2127373253391839596",
-      "desk": "world",
-      "line": "The UK Home Office says it is tightening the law on crossbows: it will stop new crossbows being sold and require existing owners to pass police checks and get a licence. Not checked here.",
-      "also": []
     },
     {
       "id": "2127538548119339339",
@@ -119,12 +107,6 @@
       "id": "2127544302318526551",
       "desk": "politics",
       "line": "Townhall, a news site, posts a video in which it says House Democratic leader Hakeem Jeffries tells a reporter he will vote no on the congressional stock trading ban bill. Townhall frames the reporter as surprised. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127341873895498094",
-      "desk": "sports",
-      "line": "The Premier League says two new members will join its Hall of Fame in 2026. The post does not name them in its text.",
       "also": []
     },
     {
@@ -268,6 +250,20 @@
       "id": "2127792320728743964",
       "desk": "politics",
       "line": "MeidasTouch, a progressive news and commentary account, says it is told that Chuck Schumer has been re-elected Senate Democratic leader. A story here has the vote and its sources."
+    },
+    {
+      "id": "2127902995622822276",
+      "desk": "business",
+      "also": [
+        "2127914437420142918"
+      ],
+      "line": "Reuters reports that Warren Buffett, former Berkshire Hathaway CEO, has died at 96, and says the company announced it. A second post carries what it calls a statement from Berkshire Hathaway."
+    },
+    {
+      "id": "2127916696916922541",
+      "desk": "sports",
+      "also": [],
+      "line": "Major League Baseball posts a letter from Commissioner Rob Manfred. Its text says the collective bargaining agreement expires tonight with no new deal and that MLB will start a lockout at 12:01 a.m. ET on December 2."
     }
   ]
 }
