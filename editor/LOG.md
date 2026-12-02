@@ -9713,3 +9713,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list unchanged.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T07:15Z
+- Captures read: 0703Z on 12-02 (31 posts). Last read: 0703Z.
+- X's check: 0703Z 31 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 40 items (0 new, 3 dropped); file refreshed to capture 0703Z. Dropped (36 hours): Grok Build, Polymarket on Bluesky, INEC Nigeria. Nothing in the new capture was both large enough and clear enough to show.
+- Added: none. Updated: none (pulse pass).
+- Left out: NBA on Acuff (sports already has its three places); Mario Nawfal's Hormuz oil and Iran posts (small, and the account already holds a place); Mbappe's Spanish reply (point unclear); Romano's smaller transfer posts; the Maybach decoy claim about Huang (unconfirmed claim about a real person). For the next story pass: Huang hearing, Nvidia subpoenas.
+- Requests: none filed or removed; watch list 10 out (the 3 dropped and 7 older), plan rebuilt for 08Z.
+- Shipped: yes, commit 751ca052, live audit clean.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
