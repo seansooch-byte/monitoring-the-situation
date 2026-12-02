@@ -9842,3 +9842,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out, 1 in; plan rebuilt for 20Z.
 - Shipped: yes, commit 8b200664, live audit clean (log added in a follow-up commit).
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T20:20Z
+- Captures read: 2004Z on 12-02 (59 posts). Last read: 2004Z.
+- X's check: 2004Z 59 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196, not on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 44 items, 43 shown (0 new, 1 dropped); file refreshed to capture 2004Z. Dropped (36 hours): TheCaptainEli on the Kristof column. The build holds one Elon Musk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: new 2004Z posts were far smaller than what stayed, or their desks already hold three accounts: Dexerto on the Twitch CEO, NBA, Variety and DiscussingFilm on the National Board of Review, Anthropic and NSA posts (ai is full; claims unchecked). Poul Thorsen sentencing posts (named person, framed as a vaccine claim; for the next story pass). Replies flagged private_individual.
+- Requests: none filed or removed; watch list 1 out (Kristof post); plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
