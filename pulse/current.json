@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T17:40:00Z",
-  "capture": "2026-12-02T1701Z",
+  "updated_at": "2026-12-02T18:40:00Z",
+  "capture": "2026-12-02T1801Z",
   "items": [
     {
       "id": "2127737891652825152",
       "desk": "sports",
       "line": "Fabrizio Romano, a football transfer reporter, says Manchester United and director Jason Wilcox have parted ways with immediate effect, and that Wilcox had been under scrutiny for several weeks. He credits reporter Nathan Salt. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127647473216712774",
-      "desk": "science",
-      "line": "NASA posts a live stream of the Northrop Grumman Cygnus XL cargo spacecraft approaching the space station. It says the crew members @astro_watkins and Luke Delaney will capture it with the Canadarm2 robotic arm around 2:35 a.m. Eastern (0735 UTC).",
       "also": []
     },
     {
@@ -274,6 +268,12 @@
       "id": "2127810568619012413",
       "desk": "ai",
       "line": "Sundar Pichai, Google's CEO, announces CellGemma, an open model built on Gemma 4 E4B that he says predicts how human cells react to medicines. He says lab tests of drugs it picked let CAR T therapy clear resistant thyroid cancer cells, and that open weights are out under an Apache 2.0 license. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127933961632452863",
+      "desk": "business",
+      "line": "Bill Ackman posts a tribute to Warren Buffett, whom he calls the second most important man in his life. He includes a thank-you letter he says he sent Buffett in September 2025.",
       "also": []
     }
   ]

@@ -9822,3 +9822,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 2 out (the dropped), 2 in; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T18:40Z
+- Captures read: 1801Z on 12-02 (141 posts). Last read: 1801Z.
+- X's check: 1801Z 141 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196; 1609Z and 1701Z have 2 withheld each; none on the pulse). The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 45 items, 44 shown (1 new, 1 dropped). Added: Bill Ackman tribute to Warren Buffett (business). Dropped (36 hours): NASA Cygnus live stream. The build holds one Elon Musk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: Zelensky on the Kyiv drone strikes (world already full), Spotify Wrapped posts (music has two accounts, smaller), Ryanair joke (advertising), vidjag world map, Mamdani wife Substack, KMbappe, Raion74, CinemaaNow, Film__Scoop, nicksortor, tbenst (as before). For the next story pass: Kyiv Opera house strike, Spotify Wrapped, CellGemma claims, Kristof column dispute.
+- Requests: none filed or removed; watch list 1 out, 1 in; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
