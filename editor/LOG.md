@@ -9693,3 +9693,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 3 out, 4 in, plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T05:25Z
+- Captures read: 0503Z on 12-02 (92 posts). Last read: 0503Z.
+- X's check: 0503Z 92 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 43 items (2 new, 3 dropped). New: Netflix on The Take's premiere date (entertainment); NewsWire on Democrats choosing Schumer as Senate majority leader (politics; "Not checked here."). Dropped: Musk on SpaceX, the Star Wars Starfighter post and COVID19_disease (all 36 hours). The build holds 1 post off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Mbappe's Spanish reply (point unclear); the wrestling clip (point not clear from text); Rep. Pressley's hospital reports (a real person's health, aggregator reports only); Musk's New York Times posts (insult with a link); DHS arrest post and the Buffett wife post (private individuals). For the next story pass: Huang hearing, Nvidia subpoenas, the Kristof column dispute.
+- Requests: none filed or removed; watch list 4 out, 2 in, plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

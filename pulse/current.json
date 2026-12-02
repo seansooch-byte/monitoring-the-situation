@@ -1,22 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T04:40:00Z",
-  "capture": "2026-12-02T0404Z",
+  "updated_at": "2026-12-02T05:20:00Z",
+  "capture": "2026-12-02T0503Z",
   "items": [
-    {
-      "id": "2127446558535028880",
-      "desk": "science",
-      "also": [
-        "2127032329948541208"
-      ],
-      "line": "Elon Musk says SpaceX was offered eminent domain and declined to use it or to apply pressure tactics to homeowners to sell. He is quoting a long post about SpaceX buying homes in Boca Chica Village. His claim is not checked here."
-    },
-    {
-      "id": "2127447566669304141",
-      "desk": "entertainment",
-      "line": "The official Star Wars account says Ryan Gosling is Kade Auberon in Star Wars: Starfighter, in theaters May 28, 2027. The post carries a 95-second video, which the capture does not describe.",
-      "also": []
-    },
     {
       "id": "2127470300136964424",
       "desk": "ai",
@@ -42,12 +28,6 @@
       "also": [
         "2127589402922602813"
       ]
-    },
-    {
-      "id": "2127448738801303697",
-      "desk": "medicine",
-      "line": "COVID19_disease, an account that posts about the pandemic, says a man in Wuhan began to feel ill seven years ago today and became the first confirmed case of COVID-19. Not checked here.",
-      "also": []
     },
     {
       "id": "2127492784877715604",
@@ -269,6 +249,18 @@
       "id": "2127824181286834628",
       "desk": "world",
       "line": "The Rapid Response 47 account posts a clip of President Trump on Iran. In its quote he says the U.S. does not think it needs an agreement any longer because Iran has not lived up to what it is supposed to be doing. Not checked here."
+    },
+    {
+      "id": "2127764659306385550",
+      "desk": "entertainment",
+      "also": [],
+      "line": "Netflix announces that The Take, with Denzel Washington, Robert Pattinson and Daisy Edgar-Jones, premieres January 15. It describes a former Army captain recruited by a master thief to rob the richest bank in Manhattan. The post carries a video, which the capture does not describe."
+    },
+    {
+      "id": "2127792077656510605",
+      "desk": "politics",
+      "also": [],
+      "line": "NewsWire, a news aggregator account, says Democrats chose Schumer as Senate majority leader. The post gives no source. Not checked here."
     }
   ]
 }
