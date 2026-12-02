@@ -9832,3 +9832,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out, 1 in; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T19:20Z
+- Captures read: 1904Z on 12-02 (93 posts). Last read: 1904Z.
+- X's check: 1904Z 92 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196, not on the pulse). The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 45 items, 44 shown (1 new, 1 dropped); file refreshed to capture 1904Z. Dropped (near 36 hours, and the CNN item covers the same claim): BRICS News on the UN Lebanon finding. Added: HBO Max teaser for I Love LA season 2 (entertainment). The build holds one Elon Musk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: rarehitz song-title post and Thai post (non-English, offensive or unclear); Indonesian "Avengers Endgame Encore" full-movie posts (piracy promotion); Schefter and RapSheet NFL injury posts (account already holds a place, or smaller); Wario64 on the Twitch CEO leaving (smaller than what stayed; for the next story pass); RexCampbell11 (old content, solicitation). Kristof item is at about 36 hours and will drop next pass.
+- Requests: none filed or removed; watch list 1 out, 1 in; plan rebuilt for 20Z.
+- Shipped: yes, commit 8b200664, live audit clean (log added in a follow-up commit).
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
