@@ -9743,3 +9743,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out (BBC), plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T10:30Z
+- Captures read: 1002Z on 12-02 (21 posts). Last read: 1002Z.
+- X's check: 1002Z 21 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` was not run this pass.
+- Pulse: 37 items (1 new, 2 dropped); file refreshed to capture 1002Z. Dropped (36 hours): Polymarket, PopBase. Added: Ash Crypto on Fed odds (markets; the desk's only candidate, small, claim not checked). Quiet: music.
+- Added: none. Updated: none (pulse pass).
+- Left out: cb_doge on Musk and AI (ai already has its three places); NBA on Klay Thompson (sports has its places); the F1 donut clip (2023 post); Osint613 and visegrad24 war and Gaza posts (small, claims unchecked); Cointelegraph and cryptorover market posts (small, claims unchecked); Cointelegraph on a former Anthropic staffer (small). For the next story pass: Huang's testimony on chips diverted to China, Canada export-control hack.
+- Requests: none filed or removed; watch list 2 out (the dropped), 1 in; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

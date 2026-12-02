@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T09:25:00Z",
-  "capture": "2026-12-02T0903Z",
+  "updated_at": "2026-12-02T10:30:00Z",
+  "capture": "2026-12-02T1002Z",
   "items": [
     {
       "id": "2127538548119339339",
@@ -22,18 +22,6 @@
       "also": [
         "2127589402922602813"
       ]
-    },
-    {
-      "id": "2127522403723153419",
-      "desk": "markets",
-      "line": "Polymarket, a prediction market account, says Nvidia has announced a \"massive\" AI build-out in Israel, committing more than 200,000 Blackwell and Rubin GPUs. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127522230670340272",
-      "desk": "music",
-      "line": "PopBase, a pop culture account, says HITS Daily Double reports industry rumors of a new Taylor Swift tour in 2028. This is a rumor. Not checked here.",
-      "also": []
     },
     {
       "id": "2127544302318526551",
@@ -231,6 +219,12 @@
       "desk": "politics",
       "also": [],
       "line": "NewsWire, a news aggregator account, says Democrats chose Schumer as Senate majority leader. The post gives no source. Not checked here."
+    },
+    {
+      "id": "2128041042633175446",
+      "desk": "markets",
+      "also": [],
+      "line": "Ash Crypto, an aggregator account, says the odds of a 25 basis point Fed rate move in December have surged to 95%, an all-time high. The post does not say which market the odds come from. Not checked here."
     }
   ]
 }
