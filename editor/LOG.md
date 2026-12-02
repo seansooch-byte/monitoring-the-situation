@@ -9773,3 +9773,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 4 out (the dropped), 10 in; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T13:25Z
+- Captures read: 1307Z on 12-02 (83 posts). Last read: 1307Z.
+- X's check: 1307Z 83 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0107Z has 1 mismatched, none on the pulse). The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` was not run this pass.
+- Pulse: 45 items (3 new, 1 dropped); file refreshed to capture 1307Z. Dropped (36 hours): MarioNawfal. Added: KobeissiLetter on Buffett's death (business; the site has a story), NintendoAmerica Kirby trailer (gaming), TheCaptainEli on the Kristof column (politics, claim not checked). The build holds one Elon Musk post off the front page (one account).
+- Added: none. Updated: none (pulse pass).
+- Left out: KMbappe (private relationship, non-English); Raion74 wrestling post (crude); DougAMacgregor "member down at the Capitol" (unchecked, no report found); nicksortor Maybach post (claim unchecked); tbenst and Grok Bot (advertisements); Film__Scoop and CinemaaNow (grief posts, no point beyond the Caine news); valenxbt and spoilerbull (private individuals). For the next story pass: Kristof column and UNFPA funding dispute, Huang and Nvidia chips.
+- Requests: none filed or removed; watch list 2 out (MarioNawfal, one old id), 2 in; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
