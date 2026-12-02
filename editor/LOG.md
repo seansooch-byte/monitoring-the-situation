@@ -9753,3 +9753,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 2 out (the dropped), 1 in; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T11:40Z
+- Captures read: 1101Z on 12-02 (17 posts). Last read: 1101Z.
+- X's check: 1101Z 17 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0107Z has 1 mismatched, none on the pulse). The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` was not run (it did not finish in an earlier pass).
+- Pulse: 37 items (0 new, 0 dropped); file refreshed to capture 1101Z.
+- Added: 2026-12-01-warren-buffett-dies-at-96 (business), 2026-12-01-mlb-lockout-begins (sports), 2026-12-01-amazon-ergo-open-weights-model (ai). Updated: none; I did not re-check the older live stories this pass.
+- Left out: Haloti Ngata's death (a web search found no report, only posts); Texas mosque fires (no report found); Nvidia subpoenas and Huang testimony (not researched enough, and coverage involves private persons; an older story exists); Nick Sortor's Maybach post (unchecked claim); Mbappe's post (private relationship, non-English).
+- Requests: none filed; Kobeissi's Buffett post added to the watch list; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

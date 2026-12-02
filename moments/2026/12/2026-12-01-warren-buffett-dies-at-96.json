@@ -1,0 +1,38 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-01-warren-buffett-dies-at-96",
+  "title": "Warren Buffett, Berkshire Hathaway's longtime chief, dies at 96",
+  "dek": "Berkshire Hathaway announced his death on Tuesday evening. He had stepped down as chairman about two and a half months earlier.",
+  "desks": ["business", "markets"],
+  "standing": "established",
+  "started_at": "2026-12-01T23:04:44Z",
+  "updated_at": "2026-12-02T11:30:00Z",
+  "what": [
+    "Warren Buffett died on Tuesday 1 December 2026 at the age of 96, according to an announcement from Berkshire Hathaway, the company he led for decades. The company's notice is titled \"Announcement of the Passing of Warren Buffett, and a Tribute from Greg Abel\".",
+    "CNBC reports that Greg Abel, the current chief executive, called him \"the greatest investor of all time\" and that his son Howard Buffett, who became chairman in September, said that after family and friends his father \"loved nothing more than Berkshire\". CNBC says Berkshire closed Tuesday valued at $1.2 trillion.",
+    "In September 2026 Buffett gave up the chairman's title and became chairman emeritus. Howard Buffett took the chair. CNBC also reports that in July 2026 Buffett said he would give away all his Berkshire wealth by 2034 through four family-linked foundations.",
+    "CNBC's report does not state a cause of death, and I did not find one in the other reports I opened.",
+    "Kobeissi Letter, a markets account, posted the news at about 23:05 UTC. Reuters posted within minutes and said the company had announced it. Another account later posted what it called Berkshire's statement. I found the Berkshire notice as a file on the company's site, but I could not extract its text, so the quotes above come from CNBC."
+  ],
+  "why": "Buffett was one of the best known investors in the world, and his annual letters and shareholder meetings were widely followed. Posts about his death are mostly tributes and quotes from his letters.",
+  "next": "Funeral or memorial arrangements, and any further filing from Berkshire.",
+  "posts": [
+    { "id": "2127901740410478810", "role": "origin" },
+    { "id": "2127902995622822276", "role": "voice" },
+    { "id": "2127914437420142918", "role": "official" }
+  ],
+  "sources": [
+    {
+      "label": "Berkshire Hathaway: Announcement of the Passing of Warren E. Buffett (PDF)",
+      "url": "https://www.berkshirehathaway.com/dec0126.pdf"
+    },
+    {
+      "label": "CNBC: Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    },
+    {
+      "label": "OPB (AP): Warren Buffett steps down as Berkshire Hathaway chairman",
+      "url": "https://www.opb.org/article/2026/09/18/warren-buffett-berkshire-hathaway/"
+    }
+  ]
+}

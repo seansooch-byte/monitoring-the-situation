@@ -1,0 +1,31 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-01-amazon-ergo-open-weights-model",
+  "title": "Amazon releases Ergo, a 1.1 trillion parameter open-weight AI model",
+  "dek": "Jeff Bezos announced the model on Tuesday. Anyone can download it, but the license has limits, and the performance claims are Amazon's own.",
+  "desks": ["ai"],
+  "standing": "developing",
+  "started_at": "2026-12-01T18:12:06Z",
+  "updated_at": "2026-12-02T11:30:00Z",
+  "what": [
+    "Jeff Bezos, Amazon's founder, posted on Tuesday 1 December 2026 that Ergo is a new open model from Amazon: a mixture-of-experts model with 1.1 trillion parameters, 55 billion of them active per token. He says it can be fine-tuned, modified and built into commercial products, on a user's own hardware or on Amazon's Bedrock service. The post is the first of four.",
+    "VentureBeat reports that Amazon announced it at its AWS re:Invent conference in Las Vegas. It says the weights are free to download on Hugging Face, the context window is one million tokens, and Bedrock charges $1 per million input tokens and $3 per million output tokens.",
+    "VentureBeat says the license is custom and has three limits: a $20 million revenue ceiling for companies that sell the model as a service, an acceptable use policy, and compliance with the EU AI Act for high-risk uses. It says the benchmark scores it lists, such as 74.2% on DeepSWE, are reported by the vendor. I did not run or verify any of them.",
+    "Some trade sites compare Ergo with models from other labs. I have not checked those comparisons."
+  ],
+  "why": "Open-weight models of this size are rare from a US company. Posts are mostly about whether the license counts as open and how the model compares with others.",
+  "next": "Independent benchmark results, and how the license is read in practice.",
+  "posts": [
+    { "id": "2127828099622695164", "role": "origin" }
+  ],
+  "sources": [
+    {
+      "label": "VentureBeat: Amazon debuts open weights AI model Ergo",
+      "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
+    },
+    {
+      "label": "Business Standard: Amazon Ergo enters open-weight AI race",
+      "url": "https://www.business-standard.com/technology/tech-news/amazon-ergo-enters-open-weight-ai-race-with-1-1-trillion-parameter-model-126120200316_1.html"
+    }
+  ]
+}

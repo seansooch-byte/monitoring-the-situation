@@ -1,0 +1,27 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-01-mlb-lockout-begins",
+  "title": "MLB locks out its players as the labor deal expires",
+  "dek": "Baseball's collective bargaining agreement ran out at midnight Eastern with no new deal, and the league began a lockout. The main fight is over a salary cap.",
+  "desks": ["sports"],
+  "standing": "established",
+  "started_at": "2026-12-02T00:04:09Z",
+  "updated_at": "2026-12-02T11:30:00Z",
+  "what": [
+    "Major League Baseball began a lockout of its players at 12:01 a.m. Eastern on Wednesday 2 December 2026. The league's labor agreement with the players' union, the MLBPA, expired at 11:59 p.m. Tuesday with no new deal.",
+    "In a letter posted by MLB, Commissioner Rob Manfred says the 30 clubs proposed significant gains for players, that the last meeting took place on Tuesday, and that no more were scheduled that evening. He says the lockout is meant to move both sides toward each other and to \"avoid a repeat of 1994\", when play continued without a deal and a strike ended the season.",
+    "MLB.com reports that the league's proposal is a salary cap of $258.2 million and a floor of $180.2 million, starting in 2028. It says the league cites a $451 million gap between its highest and lowest spending clubs. The union's statement, quoted by MLB.com, says owners \"initiated a lockout, needlessly halting an industry that is currently thriving\". MLB.com says the union views a cap as a limit on player pay and has rejected it.",
+    "During a lockout, free-agent signings and trades are frozen and teams and players may not communicate, with a few exceptions. MLB.com reports Manfred saying the league would offer dates to resume talks. I found no dates set."
+  ],
+  "why": "A lockout stops the offseason: free agents cannot sign and trades cannot be made. Fans and writers are weighing whether it will reach the season, which starts in the spring.",
+  "next": "Whether the two sides schedule bargaining sessions, and whether spring training is affected.",
+  "posts": [
+    { "id": "2127916696916922541", "role": "official" }
+  ],
+  "sources": [
+    {
+      "label": "MLB.com: MLB lockout begins December 2, 2026",
+      "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+    }
+  ]
+}
