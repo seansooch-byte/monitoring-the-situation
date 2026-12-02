@@ -9663,3 +9663,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 3 in, 3 out, plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T02:15Z
+- Captures read: 0107Z, 0158Z on 12-02 (100 and 142 posts). Last read: 0158Z.
+- X's check: 0107Z 98 confirmed, 0 missing, 1 mismatched, 1 withheld; 0158Z 142 confirmed, 0 missing, 0 mismatched, 0 withheld. None of those are on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 43 items (2 new, 2 dropped). New: Lisa Rubin on the ABA letter on a Texas judicial nominee (politics); Omar Suleiman on two burned Texas mosques (justice; "Not checked here."). Dropped: Spotify Wrapped (36 hours), GMC News on Patel (past 36 hours). The build holds 2 posts off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Capitol "member down" posts (unconfirmed); Nancy Mace clip (insult-led framing); Tesla Fremont (account already holds a place); Shaya Zarkesh on leaving Anthropic (ai already has four; for a story pass); GTA 6 leak (gaming already shown); life desk quiet (only private-person or advice posts).
+- Requests: none filed or removed; watch list 2 in, 2 out, plan rebuilt for 03Z. Board #924: the 01Z pulse pass timed out.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
