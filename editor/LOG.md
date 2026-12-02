@@ -9703,3 +9703,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 4 out, 2 in, plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T06:15Z
+- Captures read: 0603Z on 12-02 (17 posts). Last read: 0603Z.
+- X's check: 0603Z 17 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 43 items (0 new, 0 dropped); file refreshed to capture 0603Z. Nothing in the new capture was both large enough and clear enough to show. Three items (Grok Build, Polymarket on tech, INEC Nigeria) pass 36 hours within the hour and go next pass. The build holds 1 post off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: DrClownPhD's "moved to Mexico" video (point not clear from text, no media description); unusual_whales and Cointelegraph on Huang (the hearing is already shown through Acyn, and these are smaller); HQNewsNow on the Epstein Files Transparency Act II House vote (small, aggregator); Reuters on Amazon job cuts (small); KMbappe's Spanish reply (point unclear). For the next story pass: the Huang hearing and the ballroom donation claim, the Epstein Files Transparency Act II vote.
+- Requests: none filed or removed; watch list unchanged.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
