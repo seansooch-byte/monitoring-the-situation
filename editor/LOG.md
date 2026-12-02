@@ -9872,3 +9872,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 3 out, 3 in; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T23:20Z
+- Captures read: 2300Z on 12-02 (89 posts). Last read: 2300Z.
+- X's check: 2300Z 89 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196, not on the pulse). The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 44 items, 43 shown (0 new, 1 dropped); file refreshed to capture 2300Z. Dropped (past 36 hours): PolitlcsUK. The build holds one Elon Musk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new in 2300Z was large enough to add; the pimple-patch #ad post (advertisement, flagged private_individual); Ryan Fournier White House tour clip and Schefter Dobbins post (smaller than what stayed; Schefter already holds a place).
+- Requests: none filed or removed; watch list 1 out (PolitlcsUK post); plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
