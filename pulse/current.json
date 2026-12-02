@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T15:18:24Z",
-  "capture": "2026-12-02T1508Z",
+  "updated_at": "2026-12-02T16:50:00Z",
+  "capture": "2026-12-02T1609Z",
   "items": [
     {
       "id": "2127631207278264579",
@@ -67,12 +67,6 @@
       ]
     },
     {
-      "id": "2127624741389218157",
-      "desk": "world",
-      "line": "Peter Obi says he is clarifying his earlier description of Nigeria’s electoral commission chairman as a \"master rigger\". He says he meant the institution and the failures of the 2023 election, not the person, and calls for talks with the chairman. The post is long. His account of what he meant is his own.",
-      "also": []
-    },
-    {
       "id": "2127804919600066649",
       "desk": "medicine",
       "line": "Kalshi, a prediction market, says a new study finds men who drink above the weekly alcohol limit have lower death rates than light drinkers. The post names no study. Not checked here.",
@@ -129,12 +123,6 @@
       "also": []
     },
     {
-      "id": "2127949752105099469",
-      "desk": "politics",
-      "line": "Clip of Rep. Ro Khanna saying Nvidia chief Jensen Huang told lawmakers that someone at the White House, not the president, asked for a ballroom contribution. He says the contribution came while the administration was reviewing chip export policy. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127881664223474091",
       "desk": "music",
       "line": "PopCrave says arenas around the world are teasing a world tour announcement tomorrow. The post does not say whose tour. Not checked here.",
@@ -153,14 +141,6 @@
       "also": []
     },
     {
-      "id": "2127954901133304057",
-      "desk": "business",
-      "also": [
-        "2127961169323323814"
-      ],
-      "line": "Unusual Whales says the U.S. Justice Department has issued subpoenas to Nvidia for help in chip smuggling investigations. Cointelegraph, citing Bloomberg, says Nvidia is a witness and not a target. Not checked here."
-    },
-    {
       "id": "2127824181286834628",
       "desk": "world",
       "line": "The Rapid Response 47 account posts a clip of President Trump on Iran. In its quote he says the U.S. does not think it needs an agreement any longer because Iran has not lived up to what it is supposed to be doing. Not checked here.",
@@ -176,12 +156,6 @@
       "id": "2127792077656510605",
       "desk": "politics",
       "line": "NewsWire, a news aggregator account, says Democrats chose Schumer as Senate majority leader. The post gives no source. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128041042633175446",
-      "desk": "markets",
-      "line": "Ash Crypto, an aggregator account, says the odds of a 25 basis point Fed rate move in December have surged to 95%, an all-time high. The post does not say which market the odds come from. Not checked here.",
       "also": []
     },
     {
@@ -212,12 +186,6 @@
       "id": "2127803006733402292",
       "desk": "disaster",
       "line": "investDRH posts a 70-second video titled \"Thousand Oaks Flooding\" and says it shows a Ford F150 against a Toyota. The capture does not describe the video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127842333928706274",
-      "desk": "defense",
-      "line": "The Navy Secretary's account says the PCU John F. Kennedy can deliver electricity to Naval Station Norfolk's shore infrastructure if needed, using nuclear power, and that it was done ahead of schedule and under budget. Not checked here.",
       "also": []
     },
     {
@@ -297,6 +265,16 @@
       "desk": "internet",
       "line": "DEGEN NEWS, an aggregator account, says Telegram CEO Pavel Durov has announced a news feed inside Telegram that shows posts from different channels in one feed. The post carries a 44-second video. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2127983599412805709",
+      "desk": "ai",
+      "line": "Rainmaker1973, an account that posts science and tech clips, shares a two-minute video it calls the \"3 Finger Test\" that it says exposes deepfake scammers. The capture does not describe the video. Not checked here."
+    },
+    {
+      "id": "2128132848255422468",
+      "desk": "politics",
+      "line": "Unusual Whales, a news account, says Senator Bernie Sanders will declare AI a national emergency on the Senate floor on Wednesday, per Axios. It lists a pause on advanced AI, a ban on superintelligence and a new Department of AI. A story here covers it."
     }
   ]
 }
