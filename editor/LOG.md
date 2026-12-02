@@ -9783,3 +9783,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 2 out (MarioNawfal, one old id), 2 in; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T14:45Z
+- Captures read: 1407Z on 12-02 (127 posts). Last read: 1407Z.
+- X's check: 1407Z 127 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0107Z has 1 mismatched, none on the pulse). The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` was not run this pass.
+- Pulse: 46 items, 45 shown (2 new, 1 dropped); file refreshed to capture 1407Z. Dropped: RapSheet on Ngata (older than 36 hours; no report of the death was found earlier). Added: nytimes on the FDA appointment (medicine), bts_bighit live viewing (music). The build holds one Elon Musk post off the front page (one account).
+- Added: none. Updated: none (pulse pass).
+- Left out: Rahul Gandhi on Modi (partisan claim, not checked); Bulwark clip on Khanna and Huang (for the story pass); thsottiaux (unclear without context); KMbappe (private relationship, non-English); Raion74 (crude); nicksortor Maybach (claim unchecked); tbenst and Grok Bot (advertisements); valenxbt, spoilerbull and Ragepkj1 (private individuals). For the next story pass: RFK Jr. and the FDA pick, Kristof column dispute, Huang and Nvidia chips.
+- Requests: none filed or removed; watch list 2 out (the Ngata ids), 2 in; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

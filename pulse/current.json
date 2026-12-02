@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T13:21:00Z",
-  "capture": "2026-12-02T1307Z",
+  "updated_at": "2026-12-02T14:45:00Z",
+  "capture": "2026-12-02T1407Z",
   "items": [
-    {
-      "id": "2127589652513133005",
-      "desk": "sports",
-      "line": "Ian Rapoport links a full story on the death of former NFL defensive tackle Haloti Ngata. Adam Schefter, attached, reports that Ngata died Monday at 42, according to his agent. Not checked here.",
-      "also": [
-        "2127589402922602813"
-      ]
-    },
     {
       "id": "2127631207278264579",
       "desk": "science",
@@ -272,6 +264,18 @@
       "id": "2127671785608880588",
       "desk": "politics",
       "line": "TheCaptainEli says Nicholas Kristof's New York Times column wrongly blames Elon Musk for cuts to humanitarian aid, and says the State Department, not Musk, stopped US funding for the UN Population Fund in May 2025. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127817504785362947",
+      "desk": "medicine",
+      "line": "The New York Times reports that Health Secretary Robert F. Kennedy Jr. has named Dr. Sara Brenner to lead the FDA. The paper calls her a \"MAHA loyalist and a vaccine skeptic.\" Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128111943185526843",
+      "desk": "music",
+      "line": "BTS's official account announces a live viewing of its \"ARIRANG\" world tour show from Jakarta on December 29, with some territories showing it later. Tickets are through the link in the post.",
       "also": []
     }
   ]
