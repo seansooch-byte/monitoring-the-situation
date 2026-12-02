@@ -9673,3 +9673,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 2 in, 2 out, plan rebuilt for 03Z. Board #924: the 01Z pulse pass timed out.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T03:25Z
+- Captures read: 0303Z on 12-02 (84 posts). Last read: 0303Z.
+- X's check: 0303Z 84 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0107Z 1 mismatched, 1 withheld, none on the pulse). The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 44 items (3 new, 2 dropped). New: Acyn's clip of Rep. Khanna on Huang's testimony and the ballroom contribution (politics; "Not checked here."); PopCrave on arenas teasing a tour announcement (music; "Not checked here."); the "Emo Trump" A.I. video (internet; "Not checked here."). Dropped: Fortnite map (gaming) and the Rolls-Royce YouTuber (internet), both past 36 hours. The build holds 1 post off the front under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Rep. Meeks on Huang via Krassenstein (commentary framing, Khanna post already covers the hearing); Huang leaving the Capitol (nothing beyond the hearing); SpaceX Space on Nvidia (quoted post not captured); Mbappe's Spanish reply (point unclear); Thousand Oaks flood and ExxAlerts (disaster already shown); Chelsea on Michael Caine (already covered). For the next story pass: the Huang hearing and the ballroom donation claims.
+- Requests: none filed or removed; watch list 3 in, 2 out, plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T02:15:00Z",
-  "capture": "2026-12-02T0158Z",
+  "updated_at": "2026-12-02T03:25:00Z",
+  "capture": "2026-12-02T0303Z",
   "items": [
     {
       "id": "2127446558535028880",
@@ -10,12 +10,6 @@
         "2127032329948541208"
       ],
       "line": "Elon Musk says SpaceX was offered eminent domain and declined to use it or to apply pressure tactics to homeowners to sell. He is quoting a long post about SpaceX buying homes in Boca Chica Village. His claim is not checked here."
-    },
-    {
-      "id": "2127410551240401060",
-      "desk": "gaming",
-      "line": "DiscussingFilm, a film news account, posts what it calls a first look at Fortnite's new map, with the words \"INFINITE - The future has a beginning.\" The image is not described in the capture. Not checked here.",
-      "also": []
     },
     {
       "id": "2127447566669304141",
@@ -179,12 +173,6 @@
       "line": "Sky News reports that the UK Health Security Agency has reported a small cluster of suspected and confirmed meningitis cases in south London. The post gives no further detail."
     },
     {
-      "id": "2127413766338089136",
-      "desk": "internet",
-      "line": "Werkin posts a video, with a caption saying a YouTuber pulled the back seats out of a £35,000 Rolls-Royce Phantom he bought and found what earlier owners had left underneath. The clip has a voice asking how much money is in the car. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127808258614383063",
       "desk": "entertainment",
       "line": "DiscussingFilm, a film news account, says Michael Caine has died at 93. PopBase and TMZ post the same news. The Irish broadcaster RTÉ reports a family statement that he died at home on Tuesday morning.",
@@ -265,6 +253,21 @@
       "desk": "justice",
       "also": [],
       "line": "Omar Suleiman says two mosques in Texas were burned down last night and blames reckless politicians for fuelling hate. The post carries four photos, which the capture does not describe. Not checked here."
+    },
+    {
+      "id": "2127949752105099469",
+      "desk": "politics",
+      "line": "Clip of Rep. Ro Khanna saying Nvidia chief Jensen Huang told lawmakers that someone at the White House, not the president, asked for a ballroom contribution. He says the contribution came while the administration was reviewing chip export policy. Not checked here."
+    },
+    {
+      "id": "2127881664223474091",
+      "desk": "music",
+      "line": "PopCrave says arenas around the world are teasing a world tour announcement tomorrow. The post does not say whose tour. Not checked here."
+    },
+    {
+      "id": "2127834863361565117",
+      "desk": "internet",
+      "line": "A video the poster labels \"Emo Trump\" and says is made with A.I. Not checked here."
     }
   ]
 }
