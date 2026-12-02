@@ -9852,3 +9852,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out (Kristof post); plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T21:20Z
+- Captures read: 2104Z on 12-02 (107 posts). Last read: 2104Z.
+- X's check: 2104Z 107 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196, not on the pulse). The build still warns about older stories citing missing or withheld posts. `verify-posts --moments` ran.
+- Pulse: 45 items, 44 shown (1 new, 0 dropped). Added: Starlink on deorbiting about 1,000 satellites (science), marked not checked. The build holds one Elon Musk post off the front page.
+- Added: none. Updated: none (live stories not re-researched this pass).
+- Left out: Starlink deorbit as a story (searches found only the January lowering plan and the earlier 260-satellite deorbit, no independent report of today); Senate second Epstein act (Acyn) and Trump on Syria military aid eligibility (disclosetv): nothing found for today, so no story. For the next story pass: those three.
+- Requests: none filed or removed; watch list 1 in (Starlink post); plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
