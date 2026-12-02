@@ -9733,3 +9733,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out (Jayapal), plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T09:25Z
+- Captures read: 0903Z on 12-02 (25 posts). Last read: 0903Z.
+- X's check: 0903Z 25 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` was not run this pass (it did not finish last pass).
+- Pulse: 38 items (0 new, 1 dropped); file refreshed to capture 0903Z. Dropped (36 hours): BBC News on Rihanna.
+- Added: none. Updated: none (pulse pass).
+- Left out: Netflix's Pride and Prejudice promotion (advertisement, and Netflix already holds a place); Fabrizio Romano's Abraham and Alonso posts (his account already holds a place); NBA clips (sports has its places); Mario Nawfal's Saudi, Yemen and Lebanon post (account already holds a place; claim not checked); Nick Sortor on a judicial confirmation (posted 12-01, small, claim unchecked).
+- Requests: none filed or removed; watch list 1 out (BBC), plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
