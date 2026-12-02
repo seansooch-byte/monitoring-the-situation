@@ -9808,8 +9808,17 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Captures read: 1609Z on 12-02 (56 posts). Last read: 1609Z.
 - X's check: 1609Z 54 confirmed, 0 missing, 0 mismatched, 2 withheld (2127984439732973596, 2127984573850276187, replies to a deepfake post; not used). Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196, not on the pulse). The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
 - Pulse: 45 items, 44 shown (2 new, 12 dropped to keep to 45). Added: Rainmaker1973 deepfake test (ai), Unusual Whales on Sanders (politics). Dropped: Peter Obi (36 hours) and 11 smaller items. Other new candidates (Kyiv strike, Kaliningrad RC-135, Towns, Iron Man game, Actors on Actors, cb_doge SpaceX Louisiana, XFreeze Musk astrology) were smaller than what stayed. The build holds one Elon Musk post off the front page.
-- Added: 2026-12-02-sanders-ai-national-emergency (politics, ai; the Axios page returned 403, so its contents rest on Political Wire and a secondary summary, said plainly in the story). Updated: none.
-- Left out: Buffett $156 billion donation posts (figure not confirmed; search found only the earlier $140 billion plan; for the next story pass); Nvidia and Huang hearing and Kyiv strike (not researched); UK veteran conviction and NYC beating posts (private individuals); Rainmaker replies (private or withheld).
+- Added: 2026-12-02-sanders-ai-national-emergency (politics, ai; the Axios page returned 403, so its contents rest on Political Wire and a secondary summary, said plainly in the story). Updated: none.- Left out: Buffett $156 billion donation posts (figure not confirmed; search found only the earlier $140 billion plan; for the next story pass); Nvidia and Huang hearing and Kyiv strike (not researched); UK veteran conviction and NYC beating posts (private individuals); Rainmaker replies (private or withheld).
 - Requests: none filed; watch list 6 out, 4 in; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T17:45Z
+- Captures read: 1701Z on 12-02 (102 posts). Last read: 1701Z.
+- X's check: 1701Z 100 confirmed, 0 missing, 0 mismatched, 2 withheld (not on the pulse). Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196, not on the pulse). The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 45 items, 44 shown (2 new, 2 dropped); file refreshed to capture 1701Z. Dropped (36 hours): rawsalerts Moon tunnels, jukan05 on OpenAI funding. Added: Marvel's Iron Man game trailer teaser (gaming), Sundar Pichai on CellGemma (ai, claims not checked). The build holds one Elon Musk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: Netflix One Piece trailer (Netflix already holds a place); Doug Macgregor "member down at Capitol" (unconfirmed); KMbappe, Raion74, CinemaaNow, Film__Scoop, nicksortor, tbenst, Grok Bot (as before); valenxbt, spoilerbull, Ragepkj1 (private individuals). For the next story pass: CellGemma claims, Kristof column dispute, Huang and Nvidia chips.
+- Requests: none filed or removed; watch list 2 out (the dropped), 2 in; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.

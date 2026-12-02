@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T16:50:00Z",
-  "capture": "2026-12-02T1609Z",
+  "updated_at": "2026-12-02T17:40:00Z",
+  "capture": "2026-12-02T1701Z",
   "items": [
-    {
-      "id": "2127631207278264579",
-      "desk": "science",
-      "line": "rawsalerts, a news-alert account, posts that scientists have discovered mile-wide underground tunnels on the Moon. The post names no study or source. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127631975569903791",
-      "desk": "business",
-      "line": "jukan05 says the Financial Times reports OpenAI is struggling to raise $20 billion, and asks who Sam Altman will turn to next. The reporting has not been checked here.",
-      "also": []
-    },
     {
       "id": "2127737891652825152",
       "desk": "sports",
@@ -275,6 +263,18 @@
       "id": "2128132848255422468",
       "desk": "politics",
       "line": "Unusual Whales, a news account, says Senator Bernie Sanders will declare AI a national emergency on the Senate floor on Wednesday, per Axios. It lists a pause on advanced AI, a ban on superintelligence and a new Department of AI. A story here covers it."
+    },
+    {
+      "id": "2128157439975706825",
+      "desk": "gaming",
+      "line": "The account for the Marvel's Iron Man game says \"Alright, let's do this. For real this time,\" and that a trailer comes tomorrow, 12/3/26, at 8am PT. The post carries a 10-second video.",
+      "also": []
+    },
+    {
+      "id": "2127810568619012413",
+      "desk": "ai",
+      "line": "Sundar Pichai, Google's CEO, announces CellGemma, an open model built on Gemma 4 E4B that he says predicts how human cells react to medicines. He says lab tests of drugs it picked let CAR T therapy clear resistant thyroid cancer cells, and that open weights are out under an Apache 2.0 license. Not checked here.",
+      "also": []
     }
   ]
 }
