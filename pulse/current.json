@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T20:20:00Z",
-  "capture": "2026-12-02T2004Z",
+  "updated_at": "2026-12-02T21:20:00Z",
+  "capture": "2026-12-02T2104Z",
   "items": [
     {
       "id": "2127737891652825152",
@@ -269,6 +269,11 @@
       "desk": "entertainment",
       "line": "HBO Max posts a teaser for season 2 of I Love LA and says it premieres February 7 on HBO Max.",
       "also": []
+    },
+    {
+      "id": "2127899959060222013",
+      "desk": "science",
+      "line": "Starlink, the satellite service run by SpaceX, says it is commanding about 1,000 satellites into a controlled deorbit, because it now requires every satellite to stay in continuous contact with the ground. I found no independent report yet. Not checked here."
     }
   ]
 }
