@@ -9683,3 +9683,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 3 in, 2 out, plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-02T04:45Z
+- Captures read: 0404Z on 12-02 (62 posts). Last read: 0404Z.
+- X's check: 0404Z 62 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged; none on the pulse. The build still warns about three older stories citing a missing or withheld post (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 44 items (3 new, 3 dropped). New: BRICS News on a U.N. finding about Lebanon (world; "Not checked here."); Unusual Whales on DOJ subpoenas to Nvidia, with Cointelegraph's Bloomberg-sourced post in also (business; "Not checked here."); Rapid Response 47's clip of Trump on Iran (world; "Not checked here."). Dropped: the 070guy post (36 hours), EricLDaugh on the Senate (29 hours, no longer among the largest), MeidasTouch (no longer among the largest).
+- Added: none. Updated: none (pulse pass).
+- Left out: BBC on South African fraud probe (BBC already holds a place on justice); Sortor's Maybach claim about Huang (unconfirmed claim about a real person); Wenger and a U17 player (a minor); Michael Caine replies (private individuals); LA flood posts (disaster already shown); Elon Musk's link-only post (point unclear). For the next story pass: the Nvidia subpoenas and the Huang hearing.
+- Requests: none filed or removed; watch list 3 out, 4 in, plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
