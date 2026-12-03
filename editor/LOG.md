@@ -10082,3 +10082,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +1; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T21:20Z
+- Captures read: 2107Z on 12-03 (103 posts). Last read: 2107Z.
+- X's check: 2107Z 102 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches (1603Z: 2128429053887578283, 2128444904887992551; 1904Z one; 1303Z: 2097756429910499682) and withheld 1682820303406202880 unchanged. The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928).
+- Pulse: 44 items (0 new, 1 dropped: the offbeat item from 12-02 09:15Z, past 36 hours). Nothing in 2107Z beat what is shown. The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: 2026-12-03-kings-fire-doug-christie (sports), 2026-12-03-manhattan-beach-aftershock-quake (disaster). Updated: none.
+- Left out: Twitch new CEO (Dexerto; web search found no confirmation); YouTube TV $90 price rise (search found no confirmation); Kenya IEBC Miru tender, Washington I-638 misgendering ruling, Sauce Walka arrest (not researched this pass); Newsom firing squad post (Hasan story already live); Trump "financial collapse" quote (one-line headline post, unchecked).
+- Requests: none filed or removed; watch list +2; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

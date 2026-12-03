@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-03-manhattan-beach-aftershock-quake",
+  "title": "Earthquake off Manhattan Beach shakes Los Angeles again, five days after the 5.0",
+  "dek": "A magnitude 3.7 quake, revised to about 4.0, hit the same offshore area as the 28 November quake. No damage was reported at first.",
+  "desks": ["disaster"],
+  "standing": "developing",
+  "started_at": "2026-12-03T20:05:00Z",
+  "updated_at": "2026-12-03T21:30:00Z",
+  "what": [
+    "NBC Los Angeles reports an earthquake at 12:05 p.m. Pacific time on Thursday 3 December 2026, about five miles west of Manhattan Beach, at a depth of about 7.4 miles. It says the first reading was magnitude 3.7 and a preliminary update raised it to 4.0.",
+    "The report says a magnitude 2.5 aftershock followed at about 12:24 p.m., and that there were no immediate reports of damage or injuries. It says more than 1,700 people reported feeling the shaking to the USGS. Residents in El Segundo, Marina del Rey, Redondo Beach and Santa Monica felt it too.",
+    "It is five days after the magnitude 5.0 quake in the same area on 28 November, which has its own story here. NBC quotes Caltech seismologist Lucy Jones saying this was the first quake above magnitude 3 recorded since Sunday, and that the aftershock total should reach about 200 by the end of the week.",
+    "Posts and headlines gave different magnitudes. A Fox post carried by Acyn says 3.7. A Fox LA headline says 4.0. These are first readings and the USGS can revise them. I could not open the USGS event page, so the final magnitude is not confirmed here."
+  ],
+  "why": "People in the area are still on edge after the quake on the 28th, and a new shake sent them to social media to ask whether it was another large one.",
+  "next": "The USGS event page for the final magnitude, and any damage reports.",
+  "posts": [
+    { "id": "2128585126238118367", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "NBC Los Angeles: Preliminary magnitude-4.0 quake shakes Manhattan Beach", "url": "https://www.nbclosangeles.com/news/earthquakes/preliminary-magnitude-4-0-quake-shakes-manhattan-beach/3978256/" }
+  ]
+}
