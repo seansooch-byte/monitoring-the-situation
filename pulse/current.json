@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T02:35:00Z",
-  "capture": "2026-12-03T0202Z",
+  "updated_at": "2026-12-03T03:28:42Z",
+  "capture": "2026-12-03T0307Z",
   "items": [
     {
       "id": "2127788906246508897",
@@ -48,12 +48,6 @@
       "id": "2127916696916922541",
       "desk": "sports",
       "line": "Major League Baseball posts a letter from Commissioner Rob Manfred. Its text says the collective bargaining agreement expires tonight with no new deal and that MLB will start a lockout at 12:01 a.m. ET on December 2.",
-      "also": []
-    },
-    {
-      "id": "2127788853897670780",
-      "desk": "politics",
-      "line": "Lisa Rubin says, in a letter obtained by MS NOW, the American Bar Association tells the Senate Judiciary Committee that Texas Supreme Court Justice James Sullivan is \"not qualified\" for a lifetime federal district court seat. The post opens a thread. Not checked here.",
       "also": []
     },
     {
@@ -108,12 +102,6 @@
       "id": "2127787342664777852",
       "desk": "markets",
       "line": "Watcher.Guru, a news-alert account, says President Trump's cryptocurrency $TRUMP rose 30% in the past 24 hours. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127782946887385223",
-      "desk": "gaming",
-      "line": "GTA6Alerts posts a 74-second video and says the character Jason can get into Mandy's locked bathroom by taking a bike, and then stays locked in. The capture does not describe the video. Not checked here.",
       "also": []
     },
     {
@@ -236,6 +224,44 @@
       "desk": "world",
       "also": [],
       "line": "CNN reports that Pope Leo XIV used unusually strong language to condemn Israeli settler attacks on churches in the occupied West Bank, calling them \"racist\". A story here covers it."
+    },
+    {
+      "id": "2128143694867886349",
+      "desk": "entertainment",
+      "line": "Netflix posts the official trailer for THE ONE PIECE, a new anime series based on the works of Eiichiro Oda and produced by WIT Studio. The post says it premieres in February 2027.",
+      "also": []
+    },
+    {
+      "id": "2127840301419000020",
+      "desk": "gaming",
+      "line": "AlexWalason says he robbed a convenience store in GTA VI, found no one at the counter, and then found the employee in the back doing something he jokes about. The post carries a 30-second video the capture does not describe. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128202307942908195",
+      "desk": "gaming",
+      "line": "The account asha_shar posts a list of Xbox updates for game developers, including concept approval in 1 day for most titles, retail consoles working as devkits, and private playtests of up to 10K players with no certification. Who runs the account was not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128123411092091055",
+      "desk": "music",
+      "line": "The account Rap says there are no rap songs in Spotify's Top 10 most-streamed songs of 2026. Complex Music posts the same claim. The post carries two images the capture does not describe. Not checked here.",
+      "also": [
+        "2128142904590033045"
+      ]
+    },
+    {
+      "id": "2128188266805670181",
+      "desk": "justice",
+      "line": "The account of California Attorney General Rob Bonta says the state is suing Kalshi for running an illegal sports gambling platform. It says calling it a prediction market does not make it legal. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128160563935244558",
+      "desk": "internet",
+      "line": "IShowSpeedHQ, an account about the streamer IShowSpeed, says Speed announced his own sportswear brand, \"BALUN\", with a video recreating moments from 2021 to now. Not checked here.",
+      "also": []
     }
   ]
 }

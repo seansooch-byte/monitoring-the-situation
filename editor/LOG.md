@@ -9912,3 +9912,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 5 out, 2 in; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T03:35Z
+- Captures read: 0307Z on 12-03 (95 posts). Last read: 0307Z.
+- X's check: 0307Z 94 confirmed, 0 missing, 1 mismatched, 0 withheld. Mismatched: 2128314130218311687 (intrinsicvalyou, text differs by an invisible character); not on the pulse. Earlier results unchanged (0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 43 items (6 new, 2 dropped); file refreshed to capture 0307Z. Dropped: GTA6Alerts post (past 36 hours), lawofruby ABA post (no longer among the largest, politics well covered). New: Netflix THE ONE PIECE trailer, AlexWalason GTA VI clip, asha_shar Xbox developer updates, Rap Spotify top 10 (with ComplexMusic in also), California AG's Kalshi suit, IShowSpeedHQ sportswear brand. Quiet: defense, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: KMbappe reply (Spanish, who "her" is cannot be told); Raion74_ wrestling clip (point not clear, crude); CinemaaNow "2026 hasn't been kind" (no stated subject); nicksortor Jensen Huang Maybach claim (no source, about a real person); FearedBuck/TMZ DDG and Halle Bailey custody settlement (involves a child); bourscheid Trump/Nvidia claim (still unsourced); valenxbt, abner_cole97, spoilerbull, Milo_x6, netizenviral_ (private_individual). For the next story pass: California v. Kalshi suit, Spotify Wrapped 2026 top 10.
+- Requests: none filed or removed; watch list 2 out, 7 in; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
