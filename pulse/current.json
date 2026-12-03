@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T03:28:42Z",
-  "capture": "2026-12-03T0307Z",
+  "updated_at": "2026-12-03T04:20:00Z",
+  "capture": "2026-12-03T0400Z",
   "items": [
-    {
-      "id": "2127788906246508897",
-      "desk": "medicine",
-      "line": "Sky News reports that the UK Health Security Agency has reported a small cluster of suspected and confirmed meningitis cases in south London. The post gives no further detail.",
-      "also": []
-    },
     {
       "id": "2127808258614383063",
       "desk": "entertainment",
@@ -28,12 +22,6 @@
       "id": "2127828099622695164",
       "desk": "ai",
       "line": "Jeff Bezos says Ergo is a new open model from Amazon, with 1.1 trillion parameters and 55 billion active per token, that can be fine-tuned and used in commercial products. This is the first post of a thread of four. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127792814163738690",
-      "desk": "disaster",
-      "line": "alertvault, an alerts account, says flash floods have hit Los Angeles as previously burned areas flow with several inches of rainwater. Its post carries a 17-second video. Not checked here.",
       "also": []
     },
     {
@@ -75,12 +63,6 @@
       "also": []
     },
     {
-      "id": "2127792077656510605",
-      "desk": "politics",
-      "line": "NewsWire, a news aggregator account, says Democrats chose Schumer as Senate majority leader. The post gives no source. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127825665865191718",
       "desk": "politics",
       "line": "Elon Musk posts that the New York Times is \"pure propaganda\". The post carries a link or image that the capture does not describe. Not checked here.",
@@ -96,12 +78,6 @@
       "id": "2127803006733402292",
       "desk": "disaster",
       "line": "investDRH posts a 70-second video titled \"Thousand Oaks Flooding\" and says it shows a Ford F150 against a Toyota. The capture does not describe the video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127787342664777852",
-      "desk": "markets",
-      "line": "Watcher.Guru, a news-alert account, says President Trump's cryptocurrency $TRUMP rose 30% in the past 24 hours. Not checked here.",
       "also": []
     },
     {
@@ -261,6 +237,18 @@
       "id": "2128160563935244558",
       "desk": "internet",
       "line": "IShowSpeedHQ, an account about the streamer IShowSpeed, says Speed announced his own sportswear brand, \"BALUN\", with a video recreating moments from 2021 to now. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128149441391759452",
+      "desk": "sports",
+      "line": "ESPN reporter Brian Windhorst says a book on LeBron James, \"The King James Bible\", comes out next April from HarperCollins, co-written with Joe Vardon. He says it covers things readers will not know or have forgotten.",
+      "also": []
+    },
+    {
+      "id": "2128210336519967103",
+      "desk": "sports",
+      "line": "Tekkers Foot, a football news account, says Arda Guler scored a free kick to make it 3-0 to Real Madrid at Real Sociedad. The post carries a 29-second clip.",
       "also": []
     }
   ]
