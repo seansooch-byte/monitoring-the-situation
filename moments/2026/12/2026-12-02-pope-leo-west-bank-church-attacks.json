@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-02-pope-leo-west-bank-church-attacks",
+  "title": "Pope Leo XIV condemns attacks on West Bank churches as racist",
+  "dek": "He spoke after churches in Taybeh and Aboud and a monastery near Jericho were set on fire or defaced. Reports attribute the attacks to Israeli settlers.",
+  "desks": ["world"],
+  "standing": "developing",
+  "started_at": "2026-12-02T15:12:00Z",
+  "updated_at": "2026-12-03T02:30:00Z",
+  "what": [
+    "Pope Leo XIV spoke at his general audience on Wednesday 2 December 2026 about attacks on Palestinian Christian communities in the occupied West Bank. He said he wanted to express particular solidarity with Palestinian Christians whose places of worship \"have been desecrated and subjected to racist and anti-Christian attacks,\" and asked that Christians and all Palestinians be guaranteed religious freedom and the right to live in peace and dignity (AP, via azfamily; Arab News).",
+    "The reports describe three sites. A church in Taybeh was set on fire, with damage inside and graffiti on its walls. In Aboud, a Catholic church was vandalised and the parish priest's vehicle was set on fire. The Monastery of Saint Chariton near Jericho was defaced with slogans. Arab News dates the Taybeh and Aboud attacks to Monday and the monastery to early Tuesday; the AP text I read gives Tuesday for all three. No injuries were reported in what I read.",
+    "The reports attribute the attacks to Israeli settlers. I did not find a claim of responsibility or any arrest. US Ambassador Mike Huckabee called the incidents \"acts of terrorism,\" and Palestinian and Arab officials condemned them as terrorism, according to Arab News. I did not find a statement from the Israeli government in the pages I opened.",
+    "AP notes that Leo has generally refrained from speaking out on the Israeli-Palestinian conflict compared with his predecessor."
+  ],
+  "why": "A pope's strong language, and a US ambassador's agreement that the attacks were terrorism, draws attention from religious readers and from people who follow the region. The attacks fall just before Christmas.",
+  "next": "Any Israeli government statement, arrests, or a response from churches in the region.",
+  "posts": [
+    { "id": "2128145234475237740", "role": "origin" },
+    { "id": "2128111948604571830", "role": "official" }
+  ],
+  "sources": [
+    { "label": "AP via azfamily: Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian", "url": "https://www.azfamily.com/2026/12/02/pope-condemns-israeli-settler-attacks-west-bank-churches-racist-anti-christian/" },
+    { "label": "Arab News: Pope Leo XIV denounces settlers' attacks on Palestinian churches as racist", "url": "https://www.arabnews.com/middle-east/pope-leo-xiv-denounces-settlers-attacks-on-palestinian-churches-as-racist-3014923" }
+  ]
+}

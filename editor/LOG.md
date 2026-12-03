@@ -9902,3 +9902,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 3 out (the dropped posts); plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T02:40Z
+- Captures read: 0202Z on 12-03 (135 posts). Last read: 0202Z.
+- X's check: 0202Z 135 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 39 items (2 new, 5 dropped past 36 hours); file refreshed to capture 0202Z.
+- Added: 2026-12-02-hegseth-replacements-washington-post (politics), 2026-12-02-pope-leo-west-bank-church-attacks (world). Updated: none; older live stories not re-checked this pass.
+- Left out: capital gains inflation indexing (Polymarket; only old 2018/2019 coverage found), Trump/Nvidia 50% cut claim (one post, no source), China rejecting AI slowdown calls (no source), Moderna flu vaccine adverse events (not researched), Dallas airport iPad clip (private individual flag), OpenAI/SpaceX/Build deal (not researched). For the next story pass: Moderna flu vaccine FDA data, Cybercab pricing, stock trading bill vote.
+- Requests: none filed or removed; watch list 5 out, 2 in; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

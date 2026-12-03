@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T01:15:46Z",
-  "capture": "2026-12-03T0104Z",
+  "updated_at": "2026-12-03T02:35:00Z",
+  "capture": "2026-12-03T0202Z",
   "items": [
     {
       "id": "2127788906246508897",
@@ -22,12 +22,6 @@
       "id": "2127804919600066649",
       "desk": "medicine",
       "line": "Kalshi, a prediction market, says a new study finds men who drink above the weekly alcohol limit have lower death rates than light drinkers. The post names no study. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127757423855145016",
-      "desk": "defense",
-      "line": "RT, a news account, says a Houthi sniper with a homemade rifle hit Saudi-backed troops and set moving vehicles on fire, and attaches a clip. Not checked here.",
       "also": []
     },
     {
@@ -87,12 +81,6 @@
       "also": []
     },
     {
-      "id": "2127764659306385550",
-      "desk": "entertainment",
-      "line": "Netflix announces that The Take, with Denzel Washington, Robert Pattinson and Daisy Edgar-Jones, premieres January 15. It describes a former Army captain recruited by a master thief to rob the richest bank in Manhattan. The post carries a video, which the capture does not describe.",
-      "also": []
-    },
-    {
       "id": "2127792077656510605",
       "desk": "politics",
       "line": "NewsWire, a news aggregator account, says Democrats chose Schumer as Senate majority leader. The post gives no source. Not checked here.",
@@ -102,12 +90,6 @@
       "id": "2127825665865191718",
       "desk": "politics",
       "line": "Elon Musk posts that the New York Times is \"pure propaganda\". The post carries a link or image that the capture does not describe. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127769606098219479",
-      "desk": "science",
-      "line": "Elon Musk posts a video, which the capture does not describe, with the words \"Earth is very tiny compared to space\".",
       "also": []
     },
     {
@@ -129,12 +111,6 @@
       "also": []
     },
     {
-      "id": "2127766798120472745",
-      "desk": "music",
-      "line": "PopBase, a pop-culture account, says Ethel Cain is releasing 'Punish II', out at midnight local time. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127782946887385223",
       "desk": "gaming",
       "line": "GTA6Alerts posts a 74-second video and says the character Jason can get into Mandy's locked bathroom by taking a bike, and then stays locked in. The capture does not describe the video. Not checked here.",
@@ -144,12 +120,6 @@
       "id": "2127901740410478810",
       "desk": "business",
       "line": "The Kobeissi Letter, a markets news account, says Warren Buffett has died at 96. Berkshire Hathaway has announced his death; this site has a story on it.",
-      "also": []
-    },
-    {
-      "id": "2127764854203204047",
-      "desk": "gaming",
-      "line": "Nintendo of America posts a trailer for a Kirby game in which Kirby explores an open world with powered-up Copy Abilities.",
       "also": []
     },
     {
@@ -254,6 +224,18 @@
       "id": "2128197173820932187",
       "desk": "world",
       "line": "Ukrainian President Volodymyr Zelensky says he spoke with Canadian Prime Minister Mark Carney, briefed him on what he calls today's brutal Russian attacks, and thanked Canada for its support. The capture holds only the start of the post."
+    },
+    {
+      "id": "2128258404892152283",
+      "desk": "politics",
+      "also": [],
+      "line": "The Washington Post reports that President Trump has asked aides and allies about possible replacements for Defense Secretary Pete Hegseth. The Post says his unpopularity on Capitol Hill could be an impediment. A story here covers it."
+    },
+    {
+      "id": "2128145234475237740",
+      "desk": "world",
+      "also": [],
+      "line": "CNN reports that Pope Leo XIV used unusually strong language to condemn Israeli settler attacks on churches in the occupied West Bank, calling them \"racist\". A story here covers it."
     }
   ]
 }

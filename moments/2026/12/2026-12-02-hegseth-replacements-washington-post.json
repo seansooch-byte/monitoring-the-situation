@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-02-hegseth-replacements-washington-post",
+  "title": "Washington Post says Trump asked aides about replacing Defense Secretary Hegseth",
+  "dek": "The report rests on unnamed people. Hegseth's spokesman says he will stay through the end of the term.",
+  "desks": ["politics"],
+  "standing": "developing",
+  "started_at": "2026-12-02T22:41:00Z",
+  "updated_at": "2026-12-03T02:30:00Z",
+  "what": [
+    "The Washington Post reported on Wednesday 2 December 2026 that President Trump has asked aides and allies about possible replacements for Defense Secretary Pete Hegseth. The Post says Trump raised the idea during his Thanksgiving break at Mar-a-Lago, and ties it to Hegseth's standing with lawmakers.",
+    "According to summaries of the report by Forbes and other outlets, the people named as discussed are CIA Director John Ratcliffe, Florida Governor Ron DeSantis and Senator Dan Sullivan of Alaska. I could not open the Post article or the Forbes page, so these details come from a secondary summary that I could not check against the original.",
+    "Hegseth's spokesman, Sean Parnell, told the Post that the secretary plans to remain in the job through the end of Trump's term, according to that summary. It is not clear from the reports whether Trump intends to replace him. I found no statement from Trump himself in response to this report.",
+    "The Post's own post on X says Hegseth's unpopularity on Capitol Hill could be an impediment to Trump in his final two years in office. That is the Post's reading, and it is not checked here."
+  ],
+  "why": "A Cabinet change at the Pentagon would matter to the defense budget and to Congress. The report comes from unnamed sources, so it spreads as a scoop without an on-record confirmation or denial from the president.",
+  "next": "Whether Trump or the White House comments on the report, and whether any change is announced.",
+  "posts": [
+    { "id": "2128258404892152283", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "VINnews: Trump asks aides about possible replacements for Hegseth (summary of the Post report)", "url": "https://vinnews.com/2026/12/02/trump-asks-aides-about-possible-replacements-for-secretary-of-war-pete-hegseth/" }
+  ]
+}
