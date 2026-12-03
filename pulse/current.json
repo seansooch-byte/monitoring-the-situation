@@ -1,8 +1,14 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T17:50:00Z",
-  "capture": "2026-12-03T1704Z",
+  "updated_at": "2026-12-03T18:20:00Z",
+  "capture": "2026-12-03T1804Z",
   "items": [
+    {
+      "id": "2128508504067436763",
+      "desk": "ai",
+      "line": "MiniMax's official account announces MiniMax M4, a model it says has 2.74T parameters, 66B active and a 1M context, with open weights to follow. These are the company's own claims. Not checked here.",
+      "also": []
+    },
     {
       "id": "2128111943185526843",
       "desk": "music",
@@ -48,12 +54,6 @@
       "id": "2128055320123765020",
       "desk": "offbeat",
       "line": "NEXTA, a news account, says a horse named \"Mr. Mmmmm\" won a race in Kentucky at 21/1 odds while the commentator stretched out its name. The post carries a video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128005824970908107",
-      "desk": "internet",
-      "line": "The account vidjag posts a picture of a world map it says it drew from memory and asks others to say what it missed.",
       "also": []
     },
     {

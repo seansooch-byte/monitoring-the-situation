@@ -10062,3 +10062,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list unchanged; plan not rebuilt.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T18:25Z
+- Captures read: 1804Z on 12-03 (135 posts). Last read: 1804Z.
+- X's check: 1804Z 133 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and the withheld/missing ids are unchanged (1603Z: 2128429053887578283, 2128444904887992551; 1303Z: 2097756429910499682; withheld 1682820303406202880). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 43 items (1 new, 1 dropped). In: MiniMax M4 announcement (ai, company's own claims, marked not checked). Out: vidjag world map (past 36 hours). The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: Shams on the Kings firing Doug Christie (account already on the pulse); Man City 105-point deduction (one account, unconfirmed); Activision Halo studio and Overwatch trailer (gaming covered); Kennedy and Huang clips from Nick Sortor and Mario Nawfal (Acyn transcript already shown); Craig Murray maternity hospital post (unconfirmed claim about a strike); libsoftiktok judge post (names a judge, pile-on risk); Elon Musk media post (account already on the pulse); posts flagged old_content. For the next story pass: the Massie GPU thread, the Polymarket "Chinese AI experts" post, the Man City ruling claim.
+- Requests: none filed or removed; watch list +1; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
