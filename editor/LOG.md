@@ -9962,3 +9962,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 57 to 56 (1 in, 2 out); plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T08:20Z
+- Captures read: 0804Z on 12-03 (35 posts). Last read: 0804Z.
+- X's check: 0804Z 35 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0307Z 1 mismatched, 0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 45 items (4 new, 2 dropped past 36 hours: Omar Suleiman mosque post, NASA year-end sky post); file refreshed to capture 0804Z. New: Cloudflare CEO on post-quantum guidance (tech), Elon Musk "btc is safe" reply (markets), Elon Musk Neuralink Blindsight reply (medicine), Vitalik Buterin on aliens (ideas). The build holds two Elon Musk items off the front page (one account, one place); they stand on their desk pages.
+- Added: none. Updated: none (pulse pass).
+- Left out: Chi McBride death post (DailyLoud, unconfirmed death of a real person); TMZ custody documents (involves a child); Josh Allen clip (old content); IYC and Polymarket UN posts (small or unchecked); Reuters Buffett posts and Bitcoin price posts (copies, small); Timcast (no desk, point unclear). For the next story pass: post-quantum cryptography and the crypto sell-off, UN Secretary-General odds.
+- Requests: none filed or removed; watch list 57 to 59 (4 in, 2 out); plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

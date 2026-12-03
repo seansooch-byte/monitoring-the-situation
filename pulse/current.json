@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T07:14:08Z",
-  "capture": "2026-12-03T0706Z",
+  "updated_at": "2026-12-03T08:14:14Z",
+  "capture": "2026-12-03T0804Z",
   "items": [
     {
       "id": "2127902995622822276",
@@ -15,12 +15,6 @@
       "id": "2127916696916922541",
       "desk": "sports",
       "line": "Major League Baseball posts a letter from Commissioner Rob Manfred. Its text says the collective bargaining agreement expires tonight with no new deal and that MLB will start a lockout at 12:01 a.m. ET on December 2.",
-      "also": []
-    },
-    {
-      "id": "2127852153431900388",
-      "desk": "justice",
-      "line": "Omar Suleiman says two mosques in Texas were burned down last night and blames reckless politicians for fuelling hate. The post carries four photos, which the capture does not describe. Not checked here.",
       "also": []
     },
     {
@@ -91,12 +85,6 @@
       "id": "2127899959060222013",
       "desk": "science",
       "line": "Starlink, the satellite service run by SpaceX, says it is commanding about 1,000 satellites into a controlled deorbit, because it now requires every satellite to stay in continuous contact with the ground. I found no independent report yet. Not checked here."
-    },
-    {
-      "id": "2127855687975747659",
-      "desk": "science",
-      "line": "NASA lists what is up in the sky as the year ends: Earth gives the Europa Clipper spacecraft a boost, the Geminids meteor shower, and the winter solstice on Dec. 21. The post carries a video.",
-      "also": []
     },
     {
       "id": "2128055320123765020",
@@ -261,6 +249,30 @@
       "id": "2128370019327520962",
       "desk": "gaming",
       "line": "Nintendo's Japanese account lists songs added to its Nintendo Music service for three games, with add dates of Nov. 27, Dec. 1 and Dec. 2. The post is in Japanese.",
+      "also": []
+    },
+    {
+      "id": "2128381823898337691",
+      "desk": "tech",
+      "line": "Cloudflare CEO Matthew Prince says the best advice now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. He says the researchers have been responsible and there is time before any techniques are released, but \"this is no longer a drill\". Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128373091260633307",
+      "desk": "markets",
+      "line": "Elon Musk replies \"Ur btc is safe (for now)\" with a laughing emoji, in a reply to a post the capture does not describe. Crypto accounts are passing it on as a statement about quantum computing fears. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128377390011191429",
+      "desk": "medicine",
+      "line": "Elon Musk says the first Neuralink Blindsight implant is coming soon. It is a reply, and the post gives no date. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128284046774120870",
+      "desk": "ideas",
+      "line": "Vitalik Buterin says that if aliens came he wants the government to tell the public rather than hide it, and that fiction has made the idea of hiding it to prevent panic seem normal.",
       "also": []
     }
   ]
