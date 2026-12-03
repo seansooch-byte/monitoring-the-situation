@@ -9952,3 +9952,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 57 to 57 (5 in, 5 out; the Bezos Ergo post stays because a live story cites it); plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T07:20Z
+- Captures read: 0706Z on 12-03 (31 posts). Last read: 0706Z.
+- X's check: 0706Z 31 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0307Z 1 mismatched, 0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 43 items (1 new, 2 dropped past 36 hours: GORMTHEOLD25 "Emo Trump" video, AlexWalason GTA VI clip); file refreshed to capture 0706Z. New: Nintendo Music song additions (gaming, Japanese). Quiet: ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: Shams and Bleacher Report Green-Murray trade posts (Shams already on the pulse, the rest are copies); Fabrizio Romano Simeone quote (sports full); RpsAgainstTrump Buffett post (old quote not checked) and johnfkjuniorq Qatar jet post (unsourced claim); Deshae Frost on Blueface arrest (charges unknown); MarioNawfal car-explosion clip (no source, point unclear); IGN dire wolf and Tekken posts, PopBase and billboard items (small). For the next story pass: nothing new.
+- Requests: none filed or removed; watch list 57 to 56 (1 in, 2 out); plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

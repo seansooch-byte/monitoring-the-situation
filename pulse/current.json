@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T06:35:00Z",
-  "capture": "2026-12-03T0605Z",
+  "updated_at": "2026-12-03T07:14:08Z",
+  "capture": "2026-12-03T0706Z",
   "items": [
     {
       "id": "2127902995622822276",
@@ -27,12 +27,6 @@
       "id": "2127881664223474091",
       "desk": "music",
       "line": "PopCrave says arenas around the world are teasing a world tour announcement tomorrow. The post does not say whose tour. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127834863361565117",
-      "desk": "internet",
-      "line": "A video the poster labels \"Emo Trump\" and says is made with A.I. Not checked here.",
       "also": []
     },
     {
@@ -142,12 +136,6 @@
       "id": "2128143694867886349",
       "desk": "entertainment",
       "line": "Netflix posts the official trailer for THE ONE PIECE, a new anime series based on the works of Eiichiro Oda and produced by WIT Studio. The post says it premieres in February 2027.",
-      "also": []
-    },
-    {
-      "id": "2127840301419000020",
-      "desk": "gaming",
-      "line": "AlexWalason says he robbed a convenience store in GTA VI, found no one at the counter, and then found the employee in the back doing something he jokes about. The post carries a 30-second video the capture does not describe. Not checked here.",
       "also": []
     },
     {
@@ -267,6 +255,12 @@
       "id": "2127878567598112982",
       "desk": "medicine",
       "line": "The account infodexx posts a list titled \"100 Best Hospitals in the World in 2026\", with Mayo Clinic in Rochester first, Toronto General second and Cleveland Clinic third. It credits Newsweek and Statista. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128370019327520962",
+      "desk": "gaming",
+      "line": "Nintendo's Japanese account lists songs added to its Nintendo Music service for three games, with add dates of Nov. 27, Dec. 1 and Dec. 2. The post is in Japanese.",
       "also": []
     }
   ]
