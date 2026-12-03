@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T09:10:07Z",
-  "capture": "2026-12-03T0902Z",
+  "updated_at": "2026-12-03T10:16:56Z",
+  "capture": "2026-12-03T1006Z",
   "items": [
     {
       "id": "2127902995622822276",
@@ -15,12 +15,6 @@
       "id": "2127916696916922541",
       "desk": "sports",
       "line": "Major League Baseball posts a letter from Commissioner Rob Manfred. Its text says the collective bargaining agreement expires tonight with no new deal and that MLB will start a lockout at 12:01 a.m. ET on December 2.",
-      "also": []
-    },
-    {
-      "id": "2127881664223474091",
-      "desk": "music",
-      "line": "PopCrave says arenas around the world are teasing a world tour announcement tomorrow. The post does not say whose tour. Not checked here.",
       "also": []
     },
     {
@@ -267,6 +261,12 @@
       "id": "2128284046774120870",
       "desk": "ideas",
       "line": "Vitalik Buterin says that if aliens came he wants the government to tell the public rather than hide it, and that fiction has made the idea of hiding it to prevent panic seem normal.",
+      "also": []
+    },
+    {
+      "id": "2128429078667804813",
+      "desk": "markets",
+      "line": "Watcher Guru, a markets news account, says Bitcoin has fallen under $53,000 and that $400 million of crypto longs were liquidated in 30 minutes. The figures are the account's own. Not checked here.",
       "also": []
     }
   ]

@@ -9982,3 +9982,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 58 to 57 (0 in, 1 out); plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T10:25Z
+- Captures read: 1006Z on 12-03 (28 posts). Last read: 1006Z.
+- X's check: 1006Z 28 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0307Z 1 mismatched, 0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928, 2116569280900706479).
+- Pulse: 44 items (1 new, 1 dropped past 36 hours: PopCrave world tour teaser); file refreshed to capture 1006Z. New: Watcher Guru on Bitcoin under $53,000 (markets, figures are the account's own, marked not checked).
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk "Welcome to the singularity" (no desk, point unclear, account already on the pulse); Reuters Hezbollah Beirut, Indonesia rare earths and BYD posts (small); Joey Chestnut NBA and F1 posts (sports already full); other Bitcoin posts (copies; AshCrypto has profanity); kimmonismus post about a deleted post (point unclear); NFL and MLB old_content posts. For the next story pass: the Bitcoin fall and the post-quantum worry (markets, tech).
+- Requests: none filed or removed; watch list 57 (1 in, 1 out); plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
