@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T14:24:54Z",
-  "capture": "2026-12-03T1408Z",
+  "updated_at": "2026-12-03T15:16:37Z",
+  "capture": "2026-12-03T1504Z",
   "items": [
     {
       "id": "2128111943185526843",
@@ -242,6 +242,18 @@
       "id": "2128410912944169103",
       "desk": "sports",
       "line": "Fabrizio Romano quotes Mauricio Pochettino on why Cunha and Mbeumo are out of the starting lineup: after two weeks of assessing players, he says, the club decided they should start from the bench.",
+      "also": []
+    },
+    {
+      "id": "2128330136181502034",
+      "desk": "justice",
+      "line": "The account of the U.S. Army Secretary says the execution of Nidal Hasan by firing squad will now take place at Fort Hood, Texas, on Saturday, December 5, at 1 p.m. CT, because of court proceedings and to allow survivors and family witnesses to travel. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128365282808774794",
+      "desk": "entertainment",
+      "line": "Film writer Scott Menzel posts his review of Dune: Part Three. He says the craft is spectacular but the finale left him disappointed, and he calls it the weakest chapter of the trilogy.",
       "also": []
     }
   ]

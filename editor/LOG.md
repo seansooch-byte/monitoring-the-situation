@@ -10032,3 +10032,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +1 (Anthropic statement; OpenAI copy stays, a live story cites it); plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T15:35Z
+- Captures read: 1504Z on 12-03 (91 posts). Last read: 1504Z.
+- X's check: 1504Z 91 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (1303Z 1 mismatched 2097756429910499682 and 1 withheld 1682820303406202880, neither on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 42 items (2 new, 0 dropped); refreshed to capture 1504Z. In: the Army Secretary's account on the Nidal Hasan execution date (justice, "Not checked here"); Scott Menzel's Dune: Part Three review (entertainment). The build holds three posts off the front page (elonmusk 2, watcherguru 1). Four items (Rainmaker1973, NEXTA, vidjag, Modi) pass 36 hours next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: Massie "AI / GPU scandal" video (video not described, point not clear from its words); KimChiSpicey (private_individual); Romano Endrick (account already on the pulse); Warren Wilson 0/41 clip (sports full); Rakesh Sheth tax post (private person's finances, unchecked); BTS Jin Day posts (desk covered); zerohedge "marketing" (point unclear). For the next story pass: the Hasan execution date (check the Army or court record); the Massie GPU thread.
+- Requests: none filed or removed; watch list +2; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
