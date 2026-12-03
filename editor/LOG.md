@@ -10072,3 +10072,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +1; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T20:35Z
+- Captures read: 1904Z, 2007Z on 12-03 (93 and 101 posts). Last read: 2007Z. The 1904Z pulse commit had no log entry; this entry covers it.
+- X's check: 1904Z 87 confirmed, 0 missing, 1 mismatched, 0 withheld; 2007Z 97 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and the withheld id 1682820303406202880 unchanged; the 1904Z mismatch is not on the pulse or in a story. The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 45 items (1 new, 1 dropped). In: Kushner's post on his lawsuit (justice). Out: a world item, to make room. Nothing is past 36 hours. The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: Luka and Zion clips (sports covered); camcorder firearm post (offbeat covered); Attkisson police post (unconfirmed claim about a person); MAID doctor clip (one-sided medical claim, unchecked); Cobratate post (claims about a real person); Harry Potter flag post (pile-on risk); posts flagged sexual or graphic.
+- Requests: none filed or removed; watch list +1; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

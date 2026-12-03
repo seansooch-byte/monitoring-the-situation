@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T19:35:00Z",
-  "capture": "2026-12-03T1904Z",
+  "updated_at": "2026-12-03T20:23:28Z",
+  "capture": "2026-12-03T2007Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -71,12 +71,6 @@
       "desk": "politics",
       "also": [],
       "line": "The Washington Post reports that President Trump has asked aides and allies about possible replacements for Defense Secretary Pete Hegseth. The Post says his unpopularity on Capitol Hill could be an impediment. A story here covers it."
-    },
-    {
-      "id": "2128145234475237740",
-      "desk": "world",
-      "also": [],
-      "line": "CNN reports that Pope Leo XIV used unusually strong language to condemn Israeli settler attacks on churches in the occupied West Bank, calling them \"racist\". A story here covers it."
     },
     {
       "id": "2128143694867886349",
@@ -275,6 +269,12 @@
       "id": "2128245582737346909",
       "desk": "music",
       "line": "PopCrave says Spotify has unveiled lists of Artists’ Top Artists, split by men and women. The post carries two images. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128489524107849881",
+      "desk": "justice",
+      "line": "Jared Kushner says he filed a lawsuit today, his first, against Matthew Cole, Simon & Schuster and Vanity Fair. He says they published false allegations of criminal conduct. Not checked here.",
       "also": []
     }
   ]
