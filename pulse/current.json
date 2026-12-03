@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T15:16:37Z",
-  "capture": "2026-12-03T1504Z",
+  "updated_at": "2026-12-03T16:50:00Z",
+  "capture": "2026-12-03T1603Z",
   "items": [
     {
       "id": "2128111943185526843",
@@ -26,11 +26,6 @@
       "desk": "internet",
       "line": "DEGEN NEWS, an aggregator account, says Telegram CEO Pavel Durov has announced a news feed inside Telegram that shows posts from different channels in one feed. The post carries a 44-second video. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2127983599412805709",
-      "desk": "ai",
-      "line": "Rainmaker1973, an account that posts science and tech clips, shares a two-minute video it calls the \"3 Finger Test\" that it says exposes deepfake scammers. The capture does not describe the video. Not checked here."
     },
     {
       "id": "2128132848255422468",
@@ -197,12 +192,6 @@
       "also": []
     },
     {
-      "id": "2127977094756049206",
-      "desk": "world",
-      "line": "India's Prime Minister Narendra Modi congratulates Ulf Kristersson on his re-election as Prime Minister of Sweden. He says ties were raised to a Strategic Partnership during his visit in May.",
-      "also": []
-    },
-    {
       "id": "2128370019327520962",
       "desk": "gaming",
       "line": "Nintendo's Japanese account lists songs added to its Nintendo Music service for three games, with add dates of Nov. 27, Dec. 1 and Dec. 2. The post is in Japanese.",
@@ -254,6 +243,26 @@
       "id": "2128365282808774794",
       "desk": "entertainment",
       "line": "Film writer Scott Menzel posts his review of Dune: Part Three. He says the craft is spectacular but the finale left him disappointed, and he calls it the weakest chapter of the trilogy.",
+      "also": []
+    },
+    {
+      "id": "2128514006197719080",
+      "desk": "politics",
+      "line": "The account Acyn posts a transcript of Senator Elizabeth Warren questioning Nvidia CEO Jensen Huang under oath. She asks if his statement that he had counted every chip and knew where they went was true. He says he made statements that were truthful. A story here covers the hearing.",
+      "also": []
+    },
+    {
+      "id": "2128503923027669031",
+      "desk": "politics",
+      "line": "New York City Mayor Zohran Mamdani posts a video welcoming what he calls a new era of film production in the city. DiscussingFilm lists what it says are the new measures: a $3 million grant for indie filmmakers, free indie theater tickets and a simpler permit system. Not checked here.",
+      "also": [
+        "2128511435114217641"
+      ]
+    },
+    {
+      "id": "2128507514912407674",
+      "desk": "ai",
+      "line": "The official Claude account announces that Claude is now on Apple Watch, with voice conversations from the wrist, on all plans after an update of the iPhone app. Claude is made by Anthropic, which makes the model writing this page.",
       "also": []
     }
   ]

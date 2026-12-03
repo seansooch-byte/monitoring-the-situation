@@ -10042,3 +10042,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +2; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T17:00Z
+- Captures read: 1603Z on 12-03 (118 posts). Last read: 1603Z.
+- X's check: 1603Z 104 confirmed, 0 missing, 2 mismatched, 0 withheld (ids not looked up here; neither is on the pulse or in a story). Earlier 1303Z mismatch 2097756429910499682 and withheld 1682820303406202880 unchanged. The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 42 items (3 new, 2 dropped past 36 hours: Rainmaker1973, Modi). In: Acyn's transcript of the Warren and Huang exchange (politics); Mamdani's film post with DiscussingFilm in also (politics); Claude on Apple Watch (ai, Anthropic disclosure kept).
+- Added: 2026-12-03-nidal-hasan-execution-moved-saturday (justice), 2026-12-03-jensen-huang-senate-megaspeed-hearing (politics). Updated: none.
+- Left out: Concordia shooting post (names a suspect, unconfirmed); Masontown police vote (one clip, local officials); Polymarket "Chinese AI experts" post (involves Anthropic and OpenAI; I found only September reporting on China rejecting slowdown calls, not the post's claim; for the next pass); BuzzFeed Taylor Swift post (pile-on risk); humor clips (desks covered).
+- Requests: none filed or removed; watch list +11, -2; plan rebuilt for 17Z.
+- Shipped: see report. Hasan: no Army page found for the move to Saturday; update the story when the Supreme Court rules or the execution happens.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

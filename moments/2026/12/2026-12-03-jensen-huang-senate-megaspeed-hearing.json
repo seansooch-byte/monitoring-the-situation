@@ -1,0 +1,50 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-03-jensen-huang-senate-megaspeed-hearing",
+  "title": "Nvidia's Jensen Huang testifies to Congress on chip diversion to China and a Megaspeed executive",
+  "dek": "Lawmakers from both parties are questioning Nvidia's chief executive about chips reaching China and about his relationship with a former executive of a customer, Megaspeed. Posts split on whether this is a scandal or an attack on a company.",
+  "desks": ["politics", "markets"],
+  "standing": "developing",
+  "started_at": "2026-12-02T23:11:35Z",
+  "updated_at": "2026-12-03T16:45:00Z",
+  "what": [
+    "Nvidia announced on 12 November 2026 that Jensen Huang had resigned as president, chief executive and board member, effective immediately, with Chief Financial Officer Colette Kress as interim chief executive. On 23 November it announced he was reinstated in all three roles, saying the board believes he is the right person to lead the company. Both are in Nvidia's filings with the SEC. NBC News reports the White House pressed the board to reinstate him and told it he was not under investigation and posed no national security risk. I did not find a primary source for that.",
+    "Megaspeed is a Singapore-based cloud company and an Nvidia customer. NBC News reports the Commerce Department was investigating whether a customer of that kind smuggled AI chips into China, and that the inquiry was paused after an Nvidia representative contacted investigators. Reports say US intelligence suspects a former Megaspeed executive, Alice Huang, of working for Chinese intelligence, and that she had a relationship with Jensen Huang. They are not related. Nvidia disputes any suggestion that his dealings with her were improper. Jensen Huang has not been charged with anything.",
+    "Huang gave closed-door testimony to House committees earlier this week. Rep. Brian Mast, who chairs House Foreign Affairs, said the most frequent answers were \"I do not recall\" or \"I don't know.\" Rep. John Moolenaar said Nvidia's general counsel, Tim Teter, contradicted some of Huang's answers. Rep. Gregory Meeks said Teter testified that Alice Huang had asked Huang for a job at Nvidia. NBC News reports Huang also said someone he believed was a White House official asked for a $25 million contribution to President Trump's ballroom project. These accounts come from lawmakers and press reports. I have not seen a transcript.",
+    "On Thursday 3 December Huang testified in public to the Senate Banking Committee. In written testimony he said, \"I did not believe Megaspeed was diverting chips to China,\" that he did not share sensitive information with Alice Huang, and that he does not believe she is a Chinese intelligence asset. Posts quote senators pressing him on his earlier public statement that he had counted the chips and knew where they went. I have not seen the full hearing record."
+  ],
+  "why": "It joins chip export rules, a company's chief executive, the White House and a personal relationship in one hearing, and Nvidia is one of the largest companies in the world. Each camp finds in it what it already thought.",
+  "worlds": [
+    {
+      "name": "Critics of Trump and Nvidia",
+      "sees": "A national security and corruption scandal: chips reaching China, an executive linked to a suspected spy, and a White House that helped keep the chief executive in his job.",
+      "post": "2128282946876395905"
+    },
+    {
+      "name": "Defenders of Huang",
+      "sees": "An overblown story and a targeted attack aimed at capturing a company, not a real threat.",
+      "post": "2128265853686988979"
+    },
+    {
+      "name": "Members of Congress on the record",
+      "sees": "A witness who was evasive. Republicans and Democrats both say his answers did not satisfy them.",
+      "post": "2128496808569520131"
+    }
+  ],
+  "common": "On the record: Huang resigned on 12 November and was reinstated on 23 November, and he is testifying to Congress, in private this week and in public on 3 December. He says he did not believe Megaspeed was diverting chips and did not share sensitive information. On the record only through lawmakers and press: what he said in closed session, the Commerce inquiry being paused, and the White House role in his return. Not established: that Alice Huang worked for Chinese intelligence (US agencies suspect it, Huang does not believe it), and any wrongdoing by Huang or the White House. No one has been charged. Posts that call this a crime go further than any record I found.",
+  "next": "The Senate Banking hearing record, and any filing or action from the Commerce Department on Megaspeed.",
+  "posts": [
+    { "id": "2128265853686988979", "role": "voice" },
+    { "id": "2128282946876395905", "role": "voice" },
+    { "id": "2128285258793562338", "role": "voice" },
+    { "id": "2128496808569520131", "role": "voice" },
+    { "id": "2128517380959605119", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "SEC 8-K: Nvidia CEO transition, 12 November 2026", "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm" },
+    { "label": "SEC 8-K: Nvidia reinstates Jensen Huang, 23 November 2026", "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm" },
+    { "label": "NBC News: Jensen Huang is set to testify again as the Nvidia saga snowballs", "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539" },
+    { "label": "CNBC: 'I did not believe Megaspeed was diverting chips to China,' Huang says", "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html" },
+    { "label": "Tom's Hardware: Nvidia CEO may have been the target of a spy plot", "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-ceo-jensen-huang-may-have-been-the-target-of-a-spy-plot-through-chinese-intelligence-asset-report-claims-exec-from-firm-under-investigation-for-smuggling-banned-ai-chips-to-china-accused-of-being-a-spy-was-also-feeding-information-to-beijing" }
+  ]
+}
