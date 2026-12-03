@@ -9972,3 +9972,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 57 to 59 (4 in, 2 out); plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T09:25Z
+- Captures read: 0902Z on 12-03 (16 posts). Last read: 0902Z.
+- X's check: 0902Z 16 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0307Z 1 mismatched, 0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928, 2116569280900706479).
+- Pulse: 44 items (0 new, 1 dropped: the infodexx medicine list, about to pass 36 hours); file refreshed to capture 0902Z. The build holds two Elon Musk items off the front page (one account, one place).
+- Added: none. Updated: none (pulse pass).
+- Left out: Fabrizio Romano Wirtz and Simeone posts (sports already full of larger posts); Chrisean Rock/Blueface posts (alleged domestic violence, charges unknown); MarioNawfal DFW iPad post (private_individual); MarioNawfal Democrats/Iran vote and Somalia posts (aggregator, unchecked); IGN, billboard, PopCrave, NoContextHumans posts (small). For the next story pass: nothing new.
+- Requests: none filed or removed; watch list 58 to 57 (0 in, 1 out); plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
