@@ -9992,3 +9992,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 57 (1 in, 1 out); plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T11:45Z
+- Captures read: 1101Z on 12-03 (17 posts). Last read: 1101Z.
+- X's check: 1101Z 17 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0307Z 1 mismatched, 0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 42 items (1 new, 3 dropped past 36 hours: two Buffett death posts and the Starlink satellites post); refreshed to capture 1101Z. New: Fabrizio Romano on Pochettino benching Cunha and Mbeumo (sports). The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: 2026-12-03-post-quantum-statement-bitcoin-falls (tech, markets; developing). Updated: none. The ONCD/NSA/CISA and eight-company statements are dated 2 December; the NSA page would not load for me. The Bitcoin price and its cause rest only on posts.
+- Left out: NBA Aday Mara clip (sports full); Kim Jong Un RT post (small, story live); Dexerto, IGN, billboard, PopBase posts (small); MarioNawfal clips (unchecked); a secondary report naming a company behind the discovery (no primary source).
+- Requests: none filed or removed; watch list +2 (Romano post, MarioNawfal Bitcoin post); plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
