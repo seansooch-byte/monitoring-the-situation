@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-02T23:15:00Z",
-  "capture": "2026-12-02T2300Z",
+  "updated_at": "2026-12-03T00:20:00Z",
+  "capture": "2026-12-03T0006Z",
   "items": [
     {
       "id": "2127737891652825152",
@@ -52,12 +52,6 @@
       "id": "2127792814163738690",
       "desk": "disaster",
       "line": "alertvault, an alerts account, says flash floods have hit Los Angeles as previously burned areas flow with several inches of rainwater. Its post carries a 17-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127728305617162482",
-      "desk": "ideas",
-      "line": "Pantone, the colour company, announces PANTONE 14-4812 Aqua Splash as its Color of the Year 2027, and describes it as a restorative blue-green inspired by open water.",
       "also": []
     },
     {
@@ -268,6 +262,16 @@
       "desk": "internet",
       "line": "The account vidjag posts a picture of a world map it says it drew from memory and asks others to say what it missed.",
       "also": []
+    },
+    {
+      "id": "2128146788813062267",
+      "desk": "tech",
+      "line": "Sawyer Merritt, an account that posts about Tesla, says the first Tesla Cybercabs will be delivered to customers for personal use later this month. He lists a price of $29,990 and a required $299 a month autonomy subscription. Not checked here."
+    },
+    {
+      "id": "2128197173820932187",
+      "desk": "world",
+      "line": "Ukrainian President Volodymyr Zelensky says he spoke with Canadian Prime Minister Mark Carney, briefed him on what he calls today's brutal Russian attacks, and thanked Canada for its support. The capture holds only the start of the post."
     }
   ]
 }

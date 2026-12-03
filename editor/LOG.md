@@ -9882,3 +9882,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out (PolitlcsUK post); plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T00:20Z
+- Captures read: 0006Z on 12-03 (48 posts). Last read: 0006Z.
+- X's check: 0006Z 48 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196, not on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 44 items, 43 shown (2 new, 1 dropped); file refreshed to capture 0006Z. Dropped (past 36 hours): Pantone. Added: Sawyer Merritt on Tesla Cybercab delivery and price (tech, marked not checked), Zelensky on his call with Carney (world). The build holds one Elon Musk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: TMZ influencer death (a private person, not a public figure); Fabrizio Romano Man Utd post, Unusual Whales stock trading bill post and Watcher.Guru capital gains post (each account already holds a place); OpenAI/Grok Build post (small and new). For the next story pass: Cybercab pricing; the Congress stock trading bill vote next Wednesday.
+- Requests: none filed or removed; watch list 1 out (Pantone), 2 in; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
