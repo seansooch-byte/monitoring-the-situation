@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T21:19:10Z",
-  "capture": "2026-12-03T2107Z",
+  "updated_at": "2026-12-03T22:20:14Z",
+  "capture": "2026-12-03T2208Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -120,10 +120,12 @@
       ]
     },
     {
-      "id": "2128182070526546363",
+      "id": "2128587159221223631",
       "desk": "internet",
-      "line": "The Twitch account posts “A message from Twitch CEO, Dan Clancy” with a link. The post does not say what the message is. Replies are mostly jokes. Not checked here.",
-      "also": []
+      "line": "The Twitch account posts “A Message from Twitch’s New CEO, Stephen Gillett” with a link. The post does not say what the message is. Variety’s post headlines it as Twitch hiring Gillett, a former Google executive. Not checked here.",
+      "also": [
+        "2128604474264432715"
+      ]
     },
     {
       "id": "2128207321302229034",
@@ -270,6 +272,14 @@
       "desk": "justice",
       "line": "Jared Kushner says he filed a lawsuit today, his first, against Matthew Cole, Simon & Schuster and Vanity Fair. He says they published false allegations of criminal conduct. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2128595112259445027",
+      "desk": "business",
+      "line": "The Tesla account posts a link titled “Annual Shareholder Meeting 2026.” A second post from the account says the meeting streams live at 3 p.m. Central.",
+      "also": [
+        "2128589377131671930"
+      ]
     }
   ]
 }

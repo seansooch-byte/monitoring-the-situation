@@ -10092,3 +10092,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +2; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T22:30Z
+- Captures read: 2208Z on 12-03 (130 posts). Last read: 2208Z.
+- X's check: 2208Z 130 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and the withheld id 1682820303406202880 unchanged. The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928).
+- Pulse: 45 items (1 new, 0 dropped, 1 updated). In: Tesla shareholder meeting post (business). Updated: the Twitch item now carries Twitch's own post on its new CEO, Stephen Gillett, replacing the Dan Clancy post, whose line was out of date; Variety's post attached. Nothing is past 36 hours. The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: Trump signing the Affordability and Jobs Act and Epstein bill claims (aggregators, unchecked); Lil Wayne collapse (unconfirmed claim about a person); Star Helena blockade posts (unchecked); mosque burning and Los Gatos council posts (unchecked, pile-on risk); the Birmingham police and "3 men charged" posts (private persons); the college "how cooked" post (point unclear); Alex Jones and Nora AI posts (point not worked out). For the next story pass: the Bitcoin quantum-resistance posts and the Anthropic cryptography warnings, Trump's call for rate cuts, Gillett as Twitch CEO.
+- Requests: none filed or removed; watch list +4; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
