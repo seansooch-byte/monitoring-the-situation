@@ -9932,3 +9932,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 4 out, 2 in; plan rebuilt for 05Z.
 - Shipped: yes, commit 2d790ddc, live audit clean.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T05:30Z
+- Captures read: 0504Z on 12-03 (142 posts). Last read: 0504Z.
+- X's check: 0504Z 140 confirmed, 0 missing, 0 mismatched, 2 withheld (not on the pulse). Earlier results unchanged (0307Z 1 mismatched, 0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). `verify-posts --moments` ran.
+- Pulse: 45 items (8 new, 4 dropped past 36 hours: Michael Caine death with its two also posts, Kalshi alcohol study, Tyler Bowyer, Thousand Oaks flooding); file refreshed to capture 0504Z. New: joint post-quantum statement by eight tech companies including Anthropic (tech; the line says Claude's maker is a signer), Twitch CEO message, DailyLoud survey, Shams Jalen Green trade, Bleacher Report sirloin contest, Osinttechnical Kyiv strike video, AZ Intel Argentina chemical plant fire, Google AlphaGenome. Quiet: ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: Spider-Man post-credit video (unclear source, likely a leak); Asmongold clip (health claim about a private person); Twitch reply pile and basketball teammates posts (private_individual); Saskiaaa_____ euthanasia claim (unconfirmed medical); Blueface arrest (charges unknown); Bessent clips (politics full); Animal Farm GCSE claim (unsourced); Dune premiere and Nidal Hasan execution date (45 cap). For the next story pass: post-quantum cryptography guidance (NSA, NIST, the joint statement), Twitch CEO message, Nidal Hasan execution moved to Dec 5, SpaceX/Tesla merger odds.
+- Requests: none filed or removed; watch list 52 to 57; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

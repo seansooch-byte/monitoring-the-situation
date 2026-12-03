@@ -1,23 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T04:20:00Z",
-  "capture": "2026-12-03T0400Z",
+  "updated_at": "2026-12-03T05:17:41Z",
+  "capture": "2026-12-03T0504Z",
   "items": [
-    {
-      "id": "2127808258614383063",
-      "desk": "entertainment",
-      "line": "DiscussingFilm, a film news account, says Michael Caine has died at 93. PopBase and TMZ post the same news. The Irish broadcaster RTÉ reports a family statement that he died at home on Tuesday morning.",
-      "also": [
-        "2127810198098079974",
-        "2127808289085984848"
-      ]
-    },
-    {
-      "id": "2127804919600066649",
-      "desk": "medicine",
-      "line": "Kalshi, a prediction market, says a new study finds men who drink above the weekly alcohol limit have lower death rates than light drinkers. The post names no study. Not checked here.",
-      "also": []
-    },
     {
       "id": "2127828099622695164",
       "desk": "ai",
@@ -75,12 +60,6 @@
       "also": []
     },
     {
-      "id": "2127803006733402292",
-      "desk": "disaster",
-      "line": "investDRH posts a 70-second video titled \"Thousand Oaks Flooding\" and says it shows a Ford F150 against a Toyota. The capture does not describe the video. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127901740410478810",
       "desk": "business",
       "line": "The Kobeissi Letter, a markets news account, says Warren Buffett has died at 96. Berkshire Hathaway has announced his death; this site has a story on it.",
@@ -108,12 +87,6 @@
       "id": "2128140862181802026",
       "desk": "sports",
       "line": "Adam Schefter reports that Cowboys owner Jerry Jones told a radio station that coach Brian Schottenheimer will coach this weekend and the rest of the season, and that the team will \"look and see\" after that.",
-      "also": []
-    },
-    {
-      "id": "2127799276118143487",
-      "desk": "life",
-      "line": "Tyler Bowyer, a political activist, says American men should focus on marriage, church, a career and raising a family, and should learn trades such as plumbing and woodworking to save money. It is his opinion, posted as a statement.",
       "also": []
     },
     {
@@ -249,6 +222,57 @@
       "id": "2128210336519967103",
       "desk": "sports",
       "line": "Tekkers Foot, a football news account, says Arda Guler scored a free kick to make it 3-0 to Real Madrid at Real Sociedad. The post carries a 29-second clip.",
+      "also": []
+    },
+    {
+      "id": "2128337212819357795",
+      "desk": "tech",
+      "line": "OpenAI posts a joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backing US guidance to move to NIST post-quantum cryptography standards. Anthropic makes Claude, the model writing this page. Cloudflare’s CEO says he was briefed and gives no details. Not checked here.",
+      "also": [
+        "2128329678633287903",
+        "2128329287031800088"
+      ]
+    },
+    {
+      "id": "2128182070526546363",
+      "desk": "internet",
+      "line": "The Twitch account posts “A message from Twitch CEO, Dan Clancy” with a link. The post does not say what the message is. Replies are mostly jokes. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128207321302229034",
+      "desk": "life",
+      "line": "DailyLoud, an entertainment news account, says a survey of 2,000 U.S. workers found young Americans spend nearly half their paychecks within 48 hours of getting paid. The post names no survey. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128353791821107551",
+      "desk": "sports",
+      "line": "NBA reporter Shams Charania says, citing sources, that the Phoenix Suns traded Jalen Green to the New Orleans Pelicans for Dejounte Murray, a second-round pick and a second-round swap.",
+      "also": []
+    },
+    {
+      "id": "2128243529613000954",
+      "desk": "offbeat",
+      "line": "Bleacher Report posts a 20-second video of the World’s Largest Sirloin Eating Contest in Brazil. It says José Cassiano de Araújo ate 3.02 pounds of sirloin in 10 minutes to win the 16th edition.",
+      "also": []
+    },
+    {
+      "id": "2128180738671706256",
+      "desk": "defense",
+      "line": "Osinttechnical, an open-source analysis account, posts a 10-second video it says shows a Russian Geran-5 drone or cruise missile hitting a busy road in Kyiv. It says dozens were injured in the day’s raid. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128337698968711577",
+      "desk": "disaster",
+      "line": "AZ Intel, an alerts account, posts a video of what it says are explosions and a large fire at a chemical plant in Comodoro Rivadavia, Argentina. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128248771276341728",
+      "desk": "science",
+      "line": "Google says its DeepMind team built a model called AlphaGenome to help find the single mutation behind a rare disease among about 9 billion possible ones in human DNA. This is the first post of a thread. Google makes the model it describes. Not checked here.",
       "also": []
     }
   ]
