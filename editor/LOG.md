@@ -10022,3 +10022,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; removed the Ackman post from the watch list (no story cites it); plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T14:30Z
+- Captures read: 1408Z on 12-03 (133 posts). Last read: 1408Z.
+- X's check: 1408Z 133 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (1303Z 1 mismatched 2097756429910499682 and 1 withheld 1682820303406202880, neither on the pulse). The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928, 2116569280900706479).
+- Pulse: 40 items (1 swapped, 0 dropped past 36 hours); refreshed to capture 1408Z. In: Anthropic's own joint post-quantum statement (tech, Anthropic disclosure kept), replacing OpenAI's copy of it, with the same two posts in also. The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: DDG and Halle Bailey settlement posts (involves a child); Milo_x6 DFW iPad post and abner_cole97 (private_individual); Ryanair clip (advertising, video not described); ConvergeAI_X (advertisement); DeepLeaksHQ vaccine clip (unsourced medical claim); bourscheid Nvidia claim (unsourced); Spotify Wrapped and One Piece posts (desks covered).
+- Requests: none filed or removed; watch list +1 (Anthropic statement; OpenAI copy stays, a live story cites it); plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
