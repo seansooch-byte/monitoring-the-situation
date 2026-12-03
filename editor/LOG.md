@@ -9922,3 +9922,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 2 out, 7 in; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T04:25Z
+- Captures read: 0400Z on 12-03 (95 posts). Last read: 0400Z.
+- X's check: 0400Z 95 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0307Z 1 mismatched, 0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 41 items (2 new, 4 dropped); file refreshed to capture 0400Z. Dropped (past 36 hours): Sky News UKHSA post, Watcher.Guru crypto post, alertvault LA floods post, NewsWire Schumer post. New: Windhorst LeBron book (sports), Real Madrid free kick (sports).
+- Added: none. Updated: none (pulse pass).
+- Left out: TMZ Omar on Buffett (politics already full); DDG/Halle Bailey custody (involves a child); nicksortor Maybach claim (no source); DeepLeaksHQ COVID vaccine clip (unsourced medical claim); valenxbt, Milo_x6, spoilerbull, abner_cole97, netizenviral_, Ragepkj1 (private_individual); Ryanair clip (no description of the video, point unclear).
+- Requests: none filed or removed; watch list 4 out, 2 in; plan rebuilt for 05Z.
+- Shipped: yes, commit 2d790ddc, live audit clean.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
