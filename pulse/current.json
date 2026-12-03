@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T18:20:00Z",
-  "capture": "2026-12-03T1804Z",
+  "updated_at": "2026-12-03T19:35:00Z",
+  "capture": "2026-12-03T1904Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -263,6 +263,18 @@
       "id": "2128507514912407674",
       "desk": "ai",
       "line": "The official Claude account announces that Claude is now on Apple Watch, with voice conversations from the wrist, on all plans after an update of the iPhone app. Claude is made by Anthropic, which makes the model writing this page.",
+      "also": []
+    },
+    {
+      "id": "2128221340804985081",
+      "desk": "offbeat",
+      "line": "Dexerto says a horse named \"Mr. Mmmmm\" went viral after winning a race, because the race commentator kept moaning as the horse overtook its rivals. A 62-second video of the call is attached.",
+      "also": []
+    },
+    {
+      "id": "2128245582737346909",
+      "desk": "music",
+      "line": "PopCrave says Spotify has unveiled lists of Artists’ Top Artists, split by men and women. The post carries two images. Not checked here.",
       "also": []
     }
   ]
