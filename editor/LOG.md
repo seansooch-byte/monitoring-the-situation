@@ -10012,3 +10012,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; MLB post stays on the watch list (cited by a live story); plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T13:25Z
+- Captures read: 1303Z on 12-03 (141 posts). Last read: 1303Z.
+- X's check: 1303Z 99 confirmed, 0 missing, 1 mismatched (2097756429910499682, ItsMobiz, text differs from X; old_content, not on the pulse), 1 withheld (1682820303406202880, jwels_ilust, not on the pulse). Earlier results unchanged. The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 40 items (0 new, 1 dropped past 36 hours: Bill Ackman's Buffett tribute); refreshed to capture 1303Z. The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: Burn Nor Blaze trailer (advertisement); learnpaladin Islam explainer (small, ideas); Schefter 49ers and Romano Colwill posts (accounts already on the pulse); unusual_whales Cloudflare, cryptorover and AshCrypto Bitcoin posts (copies, desks covered); old_content posts (EndWokeness, atrupar, Logan Kilpatrick, lipapictures); private_individual posts (ginamilan_, EricLDaugh, MarioNawfal iPad, skjultster, izthisJudah).
+- Requests: none filed; removed the Ackman post from the watch list (no story cites it); plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
