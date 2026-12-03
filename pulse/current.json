@@ -1,26 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T10:16:56Z",
-  "capture": "2026-12-03T1006Z",
+  "updated_at": "2026-12-03T11:45:00Z",
+  "capture": "2026-12-03T1101Z",
   "items": [
-    {
-      "id": "2127902995622822276",
-      "desk": "business",
-      "also": [
-        "2127914437420142918"
-      ],
-      "line": "Reuters reports that Warren Buffett, former Berkshire Hathaway CEO, has died at 96, and says the company announced it. A second post carries what it calls a statement from Berkshire Hathaway."
-    },
     {
       "id": "2127916696916922541",
       "desk": "sports",
       "line": "Major League Baseball posts a letter from Commissioner Rob Manfred. Its text says the collective bargaining agreement expires tonight with no new deal and that MLB will start a lockout at 12:01 a.m. ET on December 2.",
-      "also": []
-    },
-    {
-      "id": "2127901740410478810",
-      "desk": "business",
-      "line": "The Kobeissi Letter, a markets news account, says Warren Buffett has died at 96. Berkshire Hathaway has announced his death; this site has a story on it.",
       "also": []
     },
     {
@@ -74,11 +60,6 @@
       "desk": "entertainment",
       "line": "HBO Max posts a teaser for season 2 of I Love LA and says it premieres February 7 on HBO Max.",
       "also": []
-    },
-    {
-      "id": "2127899959060222013",
-      "desk": "science",
-      "line": "Starlink, the satellite service run by SpaceX, says it is commanding about 1,000 satellites into a controlled deorbit, because it now requires every satellite to stay in continuous contact with the ground. I found no independent report yet. Not checked here."
     },
     {
       "id": "2128055320123765020",
@@ -267,6 +248,12 @@
       "id": "2128429078667804813",
       "desk": "markets",
       "line": "Watcher Guru, a markets news account, says Bitcoin has fallen under $53,000 and that $400 million of crypto longs were liquidated in 30 minutes. The figures are the account's own. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128410912944169103",
+      "desk": "sports",
+      "line": "Fabrizio Romano quotes Mauricio Pochettino on why Cunha and Mbeumo are out of the starting lineup: after two weeks of assessing players, he says, the club decided they should start from the bench.",
       "also": []
     }
   ]

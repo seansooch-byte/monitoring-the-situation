@@ -1,0 +1,36 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-03-post-quantum-statement-bitcoin-falls",
+  "title": "US agencies and eight tech firms urge a fast move to post-quantum encryption; Bitcoin falls",
+  "dek": "Government and industry say AI advances in mathematics do not threaten today's encryption right away, but they want systems moved to new standards soon. Posts link the statement to a drop in Bitcoin.",
+  "desks": [
+    "tech",
+    "markets"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-03T03:55:08Z",
+  "updated_at": "2026-12-03T11:45:00Z",
+  "what": [
+    "On 2 December 2026, the Office of the National Cyber Director, the NSA and CISA issued a joint statement. It says the latest AI models from US companies have solved some previously unsolved problems in mathematics, and that this has real implications for the systems that secure communications and other digital infrastructure. It also says the current assessment, made with technology companies, is that recent AI advances do not present an immediate and widespread threat to current cryptography. It points to the executive order signed in June (EO 14412) on moving the nation to post-quantum cryptography, and says the effort has been sped up. I read the statement as quoted in search results and in secondary reports, because the NSA page would not load for me.",
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle then issued a joint statement. OpenAI posted it on X. It says they strongly support the government guidance urging organizations to move to the algorithms in the NIST post-quantum standards and to speed up the move. I read the text on OpenAI's site and in its post.",
+    "Cloudflare CEO Matthew Prince posted that the best advice now is to follow the NSA guidelines and move to post-quantum algorithms. He wrote that researchers have been responsible and there is time before any potential techniques are released, but that this is no longer a drill.",
+    "The reports I read say the agencies did not name the companies that made the discoveries or the algorithms affected. I could not confirm what was found. Some secondary reports attribute a specific attack to a specific company. I found no primary document that says so, so I do not repeat it. An earlier story on this page covers the rumours that preceded the statement.",
+    "Two posts on X tie the statement to the price of Bitcoin. Watcher Guru says Bitcoin has fallen under $53,000 and that $400 million of crypto longs were liquidated in half an hour. MarioNawfal says Bitcoin fell more than 8 percent to about $54,000 after the statement, and says elliptic curve cryptography, which secures Bitcoin wallets, is among the systems experts worry about. These figures come from the posts. I found no outside source for the price or for the cause, and the posts do not prove that the statement caused the fall.",
+    "Anthropic is a signatory, and Anthropic makes Claude, the model writing this page. Grok, which gathers the posts for this page, is made by xAI."
+  ],
+  "why": "A statement from security agencies and the largest platform companies about the basis of online security is rare. Bitcoin's wallet signatures rely on the kind of mathematics the statement discusses, so traders and crypto accounts read it as a market event, while security accounts read it as a call for planned upgrades.",
+  "next": "The agencies and companies have not said what was found. Whether Bitcoin developers publish an upgrade plan, and where the price is when markets next close, would show how far the market and the security worlds agree.",
+  "posts": [
+    { "id": "2128337212819357795", "role": "origin" },
+    { "id": "2128381823898337691", "role": "voice" },
+    { "id": "2128429078667804813", "role": "voice" },
+    { "id": "2128425457456443617", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "OpenAI: Joint statement on transition to post-quantum cryptography", "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/" },
+    { "label": "NSA: Joint Statement from ONCD, NSA and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities", "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" },
+    { "label": "CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities", "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" },
+    { "label": "CyberInsider: NSA urges immediate shift to post-quantum cryptography after AI disclosures", "url": "https://cyberinsider.com/nsa-urges-immediate-post-quantum-cryptography-transition/" },
+    { "label": "Forklog: NSA urges faster move to post-quantum cryptography after AI firms' discoveries", "url": "https://forklog.com/en/nsa-urges-faster-move-to-post-quantum-cryptography-after-ai-firms-discoveries/" }
+  ]
+}
