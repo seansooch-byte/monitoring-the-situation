@@ -9942,3 +9942,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 52 to 57; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T06:40Z
+- Captures read: 0605Z on 12-03 (37 posts). Last read: 0605Z.
+- X's check: 0605Z 37 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (0307Z 1 mismatched, 0104Z 2 mismatched, 1508Z 1 mismatched, none on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 44 items (5 new, 6 dropped); file refreshed to capture 0605Z. Dropped (past 36 hours): JeffBezos Ergo, Rapid Response 47 Iran clip, Elon Musk NYT post, sourceroomx 76ers arena, NYT Brenner FDA, Sundar Pichai CellGemma. New: Watcher Guru on Buffett's fortune (business), TMZ on Omar and Buffett (politics), Elon Musk on upgrading cryptography (tech), Modi on Sweden's prime minister (world), infodexx hospital list (medicine, credits Newsweek and Statista). Quiet: ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: KMbappe reply (Spanish, who "her" is cannot be told); CinemaaNow and Film__Scoop "2026" posts (no stated subject); FearedBuck and TMZ DDG custody settlement (involves a child); nicksortor Maybach claim and bourscheid Nvidia claim (unsourced, real people); Dexerto boy and burning home (a minor); Ryanair clip (video not described); ConvergeAI_X (advertisement); DeepLeaksHQ vaccine clip (unsourced medical claim); TMZ Selena Grande death and EndWokeness SNAP clip (private persons); valenxbt, Milo_x6, abner_cole97, spoilerbull, Ragepkj1, netizenviral_ (private_individual). For the next story pass: Omar on Buffett, Buffett's gift plan.
+- Requests: none filed or removed; watch list 57 to 57 (5 in, 5 out; the Bezos Ergo post stays because a live story cites it); plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

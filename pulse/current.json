@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T05:17:41Z",
-  "capture": "2026-12-03T0504Z",
+  "updated_at": "2026-12-03T06:35:00Z",
+  "capture": "2026-12-03T0605Z",
   "items": [
-    {
-      "id": "2127828099622695164",
-      "desk": "ai",
-      "line": "Jeff Bezos says Ergo is a new open model from Amazon, with 1.1 trillion parameters and 55 billion active per token, that can be fine-tuned and used in commercial products. This is the first post of a thread of four. Not checked here.",
-      "also": []
-    },
     {
       "id": "2127902995622822276",
       "desk": "business",
@@ -42,33 +36,9 @@
       "also": []
     },
     {
-      "id": "2127824181286834628",
-      "desk": "world",
-      "line": "The Rapid Response 47 account posts a clip of President Trump on Iran. In its quote he says the U.S. does not think it needs an agreement any longer because Iran has not lived up to what it is supposed to be doing. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127825665865191718",
-      "desk": "politics",
-      "line": "Elon Musk posts that the New York Times is \"pure propaganda\". The post carries a link or image that the capture does not describe. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127825171234902385",
-      "desk": "tech",
-      "line": "sourceroomx, an alerts account, says the Philadelphia 76ers arena was just hacked and a strange message was shown across it. It posts a 43-second video the capture does not describe. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2127901740410478810",
       "desk": "business",
       "line": "The Kobeissi Letter, a markets news account, says Warren Buffett has died at 96. Berkshire Hathaway has announced his death; this site has a story on it.",
-      "also": []
-    },
-    {
-      "id": "2127817504785362947",
-      "desk": "medicine",
-      "line": "The New York Times reports that Health Secretary Robert F. Kennedy Jr. has named Dr. Sara Brenner to lead the FDA. The paper calls her a \"MAHA loyalist and a vaccine skeptic.\" Not checked here.",
       "also": []
     },
     {
@@ -109,12 +79,6 @@
       "id": "2128157439975706825",
       "desk": "gaming",
       "line": "The account for the Marvel's Iron Man game says \"Alright, let's do this. For real this time,\" and that a trailer comes tomorrow, 12/3/26, at 8am PT. The post carries a 10-second video.",
-      "also": []
-    },
-    {
-      "id": "2127810568619012413",
-      "desk": "ai",
-      "line": "Sundar Pichai, Google's CEO, announces CellGemma, an open model built on Gemma 4 E4B that he says predicts how human cells react to medicines. He says lab tests of drugs it picked let CAR T therapy clear resistant thyroid cancer cells, and that open weights are out under an Apache 2.0 license. Not checked here.",
       "also": []
     },
     {
@@ -273,6 +237,36 @@
       "id": "2128248771276341728",
       "desk": "science",
       "line": "Google says its DeepMind team built a model called AlphaGenome to help find the single mutation behind a rare disease among about 9 billion possible ones in human DNA. This is the first post of a thread. Google makes the model it describes. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128139385040220164",
+      "desk": "business",
+      "line": "Watcher Guru, a markets news account, says Warren Buffett's children will inherit less than 1% of his $150,000,000,000 fortune and that over 99% will go to charity. The post carries two images the capture does not describe. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128225309434544330",
+      "desk": "politics",
+      "line": "TMZ says Rep. Ilhan Omar told the interviewer Jacob Wass that Warren Buffett is not an American icon. The post carries a two-minute video the capture does not describe.",
+      "also": []
+    },
+    {
+      "id": "2128358091607642482",
+      "desk": "tech",
+      "line": "Elon Musk posts that it is very important to upgrade your cryptography and that older protocols are no longer secure. The post links to something the capture does not describe. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2127977094756049206",
+      "desk": "world",
+      "line": "India's Prime Minister Narendra Modi congratulates Ulf Kristersson on his re-election as Prime Minister of Sweden. He says ties were raised to a Strategic Partnership during his visit in May.",
+      "also": []
+    },
+    {
+      "id": "2127878567598112982",
+      "desk": "medicine",
+      "line": "The account infodexx posts a list titled \"100 Best Hospitals in the World in 2026\", with Mayo Clinic in Rochester first, Toronto General second and Cleveland Clinic third. It credits Newsweek and Statista. Not checked here.",
       "also": []
     }
   ]
