@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T00:20:00Z",
-  "capture": "2026-12-03T0006Z",
+  "updated_at": "2026-12-03T01:15:46Z",
+  "capture": "2026-12-03T0104Z",
   "items": [
-    {
-      "id": "2127737891652825152",
-      "desk": "sports",
-      "line": "Fabrizio Romano, a football transfer reporter, says Manchester United and director Jason Wilcox have parted ways with immediate effect, and that Wilcox had been under scrutiny for several weeks. He credits reporter Nathan Salt. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2127753684406988858",
-      "desk": "world",
-      "line": "ANI, an Indian news agency, reports that the Lok Sabha passed the Delimitation (Second) Bill, 2026, with 363 ayes and 166 noes.",
-      "also": []
-    },
     {
       "id": "2127788906246508897",
       "desk": "medicine",
@@ -120,12 +108,6 @@
       "id": "2127769606098219479",
       "desk": "science",
       "line": "Elon Musk posts a video, which the capture does not describe, with the words \"Earth is very tiny compared to space\".",
-      "also": []
-    },
-    {
-      "id": "2127749329909911850",
-      "desk": "tech",
-      "line": "The SpaceXSI account says the most economically compelling place to put compute will be space, and that it is excited to partner with NVIDIA on space-based compute. Not checked here.",
       "also": []
     },
     {

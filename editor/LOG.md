@@ -9892,3 +9892,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list 1 out (Pantone), 2 in; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T01:20Z
+- Captures read: 0104Z on 12-03 (105 posts). Last read: 0104Z.
+- X's check: 0104Z 103 confirmed, 0 missing, 2 mismatched, 0 withheld. Mismatched: 2128074960065425761 (TXT_bighit, hashtag text differs) and 2128037451130396888 (Stray_Kids_JP, text differs); neither is on the pulse. Earlier results unchanged (1508Z has 1 mismatched, 2128132076100559196, not on the pulse). The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928). `verify-posts --moments` ran.
+- Pulse: 41 items, 40 shown (0 new, 3 dropped); file refreshed to capture 0104Z. Dropped (past 36 hours): FabrizioRomano Man Utd post, ANI Lok Sabha post, SpaceXSI post. The build holds one Elon Musk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: johnfkjuniorq post on a Trump address tonight (claims about the Pentagon press room and an intelligence appointment rest only on the post; for the next story pass to check whether an address was announced); netizenviral_ street-fight clip (private_individual); Cam31Schlittler, pizza990 (point not clear from the words); Fabrizio Romano quote posts (account already holds a place).
+- Requests: none filed or removed; watch list 3 out (the dropped posts); plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
