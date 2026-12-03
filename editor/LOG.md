@@ -10002,3 +10002,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +2 (Romano post, MarioNawfal Bitcoin post); plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T12:30Z
+- Captures read: 1208Z on 12-03 (39 posts). Last read: 1208Z.
+- X's check: 1208Z 39 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier results unchanged (none on the pulse). The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 41 items (0 new, 1 dropped past 36 hours: MLB lockout letter); refreshed to capture 1208Z. The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: TMZ Massie clip (same account as the Omar item); NFL old_content post; cryptorover and BullTheoryio crash and gold posts (copies, unchecked figures); cb_doge Starlink rescue (tech full); Osint613 and visegrad24 Nvidia/Iran satellite posts (small, unchecked); replies under the TMZ post (private_individual). For the next story pass: the Nvidia chips and China export checks thread (tech, defense).
+- Requests: none filed or removed; MLB post stays on the watch list (cited by a live story); plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
