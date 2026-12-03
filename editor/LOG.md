@@ -10052,3 +10052,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +11, -2; plan rebuilt for 17Z.
 - Shipped: see report. Hasan: no Army page found for the move to Saturday; update the story when the Supreme Court rules or the execution happens.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T17:55Z
+- Captures read: 1704Z on 12-03 (113 posts). Last read: 1704Z.
+- X's check: 1704Z 107 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1603Z mismatches are 2128429053887578283 (A2O_SOUL) and 2128444904887992551 (GoodSmile_US), neither on the pulse or in a story. 1303Z mismatch 2097756429910499682 and withheld 1682820303406202880 unchanged. The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 43 items in the file, no change in items (0 new, 0 dropped); refreshed to capture 1704Z. Nothing new in 1704Z beat what is shown, and nothing is past 36 hours yet (vidjag and NEXTA go next pass). The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: Rana Ayyub post quoting a minister's remark about Muslims (quotes a slur-like word, one account's report, unchecked); second Iron Man game post (account already on the pulse); Selena Grande death post (private person, unconfirmed); DDG and Halle Bailey settlement (involves a child); ConvergeAI_X and Ryanair (advertising); the DFW iPad posts (private_individual); OpenAI copy of the post-quantum statement (origin shown); Grok's bitcoin reply (desk covered). For the next story pass: the Massie GPU thread and the Polymarket "Chinese AI experts" post remain open.
+- Requests: none filed or removed; watch list unchanged; plan not rebuilt.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
