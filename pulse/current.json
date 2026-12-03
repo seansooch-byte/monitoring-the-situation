@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T22:20:14Z",
-  "capture": "2026-12-03T2208Z",
+  "updated_at": "2026-12-03T23:20:00Z",
+  "capture": "2026-12-03T2301Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -19,12 +19,6 @@
       "id": "2128111948604571830",
       "desk": "world",
       "line": "Pope Leo XIV says he is close to the Palestinian Christian communities of Taybeh and Aboud and a monastic community there, whose places of worship he says were attacked in recent days. He calls for religious freedom for Christians and all Palestinians. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128140862181802026",
-      "desk": "sports",
-      "line": "Adam Schefter reports that Cowboys owner Jerry Jones told a radio station that coach Brian Schottenheimer will coach this weekend and the rest of the season, and that the team will \"look and see\" after that.",
       "also": []
     },
     {
@@ -126,12 +120,6 @@
       "also": [
         "2128604474264432715"
       ]
-    },
-    {
-      "id": "2128207321302229034",
-      "desk": "life",
-      "line": "DailyLoud, an entertainment news account, says a survey of 2,000 U.S. workers found young Americans spend nearly half their paychecks within 48 hours of getting paid. The post names no survey. Not checked here.",
-      "also": []
     },
     {
       "id": "2128353791821107551",
@@ -280,6 +268,18 @@
       "also": [
         "2128589377131671930"
       ]
+    },
+    {
+      "id": "2128376183888957743",
+      "desk": "life",
+      "line": "Massimo (Rainmaker1973) posts a 30-second video and says that in Japan beef tripe is cleaned with baking soda water and hot water until the black layer is gone. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128539996781211706",
+      "desk": "business",
+      "line": "Marc Randolph, who says he is a co-founder and the first CEO of Netflix, invites questions with \"Ask me anything.\" Not checked here.",
+      "also": []
     }
   ]
 }

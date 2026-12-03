@@ -10102,3 +10102,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +4; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-03T23:25Z
+- Captures read: 2301Z on 12-03 (89 posts). Last read: 2301Z.
+- X's check: 2301Z 89 confirmed, 0 missing, 0 mismatched, 1 withheld (the old withheld id 1682820303406202880, unchanged). Earlier mismatches unchanged. The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928).
+- Pulse: 45 items (2 new, 2 dropped). In: Rainmaker1973's tripe video (life), Marc Randolph's "ask me anything" (business). Out: Schefter's Cowboys item (sports has four others), DailyLoud (life, replaced by a larger post). Nothing is past 36 hours. The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: the Japan tripe reply and "How it started vs how it ended" (private_individual flag); Grindr and Spotify Africa promotions; Bukele Haitian Creole posts (language, unchecked); CartistNy Senate Epstein post (partisan commentary, one-sided).
+- Requests: none filed or removed; watch list +2; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
