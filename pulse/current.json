@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T17:40:00Z",
-  "capture": "2026-12-04T1707Z",
+  "updated_at": "2026-12-04T18:20:33Z",
+  "capture": "2026-12-04T1806Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -30,18 +30,6 @@
       "also": []
     },
     {
-      "id": "2128373091260633307",
-      "desk": "markets",
-      "line": "Elon Musk replies \"Ur btc is safe (for now)\" with a laughing emoji, in a reply to a post the capture does not describe. Crypto accounts are passing it on as a statement about quantum computing fears. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128377390011191429",
-      "desk": "medicine",
-      "line": "Elon Musk says the first Neuralink Blindsight implant is coming soon. It is a reply, and the post gives no date. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2128429078667804813",
       "desk": "markets",
       "line": "Watcher Guru, a markets news account, says Bitcoin has fallen under $53,000 and that $400 million of crypto longs were liquidated in 30 minutes. The figures are the account's own. Not checked here.",
@@ -51,12 +39,6 @@
       "id": "2128410912944169103",
       "desk": "sports",
       "line": "Fabrizio Romano quotes Mauricio Pochettino on why Cunha and Mbeumo are out of the starting lineup: after two weeks of assessing players, he says, the club decided they should start from the bench.",
-      "also": []
-    },
-    {
-      "id": "2128365282808774794",
-      "desk": "entertainment",
-      "line": "Film writer Scott Menzel posts his review of Dune: Part Three. He says the craft is spectacular but the finale left him disappointed, and he calls it the weakest chapter of the trilogy.",
       "also": []
     },
     {
@@ -86,12 +68,6 @@
       "also": [
         "2128589377131671930"
       ]
-    },
-    {
-      "id": "2128376183888957743",
-      "desk": "life",
-      "line": "Massimo (Rainmaker1973) posts a 30-second video and says that in Japan beef tripe is cleaned with baking soda water and hot water until the black layer is gone. Not checked here.",
-      "also": []
     },
     {
       "id": "2128539996781211706",
@@ -242,6 +218,12 @@
       "id": "2128844146752299366",
       "desk": "entertainment",
       "line": "DiscussingFilm, a film news account, posts the first clip from the movie Avengers: Doomsday and says it opens in theaters on December 18.",
+      "also": []
+    },
+    {
+      "id": "2128741154808008924",
+      "desk": "sports",
+      "line": "ESPN baseball reporter Jeff Passan reports that the Major League Baseball Players Association will pay players $225,000 if they opt in to the union's stipend program. He says the union told them its war chest can last through the end of the 2028 season, citing sources. Not checked here.",
       "also": []
     }
   ]

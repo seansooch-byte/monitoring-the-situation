@@ -10282,3 +10282,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list unchanged, so the plan for 17Z stands.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T18:45Z
+- Captures read: 1806Z. Last read: 1806Z.
+- X's check: 1806Z 135 confirmed, 0 missing, 1 mismatched (2128607577428963520, Rogowskawero: a hidden character in X's text), 1 withheld (2102743101064274122, LauraLoomer). The story check still lists older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new.
+- Pulse: 36 items (1 new, 4 dropped). New: Jeff Passan on the MLB Players Association stipend program (sports). Dropped at 36 hours: Musk's "Ur btc is safe" reply (markets) and the medicine, entertainment and life items posted in the same hour. The build may hold back Musk posts under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Toby Turner's "it's over" post (no description of what it shows); the Massie fan account's post about Theo Von (claim about attacks, unchecked, fan account); the Bulls post on Lewandowski (small); Man City 105-point deduction (still unchecked); DrewDisneyClips video (no words or description); PopBase on the Hemsworth red-carpet incident (FilmUpdates already carries it, and it names a man); a post flagged private_individual (DFW iPad).
+- Requests: none filed or removed; Passan's post added to the watch list; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
