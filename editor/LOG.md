@@ -10182,3 +10182,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +1; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T07:30Z
+- Captures read: 0704Z on 12-04 (38 posts). Last read: 0704Z.
+- X's check: 0704Z 38 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatch and withheld ids unchanged.
+- Pulse: unchanged, 42 items (0 new, 0 dropped). Nothing is past 36 hours and no new post reached the size of the smallest item shown. `pulse/current.json` was not rewritten.
+- Added: none. Updated: none (pulse pass).
+- Left out: NY Post Taylor Swift pregnancy speculation (claim about a real person, unconfirmed); Dispatch S2 announcement (gaming already well covered, small); Nintendo recruitment post (advertisement); Rabbi Jeff grok prompt (unchecked claim, small).
+- Requests: none filed or removed; watch list and plan unchanged.
+- Shipped: no, site unchanged.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
