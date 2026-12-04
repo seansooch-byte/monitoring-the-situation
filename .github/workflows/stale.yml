@@ -1,0 +1,31 @@
+name: stale
+# The staleness alarm (tools/check-stale.mjs, ARCHITECTURE.md): once an hour, read the as-of time off the live
+# front page. If the site has not been rebuilt from a new capture for three hours, this run fails, and GitHub
+# mails a failed scheduled run to whoever last changed this file. It checks the outcome and no one part, so it
+# catches a grabber that stopped, an editor pass that failed, and a deploy that never landed alike. Between
+# 9 October and 4 December 2026, X went unread for 20 hours or more five times, and nothing said so.
+#
+# Nothing here changes the site or the record. To stop the mail, disable the workflow in the Actions tab.
+on:
+  schedule:
+    - cron: '47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/check-stale.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Is the live site current?
+        run: node tools/check-stale.mjs --max-minutes 180
