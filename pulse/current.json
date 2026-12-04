@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-03T23:20:00Z",
-  "capture": "2026-12-03T2301Z",
+  "updated_at": "2026-12-04T00:22:22Z",
+  "capture": "2026-12-04T0007Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -170,12 +170,6 @@
       "also": []
     },
     {
-      "id": "2128370019327520962",
-      "desk": "gaming",
-      "line": "Nintendo's Japanese account lists songs added to its Nintendo Music service for three games, with add dates of Nov. 27, Dec. 1 and Dec. 2. The post is in Japanese.",
-      "also": []
-    },
-    {
       "id": "2128381823898337691",
       "desk": "tech",
       "line": "Cloudflare CEO Matthew Prince says the best advice now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. He says the researchers have been responsible and there is time before any techniques are released, but \"this is no longer a drill\". Not checked here.",
@@ -221,12 +215,6 @@
       "id": "2128365282808774794",
       "desk": "entertainment",
       "line": "Film writer Scott Menzel posts his review of Dune: Part Three. He says the craft is spectacular but the finale left him disappointed, and he calls it the weakest chapter of the trilogy.",
-      "also": []
-    },
-    {
-      "id": "2128514006197719080",
-      "desk": "politics",
-      "line": "The account Acyn posts a transcript of Senator Elizabeth Warren questioning Nvidia CEO Jensen Huang under oath. She asks if his statement that he had counted every chip and knew where they went was true. He says he made statements that were truthful. A story here covers the hearing.",
       "also": []
     },
     {
@@ -279,6 +267,21 @@
       "id": "2128539996781211706",
       "desk": "business",
       "line": "Marc Randolph, who says he is a co-founder and the first CEO of Netflix, invites questions with \"Ask me anything.\" Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128409187755446634",
+      "desk": "sports",
+      "line": "Footballer Ilkay Gündogan posts an open letter to the FIFA President and Council, which he says he writes as a former and active player on behalf of the players who signed it. The part captured here does not say what it asks for. Not checked here.",
+      "also": [
+        "2128409531180867911",
+        "2128409700693643390"
+      ]
+    },
+    {
+      "id": "2128598653665157260",
+      "desk": "disaster",
+      "line": "Fox News posts that the earthquake that rattled the Los Angeles area has been upgraded to magnitude 4.0. It says this follows a series of tremors since a magnitude 5.0 quake on Saturday. A story here covers the quake.",
       "also": []
     }
   ]
