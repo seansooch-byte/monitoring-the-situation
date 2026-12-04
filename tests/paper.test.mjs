@@ -41,6 +41,30 @@ test('the front page is an edition: its lead, its briefing and its order are the
   for (const e of readdirSync(root + 'dist/data/edition')) assert.ok(existsSync(`${root}dist/edition/${e.replace('.json', '')}/index.html`), `${e} has a page`);
 });
 
+// Found on 4 December 2026: "Today so far" was the day's ranking cut to three, and at noon all three had begun
+// the day before. Yesterday's stories have had all morning to gain views; today's have had an hour or two.
+test('today so far is a dated box of its own: what began today apart from what is still moving', () => {
+  fresh();
+  const home = read('index.html');
+  const days = readdirSync(root + 'dist/data/edition').map((f) => f.replace('.json', '')).sort();
+  const today = days.at(-1);
+  assert.notEqual(today, frontDay(), 'CONTROL: the front page is an earlier, complete day');
+  const ed = JSON.parse(read(`data/edition/${today}.json`));
+  const box = home.match(/<section class="today"[\s\S]*?<\/section>/);
+  assert.ok(box, 'the front page has the box');
+  assert.ok(home.indexOf('class="today"') < home.indexOf('class="dateline"'), 'above the edition and its date, not inside it');
+  assert.match(box[0], new RegExp(`<h2 id="today-h">Today so far</h2><p class="today-when"><time datetime="${today}">[^<]+</time>, midnight to <time datetime="[^"]+Z">\\d\\d:\\d\\d ET</time>`), 'it names its day and the hour it runs to');
+  const [, began, still] = box[0].match(/<h3 class="lab">Began today<\/h3>([\s\S]*?)<h3 class="lab">Still moving from earlier<\/h3>([\s\S]*?)<h3 class="lab">Largest post written today<\/h3>/);
+  const ids = (html) => [...html.matchAll(/href="\/story\/([^/]+)\/"/g)].map((m) => m[1]);
+  const fresh_ = ed.stories.filter((s) => s.began_day === today).map((s) => s.id);
+  const moving = ed.stories.filter((s) => s.began_day !== today && s.reach > 0).map((s) => s.id);
+  assert.ok(fresh_.length > 0 && moving.length > 0, 'CONTROL: the fixture has both kinds');
+  assert.deepEqual(ids(began), fresh_.slice(0, 4), 'began today: only stories that began today, largest first');
+  assert.deepEqual(ids(still), moving.slice(0, 3), 'still moving: only stories from an earlier day');
+  assert.ok(!began.includes('began-earlier') && (still.match(/began-earlier/g) ?? []).length === ids(still).length, 'and each of those says, marked, the day it began');
+  assert.ok(!read(`edition/${today}/index.html`).includes('class="today"') && !read(`edition/${frontDay()}/index.html`).includes('class="today"'), 'a day\'s own page carries no such box');
+});
+
 test('every page wears the same head: the nameplate, the motto, the sections, the as-of time', () => {
   fresh();
   const pinned = JSON.parse(readFileSync(root + 'site.json', 'utf8')).pinned.text;
