@@ -10112,3 +10112,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +2; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T00:25Z
+- Captures read: 0007Z on 12-04 (63 posts). Last read: 0007Z.
+- X's check: 0007Z 63 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and the withheld id 1682820303406202880 unchanged. The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 45 items (2 new, 2 dropped). In: Gündogan's open letter to FIFA (sports, two replies attached), Fox's post on the Los Angeles quake upgraded to 4.0 (disaster). Out: a gaming item and a politics item, both small now. Nothing is past 36 hours. The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: the LA flood rescue "influencer" post (private person); Godzilla synopsis and Gündogan fan reply (old content or private_individual flag); the Huntington Park councilmember arrest and the measles-vaccine claim (unchecked claims about a person or health); Nvidia/Trump stock and USAID files posts (partisan, unchecked). For the next story pass: the Gündogan players' letter to FIFA (what it asks), the DoorDash breach claim.
+- Requests: none filed or removed; watch list +4; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
