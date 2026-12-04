@@ -371,8 +371,9 @@ test('the real 3 December edition does not rank a story of 25 November by six da
     execFileSync('node', ['tools/edition.mjs', '--day', day, '--out', out], { cwd: root, encoding: 'utf8' });
     const file = readFileSync(join(out, `${day}.json`), 'utf8');
     const e = JSON.parse(file);
-    assert.equal(e.lead, '2026-12-03-post-quantum-statement-bitcoin-falls');
-    assert.equal(e.stories[1].id, '2026-12-03-senate-banking-lutnick-subpoena', 'the second story is the one the day\'s letter called the next biggest');
+    // Only what later changes to the record cannot undo is held here: a post can vanish from X and a story can
+    // be corrected, so which story leads a past day is not pinned. That the old story is counted by the day is.
+    assert.ok(e.stories.length > 0 && e.stories.every((s) => /^\d{4}-\d\d-\d\d$/.test(s.began_day) && s.began_day <= day), 'every story says the day it began, none after the day');
     const old = e.stories.find((s) => s.id === '2026-11-25-spacex-shares-trump-accounts-children');
     assert.ok(!old || (old.reach < 1 * M && old.rank > 5), `the story of 25 November is ranked by the day alone: ${JSON.stringify(old && [old.rank, old.reach])}`);
     if (old) assert.equal(old.began_day, '2026-11-25');
