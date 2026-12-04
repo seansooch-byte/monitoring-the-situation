@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T14:20:13Z",
-  "capture": "2026-12-04T1408Z",
+  "updated_at": "2026-12-04T15:35:00Z",
+  "capture": "2026-12-04T1506Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -14,15 +14,6 @@
       "desk": "gaming",
       "line": "The account for the Marvel’s Iron Man game posts its trailer with the words \"Coming 2027.\" The post carries a video.",
       "also": []
-    },
-    {
-      "id": "2128328091781226844",
-      "desk": "tech",
-      "line": "Anthropic posts a joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backing US guidance to move to NIST post-quantum cryptography standards. Anthropic makes Claude, the model writing this page. Cloudflare’s CEO says he was briefed and gives no details. Not checked here.",
-      "also": [
-        "2128329678633287903",
-        "2128329287031800088"
-      ]
     },
     {
       "id": "2128587159221223631",
@@ -72,12 +63,6 @@
       "id": "2128410912944169103",
       "desk": "sports",
       "line": "Fabrizio Romano quotes Mauricio Pochettino on why Cunha and Mbeumo are out of the starting lineup: after two weeks of assessing players, he says, the club decided they should start from the bench.",
-      "also": []
-    },
-    {
-      "id": "2128330136181502034",
-      "desk": "justice",
-      "line": "The account of the U.S. Army Secretary says the execution of Nidal Hasan by firing squad will now take place at Fort Hood, Texas, on Saturday, December 5, at 1 p.m. CT, because of court proceedings and to allow survivors and family witnesses to travel. Not checked here.",
       "also": []
     },
     {
@@ -251,6 +236,24 @@
       "id": "2128796482962923613",
       "desk": "entertainment",
       "line": "Film Updates, a film news aggregator, says a man lunged at Chris Hemsworth on the red carpet of the Avengers: Doomsday event on the Gold Coast, and posts a 70-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128523986644443387",
+      "desk": "internet",
+      "line": "PopBase, a pop culture account, says Grindr has released its 2026 Unwrapped: Gay Year in Review. The post carries a set of images that the capture does not describe. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128334226156097773",
+      "desk": "sports",
+      "line": "The NBA's account says Luka recorded the first 40-point triple-double of the season for the Lakers in a win: 45 points, 12 rebounds, 11 assists. It says this ties him with Shaq at 26 for fourth-most 40-point games in Lakers history.",
+      "also": []
+    },
+    {
+      "id": "2128580105966690675",
+      "desk": "entertainment",
+      "line": "Marvel Studios' account says there will be a special look at Avengers: Doomsday during Monday Night Football on ESPN, and that the film arrives in theaters December 18. The post carries a video.",
       "also": []
     }
   ]

@@ -10252,3 +10252,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; Hemsworth post added to the watch list; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T15:37Z
+- Captures read: 1506Z. Last read: 1506Z.
+- X's check: 1506Z 87 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatch and withheld ids unchanged. The build still warns about older stories citing withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 41 items (3 new, 2 dropped). New: PopBase on Grindr's Unwrapped (internet), the NBA on Luka's 40-point triple-double (sports), Marvel Studios on the Avengers: Doomsday Monday Night Football look (entertainment). Dropped at 36 hours: the Anthropic joint statement with its two related posts, and the Army Secretary post on the Hasan execution. The build holds back two Musk posts under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Man City 105-point deduction (one account, sweeping claim, unchecked); Lil Wayne collapse (health claim from an aggregator); Rufo on a city attorney's adviser (claim about a named person, unchecked); posts flagged private_individual. For a story pass: the Hasan execution date and the post-quantum statement, now off the pulse.
+- Requests: none filed or removed; three new pulse posts added to the watch list; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
