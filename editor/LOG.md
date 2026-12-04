@@ -10142,3 +10142,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +4; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Next story pass: Kalshi suit, Kushner v. Cole, Twitch CEO, Warsh jobs-numbers post.
+
+## 2026-12-04T03:15Z
+- Captures read: 0300Z on 12-04 (84 posts). Last read: 0300Z.
+- X's check: 0300Z 84 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and the withheld ids unchanged. The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928, 2116569280900706479).
+- Pulse: 42 items (0 new, 2 dropped, 1 swapped). Swapped: the Iron Man game's teaser for its trailer post (same account, larger). Out: Unusual Whales on Sanders and Watcher Guru on Buffett's estate (both past 36 hours). The build holds two posts off the front page (elonmusk 2).
+- Added: none. Updated: none (pulse pass).
+- Left out: Acyn's clip of Sen. Kennedy questioning Jensen Huang (sexual content and an unnamed woman); the Dallas airport iPad posts and Selena Grande post (private individuals); DDG and Halle Bailey settlement (child custody); Man City deduction (single source); Ilhan Omar reply and two undescribed videos (point unclear).
+- Requests: none filed or removed; watch list swapped one id; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
