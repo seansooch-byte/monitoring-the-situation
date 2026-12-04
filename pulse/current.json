@@ -1,30 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T01:11:42Z",
-  "capture": "2026-12-04T0101Z",
+  "updated_at": "2026-12-04T02:40:00Z",
+  "capture": "2026-12-04T0208Z",
   "items": [
     {
       "id": "2128508504067436763",
       "desk": "ai",
       "line": "MiniMax's official account announces MiniMax M4, a model it says has 2.74T parameters, 66B active and a 1M context, with open weights to follow. These are the company's own claims. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128111943185526843",
-      "desk": "music",
-      "line": "BTS's official account announces a live viewing of its \"ARIRANG\" world tour show from Jakarta on December 29, with some territories showing it later. Tickets are through the link in the post.",
-      "also": []
-    },
-    {
-      "id": "2128111948604571830",
-      "desk": "world",
-      "line": "Pope Leo XIV says he is close to the Palestinian Christian communities of Taybeh and Aboud and a monastic community there, whose places of worship he says were attacked in recent days. He calls for religious freedom for Christians and all Palestinians. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128107253303476382",
-      "desk": "internet",
-      "line": "DEGEN NEWS, an aggregator account, says Telegram CEO Pavel Durov has announced a news feed inside Telegram that shows posts from different channels in one feed. The post carries a 44-second video. Not checked here.",
       "also": []
     },
     {
@@ -71,14 +53,6 @@
       "desk": "gaming",
       "line": "The account asha_shar posts a list of Xbox updates for game developers, including concept approval in 1 day for most titles, retail consoles working as devkits, and private playtests of up to 10K players with no certification. Who runs the account was not checked here.",
       "also": []
-    },
-    {
-      "id": "2128123411092091055",
-      "desk": "music",
-      "line": "The account Rap says there are no rap songs in Spotify's Top 10 most-streamed songs of 2026. Complex Music posts the same claim. The post carries two images the capture does not describe. Not checked here.",
-      "also": [
-        "2128142904590033045"
-      ]
     },
     {
       "id": "2128188266805670181",
@@ -283,6 +257,21 @@
       "desk": "entertainment",
       "line": "The fan account chrislarbsyou posts an 11-second video and says it is the first time Zendaya has said \"my husband\" in public. I could not see the video, so what she says in it and where it is from are not checked here.",
       "also": []
+    },
+    {
+      "id": "2128597413933858977",
+      "desk": "world",
+      "line": "Polymarket, a prediction market account, says China has removed 500,000 microdramas in an effort to protect citizens from addictive \"brainrot\" content. Not checked here."
+    },
+    {
+      "id": "2128615464129483041",
+      "desk": "tech",
+      "line": "BNO News says DoorDash says hackers used AI to steal customer data, including names, email addresses, phone numbers and delivery addresses. Not checked here."
+    },
+    {
+      "id": "2128510568843653597",
+      "desk": "politics",
+      "line": "Aaron Rupar posts a 42-second clip of Sen. Thom Tillis moving to subpoena Commerce Secretary Howard Lutnick, citing Lutnick's own post that he is in an \"LFG mood\". A story on this is on the site."
     }
   ]
 }

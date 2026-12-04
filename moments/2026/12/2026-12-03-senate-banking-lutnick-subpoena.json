@@ -1,0 +1,34 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-03-senate-banking-lutnick-subpoena",
+  "title": "Senate Banking Committee authorizes a subpoena for Commerce Secretary Lutnick over Nvidia chip exports",
+  "dek": "A Republican senator moved the subpoena during the Jensen Huang hearing, after Howard Lutnick posted that he would appear at a hearing on the 17th. It puts the Commerce Department, not only Nvidia, under questioning.",
+  "desks": ["politics"],
+  "standing": "developing",
+  "started_at": "2026-12-02T22:27:29Z",
+  "updated_at": "2026-12-04T02:40:00Z",
+  "what": [
+    "Commerce Secretary Howard Lutnick posted on X on 2 December: \"You guys want a public hearing? I have nothing to hide. See you on the 17th! LFG!!!\" The post does not name the committee.",
+    "On 1 December, Raw Story reported that Sen. John Kennedy, a Republican from Louisiana, said Lutnick had backed out of a Senate Banking Committee hearing set for 10 December. Kennedy said he would vote to subpoena him. The hearing concerns the Commerce Department's handling of Megaspeed, a Singapore company with suspected ties to Chinese intelligence, which Nvidia counts as a customer.",
+    "On Thursday 3 December, during Nvidia chief executive Jensen Huang's public hearing before the same committee, Sen. Thom Tillis, a Republican from North Carolina, moved to subpoena Lutnick. In a clip posted on X, Tillis says: \"Since Mr. Lutnick posted that he's in an LFG mood, I'd like to eliminate the speculation among the press about whether or not he'll show up.\"",
+    "The Washington Examiner reported the same day that the committee authorized a subpoena for Lutnick. I could not open a second report on the vote, so I do not state the vote count or whether the hearing on the 17th is public or closed. I also could not confirm that the 17th is the date the committee has set.",
+    "An authorized subpoena is not the same as one served. I have not seen a response from Lutnick or the Commerce Department to the subpoena."
+  ],
+  "why": "The motion came from a Republican senator during the Huang hearing, and it turned a social media post into a procedural step. It adds the Commerce Department to a story that had been about Nvidia.",
+  "common": "On the record: Lutnick's post, Tillis's motion in the clip, and a press report that the committee authorized a subpoena. Not confirmed here: the vote count, the exact hearing date and format, and any answer from Lutnick. Nothing here says Lutnick did anything wrong. The hearing is about how the department handled the Megaspeed question.",
+  "next": "Whether Lutnick appears on the 17th, and whether the committee serves the subpoena.",
+  "posts": [
+    { "id": "2128254757085057301", "role": "official" },
+    { "id": "2128510568843653597", "role": "voice" }
+  ],
+  "sources": [
+    {
+      "label": "Washington Examiner: Senate Banking Committee subpoenas Howard Lutnick, 3 December 2026",
+      "url": "https://www.washingtonexaminer.com/news/senate/4822131/senate-banking-committee-subpoenas-howard-lutnick-public-hearing/"
+    },
+    {
+      "label": "Raw Story: GOP senator comes at Howard Lutnick for ditching testimony, 1 December 2026",
+      "url": "https://www.rawstory.com/gop-senator-comes-at-howard-lutnick-for-ditching-testimony-amid-spiraling-scandal/"
+    }
+  ]
+}
