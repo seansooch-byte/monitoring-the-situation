@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T05:30:00Z",
-  "capture": "2026-12-04T0506Z",
+  "updated_at": "2026-12-04T06:20:00Z",
+  "capture": "2026-12-04T0606Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -13,12 +13,6 @@
       "id": "2128519447258513805",
       "desk": "gaming",
       "line": "The account for the Marvel’s Iron Man game posts its trailer with the words \"Coming 2027.\" The post carries a video.",
-      "also": []
-    },
-    {
-      "id": "2128187525714108594",
-      "desk": "entertainment",
-      "line": "HBO Max posts a teaser for season 2 of I Love LA and says it premieres February 7 on HBO Max.",
       "also": []
     },
     {
@@ -36,12 +30,6 @@
       "id": "2128202307942908195",
       "desk": "gaming",
       "line": "The account asha_shar posts a list of Xbox updates for game developers, including concept approval in 1 day for most titles, retail consoles working as devkits, and private playtests of up to 10K players with no certification. Who runs the account was not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128188266805670181",
-      "desk": "justice",
-      "line": "The account of California Attorney General Rob Bonta says the state is suing Kalshi for running an illegal sports gambling platform. It says calling it a prediction market does not make it legal. Not checked here.",
       "also": []
     },
     {
@@ -77,12 +65,6 @@
       "id": "2128243529613000954",
       "desk": "offbeat",
       "line": "Bleacher Report posts a 20-second video of the World’s Largest Sirloin Eating Contest in Brazil. It says José Cassiano de Araújo ate 3.02 pounds of sirloin in 10 minutes to win the 16th edition.",
-      "also": []
-    },
-    {
-      "id": "2128180738671706256",
-      "desk": "defense",
-      "line": "Osinttechnical, an open-source analysis account, posts a 10-second video it says shows a Russian Geran-5 drone or cruise missile hitting a busy road in Kyiv. It says dozens were injured in the day’s raid. Not checked here.",
       "also": []
     },
     {
@@ -238,7 +220,9 @@
       "id": "2128254757085057301",
       "desk": "politics",
       "line": "Commerce Secretary Howard Lutnick posts \"You guys want a public hearing? I have nothing to hide. See you on the 17th! LFG!!!\" The post does not name the committee. A story on this is on the site.",
-      "also": ["2128510568843653597"]
+      "also": [
+        "2128510568843653597"
+      ]
     },
     {
       "id": "2128700555799495111",
@@ -274,6 +258,12 @@
       "id": "2128549840795869368",
       "desk": "internet",
       "line": "The account ishowspeedsui, named Speed, posts a 58-second video that says \"Back for more\" and \"THE ASIA TOUR\", live 12/7. Whether it is the streamer's own account was not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128546922038489308",
+      "desk": "science",
+      "line": "NASA JPL says the Europa Clipper spacecraft is approaching Earth for a gravity assist, using the planet as a slingshot on its way to Jupiter. It gives the closest approach as 3:14 p.m. ET.",
       "also": []
     }
   ]

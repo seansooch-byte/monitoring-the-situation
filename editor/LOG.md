@@ -10172,3 +10172,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +4; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T06:30Z
+- Captures read: 0606Z on 12-04 (37 posts). Last read: 0606Z.
+- X's check: 0606Z 37 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatch and withheld ids unchanged. The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928, 2116569280900706479).
+- Pulse: 42 items (1 new, 3 dropped). In: NASA JPL on Europa Clipper's Earth flyby (science). Out: HBO Max I Love LA teaser, the California AG Kalshi suit post, Osinttechnical's Geran video (all past 36 hours). The build holds two posts off the front page (elonmusk 2).
+- Added: none. Updated: none (pulse pass).
+- Left out: Eric Daugherty's permitting-bill post (politics already has three; claim unchecked); WatcherGuru Hoskinson post (account already holds a place); crypto outflow posts (small, unconfirmed); Chiefs final (nothing in the text names the game).
+- Requests: none filed or removed; watch list +1; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
