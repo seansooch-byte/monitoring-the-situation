@@ -151,13 +151,14 @@ editor's words and the engine's numbers.
 | `verified/posts.json` | Editor | Gate 2's ledger: for each post checked, what X answered and when. **Built.** |
 | `site.json` | Editor | The site's name, its pinned post and its statement of purpose. **Built.** |
 | `briefs/` | Editor | One file per day: the daily briefing by desk. **Planned.** |
-| `site/` | Editor | The stylesheet, the page script and the icon. Page templates live in `tools/build.mjs`. **Built.** |
+| `site/` | Editor | The stylesheet, the page script, the icon, and the two pictures a phone and a link preview ask for (`apple-touch-icon.png`, `og.png`: the nameplate on newsprint, 1200 by 630). Page templates live in `tools/build.mjs`. **Built.** |
 | `tools/lib/metrics.mjs` | Editor | Arithmetic on readings: magnitude, a story's totals and trend, a desk's trace. **Built.** |
 | `tools/lib/clock.mjs` | Editor | The site's clock: turns a stored UTC instant into the Eastern time a reader sees, and into the dateline every page prints (`stamp`: Thu 3 Dec, 14:05 ET). The only place a time zone is named. **Built.** |
 | `tools/lib/record.mjs` | Editor | The record as every tool reads it: the run files in time order, each post once, every reading, and the files it could not read. The build and `tools/edition.mjs` both go through it, so they make the same edition. **Built** 2026-12-04. |
 | `tools/lib/files.mjs` | Editor | The one directory walk, used by the build, Gate 1 and Gate 2: regular files only, never a symlink (the grabber's scratch has held links that loop on a case-insensitive disk). **Built.** |
 | `tools/make-demo.mjs`, `tools/demo-stories.mjs` | Editor | An invented day in the real file formats, for design work. A build from it is marked on every page and leaves a `DEMO` file so it is never deployed. **Built.** |
 | `.github/workflows/check.yml` | Editor | Runs the tests and Gate 1 on every push, and fails a capture commit that touches anything outside `capture/`. **Built.** |
+| `.github/workflows/stale.yml` | Editor | The staleness alarm on a schedule: `tools/check-stale.mjs` against the live site every hour. **Built** 2026-12-04. |
 
 ## Who runs when
 
@@ -178,7 +179,7 @@ editor's words and the engine's numbers.
   and exit 1 past them, `UNREACHABLE:` or `NOASOF:` and exit 2 when the page cannot be fetched
   within 20 seconds or carries no as-of time. The url defaults to `MTS_SITE_URL`, then
   situation.seansooch.dev. It checks the outcome rather than any one part, so it catches a site
-  that has stopped updating for any reason (a refused build once left it about 35 hours old). It is not scheduled anywhere yet; wiring it to a scheduler that mails its line is Sean's call.
+  that has stopped updating for any reason (a refused build once left it about 35 hours old). Since 2026-12-04 `.github/workflows/stale.yml` runs it every hour at :47 with a limit of 180 minutes; a stale site fails the run and GitHub mails the failure. It changes nothing, and disabling the workflow stops the mail.
 - **The Worker's cron** runs the deletion sweep every ten minutes (`worker/index.mjs`), eight posts a
   run: a purge still owed, then posts a reading found unavailable, then a round of every other post.
   The first sweep (2026-10-28) ran hourly and never finished a run; see DECISIONS, 2026-11-16.

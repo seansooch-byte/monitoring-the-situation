@@ -246,6 +246,28 @@ test('a story page that is no longer current says so above its headline', () => 
   assert.ok(!fresh.includes('class="aged"'), 'CONTROL: a current story carries no such notice');
 });
 
+test('a page tells a link preview what it is, and a story tells it when it began and was last updated', () => {
+  run('tools/make-demo.mjs');
+  run('tools/build.mjs', '--demo');
+  const site = JSON.parse(readFileSync(root + 'site.json', 'utf8'));
+  for (const f of ['og.png', 'apple-touch-icon.png']) {
+    assert.ok(existsSync(root + 'dist/' + f), `${f} is shipped`);
+    assert.deepEqual([...readFileSync(root + 'dist/' + f).subarray(1, 4)], [0x50, 0x4e, 0x47], `${f} is a PNG`);
+  }
+  for (const f of readdirSync(root + 'dist', { recursive: true }).filter((f) => f.endsWith('.html'))) {
+    const html = readFileSync(root + 'dist/' + f, 'utf8');
+    assert.ok(html.includes(`<meta property="og:image" content="${site.url}/og.png">`), `${f} names the picture for a link preview`);
+    assert.match(html, /<meta property="og:type" content="(article|website)">/);
+  }
+  const id = '2026-10-08-dog-walks-onto-forecast';
+  const m = JSON.parse(readFileSync(`${root}fixtures/demo/moments/${id}.json`, 'utf8'));
+  const story = readFileSync(`${root}dist/story/${id}/index.html`, 'utf8');
+  assert.ok(story.includes('<meta property="og:type" content="article">'));
+  assert.ok(story.includes(`<meta property="article:published_time" content="${new Date(m.started_at).toISOString()}">`), 'published when the story began');
+  assert.ok(story.includes(`<meta property="article:modified_time" content="${new Date(m.updated_at).toISOString()}">`), 'modified when it was last updated');
+  assert.ok(!readFileSync(root + 'dist/index.html', 'utf8').includes('article:published_time'), 'CONTROL: the front page is not an article');
+});
+
 test('a post older than the pulse\'s 36 hours is left off whatever the file says, and the build says which', () => {
   run('tools/make-demo.mjs');
   const file = root + 'fixtures/demo/pulse/current.json';

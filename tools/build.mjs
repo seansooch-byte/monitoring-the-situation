@@ -515,7 +515,8 @@ const sortBar = (keys) => `<div class="sort" role="group" aria-label="Order">${k
 const FONTS = 'https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400..800&display=swap';
 const SECTIONS = [['/', 'Front'], ...DESKS.groups.map((g) => [`/section/${g.id}/`, g.name]), ['/stories/', 'Stories'], ['/desks/', 'Desks'], ['/archive/', 'Back issues'], ['/about/', 'About']];
 
-function page({ title, description, path, body, current, edition = null, front = false, mode = 'paper' }) {
+// `article` is a story's own dates, for whatever reads the page for a person: a link preview, a reader app.
+function page({ title, description, path, body, current, edition = null, front = false, mode = 'paper', article = null }) {
   const modes = [['paper', '/', 'The Paper'], ['pulse', '/pulse/', 'Internet Pulse'], ['newsletter', '/newsletter/', 'The Newsletter']]
     .map(([key, href, label]) => `<a href="${href}"${key === mode ? ' aria-current="page"' : ''}>${label}</a>`).join('');
   const nav = SECTIONS.map(([href, label]) => `<a href="${href}"${current === href ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('');
@@ -532,12 +533,17 @@ function page({ title, description, path, body, current, edition = null, front =
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 ${DEMO ? '<meta name="robots" content="noindex">' : ''}
-${SITE.url ? `<link rel="canonical" href="${esc(SITE.url + path)}">\n<meta property="og:url" content="${esc(SITE.url + path)}">` : ''}
+${SITE.url ? `<link rel="canonical" href="${esc(SITE.url + path)}">\n<meta property="og:url" content="${esc(SITE.url + path)}">\n<meta property="og:image" content="${esc(SITE.url)}/og.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${esc(SITE.name)}: ${esc(SITE.line)}">` : ''}
+<meta property="og:site_name" content="${esc(SITE.name)}">
+<meta property="og:type" content="${article ? 'article' : 'website'}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
+${article ? `<meta property="article:published_time" content="${esc(article.published)}">\n<meta property="article:modified_time" content="${esc(article.modified)}">` : ''}
+<meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f2eee4">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${FONTS.replaceAll('&', '&amp;')}" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
@@ -740,7 +746,7 @@ function editionBody(ed, { front = false } = {}) {
     : `<div class="front"><div>${empty('No researched story on this day.', 'The record read the posts below. A day without a story is shown as one, not filled.')}</div><aside class="rail">${unreported}</aside></div>`;
   // Where the latest edition is not yesterday's, the front page says which day is missing and why it leads with an older one.
   const late = front && !ed.partial && daysBetween(ed.edition.day, TODAY) > 1
-    ? `<p class="gap" role="note">This is the latest edition with a story in it. ${daysBetween(ed.edition.day, TODAY) === 2 ? `No story was researched for ${esc(shortDay(nextDay(ed.edition.day)))}` : `No story was researched from ${esc(shortDay(nextDay(ed.edition.day)))} to ${esc(shortDayOf(NOW - 24 * HOUR))}`}, so the front page is older than usual.</p>` : '';
+    ? `<p class="gap" role="note">This is the latest edition with a story in it. The record has none for ${daysBetween(ed.edition.day, TODAY) === 2 ? esc(shortDay(nextDay(ed.edition.day))) : `${esc(shortDay(nextDay(ed.edition.day)))} to ${esc(shortDayOf(NOW - 24 * HOUR))}`}, so this front page is older than usual.</p>` : '';
   return `${front ? todayBox() : ''}${dateline(ed, { front })}${late}${briefing(ed)}${leadPart}${row}${rest}${opinion}${watched}${strip}`;
 }
 
@@ -830,7 +836,7 @@ function storyPage(s) {
     ${inPaper}
   </aside>
 </article>`;
-  return page({ title: `${s.title} · ${SITE.name}`, description: s.dek, path: `/story/${s.id}/`, body });
+  return page({ title: `${s.title} · ${SITE.name}`, description: s.dek, path: `/story/${s.id}/`, body, article: { published: new Date(s.started).toISOString(), modified: new Date(updated).toISOString() } });
 }
 
 function sectionPage(g) {
@@ -876,16 +882,28 @@ ${DESKS.groups.map((g) => `<section class="part-1"><div class="part-h"><h2><a hr
   return page({ title: `The desks · ${SITE.name}`, description: `The ${DESK_COUNT} desks this paper watches, in ${inWords(DESKS.groups.length)} sections.`, path: '/desks/', body, current: '/desks/' });
 }
 
+// Back issues: every edition, newest first, and every story that has left the current list. The stories
+// stand under the day they began, a month to a fold with the newest month open: after eight weeks one flat
+// list ran to twenty-eight thousand pixels, and a reader looking for a day had to scroll past every other.
+const MONTH = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', month: 'long', year: 'numeric' });
 function archivePage() {
   const issues = [...editions].reverse();
-  const days = new Map();
-  for (const s of past) { const k = dateOf(s.started); if (!days.has(k)) days.set(k, []); days.get(k).push(s); }
-  const list = [...days.values()].map((l) => `<section class="part-1"><div class="part-h"><h2>${day(l[0].started)}</h2></div><ul class="st-list">${l.sort((a, b) => (b.n.magnitude ?? 0) - (a.n.magnitude ?? 0)).map((s) => storyLine(s, { dek: true, date: false })).join('')}</ul></section>`).join('\n');
+  const months = new Map();
+  for (const s of past) {
+    const d = dayKey(s.started), m = d.slice(0, 7);
+    if (!months.has(m)) months.set(m, new Map());
+    if (!months.get(m).has(d)) months.get(m).set(d, []);
+    months.get(m).get(d).push(s);
+  }
+  const list = [...months].map(([m, days], i) => `<details class="month"${i ? '' : ' open'}>
+  <summary><span class="month-name">${esc(MONTH.format(new Date(`${m}-15T12:00:00Z`)))}</span><span class="lab lab-quiet">${plural([...days.values()].reduce((n, l) => n + l.length, 0), 'story', 'stories')}</span></summary>
+  ${[...days].map(([d, l]) => `<section class="month-day"><h3><a href="/edition/${d}/">${esc(longDay(d))}</a></h3><ul class="st-list">${l.sort((x, y) => (y.n.magnitude ?? 0) - (x.n.magnitude ?? 0)).map((s) => storyLine(s, { date: false })).join('')}</ul></section>`).join('\n  ')}
+</details>`).join('\n');
   const body = `${head({ label: `${plural(issues.length, 'edition', 'editions')}`, title: 'Back issues', dek: 'Every day of the record has a front page of its own, kept as the record had it at the end of that day.' })}
-<section class="part-1" id="issues" aria-labelledby="issues-h"><div class="part-h"><h2 id="issues-h">Editions</h2></div>
-${issues.length ? `<div class="table-wrap"><table class="issues"><thead><tr><th scope="col">Day</th><th scope="col">The lead</th><th scope="col">Stories</th><th scope="col">Views on the day</th></tr></thead><tbody>${issues.map((e) => `<tr><td class="n"><a href="/edition/${e.edition.day}/">${esc(shortDay(e.edition.day))}${e.partial ? ', so far' : ''}</a></td><td class="t">${e.stories[0] ? esc(storyById.get(e.stories[0].id).title) : 'No researched story'}</td><td class="n">${e.counts.stories}</td><td class="n">${num(e.counts.views)}</td></tr>`).join('')}</tbody></table></div>` : empty('No edition yet.')}
+<section class="part-1" id="issues" aria-labelledby="issues-h"><div class="part-h"><h2 id="issues-h">Editions</h2><p>Newest first. Each is the day ranked by the views its stories gained in it.</p></div>
+${issues.length ? `<div class="table-wrap"><table class="issues"><thead><tr><th scope="col">Day</th><th scope="col">The lead</th><th scope="col">Stories</th><th scope="col">Views on the day</th></tr></thead><tbody>${issues.map((e) => `<tr><td class="n"><a href="/edition/${e.edition.day}/">${esc(dayWords(e.edition.day, TODAY))}${e.partial ? ', so far' : ''}</a></td><td class="t">${e.stories[0] ? esc(storyById.get(e.stories[0].id).title) : 'No researched story'}</td><td class="n">${e.counts.stories}</td><td class="n">${num(e.counts.views)}</td></tr>`).join('')}</tbody></table></div>` : empty('No edition yet.')}
 </section>
-<section class="part" id="past" aria-labelledby="past-h"><div class="part-h"><h2 id="past-h">Past stories</h2><p>A story leaves the current list 48 hours after it began and is kept here, as it was last written up, with the numbers its posts had reached.</p></div>
+<section class="part" id="past" aria-labelledby="past-h"><div class="part-h"><h2 id="past-h">Past stories</h2><p>A story leaves the current list 48 hours after it began and is kept here under the day it began, as it was last written up, with the numbers its posts had reached.</p></div>
 ${list || empty('Nothing here yet.', 'The record began on 9 October 2026. Stories arrive here two days after they start.')}
 </section>`;
   return page({ title: `Back issues · ${SITE.name}`, description: 'Every day of the record as a front page, and every past story, by day.', path: '/archive/', body, current: '/archive/' });
@@ -1043,7 +1061,8 @@ for (const g of DESKS.groups) put(`section/${g.id}/index.html`, sectionPage(g));
 for (const d of desks) put(`desk/${d.id}/index.html`, deskPage(d));
 for (const s of stories) put(`story/${s.id}/index.html`, storyPage(s));
 put('404.html', page({ title: `Not found · ${SITE.name}`, description: 'No such page.', path: '/404', body: head({ label: '404', title: 'Nothing recorded here.', dek: '<a href="/">Back to the front page.</a>' }) }));
-for (const f of ['styles.css', 'app.js', 'favicon.svg']) cpSync(join(REPO, 'site', f), join(OUT, f));
+// The sheet, the script, the icon, and the two pictures a phone or a link preview asks for.
+for (const f of ['styles.css', 'app.js', 'favicon.svg', 'apple-touch-icon.png', 'og.png']) cpSync(join(REPO, 'site', f), join(OUT, f));
 // Cloudflare adds its analytics beacon to every page on this zone; it is allowed by name. It also
 // adds an inline bot-check script, which stays blocked: no inline script runs here, Cloudflare's included.
 const CSP = "default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'";
