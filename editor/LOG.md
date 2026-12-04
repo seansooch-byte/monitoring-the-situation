@@ -10232,3 +10232,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; four new posts added to the watch list; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T13:45Z
+- Captures read: 1308Z. Last read: 1308Z.
+- X's check: 1308Z 94 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier mismatch and withheld ids unchanged. The build still warns about older stories citing a missing post (2117537320392130634) and a withheld post (2119523308580511928).
+- Pulse: 39 items (4 new, 0 dropped). New: Soresi on a heckler at his Netflix taping (entertainment), Aikman leaving ESPN per MySportsUpdate (sports), Illinois stadium act per Rapoport (sports), Bukele on a Haiti operation, in Haitian Creole (world). Nothing past 36 hours. The build holds back two Musk posts under the one-account rule (37 shown).
+- Added: none. Updated: none (pulse pass).
+- Left out: Mario Nawfal Dallas airport post and the Florida basketball attack video (private_individual); Man City 105-point deduction post (unchecked claim); Grok's reply on Bitcoin and quantum (Grok is the grabber's model, not a source); Netanyahu audio-twin and Burn Nor Blaze trailer posts (point unclear); Warren-Huang posts (pile-on framing, covered by the hearing story). For a story pass: Aikman and ESPN; the Haiti operation; Bears stadium bill.
+- Requests: none filed or removed; four new posts added to the watch list; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
