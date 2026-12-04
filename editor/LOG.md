@@ -10212,3 +10212,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list unchanged; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T11:55Z
+- Captures read: 1106Z. Last read: 1106Z.
+- X's check: 1106Z 29 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatch and withheld ids unchanged. The build still warns about an older story citing a withheld post (2119523308580511928).
+- Pulse: 31 items (0 new, 3 dropped). Out, all past 36 hours: 2128258404892152283 (politics), 2128284046774120870 (ideas), 2128254757085057301 (politics). No new post reached the size of the smallest item shown.
+- Added: 2026-12-04-sarov-nuclear-center-fire-five-dead (world, defense). Updated: none; the live stories got only a search for the Hasan execution, which found nothing newer than the story.
+- Left out: Hemsworth red carpet clip (names a man by past conduct, small); Reuters photo of Huang's notes (small, covered by the Huang hearing story); Dispatch S2 and other small entertainment and music posts; libsoftiktok California post (unchecked claim, small).
+- Requests: none filed or removed; Sarov posts added to the watch list; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
