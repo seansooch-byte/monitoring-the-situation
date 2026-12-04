@@ -5,5 +5,7 @@
   "unreported": 5,
   "watched": 8,
   "section_items": 3,
+  "base_hours": 24,
+  "gap_hours": 3,
   "never_shown": ["private_individual", "minor", "nsfw", "graphic"]
 }

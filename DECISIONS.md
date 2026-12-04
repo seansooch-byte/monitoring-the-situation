@@ -990,3 +990,111 @@ window, then each run's capture. The three `?ids=` reads now bind 90 ids a state
 **What it costs.** A reading of observations by time (the wire of phase 2 may want one) has to go through runs
 and captures, or wait for a paid plan, where the index is one statement again. Two purges a run is more work in
 one run of a free Worker; the purge is still resumable, and the log says if a run is cut short.
+
+## 2026-12-04: A day is measured from a reading taken near its start, never from one taken days before
+
+**Context.** A reader told Sean the dates on the site were unclear, "like old events surfacing on today". The
+front page that morning, the edition of 3 December, ranked second a story begun on 25 November, with 6.4M
+views on the day. The post behind it was read at 15:05 ET on 27 November and next at 07:14 ET on 3 December,
+136 hours later. An edition measured a post from "its last reading at or before the day's start", however old
+that reading was, so every view gained across those six days was credited to the 3rd. Between its readings on
+the 3rd the post gained 126,000. The same rule had put the GTA VI trailer of 15 October third on 30 November
+(a reading 809 hours old, 5.0M credited, 449,000 gained that day) and, on 12 November, had made a story of 29
+October the lead of the paper (a reading 292 hours old, 12.2M credited). Over the three weeks to 3 December,
+3.2 percent of all views on the day, 529M of 16.4B, came from a base reading more than a day old, and they sat
+in a few posts that jumped the ranking.
+
+A post leaves the re-read list after 24 hours unless a story or the pulse keeps it there, and comes back when a
+later story, request or plan names it. The gap is ordinary. Counting across it was the fault.
+
+**Alternatives.** (a) Read the post's count at midnight off the line between the readings either side. Fair to
+every hour, but the part of a gain that fell before midnight is then lost to both days, because yesterday's
+edition may not use a reading taken after it ended; over a normal day that drops about three percent of the
+views and changes every figure in every back issue. (b) Leave stories out of an edition once they are some
+days old. It hides the fault instead of fixing it, and a story that truly moves again is news. (c) Keep the
+rule and require that the earlier reading be recent.
+
+**Decision.** (c). The reading before midnight is the day's base only if it was taken in the 24 hours before
+the day began (`base_hours` in `contract/paper.json`). Otherwise the post is measured from its first reading
+of the day, which was already the rule for a post with no earlier reading and undercounts, never overcounts.
+24 hours because a post still on the re-read list is read at least every six, so a reading older than a day
+means the post was off the list.
+
+**What changed in the back issues.** Of 56 editions, 50 keep their lead and their first five. The lead changed
+in one (12 November: the Nvidia board probe, 5.5M, in place of the AO3 outage of 29 October). The first five
+changed in four more (14 October, 20 November, 30 November, 3 December), each losing a story that had been
+carried in by an old reading. The edition of 19 November is no longer made: X was not read from 19:18 ET on the
+17th to 17:07 ET on the 19th, no post was confirmed for the day, and its seven stories had all been measured
+from a reading 29 hours before it began. Views on the day across all editions fall by 2.6 percent. Each of the
+19 letters still stands on its edition. The letter of 3 December had already called the Lutnick subpoena "the
+next biggest" story; the paper printed beside it now agrees.
+
+**Why not leave the past alone.** The back issues are rebuilt from the record every hour by the same code as
+today's. A rule that is wrong is wrong for every day it touched, and a front page that says a two-week-old
+outage led 12 November is not a record of 12 November.
+
+## 2026-12-04: One record, one edition: the tool and the build read it through the same code
+
+**Context.** `contract/PAPER.md` says an edition is a pure function of the record, the same bytes from the same
+record. It was not. `tools/edition.mjs` read the captures of the day and the three days before; the build read
+all of them. A post whose record was older than three days was unknown to the tool and counted by the build.
+For 3 December the tool printed 15 stories and the site 16, with the 25 November story second on one and
+absent from the other. The letter is written from the tool's edition and printed beside the build's.
+
+**Decision.** `tools/lib/record.mjs` reads the record for both: every run file in time order, each post once
+(a field filled once, a blank never overwriting it), every reading. A test builds 3 December both ways and
+compares the bytes. The build also indexes the readings once and hands the index to every edition
+(`indexReadings`), where each edition used to scan every reading in the record: 55 editions took about 30 of
+the build's 38 seconds, and the cost grew with the square of the record's length. The build is now about 14
+seconds and grows with the record, not with its square. The tool takes four seconds where it took one.
+
+A capture file that is not JSON, or has no `run`, is left out with a warning and the rest is built, by the rule
+of 2026-11-03: one broken thing costs its place, not the site.
+
+## 2026-12-04: Edition 4, "The Dateline": a time names its day, and today is kept apart from the edition
+
+**Context.** The same report. Three more things made an old event read as today's, none of them arithmetic.
+A post showed a clock time and no day: at 12:16 ET on 4 December, 21 of the 39 posts on the pulse were over 24
+hours old, so "01:17 ET" under "The largest posts right now" was a post from the morning before. A story on
+the front page showed no date at all. And "Today so far" was the day's ranking cut to three: at noon all three
+had begun on the 2nd or 3rd, because yesterday's stories have had all morning to gain views and today's an
+hour or two; the one story that had begun that day was fourth and not shown.
+
+**Decision.** The Broadsheet stays: newsprint, ink, the four faces, rank as size. What is added is one rule and
+the parts that carry it, set out in `contract/PAPER.md` under The dateline.
+
+- A time a reader sees names its day: Thu 3 Dec, 14:05 ET. One helper, `stamp` in `tools/lib/clock.mjs`.
+  A story page, which is kept, writes the year.
+- The edition's day is a heading over the edition, with what kind of day it is and the days either side.
+- Today so far is a box of its own above the edition, dated, ending at the as-of time, in three columns:
+  began today; still moving from earlier, each with the day it began; the largest post written today.
+- In an edition a story says when it began: the hour if that day, the day in bold if before.
+- The day in sixty seconds is drawn against the clock: for each of the five largest stories, 24 bars, the
+  views it gained in each Eastern hour (`hours`, in the edition). A story of the day starts where it began; one
+  from an earlier day runs in from midnight. Each row is drawn against its own busiest hour.
+- A story no longer current (48 hours after it began) says so above its headline. A story whose posts are
+  no longer read says when its numbers were last read, in place of "0 views an hour".
+- An edition says under its date when X was not read for three hours or more (`coverage`).
+- The pulse is headed "The largest posts of the last 36 hours", says how many of its posts were written on
+  each day, and the build leaves off a post older than 36 hours whatever the file says, as it holds one
+  account to one place: the page is rebuilt between editor passes.
+- A desk's 24 bars are drawn against the desk's own busiest hour, with a gap at midnight. On the shared log
+  scale of Edition 2 (a thousand to ten million views an hour) most desks now gain over a million every hour
+  and all nineteen cards drew the same block.
+- The lead stands beside the posts no story covers; the stories further down run across the page under the
+  next three. They used to share the rail, which ran a screen longer than the lead and left it blank.
+
+**One colour.** Edition 3 had none of its own. Edition 4 has one, a press red (`--press`), used for one
+thing: the heading and top rule of Today so far, the only part of the front page still moving. Black is on
+the record; red is not yet. It is one variable, and removing it removes nothing else.
+
+**For the editor.** `contract/EDITOR.md` now says a post's age is counted from `created_at`; that a line or a
+story says when a thing happened if that was before the day it spread; and that a new story's id begins with
+the Eastern day it began, the day the paper prints beside it, not the UTC date. Old ids are kept. The build
+warns on a new id that disagrees and stops nothing.
+
+**Alternatives.** (a) Convert times to each reader's own zone. Refused on 2026-10-09 and still: the page
+would differ from what was built and audited. (b) Make the front page today so far. The edition is a whole
+day ranked by what was seen, which half a day cannot be; the box gives the hours since without pretending to
+be one. (c) Relative words only ("yesterday", "2 h ago") in place of dates. A static page is read hours after
+it is built, and "yesterday" is then wrong; a date is not.

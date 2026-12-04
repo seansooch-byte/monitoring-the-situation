@@ -17,10 +17,11 @@ function fresh() {
   return run('tools/build.mjs', '--demo');
 }
 function frontDay() {
-  const m = read('index.html').match(/<p class="folio"><span>Covering [^<]+<\/span>/);
-  assert.ok(m, 'the front page has a dateline');
-  const days = readdirSync(root + 'dist/data/edition').map((f) => f.replace('.json', '')).sort();
-  return days.find((d) => JSON.parse(read(`data/edition/${d}.json`)).edition.label && m[0].includes(JSON.parse(read(`data/edition/${d}.json`)).edition.label));
+  const m = read('index.html').match(/<section class="dateline"[^>]*>\s*<h2 class="dl-day"><time datetime="(\d{4}-\d\d-\d\d)">([^<]+)<\/time><\/h2>/);
+  assert.ok(m, 'the front page says, as a heading, which day it covers');
+  const days = readdirSync(root + 'dist/data/edition').map((f) => f.replace('.json', ''));
+  assert.ok(days.includes(m[1]), `${m[1]} is one of the editions`);
+  return m[1];
 }
 
 test('the front page is an edition: its lead, its briefing and its order are the edition\'s', () => {

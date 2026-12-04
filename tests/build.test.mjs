@@ -180,9 +180,87 @@ test('every time a reader sees is Eastern time, and the machine-readable stamps 
   assert.ok(asof, 'the as-of time reads HH:MM ET, then the day');
   assert.match(asof[1], /^\d{4}-\d\d-\d\dT[\d:.]+Z$/, 'and its datetime attribute is still the instant in UTC');
   assert.notEqual(asof[2], asof[1].slice(11, 16), 'the words are not the UTC clock');
-  assert.match(wire, /<time datetime="[^"]+Z">\d\d:\d\d ET<\/time>/, 'a post gives its time in ET');
-  assert.match(stories, /began \d\d:\d\d ET, /);
-  assert.match(story, /Written up \d\d:\d\d ET, /);
+  assert.match(wire, /<time datetime="[^"]+Z">[A-Z][a-z]{2} \d{1,2} [A-Z][a-z]{2}, \d\d:\d\d ET<\/time>/, 'a post gives its day and its time, in ET');
+  assert.match(stories, /Began <time datetime="[^"]+Z">[A-Z][a-z]{2} \d{1,2} [A-Z][a-z]{2}, \d\d:\d\d ET<\/time> · /);
+  assert.match(story, /Last updated <time datetime="[^"]+Z">[A-Z][a-z]{2} \d{1,2} [A-Z][a-z]{2} \d{4}, \d\d:\d\d ET<\/time>/, 'a story page is kept, so its dates carry the year');
+});
+
+// ---- the dateline: a time a reader sees names its day
+//
+// Found on 4 December 2026, from a reader: "old events surfacing on today". A post showed a clock time and no
+// day, so yesterday's 01:17 read as this morning's; a story on the front page showed no date at all.
+
+test('no time on any page stands without its day', () => {
+  run('tools/make-demo.mjs');
+  run('tools/build.mjs', '--demo');
+  const DAY = /[A-Z][a-z]{2} \d{1,2} [A-Z][a-z]{2}/;
+  let seen = 0;
+  for (const f of readdirSync(root + 'dist', { recursive: true }).filter((f) => f.endsWith('.html'))) {
+    const html = readFileSync(root + 'dist/' + f, 'utf8');
+    // every instant on the page: <time datetime="...T...Z">words</time>, with what stands just before it
+    for (const m of html.matchAll(/(.{0,60})<time( id="asof")? datetime="\d{4}-\d\d-\d\dT[^"]+Z">([^<]*)<\/time>/g)) {
+      seen++;
+      const [, before, asof, words] = m;
+      if (asof) { assert.match(words, /^\d\d:\d\d ET · [A-Z][a-z]{2} \d{1,2} [A-Z][a-z]{2} \d{4}$/, `${f}: the as-of time gives its day`); continue; }
+      if (DAY.test(words)) continue;
+      // Two places give the hour alone, and each stands under a day printed beside it: a story in an edition
+      // that began on that edition's day, and the hour today's box runs to.
+      const sameDay = /<span class="began">Began $/.test(before);
+      const todayTo = /<\/time>, midnight to $/.test(before);
+      assert.ok(sameDay || todayTo, `${f}: "${words}" names no day (after: ${before.slice(-40)})`);
+      assert.match(words, /^\d\d:\d\d ET$/);
+    }
+    // and no clock time is written outside a <time> element except in a sentence that names its day or midnight
+    const text = html.replace(/<time[^>]*>[^<]*<\/time>/g, ' ').replace(/<[^>]*>/g, ' ');
+    for (const m of text.matchAll(/(.{0,70})\b\d\d:\d\d ET\b/g)) {
+      assert.ok(DAY.test(m[1]) || /midnight|to $|from $|busiest in the hour from $/.test(m[1]), `${f}: a bare time after "${m[1].slice(-50)}"`);
+    }
+  }
+  assert.ok(seen > 200, `the pages carry many times (${seen})`);
+});
+
+test('in an edition, a story that began before the day says which day, and is marked', () => {
+  run('tools/make-demo.mjs');
+  run('tools/build.mjs', '--demo');
+  const days = readdirSync(root + 'dist/data/edition').map((f) => f.replace('.json', '')).sort();
+  let earlier = 0, same = 0;
+  for (const d of days) {
+    const ed = JSON.parse(readFileSync(`${root}dist/data/edition/${d}.json`, 'utf8'));
+    const page = readFileSync(`${root}dist/edition/${d}/index.html`, 'utf8');
+    for (const s of ed.stories.slice(0, 12)) {
+      const at = new Date(s.started_at).toISOString();
+      const marked = page.includes(`<span class="began began-earlier">Began <time datetime="${at}">`);
+      const plain = page.includes(`<span class="began">Began <time datetime="${at}">`);
+      if (s.began_day === d) { same++; assert.ok(plain && !marked, `${d}: ${s.id} began that day and gives its hour`); }
+      else { earlier++; assert.ok(marked && !plain, `${d}: ${s.id} began on ${s.began_day} and says so, marked`); }
+    }
+  }
+  assert.ok(earlier > 0 && same > 0, `the fixture has both kinds (${earlier} earlier, ${same} of the day)`);
+});
+
+test('a story page that is no longer current says so above its headline', () => {
+  const old = readFileSync(root + 'dist/story/2026-10-06-old-lighthouse-webcam/index.html', 'utf8');
+  assert.match(old, /<p class="aged" role="note">This story began 3 days ago, on [A-Z][a-z]{2} \d{1,2} Oct 2026\. It reads as it was last written up, on /);
+  assert.ok(old.indexOf('class="aged"') < old.indexOf('<h1>'), 'above the headline');
+  const fresh = readFileSync(root + 'dist/story/2026-10-08-dog-walks-onto-forecast/index.html', 'utf8');
+  assert.ok(!fresh.includes('class="aged"'), 'CONTROL: a current story carries no such notice');
+});
+
+test('a post older than the pulse\'s 36 hours is left off whatever the file says, and the build says which', () => {
+  run('tools/make-demo.mjs');
+  const file = root + 'fixtures/demo/pulse/current.json';
+  const pulse = JSON.parse(readFileSync(file, 'utf8'));
+  const old = JSON.parse(readFileSync(root + 'fixtures/demo/OLD_POST', 'utf8'));
+  pulse.items.push({ id: old.id, desk: 'offbeat', line: 'A post from three days ago that the editor forgot to drop.' });
+  writeFileSync(file, JSON.stringify(pulse));
+  const out = run('tools/build.mjs', '--demo');
+  assert.match(out, new RegExp(`pulse: left off 1 post older than 36 hours \\(${old.id} at \\d+ h\\)`));
+  const wire = readFileSync(root + 'dist/pulse/index.html', 'utf8');
+  assert.ok(!wire.includes(`id="p-${old.id}"`), 'it is not on the wire');
+  assert.match(wire, /The largest posts of the last 36 hours/, 'and the heading says what the wire holds');
+  assert.ok(!JSON.parse(readFileSync(root + 'dist/data/pulse.json', 'utf8')).pulse.some((it) => it.id === old.id));
+  assert.ok(!readFileSync(root + 'dist/desk/offbeat/index.html', 'utf8').includes(`id="p-${old.id}"`), 'nor on its desk');
+  run('tools/make-demo.mjs');
 });
 
 test('a pulse of nothing, and a pulse of one, still build a whole wire', () => {

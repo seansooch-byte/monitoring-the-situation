@@ -19,6 +19,18 @@ export function clockTime(ms) { const p = parts(ms); return `${p.hour}:${p.minut
 export function dateOf(ms) { const p = parts(ms); return `${p.day} ${p.month} ${p.year}`; }
 // Fri 9 Oct 2026
 export function dayOf(ms) { return `${parts(ms).weekday} ${dateOf(ms)}`; }
+// Fri 9 Oct
+export function shortDayOf(ms) { const p = parts(ms); return `${p.weekday} ${p.day} ${p.month}`; }
+
+// The dateline: Fri 9 Oct, 04:12 ET. A clock time on its own does not say which day it belongs to, and a page
+// holds posts and stories from more than one day, so a time a reader sees always names its day. The year is
+// written when `year` is true, or when it is not the year of `ref`, the instant the page itself is read as of
+// (so a post from another year never passes for this one).
+export function stamp(ms, { year = false, ref = null } = {}) {
+  const p = parts(ms);
+  const withYear = year || (ref != null && parts(ref).year !== p.year);
+  return `${p.weekday} ${p.day} ${p.month}${withYear ? ` ${p.year}` : ''}, ${p.hour}:${p.minute} ${ZONE_LABEL}`;
+}
 
 // The paper's day (contract/PAPER.md): an Eastern calendar day, midnight to midnight.
 const keyFormat = new Intl.DateTimeFormat('en-CA', { timeZone: ZONE, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' });
@@ -46,4 +58,10 @@ export function dayBounds(day) {
   const [y, m, d] = day.split('-').map(Number);
   const next = new Date(Date.UTC(y, m - 1, d + 1)).toISOString().slice(0, 10);
   return [dayStart(day), dayStart(next)];
+}
+// Whole days from one day key to a later one: 2026-12-01 to 2026-12-03 is 2. Calendar days, so the hour the
+// clocks change does not make a day longer or shorter.
+export function daysBetween(from, to) {
+  const at = (day) => { const [y, m, d] = day.split('-').map(Number); return Date.UTC(y, m - 1, d); };
+  return Math.round((at(to) - at(from)) / 86400000);
 }

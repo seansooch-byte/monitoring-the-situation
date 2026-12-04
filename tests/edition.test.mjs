@@ -8,7 +8,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync, mkdirSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildEdition } from '../tools/lib/edition.mjs';
+import { buildEdition, indexReadings } from '../tools/lib/edition.mjs';
 import { dayBounds, dayKey, hourET } from '../tools/lib/clock.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -24,7 +24,7 @@ const desks = {
     { id: 'life', name: 'Life', group: 'online' },
   ],
 };
-const paper = { news_sections: ['news', 'money'], briefing: 5, unreported: 5, watched: 8, section_items: 3,
+const paper = { news_sections: ['news', 'money'], briefing: 5, unreported: 5, watched: 8, section_items: 3, base_hours: 24, gap_hours: 3,
   never_shown: ['private_individual', 'minor', 'nsfw', 'graphic'] };
 
 function post(id, handle, desk, created, flags = []) {
@@ -87,7 +87,7 @@ test('the Eastern day is midnight to midnight in New York, whatever the season',
 
 test('the largest story leads, ranked by the views its posts gained on the day', () => {
   const e = buildEdition(record());
-  assert.equal(e.schema, 'mts.edition/2');
+  assert.equal(e.schema, 'mts.edition/3');
   assert.equal(e.edition.day, DAY);
   assert.deepEqual(e.stories.map((s) => [s.id, s.reach]), [['2026-11-13-alpha', 5 * M], ['2026-11-12-beta', 1 * M], ['2026-11-13-gamma', 0]]);
   assert.equal(e.lead, '2026-11-13-alpha');
@@ -100,6 +100,131 @@ test('the largest story leads, ranked by the views its posts gained on the day',
 test('a story begun earlier counts only what it gained on the day', () => {
   const beta = buildEdition(record()).stories.find((s) => s.id === '2026-11-12-beta');
   assert.equal(beta.reach, 1 * M, 'six million at the end less five million at the start');
+});
+
+// ---- the day is measured from a reading taken near its start, never from one taken days before
+//
+// Found on 4 December 2026. A post in a story of 25 November was read on the 27th and next on 3 December. The
+// 6.4M views it had gained in those six days were all credited to the 3rd, which put a nine-day-old story second
+// on that day's front page; it had gained about 0.13M during the day itself.
+
+// One story of 3 November, cited post q1 written that day, and an edition for 13 November.
+function stale(readings) {
+  const r = record();
+  r.posts.push(post('q1', 'q', 'politics', '2026-11-03T15:00:00.000Z'));
+  r.ledger.q1 = { result: 'ok' };
+  r.observations.push(...readings.map(([at, views]) => obs('q1', at, views)));
+  r.moments.push({ id: '2026-11-03-weeks-old', title: 'Weeks old', dek: 'A story begun ten days before.', standing: 'established', desks: ['politics'],
+    started_at: '2026-11-03T15:00:00Z', posts: [{ id: 'q1', role: 'origin' }] });
+  return buildEdition(r).stories.find((s) => s.id === '2026-11-03-weeks-old');
+}
+
+test('a post last read days before the day does not carry the views of the days between into it', () => {
+  // Read on the 5th at 40M; next on the 13th at 46M, then 46.2M. Six million came in over eight days.
+  const s = stale([['2026-11-05T12:00:00Z', 40 * M], ['2026-11-13T15:00:00Z', 46 * M], ['2026-11-14T04:00:00Z', 46.2 * M]]);
+  assert.equal(s.reach, 0.2 * M, 'only what it gained between its readings of the day');
+  assert.equal(s.rank, 3, 'so it ranks by the day, below alpha (5M) and beta (1M)');
+  // CONTROL: read again the evening before, the same post is measured from that reading, as it always was.
+  const fresh = stale([['2026-11-05T12:00:00Z', 40 * M], ['2026-11-13T03:00:00Z', 45.9 * M], ['2026-11-14T04:00:00Z', 46.2 * M]]);
+  assert.equal(fresh.reach, 0.3 * M);
+});
+
+test('a reading is a base for the day only if it was taken in the 24 hours before the day began', () => {
+  // The day begins at 2026-11-13T05:00Z. A reading exactly 24 hours before is the last that counts.
+  const edge = stale([['2026-11-12T05:00:00Z', 10 * M], ['2026-11-13T09:00:00Z', 13 * M], ['2026-11-14T04:00:00Z', 14 * M]]);
+  assert.equal(edge.reach, 4 * M, 'at 24 hours the reading stands for midnight');
+  const past = stale([['2026-11-12T04:59:59Z', 10 * M], ['2026-11-13T09:00:00Z', 13 * M], ['2026-11-14T04:00:00Z', 14 * M]]);
+  assert.equal(past.reach, 1 * M, 'a second older and the day is measured from its own first reading');
+  // The window is a number in contract/paper.json, read here and nowhere typed.
+  const r = record();
+  r.paper = { ...paper, base_hours: 240 };
+  r.posts.push(post('q1', 'q', 'politics', '2026-11-03T15:00:00.000Z'));
+  r.ledger.q1 = { result: 'ok' };
+  r.observations.push(obs('q1', '2026-11-05T12:00:00Z', 40 * M), obs('q1', '2026-11-14T04:00:00Z', 46 * M));
+  r.moments.push({ id: '2026-11-03-weeks-old', title: 'Weeks old', dek: 'x', standing: 'established', desks: ['politics'], started_at: '2026-11-03T15:00:00Z', posts: [{ id: 'q1', role: 'origin' }] });
+  assert.equal(buildEdition(r).stories.find((s) => s.id === '2026-11-03-weeks-old').reach, 6 * M, 'CONTROL: with a ten day window the old reading would count');
+});
+
+test('a post read once in the day, after days unread, gained nothing that can be shown', () => {
+  const s = stale([['2026-11-05T12:00:00Z', 40 * M], ['2026-11-13T15:00:00Z', 46 * M]]);
+  assert.equal(s, undefined, 'one reading measures no gain, and a story with none that began earlier is not in the edition');
+});
+
+test('every story says the day it began, and every described post when it was written', () => {
+  const e = buildEdition(record());
+  assert.deepEqual(e.stories.map((s) => [s.id, s.began_day]), [['2026-11-13-alpha', '2026-11-13'], ['2026-11-12-beta', '2026-11-12'], ['2026-11-13-gamma', '2026-11-13']]);
+  assert.equal(e.watched[0].created_at, '2026-11-13T14:30:00.000Z');
+  assert.equal(e.unreported[0].created_at, '2026-11-13T14:00:00.000Z');
+  // A story that began at 23:30 Eastern belongs to that Eastern day, though its UTC date is the next.
+  const r = record();
+  r.moments[0].started_at = '2026-11-13T04:30:00Z';
+  assert.equal(buildEdition(r).stories.find((s) => s.id === '2026-11-13-alpha').began_day, '2026-11-12');
+});
+
+test('readings indexed once give the same edition as the readings themselves', () => {
+  const r = record();
+  const { observations, ...rest } = r;
+  assert.equal(JSON.stringify(buildEdition({ ...rest, readings: indexReadings(observations) })), JSON.stringify(buildEdition(r)));
+  // The index is in time order whatever order the captures were read in.
+  const shuffled = [...observations].reverse();
+  assert.equal(JSON.stringify(buildEdition({ ...rest, readings: indexReadings(shuffled) })), JSON.stringify(buildEdition(r)));
+});
+
+// ---- when in the day a story moved, and how well the day was read
+
+test('a story says when in the day it moved: its views by Eastern hour, adding up to its reach', () => {
+  const e = buildEdition(record());
+  const alpha = e.stories[0];
+  assert.equal(alpha.hours.length, 24);
+  assert.equal(alpha.hours.reduce((a, b) => a + b, 0), alpha.reach, 'the hours add up to the reach');
+  // p1 was written at 10:00 Eastern and read at 11:00 with 1M: that first million is the 10 o'clock hour's.
+  assert.equal(alpha.hours[10], 1 * M);
+  assert.deepEqual(alpha.hours.slice(0, 10), Array(10).fill(0), 'nothing before it was written');
+  // Its next reading, 3M, came twelve hours later: two million spread evenly over the hours between.
+  // p2, written at noon and read once at 23:30 with 2M, is spread over those eleven and a half hours.
+  const eleven = 2 * M / 12 + 0, noon = 2 * M / 12 + 2 * M / 11.5;
+  assert.ok(Math.abs(alpha.hours[11] - eleven) < 2 && Math.abs(alpha.hours[12] - noon) < 2, `${alpha.hours[11]} ${alpha.hours[12]}`);
+  // A story begun the day before, measured from a reading just before midnight, moves from the first hour.
+  const beta = e.stories.find((s) => s.id === '2026-11-12-beta');
+  assert.equal(beta.hours.reduce((a, b) => a + b, 0), beta.reach);
+  assert.ok(beta.hours[0] > 0 && beta.hours[22] > 0 && beta.hours[23] === 0, 'spread from midnight to its last reading at 23:00');
+});
+
+test('readings that go backwards do not break the hours, which still add up to the views on the day', () => {
+  const r = record();
+  // X recounts now and then: 1M, then 0.8M, then 3M.
+  r.observations.push(obs('p1', '2026-11-13T20:00:00Z', 0.8 * M));
+  const alpha = buildEdition(r).stories[0];
+  assert.equal(alpha.reach, 5 * M);
+  assert.equal(alpha.hours.reduce((a, b) => a + b, 0), 5 * M);
+  assert.ok(alpha.hours.every((h) => h >= 0));
+});
+
+const runsAt = (...times) => times.map((at) => ({ at, status: 'partial' }));
+
+test('an edition says how well its day was read, and names every long stretch with no reading', () => {
+  const hourly = [];
+  for (let t = Date.parse('2026-11-13T04:05:00Z'); t < Date.parse('2026-11-14T06:00:00Z'); t += 3600000) hourly.push({ at: new Date(t).toISOString(), status: 'partial' });
+  const full = buildEdition({ ...record(), runs: hourly });
+  assert.deepEqual(full.coverage, { runs: 24, to: '2026-11-14T05:00:00.000Z', gaps: [] }, 'read every hour: no gap');
+  assert.equal(buildEdition(record()).coverage, null, 'CONTROL: with no runs handed in, the edition claims nothing about them');
+
+  // Read the evening before at 22:11 UTC, then not until 20:17 UTC on the day, then hourly to 23:17.
+  const holed = buildEdition({ ...record(), runs: runsAt('2026-11-12T22:11:00Z', '2026-11-13T20:17:00Z', '2026-11-13T21:17:00Z', '2026-11-13T22:17:00Z', '2026-11-13T23:17:00Z', '2026-11-15T10:00:00Z') });
+  assert.equal(holed.coverage.runs, 4);
+  assert.deepEqual(holed.coverage.gaps, [
+    { from: '2026-11-13T05:00:00.000Z', to: '2026-11-13T20:17:00.000Z', last_read: '2026-11-12T22:11:00.000Z' },
+    { from: '2026-11-13T23:17:00.000Z', to: '2026-11-14T05:00:00.000Z', last_read: '2026-11-13T23:17:00.000Z' },
+  ], 'the stretch inside the day, and the reading before it');
+
+  // A day still in progress is judged on the hours it has had: the record ends at 15:05 UTC.
+  const sofar = buildEdition({ ...record(), runs: hourly.filter((r) => r.at <= '2026-11-13T15:05:00.000Z') });
+  assert.deepEqual([sofar.coverage.runs, sofar.coverage.to, sofar.coverage.gaps], [11, '2026-11-13T15:05:00.000Z', []]);
+
+  // A run that was down read nothing, and a record that begins on the day has no reading before it.
+  const first = buildEdition({ ...record(), runs: [{ at: '2026-11-13T06:00:00Z', status: 'down' }, { at: '2026-11-13T12:00:00Z', status: 'ok' }, { at: '2026-11-14T08:00:00Z', status: 'ok' }] });
+  assert.equal(first.coverage.runs, 1);
+  assert.deepEqual(first.coverage.gaps[0], { from: '2026-11-13T05:00:00.000Z', to: '2026-11-13T12:00:00.000Z', last_read: null });
 });
 
 test('a story begun after the day is not in that day\'s edition, whatever its posts gained that day', () => {
@@ -223,6 +348,32 @@ test('the real 13 November edition leads with the ground stop and puts Microsoft
     execFileSync('node', ['tools/edition.mjs', '--day', DAY, '--out', again], { cwd: root });
     assert.equal(readFileSync(join(again, `${DAY}.json`), 'utf8'), readFileSync(join(out, `${DAY}.json`), 'utf8'), 'built twice, the same bytes');
     rmSync(again, { recursive: true, force: true });
+  } finally {
+    rmSync(out, { recursive: true, force: true });
+  }
+});
+
+test('the real 3 December edition does not rank a story of 25 November by six days of views, and the site prints the same edition', () => {
+  const out = mkdtempSync(join(tmpdir(), 'edition-'));
+  try {
+    const day = '2026-12-03';
+    execFileSync('node', ['tools/edition.mjs', '--day', day, '--out', out], { cwd: root, encoding: 'utf8' });
+    const file = readFileSync(join(out, `${day}.json`), 'utf8');
+    const e = JSON.parse(file);
+    assert.equal(e.lead, '2026-12-03-post-quantum-statement-bitcoin-falls');
+    assert.equal(e.stories[1].id, '2026-12-03-senate-banking-lutnick-subpoena', 'the second story is the one the day\'s letter called the next biggest');
+    const old = e.stories.find((s) => s.id === '2026-11-25-spacex-shares-trump-accounts-children');
+    assert.ok(!old || (old.reach < 1 * M && old.rank > 5), `the story of 25 November is ranked by the day alone: ${JSON.stringify(old && [old.rank, old.reach])}`);
+    if (old) assert.equal(old.began_day, '2026-11-25');
+    // The site's own copy of the edition is this file: one record, one edition, whoever builds it.
+    execFileSync('node', ['tools/build.mjs'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    assert.equal(readFileSync(`${root}dist/data/edition/${day}.json`, 'utf8'), file, 'tools/edition.mjs and the build print the same bytes');
+    // A day read every hour says nothing about gaps; a day the instrument missed says so under its date.
+    assert.deepEqual(e.coverage.gaps, []);
+    assert.ok(!readFileSync(`${root}dist/edition/${day}/index.html`, 'utf8').includes('class="gap"'));
+    const holed = readFileSync(`${root}dist/edition/2026-11-27/index.html`, 'utf8');
+    assert.match(holed, /<p class="gap" role="note">X was not read from midnight to 15:17 ET \(the reading before was Thu 26 Nov, 17:11 ET\)\./, '27 November: no reading until the afternoon');
+    assert.ok(holed.indexOf('class="dl-day"') < holed.indexOf('class="gap"') && holed.indexOf('class="gap"') < holed.indexOf('id="brief-h"'), 'under the date, above the stories');
   } finally {
     rmSync(out, { recursive: true, force: true });
   }
