@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T09:08:22Z",
-  "capture": "2026-12-04T0901Z",
+  "updated_at": "2026-12-04T10:14:00Z",
+  "capture": "2026-12-04T1006Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -42,18 +42,6 @@
       "id": "2128353791821107551",
       "desk": "sports",
       "line": "NBA reporter Shams Charania says, citing sources, that the Phoenix Suns traded Jalen Green to the New Orleans Pelicans for Dejounte Murray, a second-round pick and a second-round swap.",
-      "also": []
-    },
-    {
-      "id": "2128243529613000954",
-      "desk": "offbeat",
-      "line": "Bleacher Report posts a 20-second video of the World’s Largest Sirloin Eating Contest in Brazil. It says José Cassiano de Araújo ate 3.02 pounds of sirloin in 10 minutes to win the 16th edition.",
-      "also": []
-    },
-    {
-      "id": "2128248771276341728",
-      "desk": "science",
-      "line": "Google says its DeepMind team built a model called AlphaGenome to help find the single mutation behind a rare disease among about 9 billion possible ones in human DNA. This is the first post of a thread. Google makes the model it describes. Not checked here.",
       "also": []
     },
     {
@@ -122,12 +110,6 @@
       "id": "2128507514912407674",
       "desk": "ai",
       "line": "The official Claude account announces that Claude is now on Apple Watch, with voice conversations from the wrist, on all plans after an update of the iPhone app. Claude is made by Anthropic, which makes the model writing this page.",
-      "also": []
-    },
-    {
-      "id": "2128245582737346909",
-      "desk": "music",
-      "line": "PopCrave says Spotify has unveiled lists of Artists’ Top Artists, split by men and women. The post carries two images. Not checked here.",
       "also": []
     },
     {

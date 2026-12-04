@@ -10202,3 +10202,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list unchanged; plan rebuilt for 10Z.
 - Shipped: yes, pulse commit pushed to main; see report for the audit.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T10:20Z
+- Captures read: 1006Z. Last read: 1006Z.
+- X's check: 1006Z 28 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatch and withheld ids unchanged. The build still warns about an older story citing a withheld post (2119523308580511928).
+- Pulse: 34 items (0 new, 3 dropped). Out, all past 36 hours: 2128243529613000954 (offbeat), 2128248771276341728 (science), 2128245582737346909 (music). No new post reached the size of the smallest item shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: Eric Daugherty's Warnock post and WatcherGuru's Hyperliquid post (both below the smallest item shown; the first is an unchecked claim about a real person); crypto crash posts (small, unconfirmed); Russell Brand appeal (small).
+- Requests: none filed or removed; watch list unchanged; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
