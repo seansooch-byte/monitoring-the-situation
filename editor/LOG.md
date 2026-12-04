@@ -10222,3 +10222,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; Sarov posts added to the watch list; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T12:40Z
+- Captures read: 1206Z. Last read: 1206Z.
+- X's check: 1206Z 56 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatch and withheld ids unchanged. The build still warns about older stories citing withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 35 items (4 new, 0 dropped). New: Sanders on Sudan and the UN (world), Netflix Tupac Tapes (entertainment), BTS Jin on the Wootteo (music, grabber had it on defense), Acyn's Kennedy and Huang clip (politics). Nothing past 36 hours. The build holds back two Musk posts under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Ilhan Omar reply (quoted post not in the capture, point unclear); Lil Wayne collapse post and Man City 105-point deduction post (unconfirmed claims about real people, not checked); Mario Nawfal Dallas airport post (private_individual flag); DiscussingFilm Iron Man trailers (origin already on the pulse); Anatoly video (could not see it); crypto and Bolton sentencing posts (small, or covered by stories). For a story pass: Bolton sentencing today; Bitcoin and quantum worries after the Musk and Cloudflare posts.
+- Requests: none filed or removed; four new posts added to the watch list; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

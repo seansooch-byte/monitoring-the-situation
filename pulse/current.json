@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T11:50:00Z",
-  "capture": "2026-12-04T1106Z",
+  "updated_at": "2026-12-04T12:35:00Z",
+  "capture": "2026-12-04T1206Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -198,6 +198,30 @@
       "desk": "science",
       "line": "NASA JPL says the Europa Clipper spacecraft is approaching Earth for a gravity assist, using the planet as a slingshot on its way to Jupiter. It gives the closest approach as 3:14 p.m. ET.",
       "also": []
+    },
+    {
+      "id": "2128592690111721738",
+      "desk": "world",
+      "also": [],
+      "line": "Sen. Bernie Sanders says the UAE armed the militia that committed genocide in Sudan, and that Trump and Putin want to install the person who helped cover it up to lead the UN. The post ends \"We must say no to Lana\" and does not say more about who that is. Not checked here."
+    },
+    {
+      "id": "2128474331386720630",
+      "desk": "entertainment",
+      "also": [],
+      "line": "Netflix announces that Angie Martinez's 1996 interview with Tupac is now streaming as Episode 5 of The Tupac Tapes with Angie Martinez."
+    },
+    {
+      "id": "2128786015443648686",
+      "desk": "music",
+      "also": [],
+      "line": "A BTS fan account quotes Jin saying that Taehyung and Jungkook asked permission before throwing the company's Wootteo plush to fans, and that the one he took on stage belonged to the company. Not checked here."
+    },
+    {
+      "id": "2128527304162947282",
+      "desk": "politics",
+      "also": [],
+      "line": "Acyn posts a two-minute clip and the words he says are from Sen. Kennedy questioning Jensen Huang. Kennedy says a Chinese businesswoman buying Nvidia chips \"wants to have sex with you\" and asks if that raised red flags. Huang answers \"No red flags.\" A story here covers the hearing."
     }
   ]
 }
