@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T00:22:22Z",
-  "capture": "2026-12-04T0007Z",
+  "updated_at": "2026-12-04T01:11:42Z",
+  "capture": "2026-12-04T0101Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -137,12 +137,6 @@
       "id": "2128180738671706256",
       "desk": "defense",
       "line": "Osinttechnical, an open-source analysis account, posts a 10-second video it says shows a Russian Geran-5 drone or cruise missile hitting a busy road in Kyiv. It says dozens were injured in the day’s raid. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128337698968711577",
-      "desk": "disaster",
-      "line": "AZ Intel, an alerts account, posts a video of what it says are explosions and a large fire at a chemical plant in Comodoro Rivadavia, Argentina. Not checked here.",
       "also": []
     },
     {
@@ -282,6 +276,12 @@
       "id": "2128598653665157260",
       "desk": "disaster",
       "line": "Fox News posts that the earthquake that rattled the Los Angeles area has been upgraded to magnitude 4.0. It says this follows a series of tremors since a magnitude 5.0 quake on Saturday. A story here covers the quake.",
+      "also": []
+    },
+    {
+      "id": "2128536881210196259",
+      "desk": "entertainment",
+      "line": "The fan account chrislarbsyou posts an 11-second video and says it is the first time Zendaya has said \"my husband\" in public. I could not see the video, so what she says in it and where it is from are not checked here.",
       "also": []
     }
   ]

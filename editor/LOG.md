@@ -10122,3 +10122,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +4; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T01:10Z
+- Captures read: 0101Z on 12-04 (93 posts). Last read: 0101Z.
+- X's check: 0101Z 92 confirmed, 0 missing, 0 mismatched, 1 withheld (the old withheld id 1682820303406202880, unchanged). Earlier mismatches unchanged. The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 45 items (1 new, 1 dropped). In: chrislarbsyou's Zendaya "my husband" clip (entertainment; I could not see the video). Out: AZ Intel's Argentina plant fire video (disaster, smallest item, unchecked). Nothing is past 36 hours. The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: none. Updated: none (pulse pass).
+- Left out: Mike Pence, Warnock and Warren posts on Jensen Huang (they rest on a hearing not checked here; pulse full); Haley for MI post (one-sided, unchecked); EndWokeness "college girl" post (a private person); Barstool pick'em posts (promotion); posts flagged private_individual, including the Zendaya replies. For the next story pass: the Senate hearing with Jensen Huang and its fallout, Trump signing the permitting act, the Illinois Bears stadium bill.
+- Requests: none filed or removed; watch list +1; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
