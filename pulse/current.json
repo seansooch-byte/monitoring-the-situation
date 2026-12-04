@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T08:12:39Z",
-  "capture": "2026-12-04T0806Z",
+  "updated_at": "2026-12-04T09:08:22Z",
+  "capture": "2026-12-04T0901Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -20,18 +20,6 @@
       "desk": "politics",
       "also": [],
       "line": "The Washington Post reports that President Trump has asked aides and allies about possible replacements for Defense Secretary Pete Hegseth. The Post says his unpopularity on Capitol Hill could be an impediment. A story here covers it."
-    },
-    {
-      "id": "2128202307942908195",
-      "desk": "gaming",
-      "line": "The account asha_shar posts a list of Xbox updates for game developers, including concept approval in 1 day for most titles, retail consoles working as devkits, and private playtests of up to 10K players with no certification. Who runs the account was not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128210336519967103",
-      "desk": "sports",
-      "line": "Tekkers Foot, a football news account, says Arda Guler scored a free kick to make it 3-0 to Real Madrid at Real Sociedad. The post carries a 29-second clip.",
-      "also": []
     },
     {
       "id": "2128328091781226844",
@@ -66,12 +54,6 @@
       "id": "2128248771276341728",
       "desk": "science",
       "line": "Google says its DeepMind team built a model called AlphaGenome to help find the single mutation behind a rare disease among about 9 billion possible ones in human DNA. This is the first post of a thread. Google makes the model it describes. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128225309434544330",
-      "desk": "politics",
-      "line": "TMZ says Rep. Ilhan Omar told the interviewer Jacob Wass that Warren Buffett is not an American icon. The post carries a two-minute video the capture does not describe.",
       "also": []
     },
     {
@@ -140,12 +122,6 @@
       "id": "2128507514912407674",
       "desk": "ai",
       "line": "The official Claude account announces that Claude is now on Apple Watch, with voice conversations from the wrist, on all plans after an update of the iPhone app. Claude is made by Anthropic, which makes the model writing this page.",
-      "also": []
-    },
-    {
-      "id": "2128221340804985081",
-      "desk": "offbeat",
-      "line": "Dexerto says a horse named \"Mr. Mmmmm\" went viral after winning a race, because the race commentator kept moaning as the horse overtook its rivals. A 62-second video of the call is attached.",
       "also": []
     },
     {
