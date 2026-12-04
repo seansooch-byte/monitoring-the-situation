@@ -10162,3 +10162,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list -4 +2; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T05:30Z
+- Captures read: 0506Z on 12-04 (94 posts). Last read: 0506Z.
+- X's check: 0506Z 91 confirmed, 0 missing, 1 mismatched (2128399493725122567, Stray Kids Japan; the detail shows the two texts beginning the same), 2 withheld (2128399163092025474; 2128493744886596091, the Theo Von meme post). Earlier mismatches and withheld ids unchanged. The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928, 2116569280900706479).
+- Pulse: 44 items (4 new, 1 swapped, 0 dropped). In: Schefter on Myles Garrett's hamstring (sports), sentdefender on the Navy carrier-to-shore power test (defense), awkwardgoogle on the kakapo breeding season (science), Activision on Methodical Games and the next Halo (gaming). Swapped: Rupar's Tillis clip for Lutnick's own post (larger, same story), Rupar's clip now in `also`. Nothing aged out yet; the HBO Max item passes 36 hours at 06:00Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Theo Von meme post (withheld by X); Stray Kids post (mismatch); Kennedy and Huang hearing clips (sexual content, as before); Brooklyn subway clip (graphic, a minor); Bengaluru bank posts (private individuals); First_alphas and Austine1134 posts (point unclear); other Chiefs-Rams posts (nothing in the text names the game).
+- Requests: none filed or removed; watch list +4; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

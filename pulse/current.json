@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T04:25:00Z",
-  "capture": "2026-12-04T0401Z",
+  "updated_at": "2026-12-04T05:30:00Z",
+  "capture": "2026-12-04T0506Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -235,9 +235,34 @@
       "line": "BNO News says DoorDash says hackers used AI to steal customer data, including names, email addresses, phone numbers and delivery addresses. Not checked here."
     },
     {
-      "id": "2128510568843653597",
+      "id": "2128254757085057301",
       "desk": "politics",
-      "line": "Aaron Rupar posts a 42-second clip of Sen. Thom Tillis moving to subpoena Commerce Secretary Howard Lutnick, citing Lutnick's own post that he is in an \"LFG mood\". A story on this is on the site."
+      "line": "Commerce Secretary Howard Lutnick posts \"You guys want a public hearing? I have nothing to hide. See you on the 17th! LFG!!!\" The post does not name the committee. A story on this is on the site.",
+      "also": ["2128510568843653597"]
+    },
+    {
+      "id": "2128700555799495111",
+      "desk": "sports",
+      "line": "NFL reporter Adam Schefter says Rams outside linebacker Myles Garrett suffered a hamstring injury tonight.",
+      "also": []
+    },
+    {
+      "id": "2128553841452838982",
+      "desk": "defense",
+      "line": "The account sentdefender says the U.S. Navy this week completed a first test of the future USS John F. Kennedy (CVN-79) powering Naval Station Norfolk, and ties it to a Pentagon push for bases to make their own power. These are the account's claims. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128479934083694649",
+      "desk": "science",
+      "line": "The account awkwardgoogle says New Zealand's kākāpō had its best breeding season ever in 2026 and its highest population in 75 years, up from 51 birds. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128536005238284637",
+      "desk": "gaming",
+      "line": "Activision's account says it is welcoming Methodical Games as its newest studio, with AAA veterans leading development of the next Halo game.",
+      "also": []
     },
     {
       "id": "2128583878197555303",
