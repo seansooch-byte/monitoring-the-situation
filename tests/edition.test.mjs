@@ -200,6 +200,17 @@ test('readings that go backwards do not break the hours, which still add up to t
   assert.ok(alpha.hours.every((h) => h >= 0));
 });
 
+test('a post read at the instant it was written still gives its views to an hour', () => {
+  const r = record();
+  r.posts.push(post('p11', 'm', 'politics', '2026-11-13T19:00:00.000Z'));
+  r.observations.push(obs('p11', '2026-11-13T19:00:00Z', 4 * M));
+  r.ledger.p11 = { result: 'ok' };
+  r.moments[0].posts.push({ id: 'p11', role: 'voice' });
+  const alpha = buildEdition(r).stories[0];
+  assert.equal(alpha.reach, 9 * M);
+  assert.equal(alpha.hours.reduce((a, b) => a + b, 0), 9 * M, 'the hours still add up to the reach');
+});
+
 const runsAt = (...times) => times.map((at) => ({ at, status: 'partial' }));
 
 test('an edition says how well its day was read, and names every long stretch with no reading', () => {

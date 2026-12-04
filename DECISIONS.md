@@ -1044,9 +1044,11 @@ absent from the other. The letter is written from the tool's edition and printed
 **Decision.** `tools/lib/record.mjs` reads the record for both: every run file in time order, each post once
 (a field filled once, a blank never overwriting it), every reading. A test builds 3 December both ways and
 compares the bytes. The build also indexes the readings once and hands the index to every edition
-(`indexReadings`), where each edition used to scan every reading in the record: 55 editions took about 30 of
-the build's 38 seconds, and the cost grew with the square of the record's length. The build is now about 14
-seconds and grows with the record, not with its square. The tool takes four seconds where it took one.
+(`indexReadings`): by post, and by the day they were read, so an edition looks only at the posts read on its
+day. Each edition used to scan every reading and then every post in the record: 55 editions took about 30 of
+the build's 38 seconds, and the cost grew with the square of the record's length. The build is now under six
+seconds, every edition byte for byte what the slow way made, and it grows with the record, not with its
+square. The tool takes four seconds where it took one.
 
 A capture file that is not JSON, or has no `run`, is left out with a warning and the rest is built, by the rule
 of 2026-11-03: one broken thing costs its place, not the site.

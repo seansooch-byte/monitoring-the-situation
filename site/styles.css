@@ -129,7 +129,7 @@ time { white-space: nowrap; }
 .hbars i.off { height: 1px; background: var(--rule); }
 .hbars i.ahead { height: 100%; background: repeating-linear-gradient(135deg, transparent 0 3px, var(--rule) 3px 4px); }
 .hbars i:nth-child(6n + 7), .dk-bars i.mid { margin-left: 4px; }
-.brief .num { grid-column: 4; grid-row: 1 / span 2; text-align: right; font-size: 13px; font-weight: 700; letter-spacing: .03em; }
+.brief .num { grid-column: 4; grid-row: 1 / span 2; text-align: right; font-size: 13px; font-weight: 700; letter-spacing: .03em; white-space: nowrap; }
 .haxis { margin-top: 3px; }
 .haxis-in { grid-column: 3; display: flex; justify-content: space-between; font: 500 11px/1.4 var(--label); color: var(--ink-3); }
 
@@ -358,6 +358,15 @@ time { white-space: nowrap; }
 .issues td.n { font: 700 14px/1.3 var(--label); white-space: nowrap; }
 .issues .t { font: 700 17px/1.25 var(--head); }
 .table-wrap { overflow-x: auto; }
+/* past stories: a month to a fold */
+.month { border-top: 1px solid var(--ink); }
+.month summary { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 12px 0; cursor: pointer; }
+.month-name { font: 800 24px/1.15 var(--head); }
+.month-day { padding: 4px 0 14px; }
+.month-day h3 { font: 700 12px/1.5 var(--label); letter-spacing: .1em; text-transform: uppercase; padding: 6px 0; border-top: 1px solid var(--ink); }
+.month-day h3 a { text-decoration: none; }
+.month-day h3 a:hover { text-decoration: underline; }
+.month-day .st-list li:first-child { border-top: 0; }
 
 /* the Newsletter: a letter on a sheet laid on the newsprint, set to read, referenced in the Harvard style */
 .letter { max-width: 720px; margin: 28px auto 0; background: #fbf9f3; border: 1px solid var(--rule); box-shadow: 0 1px 0 var(--rule), 0 18px 40px -28px rgb(18 18 18 / .35); padding: clamp(24px, 5vw, 64px) clamp(20px, 6vw, 72px) clamp(28px, 5vw, 56px); }
@@ -444,7 +453,7 @@ time { white-space: nowrap; }
   .dateline { grid-template-columns: minmax(0, 1fr); }
   .dl-turn { grid-column: 1; grid-row: auto; margin-top: 6px; }
   /* a story's title and date over its hours, the views beside them */
-  .brief a, .haxis { grid-template-columns: 24px minmax(0, 1fr) 76px; column-gap: 12px; }
+  .brief a, .haxis { grid-template-columns: 24px minmax(0, 1fr) 84px; column-gap: 12px; }
   .hbars { grid-column: 2; grid-row: 3; height: 34px; margin-top: 8px; }
   .brief .num { grid-column: 3; grid-row: 3; align-self: end; }
   .haxis-in { grid-column: 2; }

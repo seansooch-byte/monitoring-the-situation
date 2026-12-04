@@ -27,24 +27,36 @@ import { dayBounds, dayKey, hourET } from './clock.mjs';
 import { checkLetter } from './letter.mjs';
 
 export const EDITION_SCHEMA = 'mts.edition/3';
-const HOUR = 3600000;
+const HOUR = 3600000, DAY = 24 * HOUR;
 const DAYNAME = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 
-// Every reading of every post, oldest first, under the post's id. The build makes an edition for each day of the
-// record; it indexes the readings once here and hands the index to every edition, so the record is read once
-// and not once a day (sixty days of editions took thirty seconds the other way, and would have taken longer
-// every day).
+// The readings, indexed two ways: `byPost`, every reading of a post, oldest first, under its id; and `byDay`, the
+// ids read on each UTC day, so an edition looks only at the posts that were read on its day and not at every
+// post the record has ever held. The build makes an edition for each day of the record; it indexes once here and
+// hands the index to every one. (Each edition used to scan every reading, then every post: fifty-five editions
+// took thirty seconds of a thirty-eight second build, and the cost grew with the square of the record's length.)
 export function indexReadings(observations) {
-  const out = new Map();
+  const byPost = new Map(), byDay = new Map();
   for (const o of observations) {
     const t = Date.parse(o.at);
     if (Number.isNaN(t)) continue;
-    let list = out.get(o.id);
-    if (!list) out.set(o.id, list = []);
+    let list = byPost.get(o.id);
+    if (!list) byPost.set(o.id, list = []);
     list.push({ t, views: o.views, state: o.state });
+    const d = Math.floor(t / DAY);
+    let ids = byDay.get(d);
+    if (!ids) byDay.set(d, ids = new Set());
+    ids.add(o.id);
   }
-  for (const list of out.values()) list.sort((a, b) => a.t - b.t);
-  return out;
+  for (const list of byPost.values()) list.sort((a, b) => a.t - b.t);
+  return { byPost, byDay };
+}
+// Posts by id, made once for a list of posts however many editions are built from it.
+const ID_MAPS = new WeakMap();
+function idMap(posts) {
+  let m = ID_MAPS.get(posts);
+  if (!m || m.size !== posts.length) ID_MAPS.set(posts, m = new Map(posts.map((p) => [p.id, p])));
+  return m;
 }
 // Whole numbers that add up to `total`: each value rounded down, and what is left handed out one at a time to the
 // values that lost most by it (the earliest first when they tie). So a story's hours add up to its reach exactly.
@@ -72,8 +84,14 @@ export function buildEdition({ day, desks, paper, posts, observations = [], read
   const [start, end] = dayBounds(day);
   const groupOf = Object.fromEntries(desks.desks.map((d) => [d.id, d.group]));
   const never = new Set(paper.never_shown);
-  const byId = new Map(posts.map((p) => [p.id, p]));
-  const index = readings ?? indexReadings(observations);
+  const byId = idMap(posts);
+  const { byPost: index, byDay } = readings ?? indexReadings(observations);
+  // The posts read during the day. Only these can have gained anything on it, so they are the only ones the day's
+  // counts and sections are added up from (sums and counts, so their order does not matter); a story's own posts
+  // are looked up by id.
+  const readToday = new Set();
+  for (let d = Math.floor(start / DAY); d <= Math.floor((end - 1) / DAY); d++) for (const id of byDay.get(d) ?? []) if (byId.has(id)) readToday.add(id);
+  const read = [...readToday].map((id) => byId.get(id));
 
   // A post's desk: the editor's, else the grabber's, else the first desk of a story that cites it.
   const storyDesk = new Map();
@@ -141,6 +159,8 @@ export function buildEdition({ day, desks, paper, posts, observations = [], read
       prev = r;
     }
     if (sum > 0) for (let h = 0; h < 24; h++) into[h] += mine[h] * (k.total / sum);
+    // No span to spread over (a reading taken the instant the post was written): the gain is its last reading's hour's.
+    else into[hourET(Math.max(start, Math.min(end - 1, k.list[k.hi - 1].t)))] += k.total;
   }
 
   // Stories: ranked by reach on the day.
@@ -182,8 +202,8 @@ export function buildEdition({ day, desks, paper, posts, observations = [], read
   const watched = described.filter((p) => !news.has(p.section)).slice(0, paper.watched);
 
   // The day's posts, the sections and the counts.
-  const dayPosts = posts.filter((p) => { const t = Date.parse(p.created_at); return t >= start && t < end && viewsOnDay(p.id) !== null; });
-  const all = posts.filter((p) => viewsOnDay(p.id) !== null);
+  const dayPosts = read.filter((p) => { const t = Date.parse(p.created_at); return t >= start && t < end && viewsOnDay(p.id) !== null; });
+  const all = read.filter((p) => viewsOnDay(p.id) !== null);
   const total = all.reduce((n, p) => n + viewsOnDay(p.id), 0);
   const sections = desks.groups.map((g) => {
     const mine = (p) => groupOf[deskOf(p.id)] === g.id;

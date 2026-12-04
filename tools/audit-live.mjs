@@ -25,13 +25,19 @@ if (process.argv[1] && process.argv[1].endsWith('audit-live.mjs')) {
   let diff = 0, n = 0;
   for (const rel of files(DIST).filter((f) => f !== '_headers')) {
     const url = `${HOST}/${rel.replace(/(^|\/)index\.html$/, '$1')}?audit=${Date.now()}`;
-    const built = readFileSync(join(DIST, rel), 'utf8');
+    // A page is compared as text, after what Cloudflare adds to it is taken out. Everything else (the sheet, the
+    // script, the data, the pictures) is compared byte for byte: a picture read as text would not be the picture.
+    const page = rel.endsWith('.html');
+    const built = page ? readFileSync(join(DIST, rel), 'utf8') : readFileSync(join(DIST, rel));
     let live;
-    try { const r = await fetch(url, { redirect: 'follow' }); live = r.ok || rel === '404.html' ? await r.text() : `HTTP ${r.status}`; }
-    catch (e) { live = `no answer: ${e.message}`; }
-    if (rel.endsWith('.html')) live = stripEdge(live);
+    try {
+      const r = await fetch(url, { redirect: 'follow' });
+      if (!(r.ok || rel === '404.html')) live = `HTTP ${r.status}`;
+      else live = page ? stripEdge(await r.text()) : Buffer.from(await r.arrayBuffer());
+    } catch (e) { live = `no answer: ${e.message}`; }
     n++;
-    if (live !== built) { diff++; console.log(`DIFF ${rel}`); }
+    const same = page ? live === built : Buffer.isBuffer(live) && live.equals(built);
+    if (!same) { diff++; console.log(`DIFF ${rel}${typeof live === 'string' && !page ? ` (${live})` : ''}`); }
   }
   const head = await fetch(`${HOST}/`, { method: 'HEAD' });
   for (const h of ['content-security-policy', 'x-robots-tag', 'strict-transport-security']) if (!head.headers.get(h)) { diff++; console.log(`MISSING header ${h}`); }
