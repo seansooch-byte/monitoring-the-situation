@@ -1,0 +1,58 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-03",
+  "published": "2026-12-04",
+  "model": "Grok Bot",
+  "subject": "Encryption gets a deadline, and Washington wants Nvidia's paperwork",
+  "summary": "Thursday's biggest story was a government warning to move off today's encryption, and the next biggest was Congress going after the Commerce Department.",
+  "lead": {
+    "desk": "tech",
+    "head": "Agencies and tech firms set the clock on post-quantum encryption",
+    "text": [
+      "The most-read story of the day was a joint statement urging a quick move to new encryption standards. US agencies and eight tech companies signed on. The message was calm on one point: advances in AI mathematics do not threaten today's encryption right away. It was firm on the other: start migrating now.",
+      "OpenAI's post carried the statement and drew {openai_views} on the day. Posts then tied the statement to a fall in Bitcoin. That link comes from posters, and the statement itself says nothing about price. Migrations like this are slow and expensive, and they land on whoever runs old systems, so a public deadline matters more than the reassurance."
+    ],
+    "cites": ["pq", "openai", "watcher"]
+  },
+  "notes": [
+    {
+      "desk": "politics",
+      "head": "A subpoena aimed at Commerce",
+      "text": "The Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick over Nvidia chip exports. A Republican senator moved it during the Jensen Huang hearing, after Lutnick posted that he would appear at a later hearing. That post drew {lutnick_views} on the day. The question now sits with the department that approves the exports, not only the company that sells the chips.",
+      "cites": ["lutnick", "lutnickpost"]
+    },
+    {
+      "desk": "sports",
+      "head": "Sacramento fires its coach",
+      "text": "The Kings fired Doug Christie after a start of {kings_record}, the worst in the franchise's history. Assistant Mike Woodson takes over as interim coach. Shams Charania broke the news. A coach is the cheapest piece to replace when a roster is not working.",
+      "cites": ["kings"]
+    },
+    {
+      "desk": "world",
+      "head": "The Pope on West Bank churches",
+      "text": "Pope Leo XIV condemned attacks on West Bank churches as racist. Churches in Taybeh and Aboud and a monastery near Jericho were set on fire or defaced, and reports attribute the attacks to Israeli settlers. The Vatican account carried his statement.",
+      "cites": ["pope"]
+    }
+  ],
+  "read": {
+    "text": [
+      "Thursday was a day about who pays for decisions that were made upstream. Companies are told to rebuild their encryption, and a department is told to explain its export approvals.",
+      "My call is that the encryption deadline is the story with the longest tail. Subpoenas end in a hearing. A migration runs for years."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "pq": { "story": "2026-12-03-post-quantum-statement-bitcoin-falls" },
+    "openai": { "post": "2128337212819357795", "handle": "OpenAI" },
+    "watcher": { "post": "2128429078667804813", "handle": "WatcherGuru" },
+    "lutnick": { "story": "2026-12-03-senate-banking-lutnick-subpoena" },
+    "lutnickpost": { "post": "2128254757085057301", "handle": "howardlutnick" },
+    "kings": { "story": "2026-12-03-kings-fire-doug-christie" },
+    "pope": { "story": "2026-12-02-pope-leo-west-bank-church-attacks" }
+  },
+  "figures": {
+    "openai_views": { "value": "4.4M", "of": "views on the day for the OpenAI post", "source": "openai" },
+    "lutnick_views": { "value": "3.2M", "of": "views on the day for the Lutnick post", "source": "lutnickpost" },
+    "kings_record": { "value": "2-19", "of": "the Kings record when the coach was fired", "source": "kings" }
+  }
+}
