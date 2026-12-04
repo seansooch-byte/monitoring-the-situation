@@ -98,8 +98,10 @@ it, publish if anything changed, and report.
 
 ## The pulse
 
-`pulse/current.json` is the whole Internet Pulse. Rewrite it each pass from the confirmed posts of
-the last 36 hours.
+`pulse/current.json` is the whole Internet Pulse. Rewrite it each pass from the confirmed posts
+written in the last 36 hours (a post's age is counted from its `created_at`, not from when it was
+captured). The page is headed "The largest posts of the last 36 hours", and the build leaves off an
+older post whatever this file says, so an item you keep past 36 hours is a gap on the page, not a post.
 
 **Choosing.** Start with the dozen largest posts that may be shown, whatever their desk. Then add
 up to three per desk, so that every desk with something worth showing is on the page. Twenty-five
@@ -146,6 +148,11 @@ post is and, where it is not obvious, who is speaking. It describes and does not
   more than a line, note it in the log for the next story pass.
 - No view counts or other numbers from the capture; they are printed beside the post and change
   every hour. Numbers the post itself states are fine.
+- Date what is old. The page prints the day and time each post was written, and a reader takes what
+  a post shows for news of that day. When it shows or reports something from before then (an old
+  clip, an interview from another year, an anniversary, a ruling on an old case, a post the grabber
+  flagged `old_content`), say when it happened, in the line: "a 2019 interview", "filmed last March".
+  If the post does not say and you cannot tell, say that: "The post gives no date for the video."
 - Say so when a post is not in English, and say what it says only if you are sure.
 - When the post involves Anthropic, Claude, xAI or Grok, say that the model writing the page, or
   the one gathering its posts, is made by a company in it.
@@ -185,8 +192,13 @@ costs nothing. A wrong one about a real person is the thing this project exists 
 
 ## A story file
 
-`moments/YYYY/MM/<id>.json`, where `<id>` is the UTC date the origin post was written and a short
-slug: `2026-10-08-thirty-year-auction`. Never rename a story once published.
+`moments/YYYY/MM/<id>.json`, where `<id>` is the day the story began and a short slug:
+`2026-10-08-thirty-year-auction`. The day is the Eastern one, the day `started_at` falls on in New
+York, because that is the day the paper files the story under and prints beside it: a story whose
+origin post was written at 01:30 UTC on the 9th began at 21:30 on the 8th, and its id starts
+`2026-10-08`. (Until 2026-12-04 this was the UTC date; stories written before then keep their ids.)
+The folder is the id's year and month. Never rename a story once published. The build warns when a
+new story's id and its day disagree.
 
 | Field | What it holds |
 |---|---|
@@ -196,9 +208,9 @@ slug: `2026-10-08-thirty-year-auction`. Never rename a story once published.
 | `dek` | One or two sentences: why a reader who never visits this desk should care. |
 | `desks` | Ids of desks watched now, from `contract/desks.json`. The first is the story's home; add others only if the story really lives there too. |
 | `standing` | `established` (confirmed outside X), `developing` (confirmed in part, still moving), `disputed` (the central claim is contested or unconfirmed), `false` (shown to be untrue, with the source), `satire`. |
-| `started_at` | When the origin post was written (UTC). |
-| `updated_at` | When you last changed the story. |
-| `what` | Paragraphs: what happened, each fact attributed. Say what you could not confirm. |
+| `started_at` | When the story began: the time its origin post was written (UTC). The page prints it as "Began", in an edition it decides whether the story is one of the day's own or one still moving from an earlier day, and 48 hours after it the story leaves the current list. So it is the time this thing began to spread, never the time you wrote the story and never a round guess. |
+| `updated_at` | When you last changed the story (UTC, to the minute). The page prints it as "Last updated", and on an old story as the day it was last written up. |
+| `what` | Paragraphs: what happened, each fact attributed. Say what you could not confirm. Say when: give the day of each event in the text ("on Tuesday 1 December"), and where the thing happened before the day it spread, say so in the first paragraph. |
 | `why` | One short paragraph on why it is spreading. Observation, not judgement. |
 | `worlds` | Optional. Two to four entries of `{ name, sees, post }`: a plain label for a group, how that group is describing the story, and the id of one cited post that carries that description. Use it only when different groups are demonstrably describing the same thing differently. Describe each side so that someone on that side would call it fair. |
 | `common` | Required when `worlds` is present: what is established, what is not, and where each side's account stops matching the record. |
@@ -239,6 +251,9 @@ posts, is made by a company in the story.
 6. Is there advice, an insult, a prediction, or my opinion of who is right?
 7. If this story is still up in twelve hours with nobody having touched it, is it still true as
    written? If not, date the perishable facts in the text ("at 1 a.m. Central on Friday").
+8. Could a reader take anything here for today's when it happened earlier? An old clip, a figure from
+   last quarter, a statement made last week: each needs its date in the words. The page dates the
+   posts and the story; only you can date what they are about.
 
 ## Your report
 

@@ -11,9 +11,10 @@ import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } fr
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { deskTrace, magnitude, placesPerAccount, seriesByPost, storyNumbers } from './lib/metrics.mjs';
-import { ZONE_LABEL, clockTime, dateOf, dayOf, dayBounds, dayKey } from './lib/clock.mjs';
-import { buildEdition } from './lib/edition.mjs';
+import { ZONE_LABEL, clockTime, dateOf, dayOf, dayBounds, dayKey, daysBetween, hourET, shortDayOf, stamp } from './lib/clock.mjs';
+import { buildEdition, indexReadings } from './lib/edition.mjs';
 import { linesBetween, pulseHistory } from './lib/pulse-history.mjs';
+import { loadRecord } from './lib/record.mjs';
 import { walk } from './lib/files.mjs';
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -24,6 +25,9 @@ const HOUR = 3600000;
 const BINS = 24; // one for each of the last 24 hours
 // One account holds at most this many places on the pulse, however many of its posts are large.
 const PULSE_PER_ACCOUNT = 1;
+// The pulse is the posts of the last 36 hours (contract/EDITOR.md). The editor drops an older one at each pass;
+// the build holds the line between passes, so the page never shows a post older than its own heading says.
+const PULSE_HOURS = 36;
 
 const readJSON = (p) => JSON.parse(readFileSync(p, 'utf8'));
 // The site draws the desks watched now. A retired desk has no card, no page and no total.
@@ -38,12 +42,19 @@ const SITE = JSON.parse(readFileSync(join(REPO, 'site.json'), 'utf8').replaceAll
 
 // ---------- load
 
-const captures = walk(join(DATA, 'capture'), (n) => /^\d{4}Z\.json$/.test(n)).map(readJSON);
+// The record is read once, here, the same way tools/edition.mjs reads it (tools/lib/record.mjs). A capture file
+// that is not JSON costs its own place: it is left out with a warning and the rest of the site is built.
+const RECORD = loadRecord(DATA);
+const captures = RECORD.captures;
+for (const f of RECORD.unread) console.warn(`warning: ${f} is not a capture the build can read: left out, the rest of the site is built`);
 const moments = walk(join(DATA, 'moments'), (n) => n.endsWith('.json')).map(readJSON);
 const records = new Map();
 for (const c of captures) for (const p of c.posts ?? []) records.set(p.id, p);
 const series = seriesByPost(captures);
-const NOW = captures.length ? Math.max(...captures.map((c) => Date.parse(c.run.finished_at))) : Date.now();
+// The page's clock is the record's, not the builder's: "now" is when the newest capture finished, so a build
+// made twice from one record is the same site, and every "ago" on a page is measured from the as-of time it prints.
+const RUN_ENDS = captures.map((c) => Date.parse(c.run.finished_at)).filter(Number.isFinite);
+const NOW = RUN_ENDS.length ? Math.max(...RUN_ENDS) : Date.now();
 const FROM = NOW - 24 * HOUR;
 
 // Gate 2's ledger: what X answered about each captured post. MTS_LEDGER points the build at another
@@ -89,6 +100,10 @@ const mag = (m) => (m == null ? 'n/a' : m.toFixed(1));
 // Times on the page are Eastern time (tools/lib/clock.mjs). Stored timestamps stay in UTC.
 const hhmm = clockTime;
 const day = dayOf;
+// The dateline: a time a reader sees names its day, "Thu 3 Dec, 10:59 ET", because a page holds posts and
+// stories from more than one day and a clock time alone passes for today's. The year is written on a page that
+// is kept (a story) and wherever it is not the year the page was read in.
+const when = (ms, opts = {}) => `<time datetime="${new Date(ms).toISOString()}">${stamp(ms, { ref: NOW, ...opts })}</time>`;
 function ago(ms) {
   const m = Math.max(0, Math.round((NOW - ms) / 60000));
   if (m < 60) return `${m} min ago`;
@@ -132,6 +147,14 @@ const stories = moments.map((m) => {
   };
 }).sort((a, b) => (b.n.magnitude ?? 0) - (a.n.magnitude ?? 0) || b.started - a.started);
 
+// A story's id begins with the Eastern day it began (contract/EDITOR.md, since 2026-12-04; before that the UTC
+// date, and those stories keep their ids). A story is never renamed once published, so this only warns: the
+// page prints the day the story began whatever its address says.
+const ID_DAY_SINCE = Date.parse('2026-12-05T05:00:00Z');
+for (const s of stories) {
+  if (s.started >= ID_DAY_SINCE && s.id.slice(0, 10) !== dayKey(s.started)) console.warn(`warning: story ${s.id} began on ${dayKey(s.started)} (Eastern) but its id says ${s.id.slice(0, 10)}: a new story is filed under the day it began`);
+}
+
 // The bulletin holds what began in the last 48 hours. An older story keeps its page and moves to the archive.
 const LIVE_FOR = 48 * HOUR;
 const live = stories.filter((s) => s.started >= NOW - LIVE_FOR);
@@ -160,7 +183,7 @@ function pulsePost(id, parent = null) {
   return null;
 }
 
-const passed = (PULSE.items ?? []).map((it) => {
+const listed = (PULSE.items ?? []).map((it) => {
   const post = pulsePost(it.id);
   // The related posts are checked even when the item is left out, so a flag or a mismatch still stops the build.
   const also = (it.also ?? []).map((id) => pulsePost(id, it.id)).filter(Boolean);
@@ -175,6 +198,11 @@ const passed = (PULSE.items ?? []).map((it) => {
     deskInfo: deskById.get(it.desk) ?? deskById.get(post.desk),
   };
 }).filter((it) => it && it.n.views != null).sort((a, b) => b.n.views - a.n.views);
+// A post older than the pulse's window is left off whatever the file says, and the build says which. The age
+// is measured to the newest capture, so a record that has stopped keeps the pulse it had: the page then says
+// how old the record is, which is the truth about it.
+const aged = listed.filter((it) => it.ageH > PULSE_HOURS);
+const passed = listed.filter((it) => it.ageH <= PULSE_HOURS);
 
 // The pulse is every corner of the internet, so no one account may fill it. Of the posts the
 // editor passed, an account keeps its largest; the build says which others it held back.
@@ -184,9 +212,6 @@ const onePlace = (list) => placesPerAccount(list, PULSE_PER_ACCOUNT, (it) => it.
 const { kept: pulse, held } = onePlace(passed);
 
 // ---------- the desks: 24 hourly figures per desk, from every post the grabber labelled with that desk
-
-// Bar height is views gained per hour on a log scale: 1,000 an hour is the floor, 10 million is full.
-const level = (perHour) => Math.max(0, Math.min(1, (Math.log10(Math.max(perHour, 1)) - 3) / 4));
 
 // Only posts X has confirmed feed a trace or a total. A post Gate 2 could not confirm counts for nothing.
 const confirmed = (id) => withX(id) === 'ok';
@@ -210,19 +235,12 @@ const desks = DESKS.desks.map((d) => {
 // still the record's live instrument, and it is now Internet Pulse, at /pulse/, the middle of the switch under the nameplate.
 
 const PAPER = readJSON(join(REPO, 'contract', 'paper.json'));
-// A post is captured again and again; a later capture may carry it with no desk (as a reference), so
-// a field is filled once and a blank never overwrites it.
-const merged = new Map();
-const observations = [];
-for (const c of captures) {
-  for (const p of c.posts ?? []) {
-    const had = merged.get(p.id);
-    if (!had) { merged.set(p.id, { ...p }); continue; }
-    for (const [k, v] of Object.entries(p)) if (had[k] == null || (Array.isArray(had[k]) && !had[k].length && Array.isArray(v) && v.length)) had[k] = v;
-  }
-  for (const o of c.observations ?? []) observations.push(o);
-}
-const allPosts = [...merged.values()];
+// Each post once (a field filled once, a blank never overwriting it) and every reading, indexed once for
+// every edition below.
+const allPosts = RECORD.posts;
+const merged = new Map(allPosts.map((p) => [p.id, p]));
+const READINGS = indexReadings(RECORD.observations);
+const RUNS = captures.map((c) => ({ at: c.run.finished_at, status: c.run.status }));
 // The demo checks nothing against X unless it is given a ledger, so there every post counts.
 const EDITION_LEDGER = CHECKED ? LEDGER : Object.fromEntries(allPosts.map((p) => [p.id, { result: 'ok' }]));
 const HISTORY = DEMO ? [] : pulseHistory(REPO);
@@ -231,13 +249,13 @@ const linesFor = (start, end) => (DEMO
   : linesBetween(HISTORY, start, end));
 const nextDay = (d) => { const [y, m, dd] = d.split('-').map(Number); return new Date(Date.UTC(y, m - 1, dd + 1)).toISOString().slice(0, 10); };
 const TODAY = dayKey(NOW);
-const FIRST_DAY = captures.length ? dayKey(Math.min(...captures.map((c) => Date.parse(c.run.finished_at)))) : TODAY;
+const FIRST_DAY = RUN_ENDS.length ? dayKey(Math.min(...RUN_ENDS)) : TODAY;
 
 const editions = [];
 for (let d = FIRST_DAY; d <= TODAY; d = nextDay(d)) {
   const [s, e] = dayBounds(d);
   const letterFile = join(DATA, 'newsletter', `${d}.json`);
-  const ed = buildEdition({ day: d, desks: DESKS, paper: PAPER, posts: allPosts, observations, ledger: EDITION_LEDGER, moments, lines: linesFor(s, e), letter: existsSync(letterFile) ? readJSON(letterFile) : null });
+  const ed = buildEdition({ day: d, desks: DESKS, paper: PAPER, posts: allPosts, readings: READINGS, runs: RUNS, ledger: EDITION_LEDGER, moments, lines: linesFor(s, e), letter: existsSync(letterFile) ? readJSON(letterFile) : null });
   if (!ed.stories.length && !ed.counts.posts) continue;
   ed.partial = d === TODAY;
   editions.push(ed);
@@ -274,13 +292,31 @@ const xUrl = (id) => {
 };
 const deskLink = (d) => (d ? `<a class="desk" href="/desk/${d.id}/">${esc(d.name)}</a>` : '');
 const xLink = (p, text, cls) => `<a${cls ? ` class="${cls}"` : ''} href="${esc(p.url)}" rel="noopener noreferrer" target="_blank">${text}</a>`;
-const clock = (p) => `<time datetime="${esc(p.created_at)}">${hhmm(p.created)} ${ZONE_LABEL}</time>`;
+const clock = (p) => `<time datetime="${esc(p.created_at)}">${stamp(p.created, { ref: NOW })}</time>`;
 const who = (p) => `<b>${esc(fromX(p.author.name))}</b>`;
+// The grabber marks a post that is much older than the copy which led to it (old_content, contract/GRABBER.md).
+// The page says so beside the post's date, so an old origin is never taken for a post of the day.
+const older = (p) => ((p.flags ?? []).includes('old_content') ? '<span class="role">Older post</span>' : '');
 const quoted = (p) => `“${postText(p)}”`;
 const numeral = (m, cls = 'num') => `<span class="${cls}"><span class="vh">Magnitude </span>${mag(m)}</span>`;
 const standingTag = (s) => `<span class="stand stand-${esc(s.standing)}">${STANDING[s.standing] ?? esc(s.standing)}</span>`;
 const OUTSIDE = 'Outside your worlds';
 const ageOf = (h) => (h < 1 ? `${Math.round(h * 60)} min` : h < 48 ? `${Math.round(h)} h` : `${Math.round(h / 24)} days`);
+// A day key as a reader says it, with the year only when it is not the year of `ref`: Wed 2 Dec, Wed 2 Dec 2025.
+const dayWords = (d, ref) => `${shortDay(d)}${d.slice(0, 4) === ref.slice(0, 4) ? '' : ` ${d.slice(0, 4)}`}`;
+// When a story in an edition began, as a reader of that edition needs it. One that began that day gives its
+// hour. One that began before gives its day, and how many days earlier once that is two or more, and is
+// marked (began-earlier) so the page sets it apart: a story still moving from an earlier day must never pass
+// for one of the day's own.
+function beganIn(e, ed, { full = false } = {}) {
+  const t = Date.parse(e.started_at);
+  const back = daysBetween(e.began_day, ed.edition.day);
+  const at = `<time datetime="${new Date(t).toISOString()}">`;
+  if (back <= 0) return `<span class="began">Began ${at}${hhmm(t)} ${ZONE_LABEL}</time></span>`;
+  const words = dayWords(e.began_day, ed.edition.day);
+  if (back === 1) return `<span class="began began-earlier">Began ${at}${full ? `${words}, ${hhmm(t)} ${ZONE_LABEL}` : words}</time></span>`;
+  return `<span class="began began-earlier">Began ${at}${words}</time>${full ? `, ${back} days earlier` : ''}</span>`;
+}
 const counts = (o, keys) => (o ? keys.filter((k) => o[k] != null).map((k) => `<span>${num(o[k])} ${k}</span>`).join('') : '');
 const kicker = (s) => [STANDING[s.standing] ?? s.standing, ...s.desks.map(deskName)].filter(Boolean).map(esc).join(' · ');
 const plural = (n, one, many) => `${n.toLocaleString('en-US')} ${n === 1 ? one : many}`;
@@ -299,7 +335,7 @@ function postFigure(p, { compact = false } = {}) {
   return `<figure class="post${compact ? ' post-compact' : ''}">
   <blockquote class="post-q">${quoted(p)}</blockquote>
   ${mediaLine(p)}
-  <figcaption class="by">${p.role && !compact ? `<span class="role">${ROLE[p.role] ?? esc(p.role)}</span>` : ''}${who(p)}<span>@${esc(p.author.handle)} · ${clock(p)}</span>${counts(p.now, ['views', 'likes', 'reposts', 'replies'])}${xLink(p, 'Open on X', 'open')}</figcaption>
+  <figcaption class="by">${p.role && !compact ? `<span class="role">${ROLE[p.role] ?? esc(p.role)}</span>` : ''}${older(p)}${who(p)}<span>@${esc(p.author.handle)} · ${clock(p)}</span>${counts(p.now, ['views', 'likes', 'reposts', 'replies'])}${xLink(p, 'Open on X', 'open')}</figcaption>
 </figure>`;
 }
 
@@ -332,7 +368,7 @@ function relatedPost(main, p) {
   return `<figure class="rel-it">
   <figcaption class="lab">${relation(main, p)}</figcaption>
   <blockquote class="rel-q">${quoted(p)}</blockquote>
-  <p class="rel-by">${who(p)} ${xLink(p, `@${esc(p.author.handle)}`)} · ${clock(p)}${views != null ? ` · ${num(views)} views` : ''}</p>
+  <p class="rel-by">${older(p)} ${who(p)} ${xLink(p, `@${esc(p.author.handle)}`)} · ${clock(p)}${views != null ? ` · ${num(views)} views` : ''}</p>
 </figure>`;
 }
 const storyLink = (it) => (it.story ? `<a class="story-link" href="/story/${esc(it.story.id)}/">The researched story</a>` : '');
@@ -344,9 +380,9 @@ function leadBlock(it) {
   const facts = [['Views', num(it.n.views)]];
   if (it.pace != null) facts.push([it.measured ? 'Views an hour' : 'Views an hour, average', num(it.pace)]);
   facts.push(['Age', ageOf(it.ageH)]);
-  return `<section class="lead" id="p-${esc(it.id)}" aria-label="The largest post right now" data-views="${it.n.views}" data-desks="${esc(d?.id ?? '')}">
+  return `<section class="lead" id="p-${esc(it.id)}" aria-label="The largest post on the pulse" data-views="${it.n.views}" data-desks="${esc(d?.id ?? '')}">
   <div class="lead-fig">
-    <p class="lead-top"><span class="lab">The largest post right now</span>${deskLink(d)}<span class="out">${OUTSIDE}</span></p>
+    <p class="lead-top"><span class="lab">The largest post on the pulse</span>${deskLink(d)}<span class="out">${OUTSIDE}</span></p>
     <p>${numeral(it.n.magnitude, 'big')}</p>
     <p class="lab lab-quiet">Magnitude: the base ten log of views</p>
     <dl class="facts">${facts.map(([k, v]) => `<div><dt class="lab">${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
@@ -376,12 +412,21 @@ function pulseItem(it) {
 }
 const pulseList = (list, id) => `<ol class="pg"${id ? ` id="${id}"` : ''}>${list.map(pulseItem).join('')}</ol>`;
 
-// A desk's last 24 hours as 24 bars. Height is the views gained in that hour on a log scale:
-// 1,000 an hour is the floor and 10 million is full height. An hour with nothing is a faint tick.
+// A desk's last 24 hours as 24 bars: the views gained in each hour, drawn against that desk's own busiest hour
+// of the 24, so the bars show when the desk moved. How large the desk is, against the others, is the magnitude
+// beside its name. (Until 2026-12-04 every desk shared one log scale from a thousand views an hour to ten
+// million. By December most desks gained over a million every hour, the scale had nowhere left to go, and
+// nineteen cards drew the same black block.) An hour with nothing is a faint tick, and the bar in which an
+// Eastern day began is marked, so a reader can see where yesterday stops.
 function bars(d, max = 40) {
+  const top = Math.max(...d.bins, 1);
+  const width = (NOW - FROM) / BINS;
+  const [midnight] = dayBounds(TODAY);
   return d.bins.map((v, i) => {
-    const when = i === BINS - 1 ? 'the last hour' : `${BINS - i} h ago`;
-    return `<i style="height:${v > 0 ? Math.round(3 + (max - 3) * level(v)) : 1}px"${v > 0 ? '' : ' class="off"'} title="${esc(d.name)}, ${when}: ${num(Math.round(v))} views an hour"></i>`;
+    const said = i === BINS - 1 ? 'the last hour' : `${BINS - i} h ago`;
+    const from = FROM + i * width;
+    const cls = [v > 0 ? '' : 'off', midnight > from && midnight <= from + width ? 'mid' : ''].filter(Boolean).join(' ');
+    return `<i style="height:${v > 0 ? Math.max(2, Math.round((max * v) / top)) : 1}px"${cls ? ` class="${cls}"` : ''} title="${esc(d.name)}, ${said}: ${num(Math.round(v))} views an hour"></i>`;
   }).join('');
 }
 // On the wire a card is a switch (this is one of my worlds); everywhere else it is a link.
@@ -419,11 +464,24 @@ function worldsBlock(s, open) {
 }
 
 function storyMeta(s) {
-  return `<p class="hd-row">${s.desks.map((id) => deskLink(deskById.get(id))).join('')}<span class="meta">began ${hhmm(s.started)} ${ZONE_LABEL}, ${ago(s.started)}</span>${standingTag(s)}<span class="out">${OUTSIDE}</span></p>`;
+  return `<p class="hd-row">${s.desks.map((id) => deskLink(deskById.get(id))).join('')}<span class="meta">Began ${when(s.started)} · ${ago(s.started)}</span>${standingTag(s)}<span class="out">${OUTSIDE}</span></p>`;
 }
+// When a story's numbers were last read from X: the newest reading of any of its posts, or null.
+function lastReadAt(s) {
+  let t = null;
+  for (const p of s.posts) for (const o of p.readings) if (Number.isFinite(o.views) && (t == null || o.at > t)) t = o.at;
+  return t;
+}
+// A story is being read while its newest reading is no older than this. After that its hourly figure is not
+// "0 views an hour", it is unknown: its posts have left the re-read list, and the page says when they were last read.
+const READ_LATELY = 3 * HOUR;
+const readLately = (s) => { const t = lastReadAt(s); return t != null && NOW - t <= READ_LATELY; };
+const lastRead = (s) => { const t = lastReadAt(s); return t == null ? 'n/a' : when(t); };
 function magBlock(s) {
-  const rate = s.n.perHour != null ? `<span class="rate">${num(s.n.perHour)} views an hour</span>` : '';
-  return `<div class="story-fig">${numeral(s.n.magnitude)}<span class="lab">magnitude</span><span class="trend">${TREND[s.n.trend]}</span>${rate}</div>`;
+  const live = readLately(s);
+  const rate = live && s.n.perHour != null ? `<span class="rate">${num(s.n.perHour)} views an hour</span>` : '';
+  const trend = live ? `<span class="trend">${TREND[s.n.trend]}</span>` : lastReadAt(s) != null ? `<span class="trend">as last read, ${stamp(lastReadAt(s), { ref: NOW })}</span>` : '';
+  return `<div class="story-fig">${numeral(s.n.magnitude)}<span class="lab">magnitude</span>${trend}${rate}</div>`;
 }
 function storyRow(s, i) {
   return `<li class="story" id="s-${esc(s.id)}" data-mag="${s.n.magnitude ?? 0}" data-rate="${s.n.perHour ?? 0}" data-start="${s.started}" data-desks="${esc(s.desks.join(' '))}">
@@ -443,9 +501,11 @@ function storyRow(s, i) {
 </li>`;
 }
 // A story as one ruled line: its magnitude, its title, where it sits and how it stands.
-function storyLine(s, { dek = false } = {}) {
+// `date` is left off where the list already stands under its day (the back issues).
+function storyLine(s, { dek = false, date = true } = {}) {
   const where = s.desks.map((id) => deskById.get(id)?.name).filter(Boolean).map(esc).join(' · ');
-  return `<li><a class="st" href="/story/${esc(s.id)}/"><span class="st-mag">${mag(s.n.magnitude)}</span><span class="st-title">${esc(s.title)}${dek ? `<span class="st-dek">${esc(s.dek)}</span>` : ''}</span><span class="st-side"><span class="lab lab-quiet">${where}</span>${standingTag(s)}</span></a></li>`;
+  const began = date ? `<span class="st-when">${when(s.started)}</span>` : '';
+  return `<li><a class="st" href="/story/${esc(s.id)}/"><span class="st-mag">${mag(s.n.magnitude)}</span><span class="st-title">${esc(s.title)}${dek ? `<span class="st-dek">${esc(s.dek)}</span>` : ''}</span><span class="st-side">${began}<span class="lab lab-quiet">${where}</span>${standingTag(s)}</span></a></li>`;
 }
 const empty = (title, text = '') => `<div class="empty"><h3>${title}</h3>${text ? `<p>${text}</p>` : ''}</div>`;
 const sortBar = (keys) => `<div class="sort" role="group" aria-label="Order">${keys.map(([key, label], i) => `<button type="button" data-sort="${key}" aria-pressed="${i ? 'false' : 'true'}">${label}</button>`).join('')}</div>`;
@@ -518,18 +578,95 @@ const head = ({ label, title, dek = '', extra = '', fig = '' }) => `<section cla
 
 // ---------- an edition: the front page of one day
 
-function folio(ed) {
+// The day an edition covers, set where nobody can miss it: the day itself as a heading, what kind of day it is
+// (the last full one, or today so far), the days either side, the counts, and any long stretch in which the
+// record was not read. The front page of a morning is yesterday's edition; this is what says so.
+function gapNotes(ed) {
+  const gaps = ed.coverage?.gaps ?? [];
+  if (!gaps.length) return '';
+  const [start, end] = dayBounds(ed.edition.day);
+  const edge = (iso) => { const t = Date.parse(iso); return t <= start || t >= end ? 'midnight' : `${hhmm(t)} ${ZONE_LABEL}`; };
+  // What a gap does to the day's figures follows from the rule for views on the day (contract/PAPER.md). A gain
+  // across a gap is the day's when the reading before it was within `base_hours` of the day; nobody knows which
+  // hours it came in, so it is drawn evenly. From an older reading it is not counted. And what is gained after
+  // the day's last reading is found by the next day's first, and counted there.
+  const said = gaps.map((g) => {
+    const before = g.last_read == null ? null : Date.parse(g.last_read);
+    const span = `from ${edge(g.from)} to ${edge(g.to)}`;
+    if (Date.parse(g.to) >= end) return `X was not read ${span}. Views gained after that last reading count toward the next day.`;
+    const old = before == null || start - before > (PAPER.base_hours ?? 24) * HOUR;
+    const earlier = before != null && before < start ? ` (the reading before was ${stamp(before, { ref: start })}${old ? ', more than a day earlier' : ''})` : '';
+    return old
+      ? `X was not read ${span}${earlier}. Views gained in that time are not counted for this day.`
+      : `X was not read ${span}${earlier}. Views gained ${before != null && before < start ? 'since that reading' : 'in that time'} are in the day's figures, drawn evenly across those hours.`;
+  });
+  return `<p class="gap" role="note">${said.join(' ')}</p>`;
+}
+function dateline(ed, { front = false } = {}) {
+  const d = ed.edition.day, c = ed.counts;
   const i = editions.indexOf(ed);
   const prev = editions[i - 1], next = editions[i + 1];
-  const turn = [prev ? `<a href="/edition/${prev.edition.day}/">‹ ${esc(shortDay(prev.edition.day))}</a>` : '', next ? `<a href="/edition/${next.edition.day}/">${esc(shortDay(next.edition.day))} ›</a>` : ''].filter(Boolean).join(' · ');
-  return `<p class="folio"><span>Covering ${esc(ed.edition.label)}${ed.partial ? `, to ${hhmm(NOW)} ${ZONE_LABEL}` : ''}</span><span>${plural(ed.counts.posts, 'post', 'posts')} confirmed · ${plural(ed.counts.accounts, 'account', 'accounts')} · ${ed.counts.desks} desks</span><span>${plural(ed.counts.stories, 'story', 'stories')} · ${num(ed.counts.views)} views on the day</span>${turn ? `<span>${turn}</span>` : ''}</p>`;
+  const turn = [prev ? `<a href="/edition/${prev.edition.day}/" rel="prev">‹ ${esc(shortDay(prev.edition.day))}</a>` : '',
+    next ? `<a href="/edition/${next.edition.day}/" rel="next">${esc(shortDay(next.edition.day))}${next.partial ? ', so far' : ''} ›</a>` : ''].filter(Boolean).join('');
+  const kind = ed.partial
+    ? `Today so far, from midnight to ${hhmm(NOW)} ${ZONE_LABEL}. The day is still being read.`
+    : `${front ? 'The last full day on the record' : 'The full day'}, midnight to midnight Eastern, printed the morning of ${esc(shortDay(nextDay(d)))}.`;
+  const read = ed.coverage ? `<span>Read ${plural(ed.coverage.runs, 'time', 'times')}</span>` : '';
+  return `<section class="dateline" aria-label="${ed.partial ? 'Today so far' : 'The edition'}">
+  <h2 class="dl-day"><time datetime="${d}">${esc(longDay(d))}</time></h2>
+  <p class="dl-kind">${kind}</p>
+  ${turn ? `<nav class="dl-turn" aria-label="Other days">${turn}</nav>` : ''}
+  <p class="folio"><span>${plural(c.posts, 'post', 'posts')} confirmed</span><span>${plural(c.accounts, 'account', 'accounts')}</span><span>${c.desks} desks</span><span>${plural(c.stories, 'story', 'stories')}</span><span>${num(c.views)} views on the day</span>${read}</p>
+  ${gapNotes(ed)}
+</section>`;
 }
 
+// ---------- today so far: what has begun since midnight, kept apart from the edition printed under it
+//
+// A reader who opens the paper at noon wants the hours since midnight too, and must never take them for
+// yesterday's edition or the edition for them. This box is the paper's stop press: it is dated, says where its
+// day stops, and lists the stories that began today apart from those still moving from an earlier day. (Until
+// 2026-12-04 this was one list ranked by the day's views, and at noon every story on it had begun the day
+// before: yesterday's stories have had all morning, today's an hour or two.)
+function todayBox() {
+  const ed = todayEd;
+  if (!ed || ed === frontEd) return '';
+  const d = ed.edition.day;
+  const [start] = dayBounds(d);
+  const title = (e) => esc(storyById.get(e.id).title);
+  const fresh = ed.stories.filter((e) => e.began_day === d);
+  const moving = ed.stories.filter((e) => e.began_day !== d && e.reach > 0);
+  const row = (e, meta) => `<li><a href="/story/${esc(e.id)}/">${title(e)}</a><span class="meta">${meta}</span></li>`;
+  const began = fresh.length
+    ? `<ol class="today-list">${fresh.slice(0, 4).map((e) => row(e, `${beganIn(e, ed)} · ${num(e.reach)} views so far`)).join('')}</ol>${fresh.length > 4 ? `<p class="meta">and ${plural(fresh.length - 4, 'more', 'more')} on <a href="/edition/${d}/">today's page</a></p>` : ''}`
+    : `<p class="today-none">No researched story has begun since midnight.</p>`;
+  const still = moving.length
+    ? `<ol class="today-list">${moving.slice(0, 3).map((e) => row(e, `${beganIn(e, ed)} · ${num(e.reach)} views today`)).join('')}</ol>`
+    : `<p class="today-none">Nothing from an earlier day is still drawing views.</p>`;
+  // The pulse is ranked by views, so the first post written since midnight is the largest of them.
+  const post = pulse.find((it) => it.post.created >= start);
+  const largest = post
+    ? `<div class="today-col" data-desks="${esc(post.deskInfo?.id ?? '')}"><h3 class="lab">Largest post written today</h3><p class="today-line">${esc(post.line)}</p><p class="meta">${xLink(post.post, `@${esc(post.post.author.handle)}`)} · ${clock(post.post)} · ${num(post.n.views)} views</p></div>`
+    : `<div class="today-col"><h3 class="lab">Largest post written today</h3><p class="today-none">None on the pulse yet. Every post there now was written before midnight.</p></div>`;
+  return `<section class="today" aria-labelledby="today-h">
+  <header class="today-head"><h2 id="today-h">Today so far</h2><p class="today-when"><time datetime="${d}">${esc(longDay(d))}</time>, midnight to <time datetime="${new Date(NOW).toISOString()}">${hhmm(NOW)} ${ZONE_LABEL}</time></p></header>
+  <div class="today-cols">
+    <div class="today-col"><h3 class="lab">Began today</h3>${began}</div>
+    <div class="today-col"><h3 class="lab">Still moving from earlier</h3>${still}</div>
+    ${largest}
+  </div>
+  <p class="today-more"><a href="/edition/${d}/">Today as a front page</a><a href="/pulse/">Internet Pulse: the posts of the last ${PULSE_HOURS} hours</a></p>
+</section>`;
+}
+
+// A described post in an edition. It says when it was written: the list is ranked by the day's views, and a
+// post written the evening before can lead it.
 function itemBlock(p, { big = true } = {}) {
+  const written = p.created_at ? ` · ${when(Date.parse(p.created_at))}` : '';
   return `<div class="item" data-desks="${esc(p.desk)}">
     ${big ? `<span class="big">${num(p.views)}</span>` : ''}
     <p class="line">${esc(p.line)}</p>
-    <p class="who">${big ? '' : `${num(p.views)} views · `}<a href="${esc(xUrl(p.id))}" rel="noopener noreferrer" target="_blank">@${esc(p.handle ?? 'post')}</a> · ${esc(deskName(p.desk))}</p>
+    <p class="who">${big ? '' : `${num(p.views)} views · `}<a href="${esc(xUrl(p.id))}" rel="noopener noreferrer" target="_blank">@${esc(p.handle ?? 'post')}</a> · ${esc(deskName(p.desk))}${written}</p>
   </div>`;
 }
 
@@ -543,7 +680,7 @@ function leadArticle(ed) {
     <p class="kicker">${kicker(s)}</p>
     <h2 class="lead-h"><a href="/story/${esc(s.id)}/">${esc(s.title)}</a></h2>
     <p class="dek">${esc(s.dek)}</p>
-    <p class="byline">The day's largest story · ${num(e.reach)} views on the day across ${plural(e.posts.length, 'post', 'posts')} · ${plural((s.sources ?? []).length, 'source', 'sources')} · researched by the editor</p>
+    <p class="byline">${beganIn(e, ed, { full: true })}<span>The day's largest story</span><span>${num(e.reach)} views on the day across ${plural(e.posts.length, 'post', 'posts')}</span><span>${plural((s.sources ?? []).length, 'source', 'sources')}, researched by the editor</span></p>
     <div class="cols">
       ${what.map((t, i) => `<p${i ? '' : ' class="drop"'}>${esc(t)}</p>`).join('')}
       ${worlds}${common}
@@ -553,22 +690,37 @@ function leadArticle(ed) {
   </article>`;
 }
 
+// The day in sixty seconds, drawn against the clock: each of the five largest stories with the views it gained
+// in each Eastern hour. A story that began that day starts where it began; one still moving from an earlier day
+// runs in from midnight and says the day it began. Each row is drawn against its own busiest hour, as a desk's
+// bars are: the bars say when a story moved, and the figure beside them says how far. (On one shared scale the
+// lead's peak flattened the other four to a line.) On a day still in progress the hours not yet reached are
+// left open.
+function briefing(ed) {
+  const brief = ed.stories.slice(0, PAPER.briefing);
+  if (!brief.length) return '';
+  const reached = ed.partial ? hourET(NOW) : 23;
+  const bars = (e) => { const top = Math.max(1, ...e.hours); return e.hours.map((v, h) => `<i${h > reached ? ' class="ahead"' : v > 0 ? '' : ' class="off"'}${v > 0 ? ` style="height:${Math.max(3, Math.round((100 * v) / top))}%"` : ''}></i>`).join(''); };
+  const busiest = (e) => { const m = Math.max(...e.hours); return m > 0 ? `<span class="vh">, busiest in the hour from ${String(e.hours.indexOf(m)).padStart(2, '0')}:00 ${ZONE_LABEL}</span>` : ''; };
+  return `<section class="brief" aria-labelledby="brief-h">
+  <div class="brief-h"><h2 class="lab" id="brief-h">The day in sixty seconds</h2><p class="brief-key">The five largest stories${ed.partial ? ' so far' : ''}. The bars are the views each gained hour by hour, against its own busiest hour.</p></div>
+  <ol>${brief.map((e, i) => `<li><a href="${i ? `/story/${esc(e.id)}/` : '#lead'}"><span class="rank-n">${i + 1}</span><span class="brief-t">${esc(storyById.get(e.id).title)}</span>${beganIn(e, ed, { full: true })}<span class="hbars" aria-hidden="true">${bars(e)}</span><span class="num">${num(e.reach)} views${busiest(e)}</span></a></li>`).join('')}</ol>
+  <p class="haxis" aria-hidden="true"><span class="haxis-in"><span>midnight</span><span>6 a.m.</span><span>noon</span><span>6 p.m.</span><span>midnight</span></span></p>
+</section>`;
+}
+
 function editionBody(ed, { front = false } = {}) {
   const ranked = ed.stories;
   const story = (e) => storyById.get(e.id);
-  const brief = ranked.slice(0, PAPER.briefing);
-  const sofar = front && todayEd && todayEd !== ed && todayEd.stories.length
-    ? `<section class="sofar" aria-label="Today so far"><span class="lab">Today so far, to ${hhmm(NOW)} ${ZONE_LABEL}</span><ol>${todayEd.stories.slice(0, 3).map((e) => `<li><a href="/story/${esc(e.id)}/">${esc(story(e).title)}</a> <span class="lab lab-quiet">${num(e.reach)}</span></li>`).join('')}</ol><a href="/pulse/">Internet Pulse: the largest posts right now</a></section>` : '';
-  const briefing = brief.length ? `<section class="brief" aria-labelledby="brief-h"><h2 class="lab" id="brief-h">The day in sixty seconds</h2><ol>${brief.map((e, i) => `<li><a href="${i ? `/story/${esc(e.id)}/` : '#lead'}"><span class="rank-n">${i + 1}</span><span class="brief-t">${esc(story(e).title)}</span><span class="num">${num(e.reach)} views</span></a></li>`).join('')}</ol></section>` : '';
   const unreported = ed.unreported.length ? `<section class="rail-sec" aria-labelledby="unrep-h">
       <h2 class="lab" id="unrep-h">Big on X, not yet a story</h2>
       ${itemBlock(ed.unreported[0])}
       ${ed.unreported.length > 1 ? `<ul class="small-list">${ed.unreported.slice(1).map((p) => `<li>${itemBlock(p, { big: false })}</li>`).join('')}</ul>` : ''}
     </section>` : '';
   const further = ranked.slice(4, 12);
-  const rest = further.length ? `<section class="rail-sec" aria-labelledby="rest-h"><h2 class="lab" id="rest-h">Further down the record</h2><ol class="rank-list">${further.map((e) => `<li><a href="/story/${esc(e.id)}/"><span class="t">${esc(story(e).title)}</span><span class="num">${num(e.reach)}</span><span class="meta">${ordinal(e.rank)} · ${esc(STANDING[e.standing] ?? e.standing)} · ${esc(e.sections.map(sectionName).join(', '))}</span></a></li>`).join('')}</ol></section>` : '';
+  const rest = further.length ? `<section class="further" aria-labelledby="rest-h"><h2 class="lab" id="rest-h">Further down the record</h2><ol class="rank-list rank-cols">${further.map((e) => `<li><a href="/story/${esc(e.id)}/"><span class="t">${esc(story(e).title)}</span><span class="num">${num(e.reach)}</span><span class="meta">${ordinal(e.rank)} · ${esc(STANDING[e.standing] ?? e.standing)} · ${esc(e.sections.map(sectionName).join(', '))}</span>${beganIn(e, ed, { full: true })}</a></li>`).join('')}</ol></section>` : '';
   const three = ranked.slice(1, 4);
-  const row = three.length ? `<section class="part" aria-label="The next stories"><div class="row3">${three.map((e) => `<article data-desks="${esc(story(e).desks.join(' '))}"><p class="kicker">${ordinal(e.rank)} · ${kicker(story(e))}</p><h3><a href="/story/${esc(e.id)}/">${esc(story(e).title)}</a></h3><p class="body">${esc(story(e).dek)}</p><p class="who">${num(e.reach)} views on the day · ${plural(e.posts.length, 'post', 'posts')}</p></article>`).join('')}</div></section>` : '';
+  const row = three.length ? `<section class="part" aria-label="The next stories"><div class="row3">${three.map((e) => `<article data-desks="${esc(story(e).desks.join(' '))}"><p class="kicker">${ordinal(e.rank)} · ${kicker(story(e))}</p><h3><a href="/story/${esc(e.id)}/">${esc(story(e).title)}</a></h3><p class="body">${esc(story(e).dek)}</p><p class="who">${beganIn(e, ed, { full: true })} · ${num(e.reach)} views on the day · ${plural(e.posts.length, 'post', 'posts')}</p></article>`).join('')}</div></section>` : '';
   const L = ed.letter;
   const opinion = `<section class="opinion" id="newsletter" aria-labelledby="newsletter-h">
     <div><h2 class="lab" id="newsletter-h">From the Newsletter</h2><p class="opinion-name">The read</p><p class="opinion-about">Soochiebot's letter on the day ends with one call on what it adds up to. A program, labelled as one, and kept apart from the news.</p></div>
@@ -582,10 +734,14 @@ function editionBody(ed, { front = false } = {}) {
     const top = sec.stories[0] ? `<a href="/story/${esc(sec.stories[0])}/">${esc(storyById.get(sec.stories[0]).title)}</a>` : sec.items[0] ? esc(sec.items[0].line) : 'Quiet: nothing from this section cleared the record.';
     return `<div><h3><a href="/section/${sec.id}/">${esc(sec.name)}</a></h3><p class="meta">${plural(sec.posts, 'post', 'posts')} · ${num(sec.views)} · ${Math.round(sec.share * 100)}%</p><span class="minibars" aria-hidden="true">${sec.hours.map((h) => `<i style="height:${h ? Math.max(8, Math.round((100 * h) / peak)) : 4}%"${h ? '' : ' class="off"'}></i>`).join('')}</span><p>${top}</p></div>`;
   }).join('')}</div></section>`;
+  // The lead stands beside the posts no story covers yet. A day with none of those gives the lead the whole width.
   const leadPart = ranked.length
-    ? `<div class="front">${leadArticle(ed)}<aside class="rail">${unreported}${rest}${!unreported && !rest ? `<section class="rail-sec">${empty('A short day on the record.')}</section>` : ''}</aside></div>`
+    ? (unreported ? `<div class="front">${leadArticle(ed)}<aside class="rail">${unreported}</aside></div>` : `<div class="front front-solo">${leadArticle(ed)}</div>`)
     : `<div class="front"><div>${empty('No researched story on this day.', 'The record read the posts below. A day without a story is shown as one, not filled.')}</div><aside class="rail">${unreported}</aside></div>`;
-  return `${folio(ed)}${sofar}${briefing}${leadPart}${row}${opinion}${watched}${strip}`;
+  // Where the latest edition is not yesterday's, the front page says which day is missing and why it leads with an older one.
+  const late = front && !ed.partial && daysBetween(ed.edition.day, TODAY) > 1
+    ? `<p class="gap" role="note">This is the latest edition with a story in it. ${daysBetween(ed.edition.day, TODAY) === 2 ? `No story was researched for ${esc(shortDay(nextDay(ed.edition.day)))}` : `No story was researched from ${esc(shortDay(nextDay(ed.edition.day)))} to ${esc(shortDayOf(NOW - 24 * HOUR))}`}, so the front page is older than usual.</p>` : '';
+  return `${front ? todayBox() : ''}${dateline(ed, { front })}${late}${briefing(ed)}${leadPart}${row}${rest}${opinion}${watched}${strip}`;
 }
 
 function editionPage(ed, { front = false } = {}) {
@@ -602,11 +758,17 @@ function pulsePage() {
   const [lead, ...rest] = pulse;
   const early = captures.length < 4 ? ` <strong>Early days: ${captures.length === 1 ? 'one reading' : captures.length + ' readings'} so far, so each desk's bars show only when its posts began. They sharpen with every hourly reading.</strong>` : '';
   const shown = live.slice(0, 8);
-  const body = `${head({ label: 'Internet Pulse · live', title: 'The largest posts right now', dek: `What every corner of the internet is passing around, read from X every hour across all ${desks.length} desks. The sentence above each post is the editor's and says what it is, not whether it is right.` })}
+  // Which days the posts here were written on, said in so many words: a post from yesterday afternoon and one
+  // from this morning stand in the same list, and the list is ranked by size, not by time.
+  const byDay = new Map();
+  for (const it of pulse) byDay.set(dayKey(it.post.created), (byDay.get(dayKey(it.post.created)) ?? 0) + 1);
+  const days = [...byDay].sort((a, b) => b[0].localeCompare(a[0])).map(([d, n]) => `${n} on ${esc(dayWords(d, TODAY))}`);
+  const spread = pulse.length ? `<p class="spread">${plural(pulse.length, 'post', 'posts')} here: ${days.join(', ')}. Each carries the day and time it was written.</p>` : '';
+  const body = `${head({ label: 'Internet Pulse · read every hour', title: `The largest posts of the last ${PULSE_HOURS} hours`, dek: `What every corner of the internet is passing around, read from X every hour across all ${desks.length} desks. The sentence above each post is the editor's and says what it is, not whether it is right.`, extra: spread })}
 ${lead ? leadBlock(lead) : ''}
 <section class="part-1" id="desks" aria-labelledby="desks-h">
   <div class="part-h"><h2 id="desks-h">Which worlds do you live in?</h2>
-    <p>The last 24 hours on all ${desks.length} desks. Each bar is one hour of views gained. Select the desks you already follow, and the page marks what you are not seeing.${early}</p>
+    <p>The last 24 hours on all ${desks.length} desks, to ${hhmm(NOW)} ${ZONE_LABEL}. Each bar is one hour of views gained, drawn against that desk's own busiest hour; the gap in each row is midnight. Select the desks you already follow, and the page marks what you are not seeing.${early}</p>
   </div>
   <div class="sec-tools" id="mine-tools" hidden><span class="lab" id="mine-count">None selected</span><button type="button" class="btn" id="mine-clear">Clear</button></div>
   <div class="dk-grid" role="group" aria-label="Desks you follow">${desks.map((d) => deskCard(d)).join('')}</div>
@@ -622,7 +784,7 @@ ${lead && !rest.length ? '' : `<section class="part" id="pulse" aria-labelledby=
   <div class="part-h"><h2 id="stories-h">Researched stories</h2><p>Slower and deeper: what happened, how each world is describing it, and what is on the record, with sources.</p></div>
   ${shown.length ? `<ul class="st-list">${shown.map((s) => storyLine(s)).join('')}</ul>${live.length > shown.length ? `<p class="note"><a href="/stories/">All ${live.length} current stories</a></p>` : ''}` : empty('No stories written up yet.')}
 </section>`;
-  return page({ title: `Internet Pulse · ${SITE.name}`, description: `The largest posts on X right now, across ${DESK_COUNT} desks, measured hourly and described by the editor.`, path: '/pulse/', body, mode: 'pulse' });
+  return page({ title: `Internet Pulse · ${SITE.name}`, description: `The largest posts on X of the last ${PULSE_HOURS} hours, across ${DESK_COUNT} desks, measured hourly and described by the editor.`, path: '/pulse/', body, mode: 'pulse' });
 }
 
 function storiesPage() {
@@ -638,11 +800,19 @@ function storiesPage() {
 function storyPage(s) {
   const seen = inEditions.get(s.id) ?? [];
   const inPaper = seen.length ? `<section aria-labelledby="inp-h"><h2 class="lab" id="inp-h">In the paper</h2><ol class="in-paper">${seen.map((x) => `<li><a href="/edition/${x.day}/">${esc(shortDay(x.day))}${x.partial ? ', so far' : ''}</a>: ${ordinal(x.rank)}, ${num(x.reach)} views on the day</li>`).join('')}</ol></section>` : '';
+  // A story page is kept for good, so its dates carry their year. Once a story has left the current list
+  // (48 hours after it began) the page says so above its headline: an old story read as news is the
+  // commonest way a record misleads, and it has stopped being updated.
+  const updated = Date.parse(s.updated_at);
+  const stale = NOW - s.started >= LIVE_FOR;
+  const aged = stale ? `<p class="aged" role="note">This story began ${ago(s.started)}, on ${dayOf(s.started)}. It reads as it was last written up, on ${dayOf(updated)}. What has happened since is not in it.</p>` : '';
   const body = `<article class="full" data-desks="${esc(s.desks.join(' '))}">
   <header class="full-head">
-    ${storyMeta(s)}
+    ${aged}
+    <p class="hd-row">${s.desks.map((id) => deskLink(deskById.get(id))).join('')}${standingTag(s)}<span class="out">${OUTSIDE}</span></p>
     <h1>${esc(s.title)}</h1>
     <p class="dek">${esc(s.dek)}</p>
+    <p class="story-dates"><span>Began ${when(s.started, { year: true })}</span><span>Last updated ${when(updated, { year: true })}</span></p>
   </header>
   <div class="full-main">
     <h2>What happened</h2>${s.what.map((t) => `<p>${esc(t)}</p>`).join('')}
@@ -650,14 +820,13 @@ function storyPage(s) {
     ${worldsBlock(s, true)}
     ${s.next ? `<h2>What to watch</h2><p>${esc(s.next)}</p>` : ''}
     <h2>The posts</h2>${s.cited.map((p) => citedFigure(p)).join('')}
-    ${(s.corrections ?? []).length ? `<h2>Corrections</h2><ul class="sources">${s.corrections.map((c) => `<li><time datetime="${esc(c.at)}">${hhmm(Date.parse(c.at))} ${ZONE_LABEL}, ${day(Date.parse(c.at))}</time> ${esc(c.text)}</li>`).join('')}</ul>` : ''}
+    ${(s.corrections ?? []).length ? `<h2>Corrections</h2><ul class="sources">${s.corrections.map((c) => `<li>${when(Date.parse(c.at), { year: true })} ${esc(c.text)}</li>`).join('')}</ul>` : ''}
     ${(s.sources ?? []).length ? `<h2>Sources</h2><ul class="sources">${s.sources.map((x) => `<li><a href="${esc(x.url)}" rel="noopener noreferrer" target="_blank">${esc(x.label)}</a></li>`).join('')}</ul>` : ''}
   </div>
   <aside class="full-side">
-    <p class="updated">Written up ${hhmm(Date.parse(s.updated_at))} ${ZONE_LABEL}, ${day(Date.parse(s.updated_at))}</p>
     ${magBlock(s)}
     ${spark(s, 280, 80)}
-    <dl class="facts"><div><dt class="lab">Views</dt><dd>${num(s.n.views)}</dd></div><div><dt class="lab">Last hour</dt><dd>${s.n.perHour == null ? 'n/a' : num(s.n.perHour)}</dd></div><div><dt class="lab">Posts tracked</dt><dd>${s.posts.length}</dd></div><div><dt class="lab">Began</dt><dd>${hhmm(s.started)} ${ZONE_LABEL}</dd></div></dl>
+    <dl class="facts"><div><dt class="lab">Views</dt><dd>${num(s.n.views)}</dd></div><div><dt class="lab">Last hour</dt><dd>${s.n.perHour == null || !readLately(s) ? 'n/a' : num(s.n.perHour)}</dd></div><div><dt class="lab">Posts tracked</dt><dd>${s.posts.length}</dd></div><div class="facts-wide"><dt class="lab">Numbers last read</dt><dd>${lastRead(s)}</dd></div></dl>
     ${inPaper}
   </aside>
 </article>`;
@@ -673,7 +842,7 @@ function sectionPage(g) {
   const fig = sec ? `<dl class="facts"><div><dt class="lab">Posts confirmed</dt><dd>${sec.posts.toLocaleString('en-US')}</dd></div><div><dt class="lab">Views on the day</dt><dd>${num(sec.views)}</dd></div><div><dt class="lab">Share of the day</dt><dd>${Math.round(sec.share * 100)}%</dd></div></dl>` : '';
   const body = `${head({ label: `Section · ${ed ? esc(ed.edition.label) : 'no edition yet'}`, title: esc(g.name), dek: `${inWords(mine.length).replace(/^./, (c) => c.toUpperCase())} desks: ${mine.map((d) => `<a href="/desk/${d.id}/">${esc(d.name)}</a>`).join(', ')}.`, fig })}
 ${sec ? `<section class="part-1" aria-labelledby="hours-h"><div class="part-h"><h2 id="hours-h">When it was posting</h2><p>Posts confirmed in each Eastern hour of ${esc(ed.edition.label)}.</p></div><span class="dk-bars dk-bars-wide" aria-hidden="true">${sec.hours.map((h) => `<i style="height:${h ? Math.max(4, Math.round((96 * h) / peak)) : 1}px"${h ? '' : ' class="off"'}></i>`).join('')}</span><p class="axis" aria-hidden="true"><span>midnight</span><span>6 a.m.</span><span>noon</span><span>6 p.m.</span><span>11 p.m.</span></p></section>` : ''}
-${sec ? `<section class="part" aria-labelledby="ined-h"><div class="part-h"><h2 id="ined-h">In the edition</h2><p>This section's stories on ${esc(ed.edition.label)}, in the order of the whole paper.</p></div>${sec.stories.length ? `<ol class="rank-list">${sec.stories.map((id) => ed.stories.find((e) => e.id === id)).map((e) => `<li><a href="/story/${esc(e.id)}/"><span class="t">${esc(storyById.get(e.id).title)}</span><span class="num">${num(e.reach)}</span><span class="meta">${ordinal(e.rank)} in the paper · ${esc(STANDING[e.standing] ?? e.standing)}</span></a></li>`).join('')}</ol>` : empty('No researched story in this section that day.')}
+${sec ? `<section class="part" aria-labelledby="ined-h"><div class="part-h"><h2 id="ined-h">In the edition</h2><p>This section's stories on ${esc(ed.edition.label)}, in the order of the whole paper.</p></div>${sec.stories.length ? `<ol class="rank-list">${sec.stories.map((id) => ed.stories.find((e) => e.id === id)).map((e) => `<li><a href="/story/${esc(e.id)}/"><span class="t">${esc(storyById.get(e.id).title)}</span><span class="num">${num(e.reach)}</span><span class="meta">${ordinal(e.rank)} in the paper · ${esc(STANDING[e.standing] ?? e.standing)}</span>${beganIn(e, ed, { full: true })}</a></li>`).join('')}</ol>` : empty('No researched story in this section that day.')}
 ${sec.items.length ? `<div class="items">${sec.items.map((p) => itemBlock(p)).join('')}</div>` : ''}</section>` : ''}
 <section class="part" aria-labelledby="desks-h"><div class="part-h"><h2 id="desks-h">The desks, last 24 hours</h2></div><div class="dk-grid">${mine.map((d) => deskCard(d, { link: true })).join('')}</div></section>
 <section class="part" aria-labelledby="recent-h"><div class="part-h"><h2 id="recent-h">Recent stories</h2></div>${recent.length ? `<ul class="st-list">${recent.map((s) => storyLine(s, { dek: true })).join('')}</ul>` : empty('None yet.')}</section>`;
@@ -686,8 +855,8 @@ function deskPage(d) {
   const body = `${head({ label: `<a href="/section/${d.group}/">${esc(groupName(d))}</a> · ${d.code}`, title: esc(d.name), dek: esc(d.scope), extra: `<p class="beats">${d.beats.map((b) => `<span>${esc(b)}</span>`).join('')}</p>`, fig })}
 <section class="part-1">
   <span class="dk-bars dk-bars-wide" role="img" aria-label="Views gained on this desk in each of the last 24 hours">${bars(d, 96)}</span>
-  <p class="axis" aria-hidden="true"><span>24 h ago</span><span>18 h</span><span>12 h</span><span>6 h</span><span>now</span></p>
-  <p class="note">${d.posts ? `${d.posts} posts written in the last 24 hours are on record for this desk, with ${num(d.views)} views between them. Each bar is one hour of views gained.` : 'Nothing on this desk cleared its floor in the last 24 hours.'}</p>
+  <p class="axis" aria-hidden="true"><span>${esc(stamp(FROM, { ref: NOW }))}</span><span>18 h ago</span><span>12 h ago</span><span>6 h ago</span><span>${hhmm(NOW)} ${ZONE_LABEL}</span></p>
+  <p class="note">${d.posts ? `${d.posts} posts written in the last 24 hours are on record for this desk, with ${num(d.views)} views between them. Each bar is one hour of views gained, drawn against the busiest of the 24; the gap is midnight.` : 'Nothing on this desk cleared its floor in the last 24 hours.'}</p>
 </section>
 <section class="part">
   <div class="part-h"><h2>On this desk now</h2></div>
@@ -711,7 +880,7 @@ function archivePage() {
   const issues = [...editions].reverse();
   const days = new Map();
   for (const s of past) { const k = dateOf(s.started); if (!days.has(k)) days.set(k, []); days.get(k).push(s); }
-  const list = [...days.values()].map((l) => `<section class="part-1"><div class="part-h"><h2>${day(l[0].started)}</h2></div><ul class="st-list">${l.sort((a, b) => (b.n.magnitude ?? 0) - (a.n.magnitude ?? 0)).map((s) => storyLine(s, { dek: true })).join('')}</ul></section>`).join('\n');
+  const list = [...days.values()].map((l) => `<section class="part-1"><div class="part-h"><h2>${day(l[0].started)}</h2></div><ul class="st-list">${l.sort((a, b) => (b.n.magnitude ?? 0) - (a.n.magnitude ?? 0)).map((s) => storyLine(s, { dek: true, date: false })).join('')}</ul></section>`).join('\n');
   const body = `${head({ label: `${plural(issues.length, 'edition', 'editions')}`, title: 'Back issues', dek: 'Every day of the record has a front page of its own, kept as the record had it at the end of that day.' })}
 <section class="part-1" id="issues" aria-labelledby="issues-h"><div class="part-h"><h2 id="issues-h">Editions</h2></div>
 ${issues.length ? `<div class="table-wrap"><table class="issues"><thead><tr><th scope="col">Day</th><th scope="col">The lead</th><th scope="col">Stories</th><th scope="col">Views on the day</th></tr></thead><tbody>${issues.map((e) => `<tr><td class="n"><a href="/edition/${e.edition.day}/">${esc(shortDay(e.edition.day))}${e.partial ? ', so far' : ''}</a></td><td class="t">${e.stories[0] ? esc(storyById.get(e.stories[0].id).title) : 'No researched story'}</td><td class="n">${e.counts.stories}</td><td class="n">${num(e.counts.views)}</td></tr>`).join('')}</tbody></table></div>` : empty('No edition yet.')}
@@ -818,7 +987,7 @@ ${earlier.length ? `<section class="part letters" aria-labelledby="earlier-h"><d
   return page({ title: `The Newsletter · ${SITE.name}`, description: 'A letter a day by Soochiebot on what the internet paid attention to, from the record of Monitoring the Situation, with its references.', path: '/newsletter/', body, mode: 'newsletter' });
 }
 
-const pinDate = (p) => `<time datetime="${esc(p.created_at)}">${dateOf(Date.parse(p.created_at))}</time>`;
+const pinDate = (p) => when(Date.parse(p.created_at), { year: true });
 function aboutPage() {
   const p = SITE.pinned;
   const body = `<section class="about">
@@ -839,12 +1008,14 @@ function aboutPage() {
   <h2>How to read it</h2>
   <dl class="glossary">
     <div><dt>The Paper and the Newsletter</dt><dd>Two ways to read the same record, switched under the nameplate, with Internet Pulse between them. The Paper is the day as a front page, ranked by the numbers. The Newsletter is Soochiebot's letter on the same day: what moved, what it means, and one call at the end, with its references.</dd></div>
-    <div><dt>Views on the day</dt><dd>What a post gained between midnight and midnight, Eastern: its last reading that day less its last reading the day before. A story's reach is the sum over its posts. A story that began earlier counts only what it gained that day, so a story that moves again rises again.</dd></div>
+    <div><dt>Views on the day</dt><dd>What a post gained between midnight and midnight, Eastern: its last reading that day less its last reading before the day began. A story's reach is the sum over its posts. A story that began earlier counts only what it gained that day, so a story that moves again rises again. A post nobody read for more than a day is measured from its first reading of the day instead, so the views it gained in between are never counted as one day's.</dd></div>
+    <div><dt>Dates and times</dt><dd>Every time is Eastern time, marked ET, and names its day: Thu 3 Dec, 14:05 ET. The front page each morning is the last full day, with its date over it; what has happened since midnight is in the box marked Today so far. In an edition, a story that began that day gives the hour it began. A story still moving from an earlier day gives the day it began and is set in bold, so an old story never passes for the day's news. A story page that is more than two days old says so above its headline.</dd></div>
+    <div><dt>The day in sixty seconds</dt><dd>The five largest stories of the day, each drawn against the clock: one bar for each Eastern hour, as tall as the views the story gained in it. All five share one scale. Where X was not read for three hours or more, the edition says so under its date.</dd></div>
     <div><dt>Big on X, not yet a story</dt><dd>Posts in the news sections that drew more views than most stories and that no story covers yet. The gaps in the reporting are printed, not hidden.</dd></div>
     <div><dt>What the internet watched</dt><dd>The largest posts outside the news sections that no story covers: what people were passing around.</dd></div>
-    <div><dt>Internet Pulse</dt><dd>The record's live instrument: single posts from every desk, refreshed each hour. The largest leads, and the larger a post is, the larger it is set. No account holds more than ${inWords(PULSE_PER_ACCOUNT)} ${PULSE_PER_ACCOUNT === 1 ? 'place' : 'places'}, however many of its posts are large: this is every corner of the internet, not the loudest one.</dd></div>
+    <div><dt>Internet Pulse</dt><dd>The record's live instrument: single posts from every desk, written in the last ${PULSE_HOURS} hours and refreshed each hour. The largest leads, and the larger a post is, the larger it is set. It is ranked by size, not by time, so each post carries the day and time it was written. No account holds more than ${inWords(PULSE_PER_ACCOUNT)} ${PULSE_PER_ACCOUNT === 1 ? 'place' : 'places'}, however many of its posts are large: this is every corner of the internet, not the loudest one.</dd></div>
     <div><dt>Magnitude</dt><dd>The base ten log of views. 6.0 is a million views, 7.0 is ten million, 8.0 is a hundred million. Each whole step is ten times larger.</dd></div>
-    <div><dt>Sections and desks</dt><dd>Six sections, from News to Life online, made of ${DESK_COUNT} desks. Each desk card has a bar for each of the last 24 hours: the views gained in that hour, on a log scale from a thousand to ten million.</dd></div>
+    <div><dt>Sections and desks</dt><dd>Six sections, from News to Life online, made of ${DESK_COUNT} desks. Each desk card has a bar for each of the last 24 hours: the views gained in that hour, drawn against the desk's own busiest hour, with a gap where midnight fell. The bars show when a desk moved; the magnitude beside its name says how large it is.</dd></div>
     <div><dt>Worlds</dt><dd>When groups of people are describing the same story differently, each description is set out beside the post that carries it, followed by what is on the record.</dd></div>
     <div><dt>Standing</dt><dd>Established, developing, disputed, false or satire: the editor's reading of the story as a whole, with sources on its page.</dd></div>
     <div><dt>Quiet</dt><dd>Nothing on that desk cleared its floor. Quiet desks are shown, not filled.</dd></div>
@@ -878,8 +1049,9 @@ for (const f of ['styles.css', 'app.js', 'favicon.svg']) cpSync(join(REPO, 'site
 const CSP = "default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'";
 put('_headers', `/*\n  Content-Security-Policy: ${CSP}\n  Strict-Transport-Security: max-age=31536000\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: DENY\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  X-Robots-Tag: noindex\n`);
 put('robots.txt', 'User-agent: *\nDisallow: /\n');
-put('data/pulse.json', JSON.stringify({ as_of: new Date(NOW).toISOString(), demo: DEMO, desks: desks.map((d) => ({ id: d.id, code: d.code, posts: d.posts, views: d.views, magnitude: d.mag })), pulse: pulse.map((it) => ({ id: it.id, url: it.post.url, desk: it.deskInfo?.id ?? null, line: it.line, views: it.n.views, magnitude: it.n.magnitude, views_per_hour: it.pace })), stories: live.map((s) => ({ id: s.id, title: s.title, desks: s.desks, standing: s.standing, ...s.n })) }, null, 1));
+put('data/pulse.json', JSON.stringify({ as_of: new Date(NOW).toISOString(), demo: DEMO, desks: desks.map((d) => ({ id: d.id, code: d.code, posts: d.posts, views: d.views, magnitude: d.mag })), pulse: pulse.map((it) => ({ id: it.id, url: it.post.url, desk: it.deskInfo?.id ?? null, line: it.line, created_at: it.post.created_at, views: it.n.views, magnitude: it.n.magnitude, views_per_hour: it.pace })), stories: live.map((s) => ({ id: s.id, title: s.title, desks: s.desks, standing: s.standing, started_at: s.started_at, updated_at: s.updated_at, ...s.n })) }, null, 1));
 if (DEMO) put('DEMO', 'Built from invented data. Never deploy this folder.\n');
+if (aged.length) console.log(`pulse: left off ${aged.length} ${aged.length === 1 ? 'post' : 'posts'} older than ${PULSE_HOURS} hours (${aged.map((it) => `${it.id} at ${Math.round(it.ageH)} h`).join(', ')})`);
 if (held.length) {
   const by = new Map();
   for (const it of held) by.set(it.post.author.handle.toLowerCase(), (by.get(it.post.author.handle.toLowerCase()) ?? 0) + 1);

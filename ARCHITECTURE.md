@@ -56,8 +56,8 @@ Dashed nodes and arrows are Planned; the phase that builds each is in `PROGRAM.m
 | Gate 1, structure (**Built**) | Reject a malformed capture | one capture file, ids from earlier captures | PASS or a list of errors | Exit 1. The grabber fixes the file or replaces it with a `down` run. |
 | Gate 2, existence (**Built**: `tools/verify-posts.mjs`) | Confirm against X that each post exists and that its author and words match | `capture/`, `moments/` (to know which posts stories cite), X's public oEmbed endpoint | `verified/posts.json`: for each post `ok`, `mismatch`, `missing` or `withheld`, when it was checked, and the run that first recorded it; a count per run is printed | A post that is not `ok` is never published and counts for nothing in any total. First full pass, 2026-10-09: 272 confirmed, 0 missing, 0 mismatched, 2 withheld by X. |
 | Editor | Group posts into stories, research them, write every word | confirmed posts, reporting on the web | `moments/`, `briefs/`, `requests/` | A story it cannot stand behind is not written. |
-| Edition (**Built** 2026-11-14: `tools/lib/edition.mjs`, `tools/lib/letter.mjs`, `tools/edition.mjs`; the build makes one for every day and the front page is the latest) | Turn one Eastern day of the record into the paper's edition: stories ranked by the views their posts gained that day, the lead, the briefing, posts not yet a story, posts watched, six sections, the day's opinion. Rules: `contract/PAPER.md`; numbers: `contract/paper.json` | `capture/`, `verified/posts.json`, `moments/`, the history of `pulse/current.json`, `contract/desks.json`, `opinion/<day>.json` | `<out>/<day>.json`, schema `mts.edition/1` | A broken opinion refuses the edition with every reason, exit 1. A post that does not count is left out of every list. Same record, same bytes. |
-| Build (**Built**: `tools/build.mjs`) | Render the site | `moments/`, `capture/`, `verified/posts.json`, `contract/desks.json`, `site.json` | `dist/` | Refuses to build if a story or the pulse cites a post that no capture recorded, that X shows with other words or another author (`mismatch`), or that the grabber flagged. A cited post X withholds, has no answer for, or has not been asked about yet is never shown and counts for nothing, and does not stop the build: a story shows a note ("Unavailable on X") and the post's id in its place, a pulse item or related post is left out, and the build prints a warning naming the story or item and the post (2026-11-03, DECISIONS.md). Desk traces and totals use confirmed posts only. `--demo` reads `fixtures/demo` and skips the ledger; `MTS_LEDGER` points the build at another copy of the ledger, and with `--demo` makes it check. |
+| Edition (**Built** 2026-11-14: `tools/lib/edition.mjs`, `tools/lib/letter.mjs`, `tools/edition.mjs`; the build makes one for every day and the front page is the latest) | Turn one Eastern day of the record into the paper's edition: stories ranked by the views their posts gained that day, each with the day it began and the hours it moved in, the lead, the briefing, posts not yet a story, posts watched, six sections, how well the day was read, the day's letter. Rules: `contract/PAPER.md`; numbers: `contract/paper.json` | `capture/` (through `tools/lib/record.mjs`, as the build reads it), `verified/posts.json`, `moments/`, the history of `pulse/current.json`, `contract/desks.json`, `newsletter/<day>.json` | `<out>/<day>.json`, schema `mts.edition/3` | A broken letter refuses the edition with every reason, exit 1. A post that does not count is left out of every list. A post not read in the 24 hours before the day is measured from its first reading of the day (DECISIONS.md, 2026-12-04). Same record, same bytes, from the tool or from the build; a test compares them. |
+| Build (**Built**: `tools/build.mjs`) | Render the site | `moments/`, `capture/`, `verified/posts.json`, `contract/desks.json`, `site.json` | `dist/` | Refuses to build if a story or the pulse cites a post that no capture recorded, that X shows with other words or another author (`mismatch`), or that the grabber flagged. A capture file that is not JSON is left out with a warning. A pulse item older than 36 hours is left off and named. A cited post X withholds, has no answer for, or has not been asked about yet is never shown and counts for nothing, and does not stop the build: a story shows a note ("Unavailable on X") and the post's id in its place, a pulse item or related post is left out, and the build prints a warning naming the story or item and the post (2026-11-03, DECISIONS.md). Desk traces and totals use confirmed posts only. `--demo` reads `fixtures/demo` and skips the ledger; `MTS_LEDGER` points the build at another copy of the ledger, and with `--demo` makes it check. |
 | Cloudflare (**Built**: `wrangler.jsonc`, `tools/ship.sh`) | Serve `dist/` at situation.seansooch.dev | `dist/` | the public site | The previous version stays live. `tools/ship.sh` refuses a dirty tree, failing tests or a demo build, and compares the live page with the build afterwards. |
 | Read planner (**Planned** until phase 0's done test passes; code landed 2026-10-28: `tools/plan-reads.mjs`, `tools/lib/plan.mjs`) | Turn the day's remaining budget into the next run's read list, in the contract's order | the last three days of captures, `requests/watch.json` and `open.json`, `contract/desks.json`, `contract/budget.json` | `requests/plan.json` (`contract/PLAN.md`): reads in order, a budget line each | A day that cannot afford the list is cut in `budget.json`'s order, never the re-read list or the counts; a plan still over budget says so. A missing or stale plan sends the grabber back to the standing orders, which it says in `run.reason`. A planner error never stops the refresh. |
 | Budget report (**Planned** until it passes; code landed 2026-10-28: `tools/budget-report.mjs`, `tools/lib/budget.mjs`) | Say, for each UTC day, whether the grabber did what the contract asks | `capture/`, `contract/desks.json`, `contract/budget.json`, `moments/`, `pulse/current.json`, the ledger | one verdict line a day and what fell short; exit 1 on any failing full day | A run short for our own reasons, reads outside 600 to 850, a desk under its cadence, counts over four hours apart, or a story-cited post left off a re-read list, each fails the day by name. |
@@ -153,7 +153,8 @@ editor's words and the engine's numbers.
 | `briefs/` | Editor | One file per day: the daily briefing by desk. **Planned.** |
 | `site/` | Editor | The stylesheet, the page script and the icon. Page templates live in `tools/build.mjs`. **Built.** |
 | `tools/lib/metrics.mjs` | Editor | Arithmetic on readings: magnitude, a story's totals and trend, a desk's trace. **Built.** |
-| `tools/lib/clock.mjs` | Editor | The site's clock: turns a stored UTC instant into the Eastern time a reader sees. The only place a time zone is named. **Built.** |
+| `tools/lib/clock.mjs` | Editor | The site's clock: turns a stored UTC instant into the Eastern time a reader sees, and into the dateline every page prints (`stamp`: Thu 3 Dec, 14:05 ET). The only place a time zone is named. **Built.** |
+| `tools/lib/record.mjs` | Editor | The record as every tool reads it: the run files in time order, each post once, every reading, and the files it could not read. The build and `tools/edition.mjs` both go through it, so they make the same edition. **Built** 2026-12-04. |
 | `tools/lib/files.mjs` | Editor | The one directory walk, used by the build, Gate 1 and Gate 2: regular files only, never a symlink (the grabber's scratch has held links that loop on a case-insensitive disk). **Built.** |
 | `tools/make-demo.mjs`, `tools/demo-stories.mjs` | Editor | An invented day in the real file formats, for design work. A build from it is marked on every page and leaves a `DEMO` file so it is never deployed. **Built.** |
 | `.github/workflows/check.yml` | Editor | Runs the tests and Gate 1 on every push, and fails a capture commit that touches anything outside `capture/`. **Built.** |
@@ -239,29 +240,35 @@ none of which trust the grabber's own word:
 
 One static build, no server and no database, until phase 1 of `PROGRAM.md` moves the record to a
 store; the pages stay as they are. `node tools/build.mjs` writes `dist/`. Since 2026-11-14 the site is
-a newspaper of the record (Edition 3, "The Broadsheet"; DECISIONS.md 2026-11-14):
+a newspaper of the record (Edition 3, "The Broadsheet"; DECISIONS.md 2026-11-14), and since 2026-12-04
+every time on it names its day (Edition 4, "The Dateline"; DECISIONS.md 2026-12-04):
 
-- `/` the front page: the latest complete Eastern day as an edition (`contract/PAPER.md`), with a
-  strip of today so far. The day in sixty seconds (the briefing), the lead story in columns with
-  what each world is seeing and what is on the record, a rail of posts that are big on X and not
-  yet a story and of the stories further down, the next three stories across the page, the
+- `/` the front page: first a box of today so far, dated and ending at the as-of time (what began
+  today, what is still moving from earlier, the largest post written today); then the latest complete
+  Eastern day as an edition (`contract/PAPER.md`) under its date. The day in sixty seconds (the five
+  largest stories, each drawn against the 24 hours it moved in), the lead story in columns with
+  what each world is seeing and what is on the record, beside it the posts that are big on X and not
+  yet a story, the next three stories across the page, the stories further down, the
   read from the day's letter (Soochiebot's, or a line saying there is none), what the internet watched, and the six
   sections with their posts, views and hourly bars. On the record's first day, or after a day
-  with no story, the front page is today so far.
+  with no story, the front page is today so far, and says so.
 - `/edition/<day>/` the front page of every day of the record, kept as the record stood at that
   day's end; `/data/edition/<day>.json` the same edition as data.
 - `/section/<group>/` six section fronts: the day's numbers and hours, its stories in the
   paper's order, its described posts, its desks, its recent stories.
-- `/pulse/` the wire: the largest post on the pulse on its own; a card per desk (24 bars) that is
+- `/pulse/` the wire: the largest post on the pulse on its own; a card per desk (24 bars, against the
+  desk's own busiest hour, with a gap at midnight) that is
   also the switch for the reader's own desks; **Internet Pulse**, the rest of `pulse/current.json`
-  under the editor's lines, ranked by views, one place to an account; the researched stories.
+  under the editor's lines, ranked by views, one place to an account, nothing older than 36 hours, each
+  post with the day and time it was written; the researched stories.
 - `/newsletter/` the Newsletter: the latest letter and the earlier ones; `/newsletter/<day>/` each letter, set as a
   letter with Harvard references (`contract/NEWSLETTER.md`). A switch under the nameplate turns every page between
   the Paper and the Newsletter. `/archive/` back issues (every edition) and the stories that have
   left the wire; `/stories/` the researched stories of the last 48 hours.
-- `/story/<id>/` one page per story, now with where it ran in the paper ("In the paper: Lead,
-  Fri 13 Nov"); `/desk/<id>/` one per desk; `/desks/`; `/about/`.
-- `/data/pulse.json` the pulse's numbers for machines.
+- `/story/<id>/` one page per story, with the day it began and was last updated, a notice above the
+  headline once it is no longer current, when its numbers were last read, and where it ran in the
+  paper ("In the paper: Lead, Fri 13 Nov"); `/desk/<id>/` one per desk; `/desks/`; `/about/`.
+- `/data/pulse.json` the pulse's numbers for machines, each post with `created_at`, each story with `started_at`.
 
 Purpose, which decides the design: people who read different things come away with different
 days (the pinned post, which is now the paper's motto beside the nameplate on every page). The
@@ -277,9 +284,10 @@ between readings. The editor's lines for a past day come from the git history of
 `pulse/current.json` (`tools/lib/pulse-history.mjs`: one log and one cat-file, about half a second
 for the whole history).
 
-How the page is drawn (Edition 3): newsprint and ink, no colour of its own; four faces, each with
+How the page is drawn (Edition 3, kept in Edition 4): newsprint and ink; four faces, each with
 one job (blackletter for the nameplate only, Playfair Display for headlines, Libre Caslon Text to
-read, Libre Franklin for labels); rank is size. The wire's list is still one `<ol class="pg">` that
+read, Libre Franklin for labels); rank is size. Edition 4 adds one colour, a press red, for the one
+part of the front page still moving (Today so far). The wire's list is still one `<ol class="pg">` that
 `site/app.js` sorts by moving items. `tests/build.test.mjs` pins what the pages rest on, including
 that every class on every page is styled by the sheet or read by the script; `tests/paper.test.mjs`
 pins the paper (the front page is the edition, in the edition's order; every page wears the same
@@ -287,8 +295,10 @@ head; a broken letter stops the build; the Harvard references and their a, b suf
 pins the letter's rules, each with a case that breaks it. Test files run one at a time (`npm test`), since two of
 them rebuild the same demo.
 
-Every time on a page is Eastern time, labelled ET (`tools/lib/clock.mjs`). Captures, ids, file names
-and each `datetime` attribute stay in UTC.
+Every time on a page is Eastern time, labelled ET, and names its day (`stamp` in
+`tools/lib/clock.mjs`; `tests/build.test.mjs` walks every page for a time that does not). Captures,
+ids, file names and each `datetime` attribute stay in UTC. A story's id begins with the Eastern day
+it began (ids written before 2026-12-04 begin with the UTC date and are kept).
 
 The reader's own desks are kept in their browser only (`localStorage`); nothing is sent anywhere.
 Fonts come from Google Fonts. No other third party is contacted. Every page is `noindex`
