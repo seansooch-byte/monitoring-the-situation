@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T13:40:00Z",
-  "capture": "2026-12-04T1308Z",
+  "updated_at": "2026-12-04T14:20:13Z",
+  "capture": "2026-12-04T1408Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -246,6 +246,12 @@
       "desk": "politics",
       "also": [],
       "line": "Acyn posts a two-minute clip and the words he says are from Sen. Kennedy questioning Jensen Huang. Kennedy says a Chinese businesswoman buying Nvidia chips \"wants to have sex with you\" and asks if that raised red flags. Huang answers \"No red flags.\" A story here covers the hearing."
+    },
+    {
+      "id": "2128796482962923613",
+      "desk": "entertainment",
+      "line": "Film Updates, a film news aggregator, says a man lunged at Chris Hemsworth on the red carpet of the Avengers: Doomsday event on the Gold Coast, and posts a 70-second video. Not checked here.",
+      "also": []
     }
   ]
 }

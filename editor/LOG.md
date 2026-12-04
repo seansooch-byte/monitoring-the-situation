@@ -10242,3 +10242,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; four new posts added to the watch list; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T14:25Z
+- Captures read: 1408Z. Last read: 1408Z.
+- X's check: 1408Z 131 confirmed, 0 missing, 2 mismatched, 0 withheld. Mismatches (text differs in tags or tail): 2128514731254165941 (officialEFCC), 2128776731180032272 (YGBABYMONSTER_). Neither is cited. Earlier mismatch and withheld ids unchanged.
+- Pulse: 40 items (1 new, 0 dropped). New: Film Updates on a man lunging at Chris Hemsworth at the Gold Coast Avengers event (entertainment, aggregator; line says not checked). Nothing past 36 hours yet; the Anthropic joint statement and Army Secretary posts reach 36 hours next pass. The build holds back two Musk posts under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Grok's P-256 post (Grok is the grabber's model, not a source); GBPolitcs benefits post and Tinubu letter (unchecked claims, small); Dani Daniels post (a death by suicide, private matter); Trump on Huang (small, covered by the hearing story). For a story pass: Schneier on P-256 and the quantum worry; the Hemsworth incident.
+- Requests: none filed or removed; Hemsworth post added to the watch list; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
