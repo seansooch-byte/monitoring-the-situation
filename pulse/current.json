@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T03:15:00Z",
-  "capture": "2026-12-04T0300Z",
+  "updated_at": "2026-12-04T04:25:00Z",
+  "capture": "2026-12-04T0401Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -22,11 +22,6 @@
       "also": []
     },
     {
-      "id": "2128146788813062267",
-      "desk": "tech",
-      "line": "Sawyer Merritt, an account that posts about Tesla, says the first Tesla Cybercabs will be delivered to customers for personal use later this month. He lists a price of $29,990 and a required $299 a month autonomy subscription. Not checked here."
-    },
-    {
       "id": "2128197173820932187",
       "desk": "world",
       "line": "Ukrainian President Volodymyr Zelensky says he spoke with Canadian Prime Minister Mark Carney, briefed him on what he calls today's brutal Russian attacks, and thanked Canada for its support. The capture holds only the start of the post."
@@ -38,12 +33,6 @@
       "line": "The Washington Post reports that President Trump has asked aides and allies about possible replacements for Defense Secretary Pete Hegseth. The Post says his unpopularity on Capitol Hill could be an impediment. A story here covers it."
     },
     {
-      "id": "2128143694867886349",
-      "desk": "entertainment",
-      "line": "Netflix posts the official trailer for THE ONE PIECE, a new anime series based on the works of Eiichiro Oda and produced by WIT Studio. The post says it premieres in February 2027.",
-      "also": []
-    },
-    {
       "id": "2128202307942908195",
       "desk": "gaming",
       "line": "The account asha_shar posts a list of Xbox updates for game developers, including concept approval in 1 day for most titles, retail consoles working as devkits, and private playtests of up to 10K players with no certification. Who runs the account was not checked here.",
@@ -53,18 +42,6 @@
       "id": "2128188266805670181",
       "desk": "justice",
       "line": "The account of California Attorney General Rob Bonta says the state is suing Kalshi for running an illegal sports gambling platform. It says calling it a prediction market does not make it legal. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128160563935244558",
-      "desk": "internet",
-      "line": "IShowSpeedHQ, an account about the streamer IShowSpeed, says Speed announced his own sportswear brand, \"BALUN\", with a video recreating moments from 2021 to now. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128149441391759452",
-      "desk": "sports",
-      "line": "ESPN reporter Brian Windhorst says a book on LeBron James, \"The King James Bible\", comes out next April from HarperCollins, co-written with Joe Vardon. He says it covers things readers will not know or have forgotten.",
       "also": []
     },
     {
@@ -261,6 +238,18 @@
       "id": "2128510568843653597",
       "desk": "politics",
       "line": "Aaron Rupar posts a 42-second clip of Sen. Thom Tillis moving to subpoena Commerce Secretary Howard Lutnick, citing Lutnick's own post that he is in an \"LFG mood\". A story on this is on the site."
+    },
+    {
+      "id": "2128583878197555303",
+      "desk": "ai",
+      "line": "RT, a Russian state-funded outlet, posts a 66-second video and says Alex Jones made an AI called Nora end a call after one minute. The capture does not describe the video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128549840795869368",
+      "desk": "internet",
+      "line": "The account ishowspeedsui, named Speed, posts a 58-second video that says \"Back for more\" and \"THE ASIA TOUR\", live 12/7. Whether it is the streamer's own account was not checked here.",
+      "also": []
     }
   ]
 }

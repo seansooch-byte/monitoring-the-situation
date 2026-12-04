@@ -10152,3 +10152,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped one id; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T04:30Z
+- Captures read: 0401Z on 12-04 (103 posts). Last read: 0401Z.
+- X's check: 0401Z 103 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and the withheld ids unchanged. The build still warns about older stories citing missing or withheld posts (2117537320392130634, 2119523308580511928, 2116569280900706479).
+- Pulse: 40 items (2 new, 4 dropped). In: RT's Alex Jones and Nora AI video (ai; I could not see the video), the ishowspeedsui Asia tour post (internet). Out: Sawyer Merritt, Netflix's One Piece trailer, IShowSpeedHQ and Windhorst's LeBron book post (all past 36 hours). The build holds two posts off the front page (elonmusk 2).
+- Added: none. Updated: none (pulse pass).
+- Left out: Asmongold clip (health claims about a named private person); Burn Nor Blaze trailer (pre-registration promotion); Dexerto's Modern Warfare 4 post (account already holds a place); DiscussingFilm Iron Man copy (the origin is on the pulse); Ilhan Omar reply and 0902Yuki2000 clip (point unclear); Selena Grande and Dallas iPad posts (private individuals).
+- Requests: none filed or removed; watch list -4 +2; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
