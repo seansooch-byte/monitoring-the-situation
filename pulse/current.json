@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T15:35:00Z",
-  "capture": "2026-12-04T1506Z",
+  "updated_at": "2026-12-04T16:35:00Z",
+  "capture": "2026-12-04T1607Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -245,15 +245,15 @@
       "also": []
     },
     {
-      "id": "2128334226156097773",
-      "desk": "sports",
-      "line": "The NBA's account says Luka recorded the first 40-point triple-double of the season for the Lakers in a win: 45 points, 12 rebounds, 11 assists. It says this ties him with Shaq at 26 for fourth-most 40-point games in Lakers history.",
-      "also": []
-    },
-    {
       "id": "2128580105966690675",
       "desk": "entertainment",
       "line": "Marvel Studios' account says there will be a special look at Avengers: Doomsday during Monday Night Football on ESPN, and that the film arrives in theaters December 18. The post carries a video.",
+      "also": []
+    },
+    {
+      "id": "2128844146752299366",
+      "desk": "entertainment",
+      "line": "DiscussingFilm, a film news account, posts the first clip from the movie Avengers: Doomsday and says it opens in theaters on December 18.",
       "also": []
     }
   ]

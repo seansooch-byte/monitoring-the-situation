@@ -2,22 +2,22 @@
   "schema": "mts.moment/1",
   "id": "2026-12-04-sarov-nuclear-center-fire-five-dead",
   "title": "Five killed in fire at Russia's main nuclear weapons center in Sarov",
-  "dek": "Russian officials say it was a fire at a non-nuclear site with no radiation risk. Ukrainian drones hit the same region that morning, and officials in Sarov say the two are not linked.",
+  "dek": "Russian officials say a powder charge went off at a conventional ammunition site, with no radiation risk. Ukrainian drones hit the same region that morning, and officials in Sarov say the two are not linked.",
   "desks": ["world", "defense"],
   "standing": "developing",
   "started_at": "2026-12-04T09:08:56Z",
-  "updated_at": "2026-12-04T11:45:00Z",
+  "updated_at": "2026-12-04T16:30:00Z",
   "what": [
     "On the morning of Friday 4 December 2026, Russian officials said five people died in a fire at the Russian Federal Nuclear Center, known as RFNC-VNIIEF, in the closed city of Sarov. Sarov is about 400 km east of Moscow, in the Nizhny Novgorod region. The center is Russia's largest nuclear weapons research site (Euronews; Meduza).",
     "The Emergencies Ministry said the fire was at an industrial site used for non-nuclear manufacturing and did not affect sites holding fissile material. The center itself posted on VKontakte that there was no threat to installations with fissile material, and no danger to people or the environment. Meduza reports that radiation levels were normal (Meduza; Euronews).",
     "The same morning, Governor Gleb Nikitin said Ukrainian drones had attacked the region. Meduza quotes him as saying more than 80 drones were involved and does not say what they hit. Euronews reports that authorities in Sarov told the Telegram channel Ostorozhno Novosti the fire was not connected to the drone attack and that they did not plan to declare a state of emergency.",
-    "I could not find what caused the fire, what work was under way, or the names of the dead. One post says other employees were injured. The two news reports I read do not mention injuries, so I have not stated that as fact. What is said above about the cause rests on Russian officials, and I found no independent confirmation."
+    "The center later said, as quoted by Euronews and NBC News, that a powder charge detonated spontaneously at a production site making conventional ammunition. Euronews reports that all five dead worked at an experimental assembly site. NBC News quotes Rosatom saying there were no environmental or radiation consequences. I could not find the names of the dead. One post says other employees were injured. The news reports I read do not mention injuries, so I have not stated that as fact. The cause rests on Russian officials, and I found no independent confirmation."
   ],
   "why": "Sarov built the first Soviet atomic bomb, so any deadly accident there draws attention. It came on the same morning as a large Ukrainian drone attack on the region, which leaves readers asking whether the two are linked.",
   "worlds": [
     {
       "name": "Russian officials, as relayed",
-      "sees": "A fire at a non-nuclear production site during scheduled work. Five dead, no threat to fissile material, the public or the environment. The drone attack in the region is a separate matter.",
+      "sees": "A powder charge went off at a conventional ammunition site. Five dead, no threat to fissile material, the public or the environment. The drone attack in the region is a separate matter.",
       "post": "2128778570700878158"
     },
     {
@@ -26,14 +26,18 @@
       "post": "2128782699913449703"
     }
   ],
-  "common": "Established by reports of official statements: five people died in a fire at the Sarov center on 4 December, and Ukrainian drones attacked the Nizhny Novgorod region that morning. Not established: the cause of the fire, whether it was linked to the drones, and any injuries. The officials say there was no nuclear release and no link to the drones, and no outside source I found confirms or contradicts either claim. The post that asks about a nuclear turn in the war cites no report that the site was targeted, and it repeats the official line that the fire did not reach fissile material.",
-  "next": "A statement from Rosatom or the Emergencies Ministry on the cause, the names of the dead, and any account of what the drones hit in the region.",
+  "common": "Established by reports of official statements: five people died in a fire at the Sarov center on 4 December, and Ukrainian drones attacked the Nizhny Novgorod region that morning. Not established: the cause beyond the center's own statement, whether it was linked to the drones, and any injuries. The officials say there was no nuclear release and no link to the drones, and no outside source I found confirms or contradicts either claim. The post that asks about a nuclear turn in the war cites no report that the site was targeted, and it repeats the official line that the fire did not reach fissile material.",
+  "next": "The names of the dead, any inquiry into the cause, and any account of what the drones hit in the region.",
+  "corrections": [
+    { "at": "2026-12-04T16:30:00Z", "text": "The first version said the cause was unknown. The center has since said a powder charge detonated at a conventional ammunition site, and the text now says so." }
+  ],
   "posts": [
     { "id": "2128778570700878158", "role": "origin" },
     { "id": "2128782699913449703", "role": "voice" }
   ],
   "sources": [
     { "label": "Meduza: Five killed in fire at Russia's largest nuclear weapons center", "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center" },
-    { "label": "Euronews: Fire kills five at Russia's main nuclear weapons research centre", "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff" }
+    { "label": "Euronews: Fire kills five at Russia's main nuclear weapons research centre", "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff" },
+    { "label": "NBC News: Incident at Russian nuclear research center in Sarov kills 5", "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771" }
   ]
 }

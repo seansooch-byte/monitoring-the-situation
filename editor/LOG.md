@@ -10262,3 +10262,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; three new pulse posts added to the watch list; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T16:40Z
+- Captures read: 1607Z. Last read: 1607Z.
+- X's check: 1607Z 64 confirmed, 0 missing, 0 mismatched, 0 withheld. The story check still lists older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new.
+- Pulse: 41 items (1 new, 1 dropped). New: DiscussingFilm's first clip from Avengers: Doomsday (entertainment). Dropped at 36 hours: the NBA's Luka post. The build holds back two Musk posts under the one-account rule.
+- Added: 2026-12-03-aikman-leaving-espn-after-super-bowl (sports). Updated: 2026-12-04-sarov-nuclear-center-fire-five-dead (the centre says a powder charge detonated at a conventional ammunition site; correction added). Checked, unchanged: 2026-12-03-nidal-hasan-execution-moved-saturday (still Saturday 5 December; Supreme Court request pending in what I found).
+- Left out: the Epstein files bill post (my search found only the November 2025 law, so the "new bill" claim is unconfirmed); the $1 trillion stock drop (no source found); Trump on California and the CNN Border Patrol video analysis (not researched); the Haiti operation (searches thin). Web search returned mostly older items for same-day news, so other developing stories were not re-checked this pass.
+- Requests: none filed or removed; Avengers clip added to the watch list; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: web search is weak on same-day news; that limited this pass.

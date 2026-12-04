@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-03-aikman-leaving-espn-after-super-bowl",
+  "title": "Troy Aikman will leave ESPN's Monday Night Football after this season, his agent says",
+  "dek": "Aikman had already said in October that he expected to be a free agent after the season. A report now says his agent has made it official.",
+  "desks": ["sports"],
+  "standing": "developing",
+  "started_at": "2026-12-03T21:56:50Z",
+  "updated_at": "2026-12-04T16:30:00Z",
+  "what": [
+    "On the evening of Thursday 3 December 2026, a sports news account posted that Troy Aikman will leave ESPN and the Monday Night Football booth after this season, when his contract expires, and that this is what his agent told Bloomberg. The post adds that his final game with play-by-play partner Joe Buck will be the Super Bowl. I could not open the Bloomberg report, so what the agent said rests on that post.",
+    "The move was already expected. On 15 October 2026, in a Dallas radio interview reported by Pro Football Talk, Aikman said: \"I'll broadcast through this season and I'll be a free agent at the end of the year and kind of see what happens.\" He did not address reports of tension with Buck, saying there is \"probably a time and a place for all that.\" Pro Football Talk reports that his ESPN and ABC agreement runs through Super Bowl LXI.",
+    "I found no statement from ESPN in the reporting I read, and no word on where Aikman may go next or who would replace him."
+  ],
+  "why": "Aikman and Buck have been ESPN's lead Monday Night Football pair since both left Fox, so the end of the pairing matters to football fans.",
+  "common": "Established: Aikman said in October that he would be a free agent after this season, and his contract ends after the Super Bowl. Not established here: the agent's statement to Bloomberg, which I could not read, and anything from ESPN.",
+  "next": "A statement from ESPN or from Aikman, and where he works next season.",
+  "posts": [
+    { "id": "2128609428924403893", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Pro Football Talk: Troy Aikman seems to confirm he'll be leaving ESPN", "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-seems-to-confirm-hell-be-leaving-espn" },
+    { "label": "CNBC: Joe Buck and Troy Aikman leave Fox to host ESPN's Monday Night Football", "url": "https://www.cnbc.com/2022/03/16/joe-buck-and-troy-aikman-leave-fox-to-host-espns-monday-night-football.html" }
+  ]
+}
