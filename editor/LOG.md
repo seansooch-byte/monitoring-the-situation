@@ -10292,3 +10292,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; Passan's post added to the watch list; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T19:15Z
+- Captures read: 1901Z. Last read: 1901Z.
+- X's check: 1901Z 94 confirmed, 0 missing, 1 mismatched, 0 withheld. The story check still lists older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new.
+- Pulse: 37 items (2 new, 1 dropped). New: Cloudflare's own post on moving its post-quantum deadline to 2027 (tech); CENTCOM on a second Iranian mine-laying drone struck (defense). Dropped at 36 hours: the Cloudflare CEO's post (tech). The build may hold back Musk posts under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Mike Pence on Jensen Huang (no context in the post); Saylor on Bitcoin and quantum (forward-looking claim); Dawgs247 on a college player's arrest (a named person on a driving charge); the WatcherGuru Trump Media loan post (CNBC claim not checked); the Hurts and Penix injury posts (small).
+- Requests: none filed or removed; the two new posts added to the watch list; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

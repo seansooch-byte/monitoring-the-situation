@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T18:20:33Z",
-  "capture": "2026-12-04T1806Z",
+  "updated_at": "2026-12-04T19:13:32Z",
+  "capture": "2026-12-04T1901Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -22,12 +22,6 @@
       "also": [
         "2128604474264432715"
       ]
-    },
-    {
-      "id": "2128381823898337691",
-      "desk": "tech",
-      "line": "Cloudflare CEO Matthew Prince says the best advice now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. He says the researchers have been responsible and there is time before any techniques are released, but \"this is no longer a drill\". Not checked here.",
-      "also": []
     },
     {
       "id": "2128429078667804813",
@@ -224,6 +218,18 @@
       "id": "2128741154808008924",
       "desk": "sports",
       "line": "ESPN baseball reporter Jeff Passan reports that the Major League Baseball Players Association will pay players $225,000 if they opt in to the union's stipend program. He says the union told them its war chest can last through the end of the 2028 season, citing sources. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128465067951665343",
+      "desk": "tech",
+      "line": "Cloudflare says it has moved its deadline to be fully post-quantum from 2029 to 2027, because AI-accelerated research has made the move more urgent. This is the company’s own account of its plan. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128912813565284526",
+      "desk": "defense",
+      "line": "U.S. Central Command says U.S. forces destroyed another Iranian sea drone trying to lay mines in the Strait of Hormuz on Dec. 3, after the Revolutionary Guard launched it, the second such thwarted threat this week. This is the military’s own account. Not checked here.",
       "also": []
     }
   ]
