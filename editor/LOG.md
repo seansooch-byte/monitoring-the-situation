@@ -10132,3 +10132,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list +1; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T02:40Z
+- Captures read: 0208Z on 12-04 (135 posts). Last read: 0208Z.
+- X's check: 0208Z 135 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and the withheld ids unchanged. The build still warns about older stories citing missing or withheld posts (2116569280900706479, 2117537320392130634, 2119523308580511928).
+- Pulse: 44 items (3 new, 4 dropped). In: Polymarket on China's microdrama removals (world), BNO News on the DoorDash statement (tech), Rupar's clip of Tillis moving to subpoena Lutnick (politics). Out: four items past 36 hours (BTS, Pope Leo, DEGEN NEWS, Rap/Spotify). The build holds three posts off the front page (elonmusk 2, watcherguru 1).
+- Added: 2026-12-03-senate-banking-lutnick-subpoena (politics). Updated: none.
+- Left out: Gündogan's FIFA letter (no report found); the DoorDash breach (search returned only the 2025 breach); Moscow's "UK annex" claim (no source found); Man City deduction and Lil Wayne collapse (single-source, a real person); Tesla Cybercab post (account already holds a place); Kalshi suit and Kushner lawsuit (not researched this pass).
+- Requests: none filed or removed; watch list +4; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Next story pass: Kalshi suit, Kushner v. Cole, Twitch CEO, Warsh jobs-numbers post.
