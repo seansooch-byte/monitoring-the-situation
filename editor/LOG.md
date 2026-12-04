@@ -10192,3 +10192,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list and plan unchanged.
 - Shipped: no, site unchanged.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-04T09:15Z
+- Captures read: 0806Z, 0901Z. Last read: 0901Z.
+- X's check: 0806Z 32 confirmed, 0 missing, 0 mismatched, 1 withheld. 0901Z 23 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatch and withheld ids unchanged. The build still warns about an older story citing a withheld post (2119523308580511928).
+- Pulse: 37 items (0 new, 4 dropped). Out, all past 36 hours: 2128202307942908195 (gaming), 2128210336519967103 (sports), 2128221340804985081 (offbeat), 2128225309434544330 (politics). No new post was both large enough and from an account without a place.
+- Added: none. Updated: none (pulse pass).
+- Left out: Fabrizio Romano's Nyoni contract post (Romano already holds a front-page place, same desk); CultureCrave Iron Man details (the game is already on the pulse); Houser publishing deal and Kane Parsons A24 deal (small); a 2024 Musk post (old content).
+- Requests: none filed or removed; watch list unchanged; plan rebuilt for 10Z.
+- Shipped: yes, pulse commit pushed to main; see report for the audit.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
