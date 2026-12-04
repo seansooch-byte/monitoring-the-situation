@@ -10272,3 +10272,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; Avengers clip added to the watch list; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: web search is weak on same-day news; that limited this pass.
+
+## 2026-12-04T17:40Z
+- Captures read: 1707Z. Last read: 1707Z.
+- X's check: 1707Z 96 confirmed, 0 missing, 0 mismatched, 0 withheld. The story check still lists older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new.
+- Pulse: 39 items (0 new, 2 dropped). Dropped at 36 hours: Shams Charania on the Jalen Green trade (sports) and Musk on upgrading cryptography (tech). The build holds back one Musk post under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Bendakit07's animal clip (no media description; I could not work out what it shows from the words); NoCntextGTA's GTA 6 clip (no description, source of the footage unclear); Tether's VisionPsy2 post (company claim, ai desk already has three). Offbeat has nothing to show this pass.
+- Requests: none filed or removed; watch list unchanged, so the plan for 17Z stands.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
