@@ -10503,3 +10503,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 10 ids (pulse and new story posts); plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. The Epstein story rests on outlets that disagree on the vote dates by a day; it says so.
+
+## 2026-12-05T22:22Z
+- Captures read: 2205Z (2102Z read by the 22:05Z entry). Last read: 2205Z.
+- X's check: 2205Z 119 confirmed, 1 missing (2129203185369952725, spideyb4lls), 1 mismatched (2129217902339617053, INI, text differs), 2 withheld (2129232273392160879 Geiger_Capital, 2129300972514206076 SouthieFromSTW1). None is on the pulse. The 1508Z mismatch (2129045846784442789) stands. `verify-posts --moments` not run (no story changed); the build lists the same four older withheld or missing story posts.
+- Pulse: 40 items (3 new, 3 dropped). Dropped at 36 hours: FilmUpdates on Hemsworth (entertainment), Musk's "Just ask Grok" era post 2128796425622552680 (tech), GBPolitcs (world). New: HYPEX on the Fortnite player record (gaming), Variety on Marlyne Barrett (entertainment), atrupar's RFK Jr measles clip (medicine, held off the front page as the account's second item). The build shows 38 on the front page and holds back the second SpaceX and atrupar posts. Next drops at 36 hours: the posts written near 13:00Z to 16:00Z on 4 December.
+- Added: none. Updated: none (pulse pass).
+- Left out: the San Diego police dog clip (2129150843001745434, a stabbing victim and suspect shown, claim unchecked); the New York subway death posts and the Brooklyn Bridge march (private person, minors); Musk's advertising post; context-free clips; the Fortnite Jonesy/Drake joke; Nate Silver and other AI posts beyond the desk's three. For the next story pass: the 16:55Z list stands; the Fortnite record could be checked against Epic.
+- Requests: none filed or removed; watch list gained 3 ids (172 now); plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

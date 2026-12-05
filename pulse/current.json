@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T21:58:00Z",
-  "capture": "2026-12-05T2102Z",
+  "updated_at": "2026-12-05T22:20:00Z",
+  "capture": "2026-12-05T2205Z",
   "items": [
-    {
-      "id": "2128796482962923613",
-      "desk": "entertainment",
-      "line": "Film Updates, a film news aggregator, says a man lunged at Chris Hemsworth on the red carpet of the Avengers: Doomsday event on the Gold Coast, and posts a 70-second video. Not checked here.",
-      "also": []
-    },
     {
       "id": "2128844146752299366",
       "desk": "entertainment",
@@ -64,12 +58,6 @@
       "also": [
         "2128996152158904401"
       ]
-    },
-    {
-      "id": "2128796425622552680",
-      "desk": "tech",
-      "line": "Elon Musk writes about the increased cryptography security vulnerability due to AI, saying there is no immediate risk to your bank account or cryptocurrency. The post gives no evidence. A published story here covers the agencies' post-quantum statement. Not checked here.",
-      "also": []
     },
     {
       "id": "2128846447642812588",
@@ -172,12 +160,6 @@
       "also": []
     },
     {
-      "id": "2128791449760129430",
-      "desk": "world",
-      "line": "GB Politics says a record 36.5 million Britons receive more in benefits than they pay in tax. The post names no source. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2129143881702765022",
       "desk": "world",
       "line": "Ukrainian President Volodymyr Zelenskyy says Russia launched 123 attack drones, 25 cruise missiles and ballistic missiles overnight, and that Ukraine shot down all the cruise missiles and most of the drones. He says four people were killed and Kyiv and Kaniv were hit. This is his own account. Not checked here.",
@@ -251,6 +233,24 @@
       "id": "2129296219973259428",
       "desk": "justice",
       "line": "The New York Post says Nidal Hasan, the former Army major convicted over the 2009 Fort Hood shooting, was executed by firing squad on Saturday. A story on this page covers the execution.",
+      "also": []
+    },
+    {
+      "id": "2129256392506937658",
+      "desk": "gaming",
+      "line": "HYPEX, a gaming news account, says Fortnite broke its all-time record with more than 16 million players online two hours before an in-game event, and posts two images. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129304826320167403",
+      "desk": "entertainment",
+      "line": "Variety reports that Marlyne Barrett, an actor on the NBC series Chicago Med, has died at 48. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129235751892127884",
+      "desk": "medicine",
+      "line": "The account atrupar posts a 32-second clip in which Robert F. Kennedy Jr. says the measles outbreak is global and began before he took office, that some of it is vaccine hesitancy, and that 80% of \"that drop\" took place under the Biden administration. These are his claims. Not checked here.",
       "also": []
     }
   ]
