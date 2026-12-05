@@ -10473,3 +10473,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse post; plan not rebuilt.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T18:20Z
+- Captures read: 1804Z (1703Z read by the previous pass). Last read: 1804Z.
+- X's check: 1804Z 151 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1508Z mismatch (2129045846784442789, not on the pulse) stands. `verify-posts --moments` was not run (no story changed); the build lists the same four older withheld or missing story posts.
+- Pulse: 38 items (0 new, 1 dropped). Dropped at 36 hours: the CultureCrave post on a second season of Dispatch (gaming). The build shows 36 on the front page and holds back the second Musk and SpaceX posts. Next drop: Jeff Passan on the MLBPA (sports), near 18:30Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: the DailyMail and Fox posts on the New York subway death (private person, minors); posts flagged private_individual; context-free clips; Musk's advertising post; the Warner Bros trailer post and other entertainment posts beyond the desk's three. For the next story pass: nothing new beyond the 16:55Z list. Samuel Luckhurst's larger Carrington post (2129194649621549374) is the account's biggest; the pulse still carries his other one.
+- Requests: none filed or removed; watch list already holds every pulse post; plan not rebuilt.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
