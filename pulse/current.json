@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T14:20:00Z",
-  "capture": "2026-12-05T1402Z",
+  "updated_at": "2026-12-05T15:25:00Z",
+  "capture": "2026-12-05T1508Z",
   "items": [
-    {
-      "id": "2128700555799495111",
-      "desk": "sports",
-      "line": "NFL reporter Adam Schefter says Rams outside linebacker Myles Garrett suffered a hamstring injury tonight.",
-      "also": []
-    },
     {
       "id": "2128786015443648686",
       "desk": "music",
@@ -242,8 +236,10 @@
     {
       "id": "2129188510510752009",
       "desk": "sports",
-      "line": "Samuel Luckhurst posts a 17-second video and says a coach is trying to leave Birch Road, the road in and out of Manchester United's Carrington training complex, but supporters are refusing to move. The post does not say why. Not checked here.",
-      "also": []
+      "line": "Samuel Luckhurst posts a 17-second video and says a coach is trying to leave Birch Road, by Manchester United's Carrington training ground, but supporters are refusing to move. It does not say why. United's own post says the kick-off is delayed. Not checked here.",
+      "also": [
+        "2129217214184358150"
+      ]
     }
   ]
 }

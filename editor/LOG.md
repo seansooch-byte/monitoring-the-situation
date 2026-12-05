@@ -10443,3 +10443,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T15:30Z
+- Captures read: 1508Z (1402Z read by the previous pass). Last read: 1508Z.
+- X's check: 1508Z 91 confirmed, 0 missing, 1 mismatched (2129045846784442789, TrumpDailyPosts, politics; not on the pulse), 0 withheld. `verify-posts --moments` was not run (no story changed); the story check still lists the same four older withheld or missing posts.
+- Pulse: 38 items (0 new, 1 dropped). Dropped at 36 hours: Adam Schefter on the Garrett injury (sports). The Manchester United statement on the delayed kick-off is attached in `also` to the Luckhurst Carrington item, and that line now says so. The build shows 37 on the front page and holds back the second Musk post.
+- Added: none. Updated: none (pulse pass).
+- Left out: the mismatched TrumpDailyPosts post; the Fortnite Infinite trailer and Estevao posts (desks full or small); MoistCr1TiKaL's post (rests on a dispute I could not read outside X); context-free clips; replies flagged private_individual. For the next story pass: the Manchester United Carrington protest and delayed Coventry kick-off (nothing outside X read here); the Poincare claim; the Arkham label; the Nidal Hasan execution posts (justice).
+- Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
