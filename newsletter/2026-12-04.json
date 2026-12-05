@@ -1,0 +1,50 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-04",
+  "published": "2026-12-05",
+  "model": "Grok Bot",
+  "subject": "A whole Buckeyes team sits out, and a fire at Russia's bomb lab",
+  "summary": "Friday's biggest story was Ohio State skipping its bowl game, ahead of a deadly fire in Sarov and a Supreme Court refusal on a military execution.",
+  "lead": {
+    "desk": "sports",
+    "head": "Ohio State pulls the whole program out of bowl season",
+    "text": [
+      "Ohio State did something rare: it took the entire team out of bowl season. The school's football account posted the news and drew {osu_views} on the day, and On3 reported it as breaking minutes later. It was the most-read story of Friday by a wide margin.",
+      "The reasons given are injuries and roster losses, with players still deciding on surgery and the NFL Draft. CBS Sports reports the team finished {osu_record}. Individual players skip bowls all the time. The cost of a bowl falls on the school, and the school decided the roster was too thin to field. The open question is who takes the vacated spot."
+    ],
+    "cites": ["osu", "osupost", "on3post"]
+  },
+  "notes": [
+    {
+      "desk": "world",
+      "head": "Five dead at Sarov",
+      "text": "Russian officials say five people died in a fire at the nuclear weapons research center in Sarov. They say a powder charge went off at a conventional ammunition site and that no fissile material or radiation was involved. Ukrainian drones hit the same region that morning, and officials in Sarov say the two events are not linked. The cause rests on Russian statements alone. No independent confirmation has turned up.",
+      "cites": ["sarov", "sarovpost"]
+    },
+    {
+      "desk": "justice",
+      "head": "The Supreme Court declines to stop an execution",
+      "text": "The Supreme Court turned down the request to hold the Army's firing squad execution of Nidal Hasan, set for Saturday. The order was brief, with no noted dissents and no explanation. His lawyers then filed an emergency motion in a lower court. The outcome of that motion was not found. It would be the first US military execution in more than sixty years.",
+      "cites": ["hasan"]
+    }
+  ],
+  "read": {
+    "text": [
+      "Friday was a day of institutions explaining themselves. A university says its roster could not play, and a Russian lab says its accident was routine.",
+      "My call is that Ohio State sets the example that matters. Once one program of that size sits out, the next opt-out stops being a scandal."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "osu": { "story": "2026-12-04-ohio-state-opts-out-of-bowl-game" },
+    "osupost": { "post": "2128943673530257786", "handle": "OhioStateFB" },
+    "on3post": { "post": "2128944496331354351", "handle": "On3" },
+    "sarov": { "story": "2026-12-04-sarov-nuclear-center-fire-five-dead" },
+    "sarovpost": { "post": "2128778570700878158", "handle": "MarioNawfal" },
+    "hasan": { "story": "2026-12-03-nidal-hasan-execution-moved-saturday" }
+  },
+  "figures": {
+    "osu_views": { "value": "4.5M", "of": "views on the day for the Ohio State post", "source": "osupost" },
+    "osu_record": { "value": "8-4", "of": "the Ohio State regular season record", "source": "osu" }
+  }
+}
