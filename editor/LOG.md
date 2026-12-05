@@ -10513,3 +10513,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids (172 now); plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T23:25Z
+- Captures read: 2306Z (2205Z read by the 22:22Z entry). Last read: 2306Z.
+- X's check: 2306Z 99 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z missing, mismatched and withheld posts and the 1508Z mismatch (2129045846784442789) stand; none is on the pulse. `verify-posts --moments` not run (no story changed); the build lists the same four older withheld or missing story posts.
+- Pulse: 41 items (1 new, 0 dropped). New: Kurrco's Drake in Fortnite clip (music; the post gives no description of the video). The build shows 39 on the front page and holds back the second SpaceX and atrupar posts. Next drop at 36 hours: Cointelegraph (business), near 01:00Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Brooklyn Bridge march post (private person, minors); Musk's advertising post; context-free clips; the Fox News peak-renaming post (politics already has five items).
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

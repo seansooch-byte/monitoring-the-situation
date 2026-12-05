@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T22:20:00Z",
-  "capture": "2026-12-05T2205Z",
+  "updated_at": "2026-12-05T23:25:00Z",
+  "capture": "2026-12-05T2306Z",
   "items": [
     {
       "id": "2128844146752299366",
@@ -251,6 +251,12 @@
       "id": "2129235751892127884",
       "desk": "medicine",
       "line": "The account atrupar posts a 32-second clip in which Robert F. Kennedy Jr. says the measles outbreak is global and began before he took office, that some of it is vaccine hesitancy, and that 80% of \"that drop\" took place under the Biden administration. These are his claims. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129292598212972944",
+      "desk": "music",
+      "line": "Kurrco, an account that reposts viral clips, posts a 67-second video captioned \"Drake ... live from Fortnite\". The post does not describe the video or say when it was filmed. Not checked here.",
       "also": []
     }
   ]
