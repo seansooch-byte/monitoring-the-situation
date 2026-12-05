@@ -10342,3 +10342,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; the two new posts added to the watch list; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T04:25Z
+- Captures read: 0408Z. Last read: 0408Z.
+- X's check: 0408Z 60 confirmed, 0 missing, 0 mismatched, 0 withheld. The story check still lists four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new. One test run that overlapped my other commands showed 1 failure; the rerun was 185 pass, 0 fail.
+- Pulse: 45 items (11 new, 2 dropped). New: NoCntextGTA, CultureCrave Dispatch S2 (gaming); SpiderVerse teaser (entertainment); Rupar on Trump and the Epstein bill, SecDuffy on John Wayne Airport (politics); Anthropic's loss-trend post (ai, with the company disclosure); Kobeissi jobs figures (markets); Cointelegraph on Trump Media's loan (business); HormuzLetter on the F-16 (defense); InsiderWire on the WHO cancer agency (medicine); MarioNawfal on the Sarov lab emergency (disaster). Dropped: Iron Man trailer (past 36 hours), PopBase Grindr (no longer readable). Acyn, Randolph, chrislarbsyou and Activision reach 36 hours within the hour.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk's advertising post (an advertisement); animal, microscope, powerlifter and bare-link clips (point unclear); the NYC subway death, Dani Daniels, Dawgs247 DUI, the bear case (private persons or minors); Lil Wayne, Sauce Walka, Man City, Alabama (unconfirmed or a named person's charge); the PopCrave Joseph Kahn quote (not needed). For the next story pass: the F-16 shootdown, the November jobs figure, the Trump Media loan and the Sarov emergency need research.
+- Requests: none filed or removed; 12 post ids added to the watch list; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
