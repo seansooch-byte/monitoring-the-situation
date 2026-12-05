@@ -10463,3 +10463,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; two post ids added to the watch list; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T17:12Z
+- Captures read: 1703Z (1603Z read by the previous pass). Last read: 1703Z.
+- X's check: 1703Z 110 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1508Z mismatch (2129045846784442789, not on the pulse) stands. `verify-posts --moments` was not run (no story changed); the build still lists the same four older withheld or missing story posts.
+- Pulse: 39 items (0 new, 0 dropped). Only the capture id and time were updated. The next drop is the CultureCrave Dispatch post, due near 17:50Z. The build shows 37 on the front page and holds back the second Musk and SpaceX posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk's post advertising X (an advertisement); context-free clips (TheBestqueenx, untamedearth99, NoCntextGTA, DrewDisneyClips, Yasmine_23S, TheProjectUnity, glitch_prod); the DailyMail post on a death in New York (private person, minors); posts flagged private_individual. For the next story pass: nothing new beyond the 16:55Z list.
+- Requests: none filed or removed; watch list already holds every pulse post; plan not rebuilt.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
