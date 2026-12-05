@@ -10413,3 +10413,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; six post ids added to the watch list; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T12:40Z
+- Captures read: 1202Z (1104Z read by the previous pass). Last read: 1202Z.
+- X's check: 1202Z 44 confirmed, 0 missing, 0 mismatched, 0 withheld. The earlier 0101Z missing and mismatched pair is in the grabber's record. `verify-posts --moments` was not run (no story changed); the story check still lists the same four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895).
+- Pulse: 38 items (3 new, 1 dropped). New: Zelenskyy on the overnight attack (world), Crypto Rover on the Arkham Satoshi-wallet label with Bull Theory's later Arkham statement in `also` (markets), the Asia Artist Awards red carpet video (music). Dropped at 36 hours: EricLDaugh (politics). Markets now has four items (the Satoshi item is fast-moving and newer).
+- Added: none. Updated: none (pulse pass).
+- Left out: the NBA Flagg and F1 practice posts (sports already full of larger posts); the Reuters Mangione, Channel 4 and Italy posts, the weather and Ukraine fundraising posts (small); the Zaporizhzhia strike post (Zelenskyy already holds a place; it names injured children); replies flagged private_individual; the 2024 Trump sanctions clip (old_content). For the next story pass: the Arkham mislabel (Arkham's own statement not read here); the Zaporizhzhia drone strike; the OpenAI Poincaré claim; the Cobb County tornado.
+- Requests: none filed or removed; four post ids added to the watch list; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

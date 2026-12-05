@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T11:45:00Z",
-  "capture": "2026-12-05T1104Z",
+  "updated_at": "2026-12-05T12:35:00Z",
+  "capture": "2026-12-05T1202Z",
   "items": [
     {
       "id": "2128700555799495111",
@@ -178,12 +178,6 @@
       "also": []
     },
     {
-      "id": "2128652012401365172",
-      "desk": "politics",
-      "line": "Eric Daugherty, a conservative commentator, says the US Senate voted 51-36 to advance a package of 103 Trump nominees, including US Attorneys, US Marshals and posts at Treasury, HHS and HUD. The vote is his account and has not been checked here.",
-      "also": []
-    },
-    {
       "id": "2129004266320736319",
       "desk": "markets",
       "line": "Watcher Guru, a crypto news account, says the crypto market recorded its fifth largest single-day liquidation event in history, with $3.65 billion liquidated in 24 hours. Not checked here.",
@@ -223,6 +217,26 @@
       "id": "2128791449760129430",
       "desk": "world",
       "line": "GB Politics says a record 36.5 million Britons receive more in benefits than they pay in tax. The post names no source. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129143881702765022",
+      "desk": "world",
+      "line": "Ukrainian President Volodymyr Zelenskyy says Russia launched 123 attack drones, 25 cruise missiles and ballistic missiles overnight, and that Ukraine shot down all the cruise missiles and most of the drones. He says four people were killed and Kyiv and Kaniv were hit. This is his own account. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129162628031500593",
+      "desk": "markets",
+      "line": "Crypto Rover, a crypto news account, says an Arkham-labelled Satoshi wallet moved 50 BTC for the first time since 2009. Bull Theory later says Arkham now calls hack claims misinformation and says the coins likely belong to an early miner. Not checked here.",
+      "also": [
+        "2129174513564914036"
+      ]
+    },
+    {
+      "id": "2129123778139668624",
+      "desk": "music",
+      "line": "A K-pop fan account posts a video of TZUYU and Sung Hanbin arriving on the red carpet of the 2026 Asia Artist Awards. The post says nothing more.",
       "also": []
     }
   ]
