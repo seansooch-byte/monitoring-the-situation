@@ -10362,3 +10362,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; two post ids added to the watch list; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: `verify-posts --moments` hung for over ten minutes; not fixed. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T06:20Z
+- Captures read: 0606Z. Last read: 0606Z.
+- X's check: 0606Z 30 confirmed, 0 missing, 0 mismatched, 0 withheld. The story check still lists the same four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new. `verify-posts --moments` was not run this pass (it hung last pass and no story changed).
+- Pulse: 41 items (1 new, 3 dropped). New: Watcher Guru on the crypto liquidation figure (markets, not checked). Dropped at 36 hours: ishowspeedsui (internet), NASAJPL (science), sentdefender on the F-16 (defense; CENTCOM and HormuzLetter stay).
+- Added: none. Updated: none (pulse pass).
+- Left out: the Garafolo post on the NFL review of a player's blood-clot treatment (not among the largest on sports, which has eight items); the visegrad24 subway post (private persons); other 0606Z crypto, Reuters and Variety posts (small).
+- Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

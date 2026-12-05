@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T05:10:00Z",
-  "capture": "2026-12-05T0500Z",
+  "updated_at": "2026-12-05T06:15:00Z",
+  "capture": "2026-12-05T0606Z",
   "items": [
     {
       "id": "2128587159221223631",
@@ -44,27 +44,9 @@
       "also": []
     },
     {
-      "id": "2128553841452838982",
-      "desk": "defense",
-      "line": "The account sentdefender says the U.S. Navy this week completed a first test of the future USS John F. Kennedy (CVN-79) powering Naval Station Norfolk, and ties it to a Pentagon push for bases to make their own power. These are the account's claims. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2128583878197555303",
       "desk": "ai",
       "line": "RT, a Russian state-funded outlet, posts a 66-second video and says Alex Jones made an AI called Nora end a call after one minute. The capture does not describe the video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128549840795869368",
-      "desk": "internet",
-      "line": "The account ishowspeedsui, named Speed, posts a 58-second video that says \"Back for more\" and \"THE ASIA TOUR\", live 12/7. Whether it is the streamer's own account was not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128546922038489308",
-      "desk": "science",
-      "line": "NASA JPL says the Europa Clipper spacecraft is approaching Earth for a gravity assist, using the planet as a slingshot on its way to Jupiter. It gives the closest approach as 3:14 p.m. ET.",
       "also": []
     },
     {
@@ -267,6 +249,12 @@
       "id": "2128652012401365172",
       "desk": "politics",
       "line": "Eric Daugherty, a conservative commentator, says the US Senate voted 51-36 to advance a package of 103 Trump nominees, including US Attorneys, US Marshals and posts at Treasury, HHS and HUD. The vote is his account and has not been checked here.",
+      "also": []
+    },
+    {
+      "id": "2129004266320736319",
+      "desk": "markets",
+      "line": "Watcher Guru, a crypto news account, says the crypto market recorded its fifth largest single-day liquidation event in history, with $3.65 billion liquidated in 24 hours. Not checked here.",
       "also": []
     }
   ]
