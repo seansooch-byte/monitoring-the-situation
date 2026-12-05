@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T13:20:00Z",
-  "capture": "2026-12-05T1303Z",
+  "updated_at": "2026-12-05T14:20:00Z",
+  "capture": "2026-12-05T1402Z",
   "items": [
     {
       "id": "2128700555799495111",
@@ -61,12 +61,6 @@
       "id": "2128902864689090592",
       "desk": "music",
       "line": "Singer Carly Rae Jepsen says her song “Run Away With Me” is in GTA 6 and that she tried the game last night and found it amazing. The post carries a 115-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128672205282435077",
-      "desk": "ai",
-      "line": "Alibaba’s Qwen account announces Qwen4-35B-A3B, an open-weight model under the Apache 2.0 licence with 35B total and 3B active parameters and a 1M-token context. It says the model beats a larger Qwen3.8 model. Not checked here.",
       "also": []
     },
     {
@@ -243,6 +237,12 @@
       "id": "2129123778139668624",
       "desk": "music",
       "line": "A K-pop fan account posts a video of TZUYU and Sung Hanbin arriving on the red carpet of the 2026 Asia Artist Awards. The post says nothing more.",
+      "also": []
+    },
+    {
+      "id": "2129188510510752009",
+      "desk": "sports",
+      "line": "Samuel Luckhurst posts a 17-second video and says a coach is trying to leave Birch Road, the road in and out of Manchester United's Carrington training complex, but supporters are refusing to move. The post does not say why. Not checked here.",
       "also": []
     }
   ]

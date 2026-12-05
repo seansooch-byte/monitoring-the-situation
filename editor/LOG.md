@@ -10433,3 +10433,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T14:20Z
+- Captures read: 1402Z (1303Z read by the previous pass). Last read: 1402Z.
+- X's check: 1402Z 146 confirmed, 0 missing, 0 mismatched, 1 withheld (2129064732053127446, the_jefferymead, politics; not on the pulse). `verify-posts --moments` was not run (no story changed); the story check still lists the same four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895).
+- Pulse: 39 items (1 new, 1 dropped). New: Samuel Luckhurst's video of United supporters blocking a coach at Carrington (sports; the line says only what the post says, the reason is not in it). Dropped at 36 hours: Alibaba Qwen (ai). The build shows 37 on the front page and holds back the second Musk and Schefter posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: the NYC mayor's post on the subway death (names a private person); the_jefferymead (withheld by X); Bitcoin under $42,000 (Watcher Guru, small and unconfirmed); context-free clips; Bill Gates and Economist posts (claims about a real person not confirmed outside X); other Carrington posts (copies of the one shown). For the next story pass: the Manchester United Carrington protest and the Coventry game (nothing outside X read here); the Poincaré claim; the Arkham label.
+- Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
