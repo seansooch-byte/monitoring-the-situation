@@ -10423,3 +10423,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; four post ids added to the watch list; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T13:20Z
+- Captures read: 1303Z (1202Z read by the previous pass). Last read: 1303Z.
+- X's check: 1303Z 90 confirmed, 0 missing, 0 mismatched, 0 withheld. `verify-posts --moments` was not run (no story changed); the story check still lists the same four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895).
+- Pulse: 39 items (1 new, 0 dropped). New: the neoldu Istanbul pothole post (offbeat, Turkish; the line says only what the post says). The build shows 37 on the front page and holds back the second Musk and Schefter posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk's X advertising post (an advertisement); context-free clips with no description (untamedearth99, TheProjectUnity, Yasmine_23S, TheBestqueenx, DrewDisneyClips, glitch_prod, aaa7ayo); the Daily Mail and Fox subway death posts and the Dani Daniels posts (private persons); OhioStateFB (link only; On3 already carries the news); the Fairfield-Manhattan brawl and Alabama bowl posts (sports already full); the Warner Bros trailer ad.
+- Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
