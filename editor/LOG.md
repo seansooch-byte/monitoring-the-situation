@@ -10302,3 +10302,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; the two new posts added to the watch list; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T00:20Z
+- Captures read: 2007Z, 2108Z, 2205Z, 2300Z, 0007Z (the 20Z to 23Z passes failed on the session limit, so none was read since 1901Z). Last read: 0007Z.
+- X's check: 0007Z 57 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs this day: 1806Z, 1901Z and 2007Z each 1 mismatched, 2007Z also 1 withheld; no new missing. The story check still lists older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new.
+- Pulse: 38 items (5 new, 4 dropped). New: a16z on time spent on X (internet; the line says X is owned by xAI), Josh Hart's apology (internet), On3 on Ohio State's bowl opt-out (sports), Carly Rae Jepsen on GTA 6 (music), Alibaba Qwen4-35B-A3B (ai). Dropped at 36 hours: Cloudflare's post-quantum post (tech), Gundogan's open letter (sports), Romano on Pochettino (sports), Watcher Guru's Bitcoin post (markets). Bitcoin has since fallen much further (posts from 21:30Z to 23:40Z put it near $42,000); a markets item for that is for the next pass or a story.
+- Added: none. Updated: none (pulse pass).
+- Left out: Sauce Walka's federal charges (XXL; a named person and a charge I could not confirm outside X); the Brooklyn chef's death (a private person); the Nvidia delayed-filing and Huang clearance posts (single source, unchecked); the P=BQP posts (unchecked claim); Musk's advertising post (an advertisement) and his Singularity post (point unclear); DrewDisneyClips, GLITCH and Spider-Verse posts (no words or description); the Lil Wayne collapse post (fan-account claim about a person, unchecked).
+- Requests: none filed or removed; the five new posts added to the watch list; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

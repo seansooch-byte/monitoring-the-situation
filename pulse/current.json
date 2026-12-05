@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-04T19:13:32Z",
-  "capture": "2026-12-04T1901Z",
+  "updated_at": "2026-12-05T00:17:09Z",
+  "capture": "2026-12-05T0007Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -22,18 +22,6 @@
       "also": [
         "2128604474264432715"
       ]
-    },
-    {
-      "id": "2128429078667804813",
-      "desk": "markets",
-      "line": "Watcher Guru, a markets news account, says Bitcoin has fallen under $53,000 and that $400 million of crypto longs were liquidated in 30 minutes. The figures are the account's own. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128410912944169103",
-      "desk": "sports",
-      "line": "Fabrizio Romano quotes Mauricio Pochettino on why Cunha and Mbeumo are out of the starting lineup: after two weeks of assessing players, he says, the club decided they should start from the bench.",
-      "also": []
     },
     {
       "id": "2128503923027669031",
@@ -68,15 +56,6 @@
       "desk": "business",
       "line": "Marc Randolph, who says he is a co-founder and the first CEO of Netflix, invites questions with \"Ask me anything.\" Not checked here.",
       "also": []
-    },
-    {
-      "id": "2128409187755446634",
-      "desk": "sports",
-      "line": "Footballer Ilkay Gündogan posts an open letter to the FIFA President and Council, which he says he writes as a former and active player on behalf of the players who signed it. The part captured here does not say what it asks for. Not checked here.",
-      "also": [
-        "2128409531180867911",
-        "2128409700693643390"
-      ]
     },
     {
       "id": "2128598653665157260",
@@ -221,15 +200,39 @@
       "also": []
     },
     {
-      "id": "2128465067951665343",
-      "desk": "tech",
-      "line": "Cloudflare says it has moved its deadline to be fully post-quantum from 2029 to 2027, because AI-accelerated research has made the move more urgent. This is the company’s own account of its plan. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2128912813565284526",
       "desk": "defense",
       "line": "U.S. Central Command says U.S. forces destroyed another Iranian sea drone trying to lay mines in the Strait of Hormuz on Dec. 3, after the Revolutionary Guard launched it, the second such thwarted threat this week. This is the military’s own account. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128909705645101132",
+      "desk": "internet",
+      "line": "The account a16z says time spent per user on X is up nearly 40% since January in the US, while Instagram, YouTube and TikTok are about flat. The post carries a chart. Not checked here. X is owned by xAI, which makes Grok, the model that gathers this page’s posts.",
+      "also": []
+    },
+    {
+      "id": "2128942274625065161",
+      "desk": "internet",
+      "line": "Josh Hart posts an apology to his wife and to Black women for something he said on a podcast, saying it reinforced a stereotype. The post does not repeat what he said.",
+      "also": []
+    },
+    {
+      "id": "2128944496331354351",
+      "desk": "sports",
+      "line": "The sports account On3 says Ohio State is opting out of its bowl game and that the school announced it.",
+      "also": []
+    },
+    {
+      "id": "2128902864689090592",
+      "desk": "music",
+      "line": "Singer Carly Rae Jepsen says her song “Run Away With Me” is in GTA 6 and that she tried the game last night and found it amazing. The post carries a 115-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128672205282435077",
+      "desk": "ai",
+      "line": "Alibaba’s Qwen account announces Qwen4-35B-A3B, an open-weight model under the Apache 2.0 licence with 35B total and 3B active parameters and a 1M-token context. It says the model beats a larger Qwen3.8 model. Not checked here.",
       "also": []
     }
   ]
