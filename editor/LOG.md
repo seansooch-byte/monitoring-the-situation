@@ -10483,3 +10483,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse post; plan not rebuilt.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T20:15Z
+- Captures read: 1904Z, 2004Z (1804Z read by the 18:20Z entry; the 19:22Z pass changed the pulse but left no log entry). Last read: 2004Z.
+- X's check: 2004Z 65 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1508Z mismatch (2129045846784442789, not on the pulse) stands. `verify-posts --moments` not run (no story changed); the build lists the same four older withheld or missing story posts.
+- Pulse: 36 items (0 new, 1 dropped). Dropped at 36 hours: MarioNawfal on the Russian nuclear lab (disaster). The build shows 34 on the front page and holds back the second Musk and SpaceX posts. Next drop: btsdaily77 (music), near 20:55Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk's advertising post; context-free clips; the DailyMail and other posts on the New York subway death (private person, minors); posts flagged private_individual; ManUtd's own statement on the delayed kick-off is a candidate if sports opens a place. For the next story pass: the 16:55Z list stands.
+- Requests: none filed or removed; watch list already holds every pulse post; plan rebuilt for 21Z.
+- Shipped: yes, commit eca0e509, live audit clean (log added in a follow-up commit).
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
