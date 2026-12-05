@@ -10402,3 +10402,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T11:45Z
+- Captures read: 1104Z (1002Z read by the previous pass). Last read: 1104Z.
+- X's check: 1104Z 22 confirmed, 0 missing, 0 mismatched, 0 withheld. The story check still lists the same four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895). `verify-posts --moments` hung again (over two minutes) and was not completed; the cited posts of the new stories are `ok` in the ledger and the build passed.
+- Pulse: 36 items (0 new, 2 dropped). Dropped: RapSheet (36 hours, sports), sciencegirl (about 36 hours, science). The build shows 34 on the front page and holds back the second Schefter and Musk posts.
+- Added: 2026-12-04-waltz-named-white-house-press-secretary (politics), 2026-12-04-us-f-16-down-near-hormuz-conflicting-accounts (defense). Updated: 2026-12-03-nidal-hasan-execution-moved-saturday (Kansas court denied the habeas petition, per HUM News; execution still set for 19:00 UTC).
+- Left out: the Fujian tunnel fire (not researched this pass); the Dexerto cruise post (private_individual); Dani Daniels, NYC subway death, Sauce Walka (private persons or unconfirmed charges); link-only and unclear clips.
+- Not re-checked this pass: Sarov fire, Lutnick subpoena and the other developing stories; the next story pass should. Secondary outlets disagree on the weekday of the Waltz announcement; the story uses the White House post time, 04:22Z on 5 December (late Friday Eastern).
+- Requests: none filed or removed; six post ids added to the watch list; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

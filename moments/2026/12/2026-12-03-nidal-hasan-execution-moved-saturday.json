@@ -9,17 +9,17 @@
   ],
   "standing": "developing",
   "started_at": "2026-12-03T02:45:01Z",
-  "updated_at": "2026-12-05T02:30:00Z",
+  "updated_at": "2026-12-05T11:45:00Z",
   "what": [
     "Nidal Hasan, a former Army major, was found guilty on all 42 counts on 23 August 2013 for the 2009 attack at Fort Hood, Texas, and was sentenced to death five days later. The Army says the Supreme Court denied his request for review on 31 March 2025. It says President Trump approved the death sentence on 2 October 2026 and that the Acting Secretary of the Army, Adam Telle, directed the execution on 6 October, by firing squad at Fort Hood on 3 December at 1 p.m. Central.",
     "Reuters reports that a federal appeals court allowed the military to go ahead, reversing a lower court decision from earlier in the week. Al Jazeera and the San Antonio Report describe the sequence this way: District Judge Anthony Mattivi stayed the execution so Hasan could file a habeas corpus petition, with a deadline of 1 June 2027. The 10th Circuit then lifted the stay. Al Jazeera quotes it saying the lower court \"committed legal error\" and that Hasan \"has not made a strong showing that he is likely to succeed on the merits of his two intended claims.\" The outlets I read disagree on which weekday each ruling came, so I give no dates for them.",
     "The Army Secretary's account then posted that, because of court proceedings and to allow survivors and family witnesses to travel, the execution will now take place on Saturday, 5 December 2026 at 1 p.m. Central. Fox News posted the same date and the Army order. I did not find the order itself on an Army page, so the new date rests on those posts and on press reports.",
     "Hasan's lawyers, with the ACLU, filed an emergency request with the Supreme Court asking it to hold the execution until he can file his habeas petition. Al Jazeera quotes ACLU Deputy Director Anna Arceneaux calling the appeals ruling \"unprecedented.\" Reports say he plans to argue that Trump and Defense Secretary Pete Hegseth overstepped the Army Secretary's authority by their part in setting the execution.",
-    "Latin Times reports that on Friday 4 December the Supreme Court declined the stay request in a brief order, with no noted dissents and no explanation. It reports that Hasan was flown from Fort Leavenworth, Kansas, and arrived at Fort Hood around 12:30 p.m. Friday. It says his lawyers then filed an emergency motion in federal district court seeking to block the execution. I could not find the outcome of that motion. The execution is set for 1 p.m. Central on Saturday 5 December.",
+    "Latin Times reports that on Friday 4 December the Supreme Court declined the stay request in a brief order, with no noted dissents and no explanation. It reports that Hasan was flown from Fort Leavenworth, Kansas, and arrived at Fort Hood around 12:30 p.m. Friday. It says his lawyers then filed an emergency motion in federal district court seeking to block the execution. HUM News reports that on Saturday 5 December the Kansas federal court denied Hasan's last-minute habeas petition. It gives no reasons and says it was not clear whether his lawyers would appeal again. A second report says the defence asked for leave to amend the petition and for until 1 June 2027 to file a revised one. I found no word from the Army or a court order on a page I could open. The execution is set for 1 p.m. Central on Saturday 5 December, which is 19:00 UTC.",
     "Reports describe it as the first US military execution since 1961 and the first by firing squad since 1945. I did not check that against a primary record."
   ],
   "why": "A military execution has not happened in generations, so each step in the courts is news. The date has moved once already, which sends readers back to check what is current.",
-  "next": "The district court's answer to the emergency motion, and whether the execution takes place on Saturday, 5 December at 1 p.m. Central.",
+  "next": "Whether any further emergency appeal is filed, and whether the execution takes place on Saturday, 5 December at 1 p.m. Central.",
   "posts": [
     {
       "id": "2128319567034216687",
@@ -54,12 +54,24 @@
     {
       "label": "Latin Times: Supreme Court clears the way for Nidal Hasan's scheduled execution",
       "url": "https://www.latintimes.com/supreme-court-nidal-hasan-execution-fort-hood-602272"
+    },
+    {
+      "label": "HUM News: Kansas court denies Fort Hood shooter's last-minute petition ahead of execution",
+      "url": "https://www.humenglish.com/news/1000232/kansas-court-denies-fort-hood-shooters-last-minute-petition-ahead-of-execution"
+    },
+    {
+      "label": "Total News: Hasan's lawyers file new request to delay execution after Supreme Court denial",
+      "url": "https://totalnews.com/nidal-hasans-lawyers-file-new-request-to-delay-kansas-execution-after-supreme-court-denial/"
     }
   ],
   "corrections": [
     {
       "at": "2026-12-05T02:30:00Z",
       "text": "Added that the Supreme Court declined the stay request on 4 December and that Hasan was moved to Fort Hood. The earlier text said no Supreme Court ruling could be found."
+    },
+    {
+      "at": "2026-12-05T11:45:00Z",
+      "text": "Added a report that the Kansas federal court denied Hasan's habeas petition on 5 December. The earlier text said the outcome of the emergency motion was not found."
     }
   ]
 }

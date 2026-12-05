@@ -1,0 +1,62 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-04-us-f-16-down-near-hormuz-conflicting-accounts",
+  "title": "A US F-16 went down near the Strait of Hormuz, and Iran and US officials give different causes",
+  "dek": "The pilot was rescued. US Central Command says the cause is under investigation, while Iranian and American accounts point different ways.",
+  "desks": [
+    "defense"
+  ],
+  "standing": "disputed",
+  "started_at": "2026-12-04T23:15:05Z",
+  "updated_at": "2026-12-05T11:45:00Z",
+  "what": [
+    "On Friday 4 December, a US Air Force F-16 went down near the Strait of Hormuz. US Central Command (CENTCOM) says its forces rescued the pilot the same day after an emergency ejection near the coast of Oman. It says the exact cause of the incident is under investigation and the pilot is in good condition.",
+    "The HormuzLetter account posted that night that US officials told The Washington Post that Iran shot the jet down with a surface-to-air missile, and that an unmanned naval vessel and several aircraft rescued the pilot. I did not open the Washington Post report. Those details rest on that post.",
+    "Iran's semi-official Mehr news agency first reported that Iranian air defences had shot the jet down. On Saturday 5 December, Reuters reports, Iran's military headquarters (Khatam al-Anbiya) said instead that the jet was mistakenly shot down by another US F-16, citing data from Iran's air defence systems and an operational error by CENTCOM. Reuters reports that Mehr then withdrew its earlier report as inaccurate. Reuters says CENTCOM did not immediately answer a request for comment on the friendly-fire claim.",
+    "No independent confirmation of either cause has been reported. Neither the Iranian claim nor the unnamed US officials' account can be checked here."
+  ],
+  "why": "Who or what brought the jet down bears on a war that is already under way, and the accounts changed within a day. Each side's claim is also a claim about its own air defences.",
+  "worlds": [
+    {
+      "name": "Posts citing US officials",
+      "sees": "US officials told The Washington Post that an Iranian surface-to-air missile hit the jet.",
+      "post": "2129001551725465742"
+    },
+    {
+      "name": "Iran's military",
+      "sees": "Iran did not down the jet. Its air defence data show the crash was caused by a US error, a shot from another American F-16.",
+      "post": "2129133675551842730"
+    },
+    {
+      "name": "US Central Command",
+      "sees": "A pilot was rescued after an ejection, and the cause is not known yet.",
+      "post": "2129056897227743381"
+    }
+  ],
+  "common": "Established by CENTCOM: an F-16 pilot ejected near the coast of Oman on 4 December and was rescued in good condition. Not established: the cause. US officials' missile account is relayed through posts, Iran's friendly-fire claim comes from its own military and has not been confirmed, and CENTCOM says the cause is under investigation. Mehr's first report that Iran downed the jet was withdrawn by Mehr itself.",
+  "next": "CENTCOM's investigation, and any US reply to Iran's friendly-fire claim.",
+  "posts": [
+    {
+      "id": "2129001551725465742",
+      "role": "voice"
+    },
+    {
+      "id": "2129056897227743381",
+      "role": "official"
+    },
+    {
+      "id": "2129133675551842730",
+      "role": "voice"
+    },
+    {
+      "id": "2129143799179882545",
+      "role": "correction"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters, via Yahoo: Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+      "url": "https://www.yahoo.com/news/articles/irans-military-blames-friendly-fire-091011728.html"
+    }
+  ]
+}
