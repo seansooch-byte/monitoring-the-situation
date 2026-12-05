@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T02:30:00Z",
-  "capture": "2026-12-05T0203Z",
+  "updated_at": "2026-12-05T03:08:00Z",
+  "capture": "2026-12-05T0300Z",
   "items": [
-    {
-      "id": "2128508504067436763",
-      "desk": "ai",
-      "line": "MiniMax's official account announces MiniMax M4, a model it says has 2.74T parameters, 66B active and a 1M context, with open weights to follow. These are the company's own claims. Not checked here.",
-      "also": []
-    },
     {
       "id": "2128519447258513805",
       "desk": "gaming",
@@ -22,20 +16,6 @@
       "also": [
         "2128604474264432715"
       ]
-    },
-    {
-      "id": "2128503923027669031",
-      "desk": "politics",
-      "line": "New York City Mayor Zohran Mamdani posts a video welcoming what he calls a new era of film production in the city. DiscussingFilm lists what it says are the new measures: a $3 million grant for indie filmmakers, free indie theater tickets and a simpler permit system. Not checked here.",
-      "also": [
-        "2128511435114217641"
-      ]
-    },
-    {
-      "id": "2128507514912407674",
-      "desk": "ai",
-      "line": "The official Claude account announces that Claude is now on Apple Watch, with voice conversations from the wrist, on all plans after an update of the iPhone app. Claude is made by Anthropic, which makes the model writing this page.",
-      "also": []
     },
     {
       "id": "2128595112259445027",
@@ -120,12 +100,6 @@
       "desk": "music",
       "also": [],
       "line": "A BTS fan account quotes Jin saying that Taehyung and Jungkook asked permission before throwing the company's Wootteo plush to fans, and that the one he took on stage belonged to the company. Not checked here."
-    },
-    {
-      "id": "2128505064499368052",
-      "desk": "entertainment",
-      "also": [],
-      "line": "Comedian Gianmarco Soresi posts a clip and says a heckler interrupted the taping of his Netflix special. The capture does not describe the video."
     },
     {
       "id": "2128609428924403893",
@@ -235,6 +209,18 @@
       "id": "2128796425622552680",
       "desk": "tech",
       "line": "Elon Musk writes about the increased cryptography security vulnerability due to AI, saying there is no immediate risk to your bank account or cryptocurrency. The post gives no evidence. A published story here covers the agencies' post-quantum statement. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128846447642812588",
+      "desk": "markets",
+      "line": "Michael Saylor writes that he expects Bitcoin to phase out vulnerable signatures, protect legitimate owners’ ability to spend, and keep lost coins out of circulation. It is his expectation, not an announcement. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128556869681840417",
+      "desk": "politics",
+      "line": "Mark Valorian posts a 50-second clip and says that, at the end, a staffer whispers “its Ali BABA” to Sen. Elizabeth Warren after she mispronounced it three times. The post gives no date or setting for the clip. Not checked here.",
       "also": []
     }
   ]

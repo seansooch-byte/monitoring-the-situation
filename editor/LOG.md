@@ -10332,3 +10332,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the Musk post and the Ohio State post; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T03:15Z
+- Captures read: 0300Z. Last read: 0300Z.
+- X's check: 0300Z 88 confirmed, 0 missing, 0 mismatched, 0 withheld. The story check still lists four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new.
+- Pulse: 36 items (2 new, 4 dropped). New: Michael Saylor on Bitcoin and quantum signatures (markets), Mark Valorian's clip of Sen. Warren (politics). Dropped at 36 hours: MiniMax (ai), Mamdani (politics), Claude on Apple Watch (ai), Soresi (entertainment). The build may hold back Musk posts under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk's advertising post (an advertisement); DrewDisneyClips, GLITCH, Spider-Verse and the Warner Bros "Panic Carefully" post (no words or description of the film); animal, GTA, microscope and powerlifter clips (no description, point unclear); Josh Hart podcast clip (his apology is on the pulse); Sauce Walka, Lil Wayne, the subway death, the Man City deduction (unconfirmed, a named person's charge, or private persons).
+- Requests: none filed or removed; the two new posts added to the watch list; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
