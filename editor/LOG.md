@@ -10382,3 +10382,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; five post ids added to the watch list; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T08:10Z
+- Captures read: 0759Z. Last read: 0759Z.
+- X's check: 0759Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld. The story check still lists the same four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895). `verify-posts --moments` was not run (it hung earlier and no story changed).
+- Pulse: 42 items (0 new, 3 dropped). Dropped at 36 hours: MarvelStudios (entertainment), RT_com (ai), Twitch (internet). The build shows 40 on the front page and holds back the second Schefter and Musk posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new from 0759Z was among the largest on its desk (the largest new posts were two Musk posts, the Tesla robotaxi clip, and small Reuters, crypto and F-16 posts).
+- Requests: none filed or removed; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

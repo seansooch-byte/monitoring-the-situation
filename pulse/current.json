@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T07:35:00Z",
-  "capture": "2026-12-05T0702Z",
+  "updated_at": "2026-12-05T08:06:00Z",
+  "capture": "2026-12-05T0759Z",
   "items": [
-    {
-      "id": "2128587159221223631",
-      "desk": "internet",
-      "line": "The Twitch account posts “A Message from Twitch’s New CEO, Stephen Gillett” with a link. The post does not say what the message is. Variety’s post headlines it as Twitch hiring Gillett, a former Google executive. Not checked here.",
-      "also": [
-        "2128604474264432715"
-      ]
-    },
     {
       "id": "2128595112259445027",
       "desk": "business",
@@ -44,12 +36,6 @@
       "also": []
     },
     {
-      "id": "2128583878197555303",
-      "desk": "ai",
-      "line": "RT, a Russian state-funded outlet, posts a 66-second video and says Alex Jones made an AI called Nora end a call after one minute. The capture does not describe the video. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2128592690111721738",
       "desk": "world",
       "also": [],
@@ -77,12 +63,6 @@
       "id": "2128796482962923613",
       "desk": "entertainment",
       "line": "Film Updates, a film news aggregator, says a man lunged at Chris Hemsworth on the red carpet of the Avengers: Doomsday event on the Gold Coast, and posts a 70-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128580105966690675",
-      "desk": "entertainment",
-      "line": "Marvel Studios' account says there will be a special look at Avengers: Doomsday during Monday Night Football on ESPN, and that the film arrives in theaters December 18. The post carries a video.",
       "also": []
     },
     {
