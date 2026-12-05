@@ -10312,3 +10312,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; the five new posts added to the watch list; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T01:25Z
+- Captures read: 0101Z. Last read: 0101Z.
+- X's check: 0101Z 92 confirmed, 1 missing (2129003021699002856, NFL), 1 mismatched (2118600519933653498, XGOfficial_: hashtag order differs from X's text). Neither is cited. The story check still lists older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new.
+- Pulse: 39 items (3 new, 2 dropped). New: Matt Maiocco on Brock Purdy not travelling (sports), Dexerto on the HiAnime sentence (justice), Will Depue and Dan Roberts on the denied OpenAI BPQ=P claim (ai). Dropped at 36 hours: Netflix's Tupac interview post (entertainment) and Bukele's Haitian Creole post (world). The build may hold back Musk posts under the one-account rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Newsom's "Arrest me, big boy" (no context in the post); the Daily Mail post on the NYC subway death (a private person and minors); the Bitcoin whale sale post (unchecked claim); Schefter's second Purdy post (one account, and Maiocco's carries the announcement).
+- Requests: none filed or removed; the three new posts added to the watch list; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

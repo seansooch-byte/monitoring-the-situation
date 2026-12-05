@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T00:17:09Z",
-  "capture": "2026-12-05T0007Z",
+  "updated_at": "2026-12-05T01:25:00Z",
+  "capture": "2026-12-05T0101Z",
   "items": [
     {
       "id": "2128508504067436763",
@@ -128,12 +128,6 @@
       "line": "Sen. Bernie Sanders says the UAE armed the militia that committed genocide in Sudan, and that Trump and Putin want to install the person who helped cover it up to lead the UN. The post ends \"We must say no to Lana\" and does not say more about who that is. Not checked here."
     },
     {
-      "id": "2128474331386720630",
-      "desk": "entertainment",
-      "also": [],
-      "line": "Netflix announces that Angie Martinez's 1996 interview with Tupac is now streaming as Episode 5 of The Tupac Tapes with Angie Martinez."
-    },
-    {
       "id": "2128786015443648686",
       "desk": "music",
       "also": [],
@@ -156,12 +150,6 @@
       "desk": "sports",
       "also": [],
       "line": "NFL reporter Ian Rapoport says the Illinois Senate and House have passed the Municipal Stadium Authority Act, sending it to Gov. Pritzker, and that it lets the Bears negotiate with a local stadium authority in Arlington Heights. Not checked here."
-    },
-    {
-      "id": "2128474655497371762",
-      "desk": "world",
-      "also": [],
-      "line": "El Salvador's President Nayib Bukele posts in Haitian Creole. As I read it, he says a joint operation with Haitian police and Salvadoran forces seized a power plant and a Coast Guard headquarters in the Kafou area, and that the enemy opened fire and the threats were neutralized. Not checked here."
     },
     {
       "id": "2128527304162947282",
@@ -234,6 +222,26 @@
       "desk": "ai",
       "line": "Alibaba’s Qwen account announces Qwen4-35B-A3B, an open-weight model under the Apache 2.0 licence with 35B total and 3B active parameters and a 1M-token context. It says the model beats a larger Qwen3.8 model. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2129002400518447303",
+      "desk": "sports",
+      "line": "Matt Maiocco posts that the 49ers announced quarterback Brock Purdy is not traveling with the team to the East Coast for a personal matter. He says Purdy is listed as questionable for Sunday's game at the Giants and is cleared to play after missing one game with an ankle injury.",
+      "also": []
+    },
+    {
+      "id": "2128965087704600897",
+      "desk": "justice",
+      "line": "Dexerto says the person behind the anime piracy site HiAnime has been sentenced to 10 years in prison, and that its operators received $12.85 million in ad revenue. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128985750041670117",
+      "desk": "ai",
+      "line": "Will Depue says sources inside OpenAI told him a claim going around that the company has a proof of BPQ=P is not true, and asks people to wait for verification. Dan Roberts replies in a post quoting it: \"Can confirm we do not have this result.\" Neither post is checked here.",
+      "also": [
+        "2128996152158904401"
+      ]
     }
   ]
 }
