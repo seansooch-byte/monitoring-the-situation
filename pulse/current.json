@@ -1,26 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T08:06:00Z",
-  "capture": "2026-12-05T0759Z",
+  "updated_at": "2026-12-05T09:07:00Z",
+  "capture": "2026-12-05T0902Z",
   "items": [
-    {
-      "id": "2128595112259445027",
-      "desk": "business",
-      "line": "The Tesla account posts a link titled “Annual Shareholder Meeting 2026.” A second post from the account says the meeting streams live at 3 p.m. Central.",
-      "also": [
-        "2128589377131671930"
-      ]
-    },
     {
       "id": "2128598653665157260",
       "desk": "disaster",
       "line": "Fox News posts that the earthquake that rattled the Los Angeles area has been upgraded to magnitude 4.0. It says this follows a series of tremors since a magnitude 5.0 quake on Saturday. A story here covers the quake.",
-      "also": []
-    },
-    {
-      "id": "2128597413933858977",
-      "desk": "world",
-      "line": "Polymarket, a prediction market account, says China has removed 500,000 microdramas in an effort to protect citizens from addictive \"brainrot\" content. Not checked here.",
       "also": []
     },
     {
@@ -34,12 +20,6 @@
       "desk": "sports",
       "line": "NFL reporter Adam Schefter says Rams outside linebacker Myles Garrett suffered a hamstring injury tonight.",
       "also": []
-    },
-    {
-      "id": "2128592690111721738",
-      "desk": "world",
-      "also": [],
-      "line": "Sen. Bernie Sanders says the UAE armed the militia that committed genocide in Sudan, and that Trump and Putin want to install the person who helped cover it up to lead the UN. The post ends \"We must say no to Lana\" and does not say more about who that is. Not checked here."
     },
     {
       "id": "2128786015443648686",
@@ -259,6 +239,18 @@
       "id": "2129073264685363599",
       "desk": "politics",
       "line": "Pop Base, an entertainment news aggregator, says Donald Trump has announced Mike Waltz as the new White House press secretary. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128883786737684745",
+      "desk": "world",
+      "line": "BNO News posts a 15-second video it says shows small aircraft dropping leaflets over Havana, Cuba, advocating regime change. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128791449760129430",
+      "desk": "world",
+      "line": "GB Politics says a record 36.5 million Britons receive more in benefits than they pay in tax. The post names no source. Not checked here.",
       "also": []
     }
   ]
