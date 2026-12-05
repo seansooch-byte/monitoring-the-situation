@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T09:07:00Z",
-  "capture": "2026-12-05T0902Z",
+  "updated_at": "2026-12-05T10:35:00Z",
+  "capture": "2026-12-05T1002Z",
   "items": [
-    {
-      "id": "2128598653665157260",
-      "desk": "disaster",
-      "line": "Fox News posts that the earthquake that rattled the Los Angeles area has been upgraded to magnitude 4.0. It says this follows a series of tremors since a magnitude 5.0 quake on Saturday. A story here covers the quake.",
-      "also": []
-    },
-    {
-      "id": "2128615464129483041",
-      "desk": "tech",
-      "line": "BNO News says DoorDash says hackers used AI to steal customer data, including names, email addresses, phone numbers and delivery addresses. Not checked here.",
-      "also": []
-    },
     {
       "id": "2128700555799495111",
       "desk": "sports",
@@ -26,12 +14,6 @@
       "desk": "music",
       "also": [],
       "line": "A BTS fan account quotes Jin saying that Taehyung and Jungkook asked permission before throwing the company's Wootteo plush to fans, and that the one he took on stage belonged to the company. Not checked here."
-    },
-    {
-      "id": "2128609428924403893",
-      "desk": "sports",
-      "also": [],
-      "line": "MySportsUpdate says Troy Aikman will leave ESPN and the Monday Night Football booth after this season, when his contract expires, and that his agent told @business. Not checked here."
     },
     {
       "id": "2128623854247403692",
@@ -178,8 +160,10 @@
     {
       "id": "2129001551725465742",
       "desk": "defense",
-      "line": "HormuzLetter says Iran shot down a US Air Force F-16 with a surface-to-air missile in the Strait of Hormuz and that the pilot was rescued, citing US officials speaking to the Washington Post. Not checked here.",
-      "also": []
+      "line": "HormuzLetter says Iran shot down a US F-16 over the Strait of Hormuz and the pilot was rescued, citing US officials via the Washington Post. Reuters later says Iran’s military blames friendly fire and Mehr retracted its shoot-down claim. Not checked here.",
+      "also": [
+        "2129143799179882545"
+      ]
     },
     {
       "id": "2128875022827889080",

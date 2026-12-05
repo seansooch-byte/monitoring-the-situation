@@ -10392,3 +10392,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T10:40Z
+- Captures read: 0902Z (read by the previous pass), 1002Z. Last read: 1002Z.
+- X's check: 1002Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld. The story check still lists the same four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895). `verify-posts --moments` was not run (no story changed).
+- Pulse: 38 items (0 new, 3 dropped). Dropped at 36 hours: FoxNews (disaster), BNONews (tech), MySportsUpdate (sports). The HormuzLetter F-16 line now carries the Reuters post saying Iran's military blames friendly fire and Mehr retracted (attached in `also`). The build shows 36 on the front page and holds back the second Schefter and Musk posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: the NBA, Premier League, Reuters (Fort Hood, Fujian tunnel fire), Sky News and crypto posts from 1002Z (small against the desk's items); Musk's one-character post (point unclear, and Musk already holds two places); the visegrad24 post naming a private person. For the next story pass: the F-16 crash accounts conflict (HormuzLetter shoot-down vs Iran's friendly-fire claim); the Fujian tunnel fire (Reuters, citing CCTV); the Hasan execution preparation.
+- Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
