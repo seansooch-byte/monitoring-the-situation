@@ -10372,3 +10372,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T07:40Z
+- Captures read: 0702Z. Last read: 0702Z.
+- X's check: 0702Z 30 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). The story check still lists the same four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895). `verify-posts --moments` was not run (it hung two passes ago and no story changed).
+- Pulse: 45 items (5 new, 1 dropped). New: Musk on a Starship deorbit burn and SpaceX on a payload deployment, the Science girl hornets nest video (science, which had none), Schefter on Ulta and the NFL (business), Pop Base on Mike Waltz as press secretary (politics, not checked). Dropped at 36 hours: markvalorian (politics). The build holds back the second Musk and Schefter posts from the front page; they stand on their desks.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk's advertising post (an advertisement); animal, microscope, powerlifter and bare-link clips (point unclear); the NYC subway death, Dani Daniels, Dawgs247 DUI, the bear case, private_individual clips (private persons or minors); Sauce Walka, Alabama, Shkreli (unconfirmed or a named person's charge); the Utah Big 12 and Romano posts (sports already has six items).
+- Requests: none filed or removed; five post ids added to the watch list; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

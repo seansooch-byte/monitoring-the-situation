@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T06:15:00Z",
-  "capture": "2026-12-05T0606Z",
+  "updated_at": "2026-12-05T07:35:00Z",
+  "capture": "2026-12-05T0702Z",
   "items": [
     {
       "id": "2128587159221223631",
@@ -166,12 +166,6 @@
       "also": []
     },
     {
-      "id": "2128556869681840417",
-      "desk": "politics",
-      "line": "Mark Valorian posts a 50-second clip and says that, at the end, a staffer whispers “its Ali BABA” to Sen. Elizabeth Warren after she mispronounced it three times. The post gives no date or setting for the clip. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2128721114474205371",
       "desk": "gaming",
       "line": "NoCntextGTA posts a 64-second video that it says shows the biggest carjacking in GTA 6. The post gives no more detail. Not checked here.",
@@ -255,6 +249,36 @@
       "id": "2129004266320736319",
       "desk": "markets",
       "line": "Watcher Guru, a crypto news account, says the crypto market recorded its fifth largest single-day liquidation event in history, with $3.65 billion liquidated in 24 hours. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129054886444621999",
+      "desk": "science",
+      "line": "Elon Musk posts a photo and says SpaceX is testing a Starship deorbit burn. The post gives no further detail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128848713133007236",
+      "desk": "science",
+      "line": "SpaceX posts that a payload deployment sequence has started. The post does not say which mission or what the payload is.",
+      "also": []
+    },
+    {
+      "id": "2128630099876696069",
+      "desk": "science",
+      "line": "The Science girl account posts a 52-second video it calls the anatomy of a hornets nest. The post does not say where the video comes from. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128847184531501207",
+      "desk": "business",
+      "line": "NFL reporter Adam Schefter says Ulta Beauty has announced a multi-year partnership with the NFL, making it the league's first Official Beauty Retail Partner. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129073264685363599",
+      "desk": "politics",
+      "line": "Pop Base, an entertainment news aggregator, says Donald Trump has announced Mike Waltz as the new White House press secretary. Not checked here.",
       "also": []
     }
   ]
