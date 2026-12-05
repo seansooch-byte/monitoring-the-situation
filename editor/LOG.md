@@ -10352,3 +10352,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; 12 post ids added to the watch list; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T05:25Z
+- Captures read: 0500Z. Last read: 0500Z.
+- X's check: 0500Z 88 confirmed, 0 missing, 0 mismatched, 0 withheld. The story check still lists the same four older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new. `verify-posts --moments` did not finish (it ran over ten minutes and I stopped it); no story was changed this pass, and the build reports only those four.
+- Pulse: 43 items (2 new, 4 dropped). New: Geoff Keighley on The Game Awards' new technology premiere (gaming); Eric Daugherty on the Senate vote on 103 nominees (politics, not checked). Dropped at 36 hours: Marc Randolph, chrislarbsyou, Activision, Acyn on Kennedy and Huang (a story covers the hearing).
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk's advertising post (an advertisement); animal, microscope, powerlifter and bare-link clips (point unclear); the Dani Daniels item, the Chinese chef's death, the bear case and the private_individual clips (private persons or minors); Sauce Walka, Alabama, Man City, Shkreli (unconfirmed or a named person's charge). For the next story pass: the Senate nominee vote, the F-16 shootdown, the jobs figure, the Trump Media loan and the Sarov emergency need research.
+- Requests: none filed or removed; two post ids added to the watch list; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: `verify-posts --moments` hung for over ten minutes; not fixed. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T04:18:00Z",
-  "capture": "2026-12-05T0408Z",
+  "updated_at": "2026-12-05T05:10:00Z",
+  "capture": "2026-12-05T0500Z",
   "items": [
     {
       "id": "2128587159221223631",
@@ -20,32 +20,22 @@
       ]
     },
     {
-      "id": "2128539996781211706",
-      "desk": "business",
-      "line": "Marc Randolph, who says he is a co-founder and the first CEO of Netflix, invites questions with \"Ask me anything.\" Not checked here.",
-      "also": []
-    },
-    {
       "id": "2128598653665157260",
       "desk": "disaster",
       "line": "Fox News posts that the earthquake that rattled the Los Angeles area has been upgraded to magnitude 4.0. It says this follows a series of tremors since a magnitude 5.0 quake on Saturday. A story here covers the quake.",
       "also": []
     },
     {
-      "id": "2128536881210196259",
-      "desk": "entertainment",
-      "line": "The fan account chrislarbsyou posts an 11-second video and says it is the first time Zendaya has said \"my husband\" in public. I could not see the video, so what she says in it and where it is from are not checked here.",
-      "also": []
-    },
-    {
       "id": "2128597413933858977",
       "desk": "world",
-      "line": "Polymarket, a prediction market account, says China has removed 500,000 microdramas in an effort to protect citizens from addictive \"brainrot\" content. Not checked here."
+      "line": "Polymarket, a prediction market account, says China has removed 500,000 microdramas in an effort to protect citizens from addictive \"brainrot\" content. Not checked here.",
+      "also": []
     },
     {
       "id": "2128615464129483041",
       "desk": "tech",
-      "line": "BNO News says DoorDash says hackers used AI to steal customer data, including names, email addresses, phone numbers and delivery addresses. Not checked here."
+      "line": "BNO News says DoorDash says hackers used AI to steal customer data, including names, email addresses, phone numbers and delivery addresses. Not checked here.",
+      "also": []
     },
     {
       "id": "2128700555799495111",
@@ -57,12 +47,6 @@
       "id": "2128553841452838982",
       "desk": "defense",
       "line": "The account sentdefender says the U.S. Navy this week completed a first test of the future USS John F. Kennedy (CVN-79) powering Naval Station Norfolk, and ties it to a Pentagon push for bases to make their own power. These are the account's claims. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128536005238284637",
-      "desk": "gaming",
-      "line": "Activision's account says it is welcoming Methodical Games as its newest studio, with AAA veterans leading development of the next Halo game.",
       "also": []
     },
     {
@@ -106,12 +90,6 @@
       "desk": "sports",
       "also": [],
       "line": "NFL reporter Ian Rapoport says the Illinois Senate and House have passed the Municipal Stadium Authority Act, sending it to Gov. Pritzker, and that it lets the Bears negotiate with a local stadium authority in Arlington Heights. Not checked here."
-    },
-    {
-      "id": "2128527304162947282",
-      "desk": "politics",
-      "also": [],
-      "line": "Acyn posts a two-minute clip and the words he says are from Sen. Kennedy questioning Jensen Huang. Kennedy says a Chinese businesswoman buying Nvidia chips \"wants to have sex with you\" and asks if that raised red flags. Huang answers \"No red flags.\" A story here covers the hearing."
     },
     {
       "id": "2128796482962923613",
@@ -277,6 +255,18 @@
       "id": "2128760282092564565",
       "desk": "disaster",
       "line": "MarioNawfal, citing TASS, says Russia's nuclear weapons lab in Sarov reported an emergency during planned work, with serious consequences, and that the lab says there is no threat to the public or the environment. The post says no details were given. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128946138162266128",
+      "desk": "gaming",
+      "line": "Geoff Keighley, who runs The Game Awards, says the show will premiere a new technology live on its stage on Thursday, December 10, that he says will “literally change your future.” He does not say what it is. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2128652012401365172",
+      "desk": "politics",
+      "line": "Eric Daugherty, a conservative commentator, says the US Senate voted 51-36 to advance a package of 103 Trump nominees, including US Attorneys, US Marshals and posts at Treasury, HHS and HUD. The vote is his account and has not been checked here.",
       "also": []
     }
   ]
