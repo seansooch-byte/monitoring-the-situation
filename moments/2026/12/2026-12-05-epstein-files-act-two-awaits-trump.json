@@ -1,0 +1,55 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-05-epstein-files-act-two-awaits-trump",
+  "title": "Second Epstein files bill sits with Trump, who has not said whether he will sign it",
+  "dek": "Congress passed the bill almost unanimously. The president's ten-day clock to sign or veto it has started, and he has said only that the matter has nothing to do with him.",
+  "desks": [
+    "politics"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-05T15:44:23Z",
+  "updated_at": "2026-12-05T21:55:00Z",
+  "what": [
+    "The Epstein Files Transparency Act II passed the House by 419 to 4 on Tuesday 1 December, under suspension of the rules, according to Roll Call. The four Republicans who voted no were Higgins, McClintock, Rutherford and Sessions. Time and other outlets report that the Senate then passed it by unanimous consent on Wednesday 2 December. Time's article puts the House vote one day later than Roll Call does, so I give the weekdays and not a firm date for the Senate vote.",
+    "Time describes the bill this way. It would stop the Justice Department from withholding redacted information in the Epstein files from victims and from state and local authorities. It would give victims the unredacted records about themselves, and require the department to give prosecutors unredacted files for investigations. It would let victims, state attorneys general and members of Congress sue the Attorney General for unlawfully withholding material. Roll Call reports that Representative Thomas Massie believes the department is holding back more than 3 million files that a November 2025 law required it to release.",
+    "Time quotes the Justice Department calling the bill \"deeply flawed legislation which asks the Department to violate court orders and unredact victims' names.\" The Blaze quotes White House spokeswoman Lauren Bis saying the White House will review it as it does every bill.",
+    "On Friday 4 December, the account atrupar posted a clip of Trump asked whether he would veto the bill. The post quotes him saying it has nothing to do with him and that he is not involved with Epstein in any way. Another account quotes him saying he had seen it that day and that it had not come to his desk. I have not seen a full transcript, so I cannot say what else he said.",
+    "On Saturday 5 December, Massie, a Kentucky Republican, posted that the bill was presented to the president on Friday. He says Trump has 10 days to sign or veto it, that Sundays do not count, and that Saturday was day one. He says that if Trump does nothing it becomes law without his signature, unless the Speaker tries to adjourn the House in an unprecedented manner. I did not find a record of the presentment date outside his post.",
+    "Article I, section 7 of the Constitution gives the president ten days, Sundays excepted, to return a bill. It says a bill the president does not return becomes law unless Congress, by adjourning, prevents its return. That is the adjournment Massie refers to."
+  ],
+  "why": "The first Epstein bill became law in November 2025 and this one tries to enforce it. Readers on every side are watching whether the president signs it, vetoes it or lets it pass, and the count of days gives the story a clock.",
+  "common": "On the record: the bill passed both chambers by wide margins, it has been sent to the president, and the Justice Department opposes it. Trump's remarks on Friday did not say whether he will sign. Massie's day count and his account of what happens if the president does nothing rest on his post and on the constitutional text, and I found no official count of the days.",
+  "next": "The president signs it, vetoes it, or lets the ten days (Sundays excepted) run out. Whether Congress adjourns before then.",
+  "posts": [
+    {
+      "id": "2129240475294937281",
+      "role": "origin"
+    },
+    {
+      "id": "2128848642614190498",
+      "role": "voice"
+    },
+    {
+      "id": "2128862573206425786",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Roll Call: Second Epstein files bill passes House as Massie looks for swan song",
+      "url": "https://rollcall.com/2026/12/01/second-epstein-files-bill-passes-house-massie-swan-song"
+    },
+    {
+      "label": "Time: What's in the new Epstein files bill Congress just passed",
+      "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/"
+    },
+    {
+      "label": "The Blaze: Massie, Epstein files, Trump's desk",
+      "url": "https://www.theblaze.com/news/massie-epstein-files-trump-desk"
+    },
+    {
+      "label": "Constitution Annotated: Article I, section 7 (presentment)",
+      "url": "https://constitution.congress.gov/browse/article-1/section-7/"
+    }
+  ]
+}

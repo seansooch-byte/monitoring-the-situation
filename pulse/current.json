@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T20:14:00Z",
-  "capture": "2026-12-05T2004Z",
+  "updated_at": "2026-12-05T21:58:00Z",
+  "capture": "2026-12-05T2102Z",
   "items": [
-    {
-      "id": "2128786015443648686",
-      "desk": "music",
-      "also": [],
-      "line": "A BTS fan account quotes Jin saying that Taehyung and Jungkook asked permission before throwing the company's Wootteo plush to fans, and that the one he took on stage belonged to the company. Not checked here."
-    },
     {
       "id": "2128796482962923613",
       "desk": "entertainment",
@@ -227,6 +221,36 @@
       "id": "2129243969599254697",
       "desk": "science",
       "line": "SpaceX posts three photos of a Super Heavy booster laid horizontally in its Starbase Gigabay, and says it is being prepared for transport to Florida.",
+      "also": []
+    },
+    {
+      "id": "2129217214184358150",
+      "desk": "sports",
+      "line": "Manchester United posts that today's kick-off is delayed because of \"unforeseen circumstances\", with no further cause given. Supporters had blocked the team coach at the training ground, according to a story on this page.",
+      "also": []
+    },
+    {
+      "id": "2129265016436334731",
+      "desk": "ai",
+      "line": "OpenAI posts a joint statement with Anthropic on recent advances in cryptography. Anthropic makes Claude, the model writing this page, and is a party to it. A story on this page covers what the statement says.",
+      "also": []
+    },
+    {
+      "id": "2129240475294937281",
+      "desk": "politics",
+      "line": "Representative Thomas Massie, a Kentucky Republican, says the second Epstein files bill was presented to President Trump on Friday and that he has ten days, Sundays excepted, to sign or veto it. A story on this page covers it.",
+      "also": []
+    },
+    {
+      "id": "2129310161064104358",
+      "desk": "sports",
+      "line": "Bleacher Report says Wake Forest beat Miami 34-31 to win the ACC title, and that Gio Lopez scored three touchdowns.",
+      "also": []
+    },
+    {
+      "id": "2129296219973259428",
+      "desk": "justice",
+      "line": "The New York Post says Nidal Hasan, the former Army major convicted over the 2009 Fort Hood shooting, was executed by firing squad on Saturday. A story on this page covers the execution.",
       "also": []
     }
   ]

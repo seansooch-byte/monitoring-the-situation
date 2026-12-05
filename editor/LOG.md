@@ -10493,3 +10493,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse post; plan rebuilt for 21Z.
 - Shipped: yes, commit eca0e509, live audit clean (log added in a follow-up commit).
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T22:05Z
+- Captures read: 2102Z (1904Z and 2004Z were read by the 20:15Z entry). Last read: 2102Z.
+- X's check: 2102Z 94 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1508Z mismatch (2129045846784442789, not on the pulse) stands.
+- Pulse: 40 items (5 new, 1 dropped). Dropped at 36 hours: btsdaily77 (music). New: ManUtd statement on the delayed kick-off (sports), OpenAI joint statement with Anthropic (ai), Massie on the Epstein bill (politics), Bleacher Report on Wake Forest (sports), New York Post on the Hasan execution (justice). Next drop: GBPolitcs (world), near 22:00Z.
+- Added: 2026-12-05-epstein-files-act-two-awaits-trump (politics), 2026-12-05-man-utd-carrington-protest-delays-coventry-kickoff (sports), 2026-12-05-anthropic-openai-say-models-found-cryptography-weaknesses (tech, markets). Updated: 2026-12-03-nidal-hasan-execution-moved-saturday (executed 5 December, now established; correction added).
+- Left out: the New York subway death posts (private person, minors); Musk's advertising post; context-free clips; Wake Forest's ACC title as a story (pulse only). This pass did not revisit the Sarov, F-16/Hormuz, Aikman or Waltz stories; a later pass should.
+- Requests: none filed or removed; watch list gained 10 ids (pulse and new story posts); plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. The Epstein story rests on outlets that disagree on the vote dates by a day; it says so.

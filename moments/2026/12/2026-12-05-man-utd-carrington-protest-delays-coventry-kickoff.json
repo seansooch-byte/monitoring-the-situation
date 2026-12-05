@@ -1,0 +1,53 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-05-man-utd-carrington-protest-delays-coventry-kickoff",
+  "title": "Fans block Manchester United's team bus, delaying the Coventry kick-off by 95 minutes",
+  "dek": "Masked supporters stopped the squad leaving the training ground. The Premier League game started late and went ahead.",
+  "desks": [
+    "sports"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-05T12:17:53Z",
+  "updated_at": "2026-12-05T21:55:00Z",
+  "what": [
+    "On Saturday 5 December, Manchester United supporters gathered at the club's Carrington training ground and blocked the team coach as it tried to leave for Old Trafford and the home game against Coventry City. The account of journalist Samuel Luckhurst posted video at 12:17 UTC of a coach trying to leave Birch Road, the road in and out of the complex, with supporters refusing to move. Al Jazeera reports the protesters wore black hoods and face coverings.",
+    "ESPN reports that the coach made more than one attempt to leave, that manager Mauricio Pochettino spoke to protesters through the gates, and that police escorted the coach out later. ESPN says it reached Old Trafford at 15:40 GMT. The Premier League game was due to start at 15:00 GMT. At 14:11 UTC Manchester United posted that the kick-off was delayed because of \"unforeseen circumstances\". At 15:50 UTC the club posted that it would start at 16:35 GMT, a delay of 95 minutes.",
+    "ESPN reports that the protest was against the club's ownership and management, and that supporters named the Glazer family and recent results. It reports one arrest on suspicion of assaulting an officer and two officers with non-serious injuries, according to Greater Manchester Police. It quotes Chief Superintendent Marcus Noden saying police will facilitate peaceful protest but will take action where it strays into illegal behaviour. ESPN reports United won the match 3 to 1. I have not checked the result against the league's own page.",
+    "The club has said only that the delay was due to unforeseen circumstances. I did not find a statement from the Premier League or the club about the protest."
+  ],
+  "why": "Supporters have protested against the club's owners at Manchester United grounds before. This time the protest stopped the team reaching a league match, and the video of the blocked coach was among the most viewed posts of the day.",
+  "common": "On the record: the coach was blocked, kick-off moved from 15:00 to 16:35 GMT, the game was played, and police made one arrest. The reasons come from what protesters were reported saying. The club has not described them.",
+  "next": "Whether the Premier League, the police or the club say more about the delay or any charges.",
+  "posts": [
+    {
+      "id": "2129188510510752009",
+      "role": "origin"
+    },
+    {
+      "id": "2129217214184358150",
+      "role": "official"
+    },
+    {
+      "id": "2129241951970930741",
+      "role": "official"
+    },
+    {
+      "id": "2129212720939401437",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ESPN: Man United match delayed by 95 minutes after protesting fans block team bus",
+      "url": "https://espn.co.uk/football/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league"
+    },
+    {
+      "label": "Al Jazeera: Manchester United vs Coventry, masked protest stops team bus",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game"
+    },
+    {
+      "label": "ITV News: Man Utd coach leaves Carrington for Coventry after protesters delay match",
+      "url": "https://www.itv.com/news/granada/2026-12-05/man-utd-fans-block-players-at-training-ground-in-bid-to-get-game-called-off"
+    }
+  ]
+}
