@@ -10453,3 +10453,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; one post id added to the watch list; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T16:55Z
+- Captures read: 1603Z (1508Z read by the previous pass). Last read: 1603Z.
+- X's check: 1603Z 73 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1508Z mismatch (2129045846784442789, TrumpDailyPosts, not on the pulse) stands. `verify-posts --moments` was started but hung past ten minutes and was stopped; no story changed.
+- Pulse: 39 items (2 new, 1 dropped). New: RabbiJeffx on Trump and Massie (politics, marked not checked); SpaceX's Super Heavy booster photos (science). Dropped near 36 hours: the GTA video (gaming). The build shows 37 on the front page and holds back the second Musk and SpaceX posts.
+- Added: none. Updated: none. The web search found no reporting on the Hasan execution after the Kansas ruling, so that story is unchanged; it is set for 19:00 UTC.
+- Left out: the Trump Media bitcoin liquidation claim (Peter Schiff; implies bribery, search found only reports of a loan, unconfirmed); the NYT China hack post (claim not read at the source); the Hemsworth and Carrington posts (nothing outside X found). For the next story pass: the Hasan execution outcome; the F-16 cause (Trump said it may or may not have been hit); the Carrington protest and delayed Coventry kick-off; the Poincare claim; the Arkham label; the NYT report on the FBI and CIA hack.
+- Requests: none filed or removed; two post ids added to the watch list; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T15:25:00Z",
-  "capture": "2026-12-05T1508Z",
+  "updated_at": "2026-12-05T16:50:00Z",
+  "capture": "2026-12-05T1603Z",
   "items": [
     {
       "id": "2128786015443648686",
@@ -87,12 +87,6 @@
       "id": "2128846447642812588",
       "desk": "markets",
       "line": "Michael Saylor writes that he expects Bitcoin to phase out vulnerable signatures, protect legitimate owners’ ability to spend, and keep lost coins out of circulation. It is his expectation, not an announcement. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128721114474205371",
-      "desk": "gaming",
-      "line": "NoCntextGTA posts a 64-second video that it says shows the biggest carjacking in GTA 6. The post gives no more detail. Not checked here.",
       "also": []
     },
     {
@@ -240,6 +234,18 @@
       "also": [
         "2129217214184358150"
       ]
+    },
+    {
+      "id": "2128943302443758066",
+      "desk": "politics",
+      "line": "RabbiJeffx says Trump is \"crashing out\" over Representative Thomas Massie, calls the Epstein files a waste of time and a conspiracy against him, and welcomes the Justice Department keeping them sealed. The post carries no quote or link for this. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129243969599254697",
+      "desk": "science",
+      "line": "SpaceX posts three photos of a Super Heavy booster laid horizontally in its Starbase Gigabay, and says it is being prepared for transport to Florida.",
+      "also": []
     }
   ]
 }
