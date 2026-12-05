@@ -10322,3 +10322,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; the three new posts added to the watch list; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-05T02:35Z
+- Captures read: 0203Z. Last read: 0203Z.
+- X's check: 0203Z 139 confirmed, 0 missing, 0 mismatched, 2 withheld. The 0101Z run had 1 missing (2129003021699002856, NFL) and 1 mismatched (2118600519933653498), already logged; neither is cited. The story check still lists older withheld or missing posts (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); none is new.
+- Pulse: 38 items (1 new, 2 dropped). New: Musk on no immediate crypto risk from the cryptography vulnerability (tech). Dropped at 36 hours: Kushner (2128489524107849881) and awkwardgoogle (2128479934083694649). MiniMax, Mamdani, Claude on Apple Watch and Soresi reach 36 hours next pass.
+- Added: 2026-12-04-ohio-state-opts-out-of-bowl-game (sports). Updated: 2026-12-03-nidal-hasan-execution-moved-saturday (Supreme Court declined the stay on 4 December; execution still set for 1 p.m. Central on 5 December).
+- Left out: Trump on TSMC's Arizona plant (the $365 billion figure matched nothing I found); Man City 105-point deduction (one reporter, unconfirmed); Alabama bowl threat (On3 only); Masontown police chief (RT only); the Josh Hart apology and Bitcoin near $42,000 (not researched this pass; the Bitcoin story needs an update next pass); Sauce Walka, Lil Wayne, the subway death (people, unconfirmed or private).
+- Requests: none filed or removed; watch list gained the Musk post and the Ohio State post; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

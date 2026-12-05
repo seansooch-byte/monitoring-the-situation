@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-04-ohio-state-opts-out-of-bowl-game",
+  "title": "Ohio State says it will not play in a bowl game this season",
+  "dek": "The Buckeyes finished 8-4 and cite injuries and players leaving. CBS Sports says it is the first time the school has skipped a bowl since 2012.",
+  "desks": ["sports"],
+  "standing": "established",
+  "started_at": "2026-12-04T20:05:00Z",
+  "updated_at": "2026-12-05T02:30:00Z",
+  "what": [
+    "On Friday 4 December, Ohio State announced that its football team will not play in a bowl game this season. The school's football account posted the announcement with a link. On3 reported it minutes later as breaking news.",
+    "CBS Sports reports that Ohio State finished the regular season 8-4 and will not be in the College Football Playoff. It says Athletic Director Ross Bjork described the team as \"disproportionately low on available players in several key position groups\". It says medical checks found injuries across several positions, and that players still had to decide on NFL Draft entry and on surgery.",
+    "CBS Sports quotes head coach Ryan Day calling it \"an extremely difficult decision\" and saying the focus is on getting players healthy and preparing for the 2027 season. It reports that the last time Ohio State skipped a bowl was after the 2012 season, when the team was ineligible because of NCAA sanctions.",
+    "I did not find a source on whether any penalty or fine follows, so this story does not say."
+  ],
+  "why": "Bowl opt-outs by players are common. A whole program choosing to sit out is rare, and the school is one of the largest names in the sport.",
+  "next": "Which team takes Ohio State's bowl place, and whether other programs follow.",
+  "posts": [
+    { "id": "2128943673530257786", "role": "official" },
+    { "id": "2128944496331354351", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "CBS Sports: Ohio State opts out of bowl season, cites player health and roster availability concerns", "url": "https://www.cbssports.com/college-football/news/ohio-state-opts-out-bowl-season-player-availability-concerns/" }
+  ]
+}
