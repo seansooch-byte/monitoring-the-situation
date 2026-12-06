@@ -10633,3 +10633,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id, lost 2; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T11:55Z
+- Captures read: 1106Z. Last read: 1106Z.
+- X's check: 1106Z 21 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing and withheld posts stand; the build lists the same four older withheld or missing story posts.
+- Pulse: 41 items (4 new, 1 dropped). New: Ninja (internet), ex-NASA lunar rover wheel (justice), GTA VI PC (gaming), space armor (science). Dropped at 36 hours: Will Depue on OpenAI (ai). The build holds back the second elonmusk, Reuters, Variety and Dexerto posts.
+- Added: 2026-12-05-wake-forest-beats-miami-acc-title (sports), 2026-12-06-narooma-surfer-killed-shark-attack (disaster, victim not named). Updated: 2026-12-04-us-f-16-down-near-hormuz-conflicting-accounts (ABC reports unnamed sources say friendly fire; correction added). The Hasan story already records the execution.
+- Left out: Marlyne Barrett death (Variety post; I found no confirmation outside X, only older reports that she was alive); Bolsonaro discharge (no source found for this date); Mangione, RFK measles clip, Metro Boomin and MrBeast posts (not researched this pass); the 1106Z F1 2040, Schefter, Swift-Kelce, Erdogan and monkey posts (small, aggregator or desks full).
+- Requests: none filed or removed; watch list gained 6 ids, lost 1; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

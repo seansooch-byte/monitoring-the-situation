@@ -1,0 +1,35 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-06-narooma-surfer-killed-shark-attack",
+  "title": "Surfer killed in a shark attack at Narooma on the New South Wales coast",
+  "dek": "Officials say a white shark killed a surfer at an unpatrolled beach on Sunday morning, the first serious attack recorded in the Narooma area.",
+  "desks": [
+    "disaster"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-06T06:40:08Z",
+  "updated_at": "2026-12-06T11:40:00Z",
+  "what": [
+    "Reuters reports that a surfer was killed in a shark attack in New South Wales, Australia, on Sunday 6 December. The attack happened at Handkerchief Beach at Narooma, about 290 km south of Sydney. ABC News Australia says emergency services were called at about 7:45 a.m. local time after witnesses who knew the surfer reported an attack and said the surfer had not come up.",
+    "ABC reports that police, paramedics and surf rescue crews searched by land and water, and that human remains and part of a surfboard were found about three hours after the call. It says shark scientists from the state Department of Primary Industries examined the board and found that a white shark between 2.8 and 3.2 metres long was responsible. I am not naming the victim.",
+    "ABC reports that officials called it the first recorded serious shark attack in the Narooma area since records began, and that the last fatal attack in the region was at Tathra in 2014. It says Handkerchief Beach is unpatrolled and is not part of the state's shark drone surveillance program. It says beaches between Dalmeny and Bermagui were closed for at least 24 hours."
+  ],
+  "why": "A fatal shark attack is rare, and this one happened on a stretch of coast with no earlier record of one. Closures of nearby beaches affect holiday plans.",
+  "next": "Whether the closures between Dalmeny and Bermagui end after the 24 hours ABC reports.",
+  "posts": [
+    {
+      "id": "2129465899887313035",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ABC News Australia: Surfer killed in suspected shark attack at Narooma on NSW south coast",
+      "url": "https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990"
+    },
+    {
+      "label": "Bloomberg: Shark Attack Kills Australian Surfer on New South Wales Beach",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/shark-attack-kills-australian-surfer-on-new-south-wales-beach"
+    }
+  ]
+}

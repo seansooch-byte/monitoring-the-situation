@@ -1,21 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T10:20:00Z",
-  "capture": "2026-12-06T1005Z",
+  "updated_at": "2026-12-06T11:45:00Z",
+  "capture": "2026-12-06T1106Z",
   "items": [
     {
       "id": "2129002400518447303",
       "desk": "sports",
       "line": "Matt Maiocco posts that the 49ers announced quarterback Brock Purdy is not traveling with the team to the East Coast for a personal matter. He says Purdy is listed as questionable for Sunday's game at the Giants and is cleared to play after missing one game with an ankle injury.",
       "also": []
-    },
-    {
-      "id": "2128985750041670117",
-      "desk": "ai",
-      "line": "Will Depue says sources inside OpenAI told him a claim going around that the company has a proof of BPQ=P is not true, and asks people to wait for verification. Dan Roberts replies in a post quoting it: \"Can confirm we do not have this result.\" Neither post is checked here.",
-      "also": [
-        "2128996152158904401"
-      ]
     },
     {
       "id": "2129001551725465742",
@@ -237,6 +229,30 @@
       "id": "2129315045175701751",
       "desk": "politics",
       "line": "The White House posts that President Trump broke ground on TSMC’s new Arizona semiconductor facility. It calls the plant the largest foreign investment in a new U.S. site in history and says it will create thousands of jobs. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129523770100457540",
+      "desk": "internet",
+      "line": "Dexerto, a gaming and streaming news account, says the Twitch streamer Ninja has announced the end of regular streaming to focus on raising his daughter, and that future streams will be for special occasions. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129516436611555692",
+      "desk": "justice",
+      "line": "Dexerto says an ex-NASA worker admitted stealing a wheel from the lunar rover and faces up to 10 years in prison and a $250,000 fine, and that the worker tried to sell it on Facebook Marketplace for about $2,000. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129501136977612948",
+      "desk": "gaming",
+      "line": "IGN says Grand Theft Auto VI is out on PS5 and Xbox but not on PC, and links an article on what Rockstar has said and when a PC version could arrive.",
+      "also": []
+    },
+    {
+      "id": "2129516699540172815",
+      "desk": "science",
+      "line": "The account interesting_aIl says a new space armor shield from a company called Atomic-6 survived an impact from debris at 16,100 mph and protected a simulated human torso from visible damage. Not checked here.",
       "also": []
     }
   ]

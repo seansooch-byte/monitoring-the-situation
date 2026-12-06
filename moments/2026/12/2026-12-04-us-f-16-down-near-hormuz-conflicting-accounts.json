@@ -8,11 +8,12 @@
   ],
   "standing": "disputed",
   "started_at": "2026-12-04T23:15:05Z",
-  "updated_at": "2026-12-05T11:45:00Z",
+  "updated_at": "2026-12-06T11:40:00Z",
   "what": [
     "On Friday 4 December, a US Air Force F-16 went down near the Strait of Hormuz. US Central Command (CENTCOM) says its forces rescued the pilot the same day after an emergency ejection near the coast of Oman. It says the exact cause of the incident is under investigation and the pilot is in good condition.",
     "The HormuzLetter account posted that night that US officials told The Washington Post that Iran shot the jet down with a surface-to-air missile, and that an unmanned naval vessel and several aircraft rescued the pilot. I did not open the Washington Post report. Those details rest on that post.",
     "Iran's semi-official Mehr news agency first reported that Iranian air defences had shot the jet down. On Saturday 5 December, Reuters reports, Iran's military headquarters (Khatam al-Anbiya) said instead that the jet was mistakenly shot down by another US F-16, citing data from Iran's air defence systems and an operational error by CENTCOM. Reuters reports that Mehr then withdrew its earlier report as inaccurate. Reuters says CENTCOM did not immediately answer a request for comment on the friendly-fire claim.",
+    "ABC News reports, citing multiple sources, that initial indications are that friendly fire brought the F-16 down, and that investigators are looking at whether another US fighter shot it down. ABC says Air and Space Forces Magazine reported this first. I did not open the magazine report. ABC says CENTCOM has not commented on the friendly-fire claim and has said only that the cause is under investigation. The sources are unnamed, so this is a report and not a finding.",
     "No independent confirmation of either cause has been reported. Neither the Iranian claim nor the unnamed US officials' account can be checked here."
   ],
   "why": "Who or what brought the jet down bears on a war that is already under way, and the accounts changed within a day. Each side's claim is also a claim about its own air defences.",
@@ -57,6 +58,16 @@
     {
       "label": "Reuters, via Yahoo: Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
       "url": "https://www.yahoo.com/news/articles/irans-military-blames-friendly-fire-091011728.html"
+    },
+    {
+      "label": "ABC News: Iran live updates, initial indications F-16 went down due to friendly fire, sources say",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    }
+  ],
+  "corrections": [
+    {
+      "at": "2026-12-06T11:40:00Z",
+      "text": "Added ABC News reporting, from unnamed sources, that initial indications point to friendly fire. The earlier text had only Iran's claim of that."
     }
   ]
 }
