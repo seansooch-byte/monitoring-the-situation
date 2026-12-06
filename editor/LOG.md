@@ -10683,3 +10683,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T16:40Z
+- Captures read: 1606Z. Last read: 1606Z.
+- X's check: 1606Z 72 confirmed, 0 missing, 1 mismatched (2129442813696000221, cb_doge; not on the pulse), 0 withheld. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts. `verify-posts --moments` hangs on X (fourth pass running) and was stopped; no story changed, tests and build passed.
+- Pulse: 45 items (6 new, 6 dropped); the build shows 44 after its one-per-account cut. Dropped: Pop Base Trump post and Siyah Sancak video (near 36 hours), Drake Fortnite, Bolsonaro, ex-NASA wheel, space armor (small). New: Watcher Guru on Trump and a "giant" Fed cut (markets, "Not checked here"), Pope Leo on Gaza flooding (world), Sanders on measles (medicine), Dan Roan on the Man City decision (sports), Al Jazeera English on Iran's drone boat video (defense; held off the front by the account rule), Clash Report on the Nyala strike (defense).
+- Added: none. Updated: none. Live stories were not rechecked this pass.
+- Left out: new stories. The web search available this pass returned mostly 2025 coverage and nothing dated 2026-12-06 for Verstappen, the Fed remark, Whittingham or the Man City decision, so I could not source them outside X. Candidates for a pass with working search: Verstappen's Abu Dhabi win, Trump's Fed remarks before the Dec 8 to 9 meeting, the 958-page Man City decision (a September 2026 verdict is already public, so check what is new), Whittingham and Michigan, the Iran drone boat and F-16 story, measles figures, the Hasan execution aftermath.
+- Requests: none filed or removed; watch list gained the new pulse ids; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. verify-posts --moments hangs; not changed.

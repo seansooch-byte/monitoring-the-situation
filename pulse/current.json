@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T15:14:00Z",
-  "capture": "2026-12-06T1504Z",
+  "updated_at": "2026-12-06T16:35:00Z",
+  "capture": "2026-12-06T1606Z",
   "items": [
-    {
-      "id": "2129073264685363599",
-      "desk": "politics",
-      "line": "Pop Base, an entertainment news aggregator, says Donald Trump has announced Mike Waltz as the new White House press secretary. Not checked here.",
-      "also": []
-    },
     {
       "id": "2129143881702765022",
       "desk": "world",
@@ -110,12 +104,6 @@
       "also": []
     },
     {
-      "id": "2129113662543540336",
-      "desk": "offbeat",
-      "line": "Siyah Sancak, a Turkish news account, posts a video and says a restaurant worker in Dubai drew customers with a show modelled on Nusret's famous food presentations. The post is in Turkish. The video's date is not given.",
-      "also": []
-    },
-    {
       "id": "2129298256664449491",
       "desk": "internet",
       "line": "Terreno Viral, a viral-video account, says MrBeast has promised to pay his friend Darius in real life every dollar he earns in GTA VI over 100 hours, on condition that he commits no crime and breaks no rule. The post is in Spanish. Not checked here.",
@@ -140,12 +128,6 @@
       "also": []
     },
     {
-      "id": "2129376177886273922",
-      "desk": "gaming",
-      "line": "Variety reports that Drake's Fortnite concert drew 19 million players and set a record for the largest live event in the game's history.",
-      "also": []
-    },
-    {
       "id": "2129384296758792394",
       "desk": "disaster",
       "line": "Storm chaser Jason Cooley posts video he says shows a tornado north of Ada, Oklahoma, seen from US-377 at 7:12 p.m. Not checked here.",
@@ -155,12 +137,6 @@
       "id": "2129325827934527570",
       "desk": "music",
       "line": "DiscussingFish, a music news account, says Metro Boomin has dropped out of producing the soundtrack for Beyond the Spider-Verse and lists artists it says are now on the album. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2129387985854452138",
-      "desk": "world",
-      "line": "Reuters reports that former Brazilian president Jair Bolsonaro has been released from hospital. The post gives no further detail.",
       "also": []
     },
     {
@@ -206,21 +182,9 @@
       "also": []
     },
     {
-      "id": "2129516436611555692",
-      "desk": "justice",
-      "line": "Dexerto says an ex-NASA worker admitted stealing a wheel from the lunar rover and faces up to 10 years in prison and a $250,000 fine, and that the worker tried to sell it on Facebook Marketplace for about $2,000. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2129501136977612948",
       "desk": "gaming",
       "line": "IGN says Grand Theft Auto VI is out on PS5 and Xbox but not on PC, and links an article on what Rockstar has said and when a PC version could arrive.",
-      "also": []
-    },
-    {
-      "id": "2129516699540172815",
-      "desk": "science",
-      "line": "The account interesting_aIl says a new space armor shield from a company called Atomic-6 survived an impact from debris at 16,100 mph and protected a simulated human torso from visible damage. Not checked here.",
       "also": []
     },
     {
@@ -275,6 +239,42 @@
       "id": "2129518536284574119",
       "desk": "entertainment",
       "line": "In Japanese, an anime account posts a 90-second trailer for a TV anime that it says begins on 8 January 2027 on Nippon TV. The post names the series in Japanese. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129595996925558976",
+      "desk": "markets",
+      "line": "Watcher Guru, a markets news account, says President Trump called for the Federal Reserve to make a \"giant\" interest rate cut. The post gives no date or venue for the remark. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129570302531407951",
+      "desk": "world",
+      "line": "Pope Leo XIV, on his official account, says new flooding is hitting civilians in the Gaza Strip, who were already in extreme need. He expresses solidarity with displaced people and asks for an urgent humanitarian response.",
+      "also": []
+    },
+    {
+      "id": "2129325915973001502",
+      "desk": "medicine",
+      "line": "Senator Bernie Sanders lists measles figures he attributes to Kennedy: nearly 7,000 cases, 15 deaths including seven children, and the loss of US elimination status. He criticises the CDC for issuing its first measles alert in over a year. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129567670928572582",
+      "desk": "sports",
+      "line": "Dan Roan, a sports journalist, says the Premier League has published the Independent Commission’s full decision on Manchester City, 958 pages long. The post carries a link and an image.",
+      "also": []
+    },
+    {
+      "id": "2129521983834767476",
+      "desk": "defense",
+      "line": "Al Jazeera English says Iran’s military released a video it says shows the US-made Saronic Corsair drone boat used to rescue a pilot who ejected from a downed F-16 over the Strait of Hormuz. It adds that the US says the pilot is stable.",
+      "also": []
+    },
+    {
+      "id": "2129530495062937701",
+      "desk": "defense",
+      "line": "Clash Report, a conflict news account, says Sudan’s army destroyed a cargo plane at Nyala Airport in South Darfur with an Akinci drone at dawn on Sunday. It says the airport is held by the RSF. The army’s own account is cut off in the post. Not checked here.",
       "also": []
     }
   ]
