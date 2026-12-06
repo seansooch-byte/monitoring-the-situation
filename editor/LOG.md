@@ -10653,3 +10653,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id, lost 2; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T13:25Z
+- Captures read: 1306Z. Last read: 1306Z.
+- X's check: 1306Z 86 confirmed, 0 missing, 1 mismatched (2129550485401239986, yg_treasure_jp: hashtag order differs from X; not on the pulse), 0 withheld. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts. `verify-posts --moments` hung on X and was stopped; no story was changed this pass, tests and build passed.
+- Pulse: 41 items (2 new, 0 dropped). New: Soohyun Asia Artist Awards fan post (entertainment), SNL Jensen Huang video (entertainment, replies call it a sketch, unchecked). The build holds back the second elonmusk, Reuters, Variety and Dexerto posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: the San Diego police dog clip and Brooklyn Bridge march posts (private persons, unchecked); Independent soldier post (graphic injuries); Kiyosaki crypto exit (financial advice, markets full); Fabrizio Romano, RapSheet and Schefter posts (small or accounts and desks full); dog and flight clips (no point stated); Rahul Gandhi Ladakh post (small).
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. verify-posts --moments hung (possibly X rate limiting); not changed.

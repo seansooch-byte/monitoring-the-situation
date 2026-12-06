@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T12:30:00Z",
-  "capture": "2026-12-06T1208Z",
+  "updated_at": "2026-12-06T13:16:00Z",
+  "capture": "2026-12-06T1306Z",
   "items": [
     {
       "id": "2129054886444621999",
@@ -239,6 +239,18 @@
       "id": "2129524782576042483",
       "desk": "politics",
       "line": "CNN reports that Senate Democratic leader Chuck Schumer of New York says in an interview with The New York Times that he will retire in 2028. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129179110954111394",
+      "desk": "entertainment",
+      "line": "A fan account posts a 51-second video and says Kim Soohyun received the Timeless Artist Award at the 2026 Asia Artist Awards in Kaohsiung, Taiwan, on 5 December. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129438852179783757",
+      "desk": "entertainment",
+      "line": "Saturday Night Live, NBC’s comedy show, posts a 7-minute video captioned “Nvidia CEO Jensen Huang takes the stand before the U.S. Senate”. The post does not say it is a sketch; replies describe it as one, which has not been checked here.",
       "also": []
     }
   ]
