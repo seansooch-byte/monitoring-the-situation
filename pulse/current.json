@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T19:25:00Z",
-  "capture": "2026-12-06T1904Z",
+  "updated_at": "2026-12-06T20:40:00Z",
+  "capture": "2026-12-06T2004Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -191,7 +191,9 @@
       "id": "2129595755149009391",
       "desk": "politics",
       "line": "New York Senator Chuck Schumer says in his own post that he will not run for reelection in 2028. He thanks New Yorkers, his Senate colleagues, his staff and his family.",
-      "also": []
+      "also": [
+        "2129619469206954469"
+      ]
     },
     {
       "id": "2129524782576042483",

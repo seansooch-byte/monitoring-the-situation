@@ -10723,3 +10723,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T20:40Z
+- Captures read: 2004Z. Last read: 2004Z.
+- X's check: 2004Z 82 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts. `verify-posts --moments` not run this pass; no story changed, tests and build passed.
+- Pulse: 46 items (0 new, 0 dropped); the build shows 45 after holding one second Al Jazeera English post. Obama's post on Schumer attached in `also` to Schumer's. The capture held no new post that was both large and not already covered by its account or desk. Nothing is past 36 hours; Zelenskyy (09:20Z) and Crypto Rover (10:35Z) on 5 December are small and leave next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: NFL Carnell Tate and Shedeur Sanders clips, Daniels injury posts (sports full; Schefter holds a place); Musk's further Bill Gates posts (Musk holds a place); Norris F1 penalty (small). Note for a story pass: Schumer's 2028 decision with Obama's reaction.
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
