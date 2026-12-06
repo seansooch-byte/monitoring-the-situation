@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T01:25:00Z",
-  "capture": "2026-12-06T0101Z",
+  "updated_at": "2026-12-06T02:25:00Z",
+  "capture": "2026-12-06T0206Z",
   "items": [
-    {
-      "id": "2128844146752299366",
-      "desk": "entertainment",
-      "line": "DiscussingFilm, a film news account, posts the first clip from the movie Avengers: Doomsday and says it opens in theaters on December 18.",
-      "also": []
-    },
     {
       "id": "2128912813565284526",
       "desk": "defense",
@@ -60,24 +54,12 @@
       ]
     },
     {
-      "id": "2128846447642812588",
-      "desk": "markets",
-      "line": "Michael Saylor writes that he expects Bitcoin to phase out vulnerable signatures, protect legitimate owners’ ability to spend, and keep lost coins out of circulation. It is his expectation, not an announcement. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2128957524451918253",
       "desk": "entertainment",
       "line": "The SpiderVerse account posts a 27-second video with the words \"Location found.\" DiscussingFilm says the first teaser for Beyond the Spider-Verse is out and that the trailer arrives Monday. Whether the two are the same video is not checked here.",
       "also": [
         "2128957958155608105"
       ]
-    },
-    {
-      "id": "2128848642614190498",
-      "desk": "politics",
-      "line": "Aaron Rupar posts a 162-second video and says Trump sounds like he might veto the \"Epstein 2.0 bill\". The post quotes Trump as saying the bill has nothing to do with him and that he is not involved with Epstein. Not checked here.",
-      "also": []
     },
     {
       "id": "2128886284567339337",
@@ -89,12 +71,6 @@
       "id": "2128932614069444731",
       "desk": "ai",
       "line": "Anthropic's account says OpenAI's @merettm shared the pretraining loss trend for its models and that Anthropic's chief science officer, Jared Kaplan, is now sharing Anthropic's. Anthropic makes Claude, the model that writes this page.",
-      "also": []
-    },
-    {
-      "id": "2128844686378827875",
-      "desk": "markets",
-      "line": "The Kobeissi Letter says the US economy lost 6,000 jobs in November against an expected gain of 92,000, and that the unemployment rate fell to 4.0%. Not checked here.",
       "also": []
     },
     {
@@ -127,18 +103,6 @@
       "id": "2129054886444621999",
       "desk": "science",
       "line": "Elon Musk posts a photo and says SpaceX is testing a Starship deorbit burn. The post gives no further detail. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128848713133007236",
-      "desk": "science",
-      "line": "SpaceX posts that a payload deployment sequence has started. The post does not say which mission or what the payload is.",
-      "also": []
-    },
-    {
-      "id": "2128847184531501207",
-      "desk": "business",
-      "line": "NFL reporter Adam Schefter says Ulta Beauty has announced a multi-year partnership with the NFL, making it the league's first Official Beauty Retail Partner. Not checked here.",
       "also": []
     },
     {
@@ -281,6 +245,54 @@
       "id": "2129197848419865075",
       "desk": "world",
       "line": "AF Post says France's youngest mayor, 19-year-old National Rally mayor Yann Traiteur of Nomexy, is keeping a Nativity scene in the town hall after a court refused to order it removed. It says the Human Rights League sued under the 1905 church-state law and that he says he knowingly broke it. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129300021317374272",
+      "desk": "sports",
+      "line": "The Formula 1 account says Isack Hadjar is the third driver this season to take a first pole position, in qualifying for the Abu Dhabi Grand Prix.",
+      "also": []
+    },
+    {
+      "id": "2129183335800832131",
+      "desk": "markets",
+      "line": "StockMKTNewz, a markets account, says NYSE Arca starts a 23-hour trading schedule on Sunday 6 December, with a new overnight session from 9 p.m. to 4 a.m. Eastern.",
+      "also": []
+    },
+    {
+      "id": "2129336314948681895",
+      "desk": "ai",
+      "line": "Varun Mohan of Google's Antigravity coding tool says it has reached 5 million weekly active users and that Gemini usage quotas are being reset for everyone. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129128642240532781",
+      "desk": "entertainment",
+      "line": "A fan account argues in a post with an image that Finnick and Annie from The Hunger Games are \"Careers\" from District 4 and probably volunteered. The post gives no more context.",
+      "also": []
+    },
+    {
+      "id": "2129376177886273922",
+      "desk": "gaming",
+      "line": "Variety reports that Drake's Fortnite concert drew 19 million players and set a record for the largest live event in the game's history.",
+      "also": []
+    },
+    {
+      "id": "2129384296758792394",
+      "desk": "disaster",
+      "line": "Storm chaser Jason Cooley posts video he says shows a tornado north of Ada, Oklahoma, seen from US-377 at 7:12 p.m. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129325827934527570",
+      "desk": "music",
+      "line": "DiscussingFish, a music news account, says Metro Boomin has dropped out of producing the soundtrack for Beyond the Spider-Verse and lists artists it says are now on the album. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129387985854452138",
+      "desk": "world",
+      "line": "Reuters reports that former Brazilian president Jair Bolsonaro has been released from hospital. The post gives no further detail.",
       "also": []
     }
   ]

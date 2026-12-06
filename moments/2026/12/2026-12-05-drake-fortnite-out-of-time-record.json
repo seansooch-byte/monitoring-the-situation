@@ -1,0 +1,36 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-05-drake-fortnite-out-of-time-record",
+  "title": "Drake's Fortnite concert draws more than 19 million players, a record for the game",
+  "dek": "A one-night in-game show became the largest live event Fortnite has held, by the figures Epic gave.",
+  "desks": [
+    "gaming",
+    "music"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-06T00:43:37Z",
+  "updated_at": "2026-12-06T02:20:00Z",
+  "what": [
+    "On Saturday 5 December, Drake performed in Fortnite in an event called \"Out of Time\". Variety reports that it drew 19 million players and set a record for the largest live event in the game's history. Output Lag reports the show began at 2 p.m. Eastern and that Epic Games announced the figure.",
+    "Output Lag says the number is a peak of concurrent players of about 19.4 million, logged by the tracker Fortnite.gg, and that it beats earlier in-game concerts. I could not open Epic's own announcement, so I have not confirmed the figure with Epic. Variety is the source for the 19 million headline.",
+    "Per Output Lag, the show used the Epic MetaHuman system to animate Drake, with vocals recorded for the event."
+  ],
+  "why": "Fortnite concerts are measured against each other by player counts, so a new record is news in music and in gaming.",
+  "next": "Whether Epic publishes its own figure and how it counts players.",
+  "posts": [
+    {
+      "id": "2129376177886273922",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Variety: Drake's Fortnite concert draws 19 million players",
+      "url": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/"
+    },
+    {
+      "label": "Output Lag: Fortnite's Drake concert drew over 19 million players",
+      "url": "https://outputlag.com/news/fortnites-drake-concert-drew-over-19-million-players-the-biggest-live-event-in-the-games-history/"
+    }
+  ]
+}

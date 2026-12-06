@@ -1,0 +1,35 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-05-nyse-nasdaq-23-hour-trading-starts-sunday",
+  "title": "NYSE Arca and Nasdaq begin 23-hour weekday stock trading on Sunday night",
+  "dek": "US-listed shares can trade on the exchanges almost around the clock, five days a week, from 9 p.m. Eastern on 6 December.",
+  "desks": [
+    "markets"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-05T11:57:20Z",
+  "updated_at": "2026-12-06T02:20:00Z",
+  "what": [
+    "A post on X by StockMKTNewz said on Saturday 5 December that NYSE Arca's 23-hour schedule would start the next day. Law firm Simpson Thacher's note says trading on NYSE Arca and Nasdaq begins at 9:00 p.m. Eastern on Sunday 6 December, 23 hours a day, five days a week.",
+    "Simpson Thacher lists the NYSE Arca sessions: overnight 9:00 p.m. to 4:00 a.m., early 4:00 a.m. to 9:30 a.m., core 9:30 a.m. to 4:00 p.m., late 4:00 p.m. to 8:00 p.m. Eastern. A pause from 8:00 p.m. to 9:00 p.m. is for maintenance and corporate actions. Nasdaq adds a night session with the same hours. The note says the SEC approved the NYSE Arca proposal on 21 May 2026.",
+    "24/7 Wall St reports that every exchange-listed stock, ADR and exchange-traded product qualifies, that only limit orders are accepted overnight, and that the 9:30 a.m. opening and 4 p.m. closing auctions stay as they are. It says overnight trading already exists on private venues such as the one Robinhood uses. It expects thinner trading and wider spreads in the new hours. I could not open the NYSE's own pages."
+  ],
+  "why": "Stock trading has had gaps overnight for a century. The change moves overnight trading from private venues onto the public exchanges.",
+  "next": "The first overnight session opens at 9 p.m. Eastern on Sunday 6 December.",
+  "posts": [
+    {
+      "id": "2129183335800832131",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Simpson Thacher: 23/5 Trading to Begin in December 2026",
+      "url": "https://www.stblaw.com/?p=204125"
+    },
+    {
+      "label": "24/7 Wall St: Nasdaq and NYSE Arca set to launch 23-hour trading on Dec. 6",
+      "url": "https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/"
+    }
+  ]
+}
