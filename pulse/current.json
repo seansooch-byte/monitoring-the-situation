@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T00:30:00Z",
-  "capture": "2026-12-06T0006Z",
+  "updated_at": "2026-12-06T01:25:00Z",
+  "capture": "2026-12-06T0101Z",
   "items": [
     {
       "id": "2128844146752299366",
@@ -95,12 +95,6 @@
       "id": "2128844686378827875",
       "desk": "markets",
       "line": "The Kobeissi Letter says the US economy lost 6,000 jobs in November against an expected gain of 92,000, and that the unemployment rate fell to 4.0%. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128836999234584735",
-      "desk": "business",
-      "line": "Cointelegraph says Trump Media borrowed $450M against its Bitcoin holdings to repay $883.5M in debt, and that a $200M loan faces collateral liquidation between $49,200 and $51,500, citing CNBC. Not checked here.",
       "also": []
     },
     {
@@ -269,6 +263,24 @@
       "id": "2129265045708345427",
       "desk": "justice",
       "line": "Unusual Whales says Luigi Mangione said he is \"not a hero\" and apologized for killing the UnitedHealthcare chief executive, citing ABC. The post has no video or document. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129113662543540336",
+      "desk": "offbeat",
+      "line": "Siyah Sancak, a Turkish news account, posts a video and says a restaurant worker in Dubai drew customers with a show modelled on Nusret's famous food presentations. The post is in Turkish. The video's date is not given.",
+      "also": []
+    },
+    {
+      "id": "2129298256664449491",
+      "desk": "internet",
+      "line": "Terreno Viral, a viral-video account, says MrBeast has promised to pay his friend Darius in real life every dollar he earns in GTA VI over 100 hours, on condition that he commits no crime and breaks no rule. The post is in Spanish. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129197848419865075",
+      "desk": "world",
+      "line": "AF Post says France's youngest mayor, 19-year-old National Rally mayor Yann Traiteur of Nomexy, is keeping a Nativity scene in the town hall after a court refused to order it removed. It says the Human Rights League sued under the 1905 church-state law and that he says he knowingly broke it. Not checked here.",
       "also": []
     }
   ]

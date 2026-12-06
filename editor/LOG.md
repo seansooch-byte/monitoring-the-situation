@@ -10533,3 +10533,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T01:30Z
+- Captures read: 0101Z. Last read: 0101Z.
+- X's check: 0101Z 105 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier missing, mismatched and withheld posts (2205Z, 1508Z) stand; none is on the pulse. The build lists the same four older withheld or missing story posts.
+- Pulse: 45 items (3 new, 1 dropped). New: Siyah Sancak's Dubai restaurant show video (offbeat, Turkish); Terreno Viral on MrBeast's GTA VI pay challenge (internet, Spanish, "Not checked here"); AF Post on the Nomexy mayor's Nativity scene (world, "Not checked here"). Dropped: Cointelegraph (business, past 36 hours). The build holds back the second SpaceX and atrupar posts. Next drop at 36 hours: DiscussingFilm's Avengers: Doomsday clip (entertainment), near 01:30Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Soohyun award replies (flagged private individual); Musk's advertising post; context-free clips; the Nature is Amazing orca photo (aggregator, unchecked, item cap); the Helen Andrews Q&A post (personal roast); the GTA 6 gameplay clip (claim unchecked).
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
