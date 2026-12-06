@@ -10693,3 +10693,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the new pulse ids; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. verify-posts --moments hangs; not changed.
+
+## 2026-12-06T17:45Z
+- Captures read: 1709Z. Last read: 1709Z.
+- X's check: 1709Z 101 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts. `verify-posts --moments` not run this pass; no story changed.
+- Pulse: 45 items (3 new, 3 dropped or swapped); the build shows 45 after holding one second Al Jazeera English post. New: Schumer on not running in 2028 (politics), Kobeissi Letter on Blanche saying no evidence against Nvidia or Huang (markets, "Not checked here"), Geoff Keighley's Game Awards trailer (gaming). Dropped as small: StockMKTNewz NYSE Arca hours (markets), IGN GTA VI PC post (gaming).
+- Added: none. Updated: none (pulse pass).
+- Left out: Riyadh tower drone strike post (MenchOsint; "Reuters confirms" unchecked); Brooklyn child-assault post (private individual); Eisenkot coalition post (small); Stephanopoulos and Blanche clip (names a private person; the Kobeissi post stands for the Nvidia claim); Hunger Games box office and NFL inactives (small). Note for a story pass: Schumer will not run in 2028; Blanche on Nvidia and Huang (a 2026-11-08 story exists).
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. A scratch file .tmp-an.mjs is left untracked in the repo root; the sandbox would not let me delete it.
