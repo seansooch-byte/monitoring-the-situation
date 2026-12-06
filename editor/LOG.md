@@ -10643,3 +10643,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 6 ids, lost 1; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T12:35Z
+- Captures read: 1208Z. Last read: 1208Z.
+- X's check: 1208Z 36 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; none is on the pulse. The build lists the same four older withheld or missing story posts.
+- Pulse: 39 items (1 new, 3 dropped). New: CNN on Schumer's retirement (politics, "Not checked here"). Dropped at 36 hours: Maiocco on Purdy (sports), the defense item with its reply, a markets item. The build holds back the second elonmusk, Reuters, Variety and Dexerto posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: F1 Dunne F2 title post (account already placed); DailyLoud Liam Cunningham post (aggregator, point unchecked); RabbiJeffx settlers post (insulting framing, unchecked); LauraLoomer post (generalisation about race); MichaelAArouet (opinion); marginal crypto, Reuters MH370 and Pakistan posts (small, accounts or desks full); Ukraine Armed Forces Day post (small). Defense desk now has no item.
+- Requests: none filed or removed; watch list gained 1 id, lost 2; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

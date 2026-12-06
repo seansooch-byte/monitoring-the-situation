@@ -1,28 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T11:45:00Z",
-  "capture": "2026-12-06T1106Z",
+  "updated_at": "2026-12-06T12:30:00Z",
+  "capture": "2026-12-06T1208Z",
   "items": [
-    {
-      "id": "2129002400518447303",
-      "desk": "sports",
-      "line": "Matt Maiocco posts that the 49ers announced quarterback Brock Purdy is not traveling with the team to the East Coast for a personal matter. He says Purdy is listed as questionable for Sunday's game at the Giants and is cleared to play after missing one game with an ankle injury.",
-      "also": []
-    },
-    {
-      "id": "2129001551725465742",
-      "desk": "defense",
-      "line": "HormuzLetter says Iran shot down a US F-16 over the Strait of Hormuz and the pilot was rescued, citing US officials via the Washington Post. Reuters later says Iran’s military blames friendly fire and Mehr retracted its shoot-down claim. Not checked here.",
-      "also": [
-        "2129143799179882545"
-      ]
-    },
-    {
-      "id": "2129004266320736319",
-      "desk": "markets",
-      "line": "Watcher Guru, a crypto news account, says the crypto market recorded its fifth largest single-day liquidation event in history, with $3.65 billion liquidated in 24 hours. Not checked here.",
-      "also": []
-    },
     {
       "id": "2129054886444621999",
       "desk": "science",
@@ -253,6 +233,12 @@
       "id": "2129516699540172815",
       "desk": "science",
       "line": "The account interesting_aIl says a new space armor shield from a company called Atomic-6 survived an impact from debris at 16,100 mph and protected a simulated human torso from visible damage. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129524782576042483",
+      "desk": "politics",
+      "line": "CNN reports that Senate Democratic leader Chuck Schumer of New York says in an interview with The New York Times that he will retire in 2028. Not checked here.",
       "also": []
     }
   ]
