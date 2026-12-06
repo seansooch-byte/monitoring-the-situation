@@ -1,27 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T20:40:00Z",
-  "capture": "2026-12-06T2004Z",
+  "updated_at": "2026-12-06T21:30:00Z",
+  "capture": "2026-12-06T2104Z",
   "items": [
     {
       "id": "2129598522936963235",
       "desk": "world",
       "line": "Benjamin Netanyahu, on his official account, posts a 49-second video with a Hebrew caption that tells viewers to listen to \"the antisemitic neo-Nazi activist Nick Fuentes\". The post does not say what the video shows. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2129143881702765022",
-      "desk": "world",
-      "line": "Ukrainian President Volodymyr Zelenskyy says Russia launched 123 attack drones, 25 cruise missiles and ballistic missiles overnight, and that Ukraine shot down all the cruise missiles and most of the drones. He says four people were killed and Kyiv and Kaniv were hit. This is his own account. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2129162628031500593",
-      "desk": "markets",
-      "line": "Crypto Rover, a crypto news account, says an Arkham-labelled Satoshi wallet moved 50 BTC for the first time since 2009. Bull Theory later says Arkham now calls hack claims misinformation and says the coins likely belong to an early miner. Not checked here.",
-      "also": [
-        "2129174513564914036"
-      ]
     },
     {
       "id": "2129194649621549374",
@@ -287,6 +273,12 @@
         "2129631878625788293",
         "2129629684740546635"
       ]
+    },
+    {
+      "id": "2129667156560531499",
+      "desk": "entertainment",
+      "line": "The Hollywood Reporter posts that Taylor Swift joined the team of Toy Story 5 for a question-and-answer session in Los Angeles. The post gives no more detail about her role.",
+      "also": []
     }
   ]
 }

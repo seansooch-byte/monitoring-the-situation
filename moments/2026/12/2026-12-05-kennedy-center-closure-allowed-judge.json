@@ -1,0 +1,36 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-05-kennedy-center-closure-allowed-judge",
+  "title": "Judge lets the Kennedy Center close its main building for a two-year renovation",
+  "dek": "A federal judge lifted part of his own order, clearing a closure that a Democratic trustee had sued to stop. The ban on putting Trump's name on the building stays.",
+  "desks": [
+    "politics",
+    "entertainment"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-05T18:01:06Z",
+  "updated_at": "2026-12-06T21:30:00Z",
+  "what": [
+    "On Friday 4 December, US District Judge Christopher Cooper granted in part a motion to dissolve his 29 May preliminary injunction, according to Fox 5 DC and The Daily Record. That lets the Kennedy Center board carry out its 15 September resolution to close the main building for about two years. The posts below spread the news on Saturday 5 December.",
+    "The Daily Record reports that the 29 May order had found trustees did not weigh the center's duties to performances and education, that the board looked at the question again in August and September, and that Justice Department lawyers argued it had answered the judge's concerns. Fox 5 DC quotes Cooper calling the closure \"the best of the unpleasant options\" for \"major renovations and safety upgrades.\" The Daily Record says the center needs repairs for water intrusion, failing infrastructure and old mechanical systems, and that Congress set aside about $257 million for them.",
+    "The rest of the May order stands, including the bar on adding President Trump's name to the building, Fox 5 DC reports. Representative Joyce Beatty, an Ohio Democrat and trustee who sued, argued that officials built a justification for a result Trump wanted. Her lawyers called the closure a cover for financial mismanagement, according to those reports. Trump called the ruling \"a BIG WIN\" on Truth Social, as quoted in a news report I found in a search.",
+    "One viral post says two independent firms studied the building and both urged a full closure. I could not confirm that in the reports I opened, so it rests on that post alone. The same post calls the judge Obama-appointed. I did not check that."
+  ],
+  "why": "The center has been in court since the board added Trump's name to it, and artists withdrew from events. Supporters see a long-needed repair finally allowed. Opponents see a closure that follows a fight over the name.",
+  "next": "The reports I opened give no start date for the closure and do not say whether Beatty will appeal.",
+  "posts": [
+    { "id": "2129274880440844426", "role": "origin" },
+    { "id": "2129326920684786060", "role": "voice" },
+    { "id": "2129323869601509831", "role": "voice" }
+  ],
+  "sources": [
+    {
+      "label": "Fox 5 DC: Federal judge rules Kennedy Center can close main building for two years for renovations",
+      "url": "https://fox5dc.com/news/judge-allows-kennedy-center-close-two-years-renovations"
+    },
+    {
+      "label": "The Daily Record: Judge allows Kennedy Center to close for two-year renovation",
+      "url": "https://thedailyrecord.com/2026/12/04/judge-allows-kennedy-center-two-year-renovation/"
+    }
+  ]
+}

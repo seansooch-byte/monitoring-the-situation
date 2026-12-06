@@ -10733,3 +10733,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T21:35Z
+- Captures read: 2104Z. Last read: 2104Z.
+- X's check: 2104Z 70 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts.
+- Pulse: 45 items (1 new, 2 dropped); the build shows 44 after holding one second Al Jazeera English post. New: The Hollywood Reporter on Taylor Swift at the Toy Story 5 Q&A. Dropped: Zelenskyy and Crypto Rover (about 36 hours old).
+- Added: 2026-12-06-schumer-will-not-seek-reelection-2028 (politics), 2026-12-05-kennedy-center-closure-allowed-judge (politics, entertainment). Updated: none.
+- Left out: Cignetti "rigged" CFP post (my search found only 2025 coverage, nothing to source the claim); Netanyahu on Fuentes (video not described, not researched); Gibbs and Schwesinger injuries (sports full); Game of Thrones scene post (no scene named); Vijay team post on Lord Murugan (point not checkable).
+- Requests: none filed or removed; watch list gained 7 ids; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
