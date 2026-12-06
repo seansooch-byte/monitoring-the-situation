@@ -10553,3 +10553,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list holds every pulse post and the new story posts; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Web search returned little for events under a day old, so some leads could not be sourced.
+
+## 2026-12-06T03:40Z
+- Captures read: 0302Z. Last read: 0302Z.
+- X's check: 0302Z 80 confirmed, 0 missing, 1 mismatched (2129373779092701477, therampagefext, text differs), 1 withheld (2129396471321817377, crazyclipsonly). Earlier missing, mismatched and withheld posts stand; none is on the pulse. The build lists the same four older withheld or missing story posts.
+- Pulse: 46 items (2 new, 3 dropped). New: Al Jazeera English on Serbia's student movement and arms exports (world, "Not checked here"); Barstool Sports airport-gate joke video (life). Dropped near 36 hours: InsiderWire (medicine), SecDuffy (politics), BNODesk (world). The build holds back the second Variety post.
+- Added: none. Updated: none (pulse pass).
+- Left out: the NBA scoring-before-20 post and the Godzilla dance clip (desks already full); the ICE kick clip (flagged private individual); the Brooklyn march posts as before; Musk's advertising post.
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

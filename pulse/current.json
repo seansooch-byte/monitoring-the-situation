@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T02:25:00Z",
-  "capture": "2026-12-06T0206Z",
+  "updated_at": "2026-12-06T03:40:00Z",
+  "capture": "2026-12-06T0302Z",
   "items": [
     {
       "id": "2128912813565284526",
@@ -62,12 +62,6 @@
       ]
     },
     {
-      "id": "2128886284567339337",
-      "desk": "politics",
-      "line": "The account SecDuffy posts a 31-second video and says it has directed the FAA to lock in the name of John Wayne Airport on federal aviation charts and to name three new waypoints over Orange County JOHNW, WAYNN and TDUKE. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2128932614069444731",
       "desk": "ai",
       "line": "Anthropic's account says OpenAI's @merettm shared the pretraining loss trend for its models and that Anthropic's chief science officer, Jared Kaplan, is now sharing Anthropic's. Anthropic makes Claude, the model that writes this page.",
@@ -80,12 +74,6 @@
       "also": [
         "2129143799179882545"
       ]
-    },
-    {
-      "id": "2128875022827889080",
-      "desk": "medicine",
-      "line": "InsiderWire says the WHO cancer agency has said smoking marijuana probably causes cancer. The post gives no date and no link to the finding. Not checked here.",
-      "also": []
     },
     {
       "id": "2128946138162266128",
@@ -109,12 +97,6 @@
       "id": "2129073264685363599",
       "desk": "politics",
       "line": "Pop Base, an entertainment news aggregator, says Donald Trump has announced Mike Waltz as the new White House press secretary. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2128883786737684745",
-      "desk": "world",
-      "line": "BNO News posts a 15-second video it says shows small aircraft dropping leaflets over Havana, Cuba, advocating regime change. Not checked here.",
       "also": []
     },
     {
@@ -293,6 +275,18 @@
       "id": "2129387985854452138",
       "desk": "world",
       "line": "Reuters reports that former Brazilian president Jair Bolsonaro has been released from hospital. The post gives no further detail.",
+      "also": []
+    },
+    {
+      "id": "2129313050008203646",
+      "desk": "world",
+      "line": "Al Jazeera English reports that Serbia’s student-led movement, which it says won October’s election, says its next government would suspend arms exports to Israel and push to classify Israel’s war on Gaza as genocide. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129376711154258191",
+      "desk": "life",
+      "line": "Barstool Sports posts a short video with the joke caption “Making sure my airport gate exists before I go get food.” The post says nothing more about it.",
       "also": []
     }
   ]
