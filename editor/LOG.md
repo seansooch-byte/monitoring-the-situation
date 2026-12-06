@@ -10573,3 +10573,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T05:20Z
+- Captures read: 0503Z. Last read: 0503Z.
+- X's check: 0503Z 89 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; none is on the pulse. The build lists the same four older withheld or missing story posts.
+- Pulse: 45 items (0 new, 2 dropped). Dropped: Carly Rae Jepsen (music, at 36 hours) and the Hunger Games fan post (entertainment, to stay within 45). Next drops at 36 hours: a16z near 05:50Z, CENTCOM near 06:00Z. The build holds back the second Variety post.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Michigan receiver police post (an unconfirmed allegation about a named person); the ABC framing post on the Brooklyn killing and the march posts as before; the Tzuyu "insult to China" post (Chinese-language pile-on, not checked); the Paul George fan post and the Celtics result (sports full); Fortnite's own pre-show post (gaming full); Musk's advertising post.
+- Requests: none filed or removed; watch list unchanged; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
