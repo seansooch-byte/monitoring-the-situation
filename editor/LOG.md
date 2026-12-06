@@ -10703,3 +10703,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. A scratch file .tmp-an.mjs is left untracked in the repo root; the sandbox would not let me delete it.
+
+## 2026-12-06T18:45Z
+- Captures read: 1809Z. Last read: 1809Z.
+- X's check: 1809Z 140 confirmed, 0 missing, 0 mismatched, 2 withheld (neither on the pulse). Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts. `verify-posts --moments` not run this pass; no story changed, tests and build passed.
+- Pulse: 45 items (1 new, 2 dropped); the build shows 44 after holding one second Al Jazeera English post. New: Curt Cignetti's "Corrupted and rigged" post on the College Football Playoff bracket (sports, with On3's two posts in `also`, "Not checked here"). Dropped: TZUYU red carpet post (oldest, small), Dan Roan on Man City (small, sports full).
+- Added: none. Updated: none (pulse pass).
+- Left out: anish_koka "attempted murder" clip (no description, point unclear); Peter Obi video (link only, no description); BTS Bangkok post (Korean, photos only); Elon Musk's Bill Gates posts and cb_doge copies (Musk already holds a place); Washington Post AI hacking piece (ai desk full); Randy Quaid Christmas post (point unclear); dashcam clip (private persons). Note for a story pass: the CFP bracket and Cignetti's complaint.
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. The untracked .tmp-an.mjs from the last pass is not in the repo now (the 17Z ship alert, board #1174); my scratch files were kept outside it.

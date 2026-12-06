@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T17:40:00Z",
-  "capture": "2026-12-06T1709Z",
+  "updated_at": "2026-12-06T18:40:00Z",
+  "capture": "2026-12-06T1809Z",
   "items": [
     {
       "id": "2129143881702765022",
@@ -16,12 +16,6 @@
       "also": [
         "2129174513564914036"
       ]
-    },
-    {
-      "id": "2129123778139668624",
-      "desk": "music",
-      "line": "A K-pop fan account posts a video of TZUYU and Sung Hanbin arriving on the red carpet of the 2026 Asia Artist Awards. The post says nothing more.",
-      "also": []
     },
     {
       "id": "2129194649621549374",
@@ -266,12 +260,6 @@
       "also": []
     },
     {
-      "id": "2129567670928572582",
-      "desk": "sports",
-      "line": "Dan Roan, a sports journalist, says the Premier League has published the Independent Commission’s full decision on Manchester City, 958 pages long. The post carries a link and an image.",
-      "also": []
-    },
-    {
       "id": "2129521983834767476",
       "desk": "defense",
       "line": "Al Jazeera English says Iran’s military released a video it says shows the US-made Saronic Corsair drone boat used to rescue a pilot who ejected from a downed F-16 over the Strait of Hormuz. It adds that the US says the pilot is stable.",
@@ -282,6 +270,15 @@
       "desk": "defense",
       "line": "Clash Report, a conflict news account, says Sudan’s army destroyed a cargo plane at Nyala Airport in South Darfur with an Akinci drone at dawn on Sunday. It says the airport is held by the RSF. The army’s own account is cut off in the post. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2129630612663460026",
+      "desk": "sports",
+      "line": "Curt Cignetti, Indiana’s head football coach, posts “Corrupted and rigged.....google it!” after the College Football Playoff bracket was released. On3 carries the same quote and the bracket post. The post gives no detail on what he means. Not checked here.",
+      "also": [
+        "2129631878625788293",
+        "2129629684740546635"
+      ]
     }
   ]
 }
