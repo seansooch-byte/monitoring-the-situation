@@ -10523,3 +10523,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T00:30Z
+- Captures read: 0006Z. Last read: 0006Z.
+- X's check: 0006Z 60 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts (2205Z, 1508Z) stand; none is on the pulse.
+- Pulse: 43 items (2 new, 0 dropped). New: Prime Video's Vought Rising trailer (entertainment); Unusual Whales on Luigi Mangione's reported apology (justice, "Not checked here"). Nothing is past 36 hours yet; next drop is Cointelegraph (business), near 01:00Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Brooklyn Bridge march posts (private person, minors); Musk's advertising post; context-free clips; the NBA gambling arrests post (one aggregator, unchecked).
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-05T23:25:00Z",
-  "capture": "2026-12-05T2306Z",
+  "updated_at": "2026-12-06T00:30:00Z",
+  "capture": "2026-12-06T0006Z",
   "items": [
     {
       "id": "2128844146752299366",
@@ -257,6 +257,18 @@
       "id": "2129292598212972944",
       "desk": "music",
       "line": "Kurrco, an account that reposts viral clips, posts a 67-second video captioned \"Drake ... live from Fortnite\". The post does not describe the video or say when it was filmed. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129342956503212539",
+      "desk": "entertainment",
+      "line": "Prime Video posts the official trailer for Vought Rising, a prequel series from the world of The Boys, and says it arrives on Prime on March 3. The post gives no description of the video.",
+      "also": []
+    },
+    {
+      "id": "2129265045708345427",
+      "desk": "justice",
+      "line": "Unusual Whales says Luigi Mangione said he is \"not a hero\" and apologized for killing the UnitedHealthcare chief executive, citing ABC. The post has no video or document. Not checked here.",
       "also": []
     }
   ]
