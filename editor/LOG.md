@@ -10613,3 +10613,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T09:15Z
+- Captures read: 0905Z. Last read: 0905Z.
+- X's check: 0905Z 19 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; none is on the pulse.
+- Pulse: 39 items (0 new, 2 dropped). Dropped at 36 hours: SpiderVerse "Location found" post with its reply (entertainment), Geoff Keighley's Game Awards post (gaming). The build holds back the second Variety post.
+- Added: none. Updated: none (pulse pass).
+- Left out: the 0905Z posts (Romano's Maresca, Flick and Pochettino quotes: sports full; Benny Johnson White House decorations, NBA, F1, IGN, Billboard and PopBase posts: small or desks full; FearedBuck streamer clips show private individuals; MarioNawfal and NoContextHumans clips: aggregators, small, unchecked).
+- Requests: none filed or removed; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
