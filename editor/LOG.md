@@ -10663,3 +10663,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. verify-posts --moments hung (possibly X rate limiting); not changed.
+
+## 2026-12-06T14:45Z
+- Captures read: 1405Z. Last read: 1405Z.
+- X's check: 1405Z 132 confirmed, 0 missing, 1 mismatched (2129291227204083859, BrianRoemmele), 1 withheld (2129341136020062320, magnamorpha). Neither is on the pulse. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts. `verify-posts --moments` hung again past two minutes and was stopped; no story changed, tests and build passed.
+- Pulse: 40 items (3 new, 1 dropped). New: Coleen Rooney on Wayne Rooney (entertainment), GTA 6 orca video (gaming), Colossus 2 data center claim (ai, "Not checked here", xAI disclosure). Dropped as it nears 36 hours: Elon Musk Starship deorbit burn (science). The build holds back the second Reuters, Variety and Dexerto posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: Brooklyn subway death posts, ICE bystander clip, Cybercab family post (private persons or identifying details); Wilders Hasan post and the andrewilliamsus post (insults); USAID and Gates emails posts (unchecked claim, politics already has one); Ornstein on the Man City report (sports full; note for a story pass); Bitcoin liquidation posts, Fortnite AI skins, BTS Lisa and Rooney-son posts (small, aggregator or desks full).
+- Requests: none filed or removed; watch list gained 3 ids, lost 1; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. verify-posts --moments has hung two passes running.

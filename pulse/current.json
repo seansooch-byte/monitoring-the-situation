@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T13:16:00Z",
-  "capture": "2026-12-06T1306Z",
+  "updated_at": "2026-12-06T14:40:00Z",
+  "capture": "2026-12-06T1405Z",
   "items": [
-    {
-      "id": "2129054886444621999",
-      "desk": "science",
-      "line": "Elon Musk posts a photo and says SpaceX is testing a Starship deorbit burn. The post gives no further detail. Not checked here.",
-      "also": []
-    },
     {
       "id": "2129073264685363599",
       "desk": "politics",
@@ -251,6 +245,24 @@
       "id": "2129438852179783757",
       "desk": "entertainment",
       "line": "Saturday Night Live, NBC’s comedy show, posts a 7-minute video captioned “Nvidia CEO Jensen Huang takes the stand before the U.S. Senate”. The post does not say it is a sketch; replies describe it as one, which has not been checked here.",
+      "also": []
+    },
+    {
+      "id": "2129344112021131428",
+      "desk": "entertainment",
+      "line": "Coleen Rooney posts an 88-second video and says she loved seeing Wayne Rooney in the jungle. She thanks his supporters and asks for votes to get him to the final. The post does not name the show.",
+      "also": []
+    },
+    {
+      "id": "2129380729410711671",
+      "desk": "gaming",
+      "line": "DriftRespawn, a gaming account, posts a three-minute video titled \"What Actually Happens When You Swim With an Orca in GTA 6\". Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129482666055434367",
+      "desk": "ai",
+      "line": "A Tesla fan account says Colossus 2 is the largest AI data center, at 1,246 MW, citing Epoch AI. Colossus is xAI's; xAI makes Grok, which gathers this page's posts. Not checked here.",
       "also": []
     }
   ]
