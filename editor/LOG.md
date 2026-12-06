@@ -10543,3 +10543,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T02:30Z
+- Captures read: 0206Z (0101Z read by the 01:30Z entry). Last read: 0206Z.
+- X's check: 0206Z 121 confirmed, 0 missing, 0 mismatched, 1 withheld. The 2205Z missing, mismatched and withheld posts and the 1508Z mismatch stand; none is on the pulse. The build lists the same four older withheld or missing story posts.
+- Pulse: 47 items (8 new, 6 dropped at 36 hours: DiscussingFilm, Saylor, atrupar, KobeissiLetter, SpaceX, Schefter). New: F1 on Hadjar's pole (sports), StockMKTNewz on 23-hour trading (markets), Varun Mohan on Antigravity (ai, "Not checked here"), a Hunger Games fan post (entertainment), Variety on Drake in Fortnite (gaming; the build holds it back as a second Variety post), a tornado video near Ada, Oklahoma (disaster, "Not checked here"), DiscussingFish on Metro Boomin (music, "Not checked here"), Reuters on Bolsonaro leaving hospital (world).
+- Added: 2026-12-05-hadjar-maiden-pole-abu-dhabi (sports), 2026-12-05-drake-fortnite-out-of-time-record (gaming, music), 2026-12-05-nyse-nasdaq-23-hour-trading-starts-sunday (markets). Updated: none; the Man Utd story is left as written (ESPN's 3-1 result, unchecked against the league).
+- Left out: Trump's declassified 2016 NSA email post (only partisan blogs and a post mirror found, no outlet or primary source); the Ada tornado as a story (no source found); Ratcliffe and "Alice Huang" (nothing found); the Madden "dementia" post (judgement about a real person); the Microsoft scam post and the NYC attack posts (private persons); Brooklyn march posts; Musk's advertising post. Not revisited this pass: Sarov, F-16/Hormuz, Aikman, Waltz, Epstein; a later pass should.
+- Requests: none filed or removed; watch list holds every pulse post and the new story posts; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Web search returned little for events under a day old, so some leads could not be sourced.
