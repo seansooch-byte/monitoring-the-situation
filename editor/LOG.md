@@ -10563,3 +10563,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T04:40Z
+- Captures read: 0407Z. Last read: 0407Z.
+- X's check: 0407Z 48 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier missing, mismatched and withheld posts stand; none is on the pulse. The build lists the same four older withheld or missing story posts.
+- Pulse: 47 items (1 new, 0 dropped). New: Raw Alerts on Christian book sales and the Singularity (ideas, "Not checked here"). Next drops at 36 hours: Carly Rae Jepsen, a16z, CENTCOM, near 05:00Z. The build holds back the second Variety post.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Brooklyn march posts and the replies under them (private individuals, a killing of a private person); the Waltz post from Gunther Eagleman (partisan aggregator, truncated text); the SpaceX NROL-132 post (second SpaceX post); more Bitcoin posts (desk full); the Eisenberg post (desk full); Musk's advertising post.
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

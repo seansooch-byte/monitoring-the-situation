@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T03:40:00Z",
-  "capture": "2026-12-06T0302Z",
+  "updated_at": "2026-12-06T04:40:00Z",
+  "capture": "2026-12-06T0407Z",
   "items": [
     {
       "id": "2128912813565284526",
@@ -287,6 +287,12 @@
       "id": "2129376711154258191",
       "desk": "life",
       "line": "Barstool Sports posts a short video with the joke caption “Making sure my airport gate exists before I go get food.” The post says nothing more about it.",
+      "also": []
+    },
+    {
+      "id": "2129406774214299694",
+      "desk": "ideas",
+      "line": "The alerts account Raw Alerts says Christian book sales have surged to record highs as people around the world brace for the Singularity. The post names no source or figures. Not checked here.",
       "also": []
     }
   ]
