@@ -10713,3 +10713,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. The untracked .tmp-an.mjs from the last pass is not in the repo now (the 17Z ship alert, board #1174); my scratch files were kept outside it.
+
+## 2026-12-06T19:25Z
+- Captures read: 1904Z. Last read: 1904Z.
+- X's check: 1904Z 82 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts. `verify-posts --moments` not run this pass; no story changed, tests and build passed.
+- Pulse: 46 items (1 new, 0 dropped); the build shows 45 after holding one second Al Jazeera English post. New: Netanyahu's Hebrew post on Nick Fuentes (world, "Not checked here"). Nothing is past 36 hours yet; the two oldest (Zelenskyy 09:20Z, Crypto Rover 10:35Z on 5 December) leave next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: JajaBreed Hamilton/Kardashian clip, Avengers "What if" fan video, "oldest country" video, Fortnite photo post (no media description, point unclear); Toby Fox personal-life post (personal matter, not news); Kick streamer clip (slur, private persons); Eric Daugherty on Musk and Hamilton (Musk holds a place); Collin Rugg SNL clip (SNL already on the pulse); Schefter's Daniels injury posts (Schefter holds a place with the larger Whittingham post). Note for a story pass: Daniels was carted off in the Commanders game and later returned; Netanyahu on Fuentes.
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
