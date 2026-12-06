@@ -10603,3 +10603,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T08:20Z
+- Captures read: 0802Z. Last read: 0802Z.
+- X's check: 0802Z 29 confirmed, 0 missing, 0 mismatched, 1 withheld (the old_content/private_individual post, not on the pulse). Earlier missing, mismatched and withheld posts stand; none is on the pulse. The build lists the same four older withheld or missing story posts.
+- Pulse: 41 items (2 new, 3 dropped). New: Musk on USAID and Bill Gates (politics, "Not checked here"; held off the front by the one-account rule, stands on politics), Reuters shark attack (disaster; held off the front, stands on disaster). Dropped at 36 hours: Josh Hart (internet), On3 Ohio State (sports), RabbiJeffx on Massie (politics). The build holds back the second Variety post.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Gunther Eagleman Gates/USAID posts (partisan aggregator, unchecked claim); Osint613 Hamas commander and Syria infiltration posts (unconfirmed by Israel, aggregator); Sky Glazer interview and F1 qualifying (sports full); crypto posts and the Fed hike claim (markets full, unchecked); the Prinna art post (private individual).
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

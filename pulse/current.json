@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T07:20:00Z",
-  "capture": "2026-12-06T0706Z",
+  "updated_at": "2026-12-06T08:09:00Z",
+  "capture": "2026-12-06T0802Z",
   "items": [
-    {
-      "id": "2128942274625065161",
-      "desk": "internet",
-      "line": "Josh Hart posts an apology to his wife and to Black women for something he said on a podcast, saying it reinforced a stereotype. The post does not repeat what he said.",
-      "also": []
-    },
-    {
-      "id": "2128944496331354351",
-      "desk": "sports",
-      "line": "The sports account On3 says Ohio State is opting out of its bowl game and that the school announced it.",
-      "also": []
-    },
     {
       "id": "2129002400518447303",
       "desk": "sports",
@@ -108,12 +96,6 @@
       "also": [
         "2129217214184358150"
       ]
-    },
-    {
-      "id": "2128943302443758066",
-      "desk": "politics",
-      "line": "RabbiJeffx says Trump is \"crashing out\" over Representative Thomas Massie, calls the Epstein files a waste of time and a conspiracy against him, and welcomes the Justice Department keeping them sealed. The post carries no quote or link for this. Not checked here.",
-      "also": []
     },
     {
       "id": "2129243969599254697",
@@ -263,6 +245,18 @@
       "id": "2129406774214299694",
       "desk": "ideas",
       "line": "The alerts account Raw Alerts says Christian book sales have surged to record highs as people around the world brace for the Singularity. The post names no source or figures. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129474006092832830",
+      "desk": "politics",
+      "line": "Elon Musk posts that USAID \"was a Bill Gates slush fund\". He gives no evidence in the post. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129465899887313035",
+      "desk": "disaster",
+      "line": "Reuters reports that a surfer was killed in a shark attack in New South Wales, Australia. The post is a headline and a link only.",
       "also": []
     }
   ]
