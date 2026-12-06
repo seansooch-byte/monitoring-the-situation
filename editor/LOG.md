@@ -10623,3 +10623,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T10:25Z
+- Captures read: 1005Z. Last read: 1005Z.
+- X's check: 1005Z 27 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; none is on the pulse. The build lists the same four older withheld or missing story posts.
+- Pulse: 38 items (1 new, 2 dropped). New: White House on the TSMC Arizona groundbreaking (politics, "Not checked here"). Dropped at 36 hours: Dexerto (justice), neoldu (offbeat). The build holds back the second elonmusk, Reuters and Variety posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk "True" and "Checkmate" posts (no stated point to describe); Musk Colossus 2 post (context unclear); Google's 2023 Gemini post (old_content); second godmitzu and F1 posts (account already placed); RpsAgainstTrump Reagan Library quote (partisan, unchecked); Reuters Waltz press secretary post (small, unchecked); crypto posts (markets full, unchecked); marclou posts (small).
+- Requests: none filed or removed; watch list gained 1 id, lost 2; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

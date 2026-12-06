@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T09:12:00Z",
-  "capture": "2026-12-06T0905Z",
+  "updated_at": "2026-12-06T10:20:00Z",
+  "capture": "2026-12-06T1005Z",
   "items": [
     {
       "id": "2129002400518447303",
       "desk": "sports",
       "line": "Matt Maiocco posts that the 49ers announced quarterback Brock Purdy is not traveling with the team to the East Coast for a personal matter. He says Purdy is listed as questionable for Sunday's game at the Giants and is cleared to play after missing one game with an ankle injury.",
-      "also": []
-    },
-    {
-      "id": "2128965087704600897",
-      "desk": "justice",
-      "line": "Dexerto says the person behind the anime piracy site HiAnime has been sentenced to 10 years in prison, and that its operators received $12.85 million in ad revenue. Not checked here.",
       "also": []
     },
     {
@@ -62,12 +56,6 @@
       "also": [
         "2129174513564914036"
       ]
-    },
-    {
-      "id": "2128970094831439873",
-      "desk": "offbeat",
-      "line": "A Turkish-language post from the news account neoldu says a citizen has started a trend of filling potholes in Istanbul with their own means. The post carries a 64-second video. Not checked here.",
-      "also": []
     },
     {
       "id": "2129123778139668624",
@@ -243,6 +231,12 @@
       "id": "2129465899887313035",
       "desk": "disaster",
       "line": "Reuters reports that a surfer was killed in a shark attack in New South Wales, Australia. The post is a headline and a link only.",
+      "also": []
+    },
+    {
+      "id": "2129315045175701751",
+      "desk": "politics",
+      "line": "The White House posts that President Trump broke ground on TSMC’s new Arizona semiconductor facility. It calls the plant the largest foreign investment in a new U.S. site in history and says it will create thousands of jobs. Not checked here.",
       "also": []
     }
   ]
