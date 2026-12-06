@@ -10743,3 +10743,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 7 ids; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T22:25Z
+- Captures read: 2207Z. Last read: 2207Z.
+- X's check: 2207Z 127 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts.
+- Pulse: 45 items (2 new, 2 dropped); the build shows 44 after holding one second Al Jazeera English post. New: Sean Parnell on retiring the term "friendly fire" (defense); the 23/5 US stock trading post (markets). Dropped: the White House TSMC post and the Reuters shark attack headline, to keep the page at 45 (both smaller, on desks with other items).
+- Added: none. Updated: none (pulse pass).
+- Left out: Eric Daugherty on Trump's "purge" repost (politics full, small); Matt Walsh head-stomping video (graphic violence, racialised framing); Fabrizio Romano on Atletico-Betis (sports full); NSA and AI cryptography posts (Anthropic is named in one; for a story pass); Musk's Grok oven post (Musk holds a place). Note for a story pass: the "friendly fire" rename and the 4 December F-16 incident; 23/5 US trading from tonight.
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
