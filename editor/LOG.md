@@ -10673,3 +10673,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids, lost 1; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. verify-posts --moments has hung two passes running.
+
+## 2026-12-06T15:20Z
+- Captures read: 1504Z. Last read: 1504Z.
+- X's check: 1504Z 99 confirmed, 0 missing, 1 mismatched (not on the pulse), 0 withheld. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts. `verify-posts --moments` not run this pass; no story changed, tests and build passed.
+- Pulse: 45 items (3 new, 1 swapped). New: Schefter on Michigan's Whittingham (sports), an anime trailer post in Japanese (entertainment, "Not checked here"), the F1 Verstappen Abu Dhabi win (sports, replaces the F1 Hadjar pole post, same account). The build holds back the second Reuters, Variety and Dexerto posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: Kanye clip (point unclear); DJ Vlad post (feud, insults); BTS Lisa Bangkok post (non-English, small); mazemoore Biden clip (no point stated); Havana syndrome post (unchecked claim, aggregator); Man City report post (sports full; note for a story pass).
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

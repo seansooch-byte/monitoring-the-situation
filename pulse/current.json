@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T14:40:00Z",
-  "capture": "2026-12-06T1405Z",
+  "updated_at": "2026-12-06T15:14:00Z",
+  "capture": "2026-12-06T1504Z",
   "items": [
     {
       "id": "2129073264685363599",
@@ -125,12 +125,6 @@
       "id": "2129197848419865075",
       "desk": "world",
       "line": "AF Post says France's youngest mayor, 19-year-old National Rally mayor Yann Traiteur of Nomexy, is keeping a Nativity scene in the town hall after a court refused to order it removed. It says the Human Rights League sued under the 1905 church-state law and that he says he knowingly broke it. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2129300021317374272",
-      "desk": "sports",
-      "line": "The Formula 1 account says Isack Hadjar is the third driver this season to take a first pole position, in qualifying for the Abu Dhabi Grand Prix.",
       "also": []
     },
     {
@@ -263,6 +257,24 @@
       "id": "2129482666055434367",
       "desk": "ai",
       "line": "A Tesla fan account says Colossus 2 is the largest AI data center, at 1,246 MW, citing Epoch AI. Colossus is xAI's; xAI makes Grok, which gathers this page's posts. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2129584792689873191",
+      "desk": "sports",
+      "line": "The Formula 1 account says Max Verstappen won the Abu Dhabi Grand Prix, the race that followed Saturday qualifying.",
+      "also": []
+    },
+    {
+      "id": "2129586344787685657",
+      "desk": "sports",
+      "line": "NFL reporter Adam Schefter says ESPN sources report that Kyle Whittingham is out as Michigan head coach after one season, with four years left on his contract.",
+      "also": []
+    },
+    {
+      "id": "2129518536284574119",
+      "desk": "entertainment",
+      "line": "In Japanese, an anime account posts a 90-second trailer for a TV anime that it says begins on 8 January 2027 on Nippon TV. The post names the series in Japanese. Not checked here.",
       "also": []
     }
   ]
