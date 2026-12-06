@@ -10583,3 +10583,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list unchanged; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T06:15Z
+- Captures read: 0600Z. Last read: 0600Z.
+- X's check: 0600Z 19 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; none is on the pulse.
+- Pulse: 43 items (0 new, 2 dropped). Dropped at 36 hours: CENTCOM (defense) and a16z (internet). The build holds back the second Variety post.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Cantore tornado post (disaster has one, small); the Hegseth/Hasan footage post (small, unconfirmed); Kiyosaki and NCUA crypto posts (markets full); the Swiss mosque post (aggregator, small, arrests not checked).
+- Requests: none filed or removed; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
