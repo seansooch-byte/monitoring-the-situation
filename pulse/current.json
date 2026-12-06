@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-06T22:20:00Z",
-  "capture": "2026-12-06T2207Z",
+  "updated_at": "2026-12-06T23:20:00Z",
+  "capture": "2026-12-06T2300Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -210,11 +210,6 @@
       "line": "Al Jazeera English says Iran’s military released a video it says shows the US-made Saronic Corsair drone boat used to rescue a pilot who ejected from a downed F-16 over the Strait of Hormuz. It adds that the US says the pilot is stable."
     },
     {
-      "id": "2129530495062937701",
-      "desk": "defense",
-      "line": "Clash Report, a conflict news account, says Sudan’s army destroyed a cargo plane at Nyala Airport in South Darfur with an Akinci drone at dawn on Sunday. It says the airport is held by the RSF. The army’s own account is cut off in the post. Not checked here."
-    },
-    {
       "id": "2129630612663460026",
       "desk": "sports",
       "line": "Curt Cignetti, Indiana’s head football coach, posts “Corrupted and rigged.....google it!” after the College Football Playoff bracket was released. On3 carries the same quote and the bracket post. The post gives no detail on what he means. Not checked here.",
@@ -237,6 +232,11 @@
       "id": "2129640828326867284",
       "desk": "markets",
       "line": "Joinautopilot, a markets account, says US stock trading moves to 23 hours a day, five days a week from 9 p.m. Eastern tonight, starting with Nasdaq and NYSE Arca, with a daily pause from 8 to 9 p.m. Not checked here."
+    },
+    {
+      "id": "2129648335527244047",
+      "desk": "world",
+      "line": "Tucker Carlson posts a photo and says Iran’s foreign minister explains what a path to peace with Iran looks like, in an interview to be published at 8 AM ET on Monday 7 December. The interview itself is not in the post, so what the minister says is not known here."
     }
   ]
 }

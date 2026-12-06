@@ -10753,3 +10753,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-06T23:25Z
+- Captures read: 2300Z. Last read: 2300Z.
+- X's check: 2300Z 90 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld posts stand; the build lists the same four older withheld or missing story posts.
+- Pulse: 45 items (1 new, 1 dropped); the build shows 44 after holding one second Al Jazeera English post. New: Tucker Carlson's post announcing an interview with Iran's foreign minister (world). Dropped: Clash Report on Sudan (smallest on the page). Nothing is past 36 hours yet.
+- Added: none. Updated: none (pulse pass).
+- Left out: parti_king streamer clip (slur in the post); Georgia education secretary clip (aggregator mocking an official's speech); Melania Trump Epstein post (aggregator, unconfirmed quotes); Taylor Swift pregnancy post (speculation about a real person); mammogram video (unsourced health explainer); Chargers elimination and Alabama/DeBoer posts (sports full, Schefter holds a place); Brooklyn Bridge march for a chef (centres on a private person).
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
