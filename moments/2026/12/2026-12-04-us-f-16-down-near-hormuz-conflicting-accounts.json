@@ -2,19 +2,20 @@
   "schema": "mts.moment/1",
   "id": "2026-12-04-us-f-16-down-near-hormuz-conflicting-accounts",
   "title": "A US F-16 went down near the Strait of Hormuz, and Iran and US officials give different causes",
-  "dek": "The pilot was rescued. US Central Command says the cause is under investigation, while Iranian and American accounts point different ways.",
+  "dek": "The pilot was rescued. On Sunday 6 December US Central Command said another US aircraft targeted the jet by mistake, and the Pentagon said it will stop using the term friendly fire.",
   "desks": [
     "defense"
   ],
-  "standing": "disputed",
+  "standing": "developing",
   "started_at": "2026-12-04T23:15:05Z",
-  "updated_at": "2026-12-06T11:40:00Z",
+  "updated_at": "2026-12-07T02:50:00Z",
   "what": [
     "On Friday 4 December, a US Air Force F-16 went down near the Strait of Hormuz. US Central Command (CENTCOM) says its forces rescued the pilot the same day after an emergency ejection near the coast of Oman. It says the exact cause of the incident is under investigation and the pilot is in good condition.",
     "The HormuzLetter account posted that night that US officials told The Washington Post that Iran shot the jet down with a surface-to-air missile, and that an unmanned naval vessel and several aircraft rescued the pilot. I did not open the Washington Post report. Those details rest on that post.",
     "Iran's semi-official Mehr news agency first reported that Iranian air defences had shot the jet down. On Saturday 5 December, Reuters reports, Iran's military headquarters (Khatam al-Anbiya) said instead that the jet was mistakenly shot down by another US F-16, citing data from Iran's air defence systems and an operational error by CENTCOM. Reuters reports that Mehr then withdrew its earlier report as inaccurate. Reuters says CENTCOM did not immediately answer a request for comment on the friendly-fire claim.",
     "ABC News reports, citing multiple sources, that initial indications are that friendly fire brought the F-16 down, and that investigators are looking at whether another US fighter shot it down. ABC says Air and Space Forces Magazine reported this first. I did not open the magazine report. ABC says CENTCOM has not commented on the friendly-fire claim and has said only that the cause is under investigation. The sources are unnamed, so this is a report and not a finding.",
-    "No independent confirmation of either cause has been reported. Neither the Iranian claim nor the unnamed US officials' account can be checked here."
+    "On Sunday 6 December, CENTCOM posted a preliminary assessment: the pilot ejected on 4 December \"due to incorrect targeting by another U.S. aircraft\". It said this followed several drone and missile threats from Iran's Revolutionary Guard toward shipping and US forces near the strait, that a full investigation is ongoing, and that the pilot is in good condition. CBS News reports the pilot was picked up by an unmanned surface vessel. This matches what Iran's military said on 5 December and what ABC's sources said. It does not support the account relayed by HormuzLetter, which said Iran shot the jet down.",
+    "About three minutes later, Pentagon spokesman Sean Parnell posted that the Department of War will retire the term \"friendly fire\" and use \"Incorrect Targeting\" instead, \"in consultation with the President\". Daily Caller reports the change drew criticism on social media. Fuller findings of the investigation have not been published."
   ],
   "why": "Who or what brought the jet down bears on a war that is already under way, and the accounts changed within a day. Each side's claim is also a claim about its own air defences.",
   "worlds": [
@@ -34,8 +35,8 @@
       "post": "2129056897227743381"
     }
   ],
-  "common": "Established by CENTCOM: an F-16 pilot ejected near the coast of Oman on 4 December and was rescued in good condition. Not established: the cause. US officials' missile account is relayed through posts, Iran's friendly-fire claim comes from its own military and has not been confirmed, and CENTCOM says the cause is under investigation. Mehr's first report that Iran downed the jet was withdrawn by Mehr itself.",
-  "next": "CENTCOM's investigation, and any US reply to Iran's friendly-fire claim.",
+  "common": "Established by CENTCOM: an F-16 pilot ejected near the coast of Oman on 4 December and was rescued in good condition, and a preliminary assessment says another US aircraft targeted the jet incorrectly. Not established: the full investigation's findings, which CENTCOM says are ongoing. The earlier account that Iran shot the jet down came from posts relaying unnamed US officials, and CENTCOM's assessment does not back it. Mehr withdrew its own report that Iran downed the jet.",
+  "next": "The findings of CENTCOM's full investigation.",
   "posts": [
     {
       "id": "2129001551725465742",
@@ -52,6 +53,14 @@
     {
       "id": "2129143799179882545",
       "role": "correction"
+    },
+    {
+      "id": "2129674865745523185",
+      "role": "official"
+    },
+    {
+      "id": "2129675585991418085",
+      "role": "official"
     }
   ],
   "sources": [
@@ -62,12 +71,24 @@
     {
       "label": "ABC News: Iran live updates, initial indications F-16 went down due to friendly fire, sources say",
       "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    },
+    {
+      "label": "CBS News: Downing of U.S. F-16 near Strait of Hormuz confirmed as friendly fire, CENTCOM says",
+      "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+    },
+    {
+      "label": "Daily Caller: Pentagon draws fire over move to shelve 'friendly fire'",
+      "url": "https://dailycaller.com/2026/12/06/incorrect-targeting-not-friendly-fire-f-16-downing-near-strait-of-hormuz-iran-sean-parnell-centcom-pentagon/"
     }
   ],
   "corrections": [
     {
       "at": "2026-12-06T11:40:00Z",
       "text": "Added ABC News reporting, from unnamed sources, that initial indications point to friendly fire. The earlier text had only Iran's claim of that."
+    },
+    {
+      "at": "2026-12-07T02:50:00Z",
+      "text": "CENTCOM now says the jet was targeted incorrectly by another US aircraft. The earlier text said the cause was unknown and set out a US-officials missile account against Iran's friendly-fire claim; the story is now marked developing and the Iran-shot-it account is no longer supported."
     }
   ]
 }

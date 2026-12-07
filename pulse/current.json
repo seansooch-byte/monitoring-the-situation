@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T01:30:00Z",
-  "capture": "2026-12-07T0101Z",
+  "updated_at": "2026-12-07T02:50:00Z",
+  "capture": "2026-12-07T0206Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -12,11 +12,6 @@
       "id": "2129243969599254697",
       "desk": "science",
       "line": "SpaceX posts three photos of a Super Heavy booster laid horizontally in its Starbase Gigabay, and says it is being prepared for transport to Florida."
-    },
-    {
-      "id": "2129217214184358150",
-      "desk": "sports",
-      "line": "Manchester United posts that today's kick-off is delayed because of \"unforeseen circumstances\", with no further cause given. Supporters had blocked the team coach at the training ground, according to a story on this page."
     },
     {
       "id": "2129265016436334731",
@@ -237,6 +232,11 @@
       "id": "2129674865745523185",
       "desk": "defense",
       "line": "US Central Command says its preliminary assessment is that a US F-16 pilot ejected on 4 December because of incorrect targeting by another US aircraft, amid Iranian drone and missile threats near the Strait of Hormuz. It says an investigation is ongoing. Not checked here."
+    },
+    {
+      "id": "2129575178774450397",
+      "desk": "sports",
+      "line": "Journalist David Ornstein of The Athletic says the Premier League has published the independent commission's full 958-page report on its Manchester City guilty verdict. He says City's appeal goes to a new three-person panel with a decision in the new year, then a sanctions hearing. A story on this page has the detail."
     }
   ]
 }

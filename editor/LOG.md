@@ -10773,3 +10773,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 02Z.
 - Shipped: yes, commit f7707376, live audit clean (the log line was added in a follow-up commit).
 - For the main editor: scratch files were kept under /tmp, not in the repo, so ship.sh saw a clean tree (re #1192). The starting message had no instructions beyond the contract.
+
+## 2026-12-07T02:55Z
+- Captures read: 0206Z. Last read: 0206Z.
+- X's check: 0206Z 133 confirmed, 0 missing, 1 mismatched (2129705191356190966, F1's Verstappen fastest-lap post; differs only in the text X returns), 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four.
+- Pulse: 45 items (1 new, 1 dropped). New: David Ornstein on the Man City ruling (sports). Dropped: Manchester United's delayed kick-off post (past 36 hours).
+- Added: 2026-12-06-michigan-fires-whittingham-after-one-season (sports), 2026-12-06-man-city-full-ruling-published (sports). Updated: 2026-12-04-us-f-16-down-near-hormuz-conflicting-accounts (CENTCOM now says incorrect targeting by another US aircraft; Pentagon retires "friendly fire"; standing now developing; correction added).
+- Left out: Osaka pink sky explosion, White House fences and arch funding, the Musk and Gates USAID claims, Tucker Carlson's Iran interview (not researched this pass; for the next story pass); Brooklyn Bridge march and Taylor Swift pregnancy post (private person, speculation); parti_king clip (slur).
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
