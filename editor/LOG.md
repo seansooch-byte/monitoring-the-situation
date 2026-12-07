@@ -10813,3 +10813,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T06:30Z
+- Captures read: 0603Z. Last read: 0603Z.
+- X's check: 0603Z 27 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four. The `--moments` re-check is slow and was still running when this entry was written; no story changed.
+- Pulse: 41 items (1 new, 1 dropped). New: Reuters on the cyberattack at LG Energy Solution (tech, which had no item). Dropped: the NYC Mayor's Dec 5 post (past 36 hours). The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: the 15M-view Japanese clip post (point not clear from its words); Altman "eve of singularity" (aggregator); Mamdani's visa call (account already placed); the boycott of Asian-owned businesses and the Brooklyn Bridge march (private person, pile-on); the ICE agent kick clip (people in it are not public figures); Taylor Swift pregnancy post (speculation); parti_king clip (slur). Note for a story pass: the LG Energy Solution cyberattack (Reuters; regulatory filing per AndrewCurran_).
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

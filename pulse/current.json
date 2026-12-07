@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T05:14:00Z",
-  "capture": "2026-12-07T0503Z",
+  "updated_at": "2026-12-07T06:30:00Z",
+  "capture": "2026-12-07T0603Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -176,11 +176,6 @@
       "line": "Ukraine's president, Volodymyr Zelenskyy, asks who the boss is, Trump or Putin, and says the US invited Putin to the G20 Summit in Florida and did not invite him. The captured post is cut off mid-sentence, so his full reason is not shown here."
     },
     {
-      "id": "2129277679257911361",
-      "desk": "disaster",
-      "line": "New York City's mayor, Zohran Mamdani, says seven miles of porous pavement in Borough Park and Sunset Park absorb 32 million gallons of water a year and help prevent flooding. The figures are his. Not checked here."
-    },
-    {
       "id": "2129390152586002925",
       "desk": "markets",
       "line": "Author Robert Kiyosaki says he has sold all his crypto after being told AI could hack it, and that the crash he has warned about is here. He writes that it is not financial advice. Not checked here."
@@ -214,6 +209,11 @@
       "id": "2129617892916552071",
       "desk": "entertainment",
       "line": "An account with a small following posts a two-minute video, quoting an earlier post, and says there will never be another reality TV show like Jersey Shore. The post does not describe the video."
+    },
+    {
+      "id": "2129808169949884899",
+      "desk": "tech",
+      "line": "Reuters reports that a cyberattack has shut LG Energy Solution plants worldwide and that other LG companies report intrusions. The post links to a Reuters article, which has not been checked here."
     }
   ]
 }
