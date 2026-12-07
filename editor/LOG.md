@@ -10793,3 +10793,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T04:30Z
+- Captures read: 0407Z. Last read: 0407Z.
+- X's check: 0407Z 69 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four.
+- Pulse: 40 items (0 new, 3 dropped). Dropped, all about to pass 36 hours: the OpenAI and Anthropic joint cryptography statement, Unusual Whales on Mangione, HYPEX on Fortnite. The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: Mamdani's call to Trump about visas (account already placed; larger politics posts); the call to boycott Asian-owned businesses and the Brooklyn Bridge march (private person, pile-on); Taylor Swift pregnancy post (speculation); parti_king clip (slur). Note for a story pass: the joint Anthropic and OpenAI cryptography statement (Anthropic, which makes the model writing this page, is a party).
+- Requests: none filed or removed; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
