@@ -10803,3 +10803,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T05:20Z
+- Captures read: 0503Z. Last read: 0503Z.
+- X's check: 0503Z 83 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four. The `--moments` re-check was cut off after about two minutes (it re-asks X about every story post and was slow); no story changed this pass.
+- Pulse: 41 items (1 new, 0 dropped). New: a Jersey Shore clip post (entertainment). Nothing is past 36 hours yet; the Dec 5 evening items start to drop next pass. The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: Roberto De Zerbi apology (sports already full); Jontay Porter interview; the unclear "he's a millionaire btw" clip; Mamdani's visa call (account already placed); the boycott of Asian-owned businesses and the Brooklyn Bridge march (private person, pile-on); Taylor Swift pregnancy post (speculation); parti_king clip (slur).
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

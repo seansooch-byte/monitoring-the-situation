@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T04:25:00Z",
-  "capture": "2026-12-07T0407Z",
+  "updated_at": "2026-12-07T05:14:00Z",
+  "capture": "2026-12-07T0503Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -209,6 +209,11 @@
       "id": "2129706654359036267",
       "desk": "business",
       "line": "Elon Musk tells people to claim their child’s account, says he hopes to distribute the first SpaceX shares within a week or so, and says he will give another SpaceX share personally when his lockup expires in June next year. SpaceX and X are both his companies. Not checked here."
+    },
+    {
+      "id": "2129617892916552071",
+      "desk": "entertainment",
+      "line": "An account with a small following posts a two-minute video, quoting an earlier post, and says there will never be another reality TV show like Jersey Shore. The post does not describe the video."
     }
   ]
 }
