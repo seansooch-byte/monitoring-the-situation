@@ -10943,3 +10943,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. A file /tmp/mts/cand.mjs that I did not write already existed; I did not run it and wrote my own script elsewhere. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T20:45Z
+- Captures read: 2003Z. Last read: 2003Z.
+- X's check: 2003Z 72 confirmed, 0 missing, 0 mismatched, 0 withheld. The same four story warnings stand.
+- Pulse: 44 items (2 new, 0 dropped). New: Nvidia board lawsuit alert (business, unusual_whales, per Bloomberg, not checked) and the White House fraud-charges post (justice). Nothing dropped; the oldest item is about 35 hours old and goes next pass. The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: Haaland goals post (a 2022 post resurfacing, flagged old_content; Romano holds a place); further Musk posts (account holds a place); NBA triple-double (sports full); the Danish ECHR post (small); the 17-year-old subway indictment (minor); Kick streamer clips and AOC reply (private people); the "oldest country" clip (point unclear).
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
