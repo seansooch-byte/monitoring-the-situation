@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-knicks-owner-gives-trump-championship-ring",
+  "title": "Knicks owner presents Trump with a 2026 championship ring after players decline a visit",
+  "dek": "The team's owner stood in for a roster that turned down the usual White House invitation.",
+  "desks": ["sports", "politics"],
+  "standing": "established",
+  "started_at": "2026-12-07T19:41:10Z",
+  "updated_at": "2026-12-07T21:50:00Z",
+  "what": [
+    "On Monday 7 December, New York Knicks owner James Dolan was due to present President Donald Trump with a 2026 NBA championship ring and a Finals jersey in the Oval Office. NBA reporter Shams Charania posted the plan that afternoon, and Yahoo Sports reports it.",
+    "Yahoo Sports says the Knicks players declined Trump's invitation to a championship visit, so the owner made the presentation for the team. It quotes a Knicks spokesperson: \"On behalf of the New York Knicks, it is an honor to present President Trump, a native New Yorker and long-time fan, with a 2026 championship ring and jersey.\" Yahoo adds that Trump attended Game 3 of the Finals.",
+    "Charania's second post says the Knicks are the first NBA team to give Trump a championship ring across his two terms, and that the jersey reads 45/47. Yahoo says he already has rings from the Patriots, Dodgers and Panthers.",
+    "I could not find a White House statement, or a report written after the meeting that I could open."
+  ],
+  "why": "Championship visits to the White House have become a test of whether players will go. Here the players did not, and the owner went in their place.",
+  "next": "The reports I found do not say why the roster declined.",
+  "posts": [
+    { "id": "2130024838094111018", "role": "origin" },
+    { "id": "2130031586296914420", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Yahoo Sports: Knicks owner James Dolan to present championship ring to President Donald Trump at White House", "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-present-203217554.html" }
+  ]
+}

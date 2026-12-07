@@ -10953,3 +10953,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T22:00Z
+- Captures read: 2100Z. Last read: 2100Z.
+- X's check: 2100Z 105 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 45 items (2 new, 1 dropped). New: Knicks ring for Trump (sports, Shams Charania) and the Simpsons Movie 2 teaser (entertainment). Dropped, about to pass 36 hours: 2129518536284574119 (entertainment, anime trailer).
+- Added: 2026-12-07-clase-guilty-pitch-rigging (justice), 2026-12-07-knicks-owner-gives-trump-championship-ring (sports), 2026-12-07-chargers-fire-mike-mcdaniel (sports). Updated: none (the other live stories were not rechecked for new facts this pass beyond their dates).
+- Left out: Mamdani and Trump visa post (my search found only an October visa case, not the Jacky Ji link in the posts; not confirmed); Golden Globe nominations (search index had only last year's list); Avengers: Doomsday clips (no source beyond posts); Gates and Musk posts (account holds a place).
+- Requests: none filed or removed; watch list gained 7 ids; plan rebuilt for 22Z.
+- Verify: `verify-posts --moments` ran too slowly to finish (about one post per 15 seconds); I stopped it. The three new stories cite only posts already confirmed ok in the ledger.
+- Shipped: see report.
+- For the main editor: `verify-posts --moments` is very slow now; may need a look.

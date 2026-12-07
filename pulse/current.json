@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T20:40:00Z",
-  "capture": "2026-12-07T2003Z",
+  "updated_at": "2026-12-07T21:55:00Z",
+  "capture": "2026-12-07T2100Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -50,11 +50,6 @@
       "id": "2129586344787685657",
       "desk": "sports",
       "line": "NFL reporter Adam Schefter says ESPN sources report that Kyle Whittingham is out as Michigan head coach after one season, with four years left on his contract."
-    },
-    {
-      "id": "2129518536284574119",
-      "desk": "entertainment",
-      "line": "In Japanese, an anime account posts a 90-second trailer for a TV anime that it says begins on 8 January 2027 on Nippon TV. The post names the series in Japanese. Not checked here."
     },
     {
       "id": "2129595996925558976",
@@ -235,6 +230,20 @@
       "id": "2130002895244570676",
       "desk": "justice",
       "line": "The White House account says federal prosecutors are charging 31 people in a $730 million healthcare fraud scheme involving fake brokers and patients who never existed. The post adds a joke about lipstick on a pig. The charges were not checked here."
+    },
+    {
+      "id": "2130024838094111018",
+      "desk": "sports",
+      "line": "NBA reporter Shams Charania says Knicks owner James Dolan is presenting President Trump with a 2026 NBA championship ring and a Finals jersey in the Oval Office on Monday. He quotes a Knicks statement calling Trump a native New Yorker and long-time fan.",
+      "also": [
+        "2130031586296914420"
+      ]
+    },
+    {
+      "id": "2129984472137556181",
+      "desk": "entertainment",
+      "line": "The film account DiscussingFilm says the first teaser for \"The Simpsons Movie 2\" has been released, with a 63-second video, and that the film opens in theaters on September 3, 2027.",
+      "also": []
     }
   ]
 }

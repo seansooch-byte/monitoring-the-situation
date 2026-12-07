@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-clase-guilty-pitch-rigging",
+  "title": "Jury convicts baseball pitcher Emmanuel Clase on all counts in a pitch-rigging case",
+  "dek": "A federal jury in Brooklyn found the Cleveland Guardians pitcher guilty of rigging pitches for bettors. His teammate Luis Ortiz was convicted on one of four counts.",
+  "desks": ["justice", "sports"],
+  "standing": "established",
+  "started_at": "2026-12-07T17:22:56Z",
+  "updated_at": "2026-12-07T21:50:00Z",
+  "what": [
+    "On Monday 7 December, a federal jury in Brooklyn convicted Emmanuel Clase, a pitcher for the Cleveland Guardians, on all four counts: wire fraud conspiracy, honest services wire fraud conspiracy, conspiracy to influence a sporting contest by bribery, and money laundering conspiracy. ABC News and Yahoo Sports report the verdict.",
+    "Luis Ortiz, a Guardians pitcher tried with him, was convicted on one count, money laundering conspiracy. Yahoo Sports says the jury found him not guilty on the other three.",
+    "ABC News says prosecutors told the jury that Clase began rigging specific pitches in 2023 for bettors, and that the scheme produced at least $400,000 in winnings from 2023 to 2025. Yahoo Sports reports the case rested on 20 pitches: 18 by Clase across 17 games, and two by Ortiz in June 2025. ABC quotes Clase's lawyer as saying, \"He's innocent now, he'll be innocent tomorrow.\" It says Ortiz's lawyer welcomed the jury rejecting the claim that Ortiz ever threw a rigged pitch.",
+    "Yahoo Sports reports Clase faces up to 65 years in prison and Ortiz up to 20. I could not find a sentencing date."
+  ],
+  "why": "Bets on a single pitch are now offered, and this is a jury finding that pitches were thrown to order. Sports accounts posted the verdict within minutes.",
+  "next": "A sentencing date has not been reported in the coverage I found. Clase's lawyer has said he maintains his innocence.",
+  "posts": [
+    { "id": "2129990050645688446", "role": "origin" },
+    { "id": "2129994166876676471", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "ABC News: Guardians pitcher Emmanuel Clase found guilty of rigging pitches for sports bettors", "url": "https://abcnews.com/US/cleveland-guardians-pitcher-emmanuel-clase-found-guilty-rigging/story?id=138728717" },
+    { "label": "Yahoo Sports: Guardians pitchers convicted in pitch-rigging scheme", "url": "https://sports.yahoo.com/mlb/breaking-news/article/guardians-pitchers-convicted-in-pitch-rigging-scheme-emmanuel-clase-guilty-on-all-counts-luis-ortiz-guilty-on-1-174030835.html" }
+  ]
+}

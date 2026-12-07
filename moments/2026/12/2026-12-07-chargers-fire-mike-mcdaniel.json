@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-chargers-fire-mike-mcdaniel",
+  "title": "Chargers fire offensive coordinator Mike McDaniel after 12 games",
+  "dek": "The Los Angeles team is 1-11 and out of the playoff race. Its coach had said he was standing by the coordinator.",
+  "desks": ["sports"],
+  "standing": "established",
+  "started_at": "2026-12-07T17:01:25Z",
+  "updated_at": "2026-12-07T21:50:00Z",
+  "what": [
+    "On Monday 7 December, the Los Angeles Chargers fired offensive coordinator Mike McDaniel. NFL reporter Tom Pelissero posted the news first among the posts cited here, and the team's own account then posted \"we've parted ways with OC Mike McDaniel\".",
+    "ESPN reports the Chargers are 1-11 and were eliminated from playoff contention on Sunday by a 20-12 loss to Tampa Bay. It says Shane Day, the pass game coordinator and quarterbacks coach, is the interim offensive coordinator.",
+    "ESPN says McDaniel was hired this offseason after Miami fired him as head coach in January. It reports the Chargers rank 29th in total yards, 31st in points per game at 15.8, and 31st in sacks allowed, and that quarterback Justin Herbert has 13 interceptions, tied for the most in the league. ESPN also says coach Jim Harbaugh had repeatedly said he was standing by McDaniel."
+  ],
+  "why": "A coordinator hired to fit a star quarterback was gone in his first season. The firing came the morning after the loss that ended the team's playoff chances.",
+  "next": "Five games remain this season, with Day as interim coordinator according to ESPN.",
+  "posts": [
+    { "id": "2129984637938377033", "role": "origin" },
+    { "id": "2129985467991101886", "role": "official" }
+  ],
+  "sources": [
+    { "label": "ESPN: Woeful Chargers fire OC Mike McDaniel after continued offensive struggles", "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel" }
+  ]
+}
