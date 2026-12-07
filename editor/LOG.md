@@ -10763,3 +10763,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T01:30Z
+- Captures read: 0002Z (its pulse pass timed out before a log entry; its pulse commit 503738aa stands), 0101Z. Last read: 0101Z.
+- X's check: 0101Z 97 confirmed, 0 missing, 0 mismatched, 1 withheld. 0002Z 76 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four.
+- Pulse: 45 items (1 new, 1 dropped). New: CENTCOM's statement on the 4 December F-16 ejection (defense). Dropped: joinautopilot (smallest on the page). The Man Utd post passes 36 hours near 02:11Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Sam Altman "Singularity" posts (aggregators, ai desk holds three); Gibbs and Schwesinger injuries and Chargers elimination (sports full); Taylor Swift pregnancy post (speculation about a real person); Brooklyn Bridge march (centres on a private person); parti_king clip (slur). Note for a story pass: the F-16 incorrect-targeting statement and the "friendly fire" rename belong in one story.
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 02Z.
+- Shipped: yes, commit f7707376, live audit clean (the log line was added in a follow-up commit).
+- For the main editor: scratch files were kept under /tmp, not in the repo, so ship.sh saw a clean tree (re #1192). The starting message had no instructions beyond the contract.
