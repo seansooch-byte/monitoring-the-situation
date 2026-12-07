@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T12:30:00Z",
-  "capture": "2026-12-07T1200Z",
+  "updated_at": "2026-12-07T13:50:00Z",
+  "capture": "2026-12-07T1301Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -12,11 +12,6 @@
       "id": "2129601515660935339",
       "desk": "markets",
       "line": "The Kobeissi Letter, a markets news account, says US Attorney General Todd Blanche says the Justice Department has \"no evidence\" that Nvidia or its chief executive Jensen Huang committed any crimes. The post gives no date or interview. Not checked here."
-    },
-    {
-      "id": "2129376711154258191",
-      "desk": "life",
-      "line": "Barstool Sports posts a short video with the joke caption “Making sure my airport gate exists before I go get food.” The post says nothing more about it."
     },
     {
       "id": "2129406774214299694",
@@ -55,11 +50,6 @@
       "id": "2129438852179783757",
       "desk": "entertainment",
       "line": "Saturday Night Live, NBC’s comedy show, posts a 7-minute video captioned “Nvidia CEO Jensen Huang takes the stand before the U.S. Senate”. The post does not say it is a sketch; replies describe it as one, which has not been checked here."
-    },
-    {
-      "id": "2129380729410711671",
-      "desk": "gaming",
-      "line": "DriftRespawn, a gaming account, posts a three-minute video titled \"What Actually Happens When You Swim With an Orca in GTA 6\". Not checked here."
     },
     {
       "id": "2129482666055434367",
@@ -119,11 +109,6 @@
       "id": "2129554358308048912",
       "desk": "world",
       "line": "Ukraine's president, Volodymyr Zelenskyy, asks who the boss is, Trump or Putin, and says the US invited Putin to the G20 Summit in Florida and did not invite him. The captured post is cut off mid-sentence, so his full reason is not shown here."
-    },
-    {
-      "id": "2129390152586002925",
-      "desk": "markets",
-      "line": "Author Robert Kiyosaki says he has sold all his crypto after being told AI could hack it, and that the crash he has warned about is here. He writes that it is not financial advice. Not checked here."
     },
     {
       "id": "2129628373471440926",
@@ -215,6 +200,21 @@
       "id": "2129701849154400422",
       "desk": "markets",
       "line": "Lil Pump posts a long argument that Bitcoin needs post-quantum signatures \"ASAP\". He says he is undecided about the coins attributed to Satoshi. It is his opinion, and the post offers no evidence for the research it cites."
+    },
+    {
+      "id": "2129891728740266483",
+      "desk": "internet",
+      "line": "The Hololive streamer Kureiji Ollie posts an apology in English and Japanese. The streamer says a guest on the anniversary stream supported the creative work, and that the guest was never introduced to other talents, including Otonose Kanade, who had been mentioned. The post does not say what the complaint was."
+    },
+    {
+      "id": "2129636080811147407",
+      "desk": "justice",
+      "line": "Ashley Ray posts that the saying \"crime is caused by unmet needs\" is something people heard in 2020 and kept repeating without thinking. It is an opinion. The post cites no data."
+    },
+    {
+      "id": "2129675673228788009",
+      "desk": "ai",
+      "line": "The account Chief Nerd posts a 104-second video and says Sam Altman says AI will make society feel richer, cure the common cold and end the need to work jobs people dislike. The post does not say when the clip was recorded. Not checked here."
     }
   ]
 }
