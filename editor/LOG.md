@@ -10873,3 +10873,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T13:50Z
+- Captures read: 1301Z. Last read: 1301Z.
+- X's check: 1301Z 84 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier withheld and missing story posts stand; the build lists the same four. I did not re-run `--moments` (no story changed). I did not use the two new withheld posts.
+- Pulse: 40 items (3 new, 3 dropped). New: Kureiji Ollie's apology (internet; names no private person, does not say what the complaint was); Ashley Ray on "unmet needs" and crime (justice, which had no item); Chief Nerd's Sam Altman clip (ai). Dropped, past 36 hours: 2129376711154258191 (life), 2129380729410711671 (gaming), 2129390152586002925 (markets). The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Overton/Kisin clip (a Jubilee participant, private person); the Bo Nix youth-coaches posts (sports full); the Faisaliah Tower drone-hit posts (RT only, small); the Golden Globe nominations posts (entertainment full); the Daniel Penny and Susan Zhuang posts (a private person's case, a claim on one post). Note for a story pass: Golden Globe nominations announced 7 Dec; the Faisaliah Tower strike in Riyadh (needs a source outside X).
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 14Z.
+- Shipped: yes, commit 1032f413, live audit clean (440 files match).
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
