@@ -10933,3 +10933,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T19:35Z
+- Captures read: 1906Z. Last read: 1906Z.
+- X's check: 1906Z 104 confirmed, 0 missing, 0 mismatched, 2 withheld. The same four story warnings stand.
+- Pulse: 42 items (1 new, 1 dropped). New: Dario Amodei's reply on Anthropic's policy record (ai; Anthropic disclosure in the line). Dropped, about to pass 36 hours: 2129482666055434367 (ai, Colossus 2). The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Kick streamer clips and the AOC reply (private people); the "oldest country", dog-door and Japanese clips (point unclear); the Asian-businesses boycott post (aimed at a race); further Musk and Gates posts (account holds a place); the Disney Simpsons film post (entertainment full, no media description).
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. A file /tmp/mts/cand.mjs that I did not write already existed; I did not run it and wrote my own script elsewhere. The starting message had no instructions beyond the contract.
