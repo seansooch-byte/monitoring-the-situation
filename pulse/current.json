@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T14:50:00Z",
-  "capture": "2026-12-07T1407Z",
+  "updated_at": "2026-12-07T15:25:00Z",
+  "capture": "2026-12-07T1506Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -159,11 +159,6 @@
       "line": "A BTS fan account says Lisa attended the third BTS concert in Bangkok. The post gives no more detail. Not checked here."
     },
     {
-      "id": "2129412935432999385",
-      "desk": "medicine",
-      "line": "The account health_manual posts a video it says shows how a mammogram detects breast cancer before a person can feel it. The post does not describe the video. Not checked here."
-    },
-    {
       "id": "2129774219688812555",
       "desk": "politics",
       "line": "New York City Mayor Zohran Mamdani says on the city's official account that he asked President Trump by phone to grant visas to the families of New Yorkers killed in the Flatbush building collapse and to the family of a man who died, and the captured text breaks off at \"brutally\". Not checked here."
@@ -210,6 +205,16 @@
       "id": "2129675673228788009",
       "desk": "ai",
       "line": "The account Chief Nerd posts a 104-second video and says Sam Altman says AI will make society feel richer, cure the common cold and end the need to work jobs people dislike. The post does not say when the clip was recorded. Not checked here."
+    },
+    {
+      "id": "2129625872361525345",
+      "desk": "science",
+      "line": "SpaceX posts a 75-second video and says it shows a full-duration static fire of Starship 43 with six engines."
+    },
+    {
+      "id": "2129651839171780983",
+      "desk": "science",
+      "line": "NASA says the Nancy Grace Roman Space Telescope, which it says launched on Aug. 30, will share its first views of the universe in a reveal on Monday, 7 December."
     }
   ]
 }

@@ -10893,3 +10893,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list unchanged (no new pulse ids), plan not rebuilt.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T15:25Z
+- Captures read: 1506Z. Last read: 1506Z.
+- X's check: 1506Z 88 confirmed, 0 missing, 1 mismatched (2129948202052804886 NYCMayor, hidden characters in the text), 1 withheld (2129929660758729000 EricLDaugh). Neither is on the pulse or in a story. The same four story warnings stand.
+- Pulse: 40 items (2 new, 1 dropped). New: SpaceX's Starship 43 static-fire video and NASA's Roman telescope reveal notice (science, which had no item). Dropped, past 36 hours: 2129412935432999385 (medicine, health_manual); medicine is quiet. The build holds one elonmusk post off the front page. The SNL item leaves next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Kick streamer clips (slurs, private people); the ICE-agent kick clip (private people); the Asian-businesses boycott post (aimed at a race); the Jimmy Dore cancer-doctor post (medical claim, nothing to check it against here); the Japanese video 2129462156836147242 (no description, point unclear); more Musk and Gates posts (account holds a place).
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 16Z (the 14Z pass had not rebuilt it).
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
