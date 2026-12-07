@@ -10843,3 +10843,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 5 ids; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T10:30Z
+- Captures read: 1005Z. Last read: 1005Z.
+- X's check: 1005Z 37 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four. I did not re-run `--moments` (slow, no story changed).
+- Pulse: 37 items (1 new, 1 dropped). New: the NYC Mayor's call to President Trump about visas (politics; the account's Dec 5 post had dropped earlier). Dropped, past 36 hours: 2129336314948681895 (ai). The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Reko Diq attack posts (Reuters, small so far); the Game of Thrones clip (entertainment already full); the Japanese video post (point not clear from its words); the ICE agent kick clip, the Brooklyn Bridge march, the Asian-business boycott and the streamer beaten in traffic (private persons, pile-on, slurs); Taylor Swift pregnancy post (speculation); the BTS Jin post (rumour about a person's body). Note for a story pass: deadly militant attack on Barrick's Reko Diq mine in Pakistan (Reuters); the Spider-Verse trailer (18 June 2027).
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

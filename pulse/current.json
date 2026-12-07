@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T09:30:00Z",
-  "capture": "2026-12-07T0901Z",
+  "updated_at": "2026-12-07T10:30:00Z",
+  "capture": "2026-12-07T1005Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -17,11 +17,6 @@
       "id": "2129601515660935339",
       "desk": "markets",
       "line": "The Kobeissi Letter, a markets news account, says US Attorney General Todd Blanche says the Justice Department has \"no evidence\" that Nvidia or its chief executive Jensen Huang committed any crimes. The post gives no date or interview. Not checked here."
-    },
-    {
-      "id": "2129336314948681895",
-      "desk": "ai",
-      "line": "Varun Mohan of Google's Antigravity coding tool says it has reached 5 million weekly active users and that Gemini usage quotas are being reset for everyone. Not checked here."
     },
     {
       "id": "2129376711154258191",
@@ -197,6 +192,11 @@
       "id": "2129412935432999385",
       "desk": "medicine",
       "line": "The account health_manual posts a video it says shows how a mammogram detects breast cancer before a person can feel it. The post does not describe the video. Not checked here."
+    },
+    {
+      "id": "2129774219688812555",
+      "desk": "politics",
+      "line": "New York City Mayor Zohran Mamdani says on the city's official account that he asked President Trump by phone to grant visas to the families of New Yorkers killed in the Flatbush building collapse and to the family of a man who died, and the captured text breaks off at \"brutally\". Not checked here."
     }
   ]
 }
