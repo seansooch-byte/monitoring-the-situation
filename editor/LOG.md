@@ -10923,3 +10923,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. A script /tmp/an/an.mjs that I did not write already existed and I ran it by mistake; I discarded its output and nothing in the repo came from it. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T18:30Z
+- Captures read: 1807Z. Last read: 1807Z.
+- X's check: 1807Z 128 confirmed, 0 missing, 0 mismatched, 1 withheld. The same four story warnings stand.
+- Pulse: 42 items (3 new, 1 dropped). New: Clase and Ortiz verdict (sports), Mumbai airport line (world), organ-donor opinion (medicine). Dropped, about to pass 36 hours: 2129474006092832830 (politics, Musk on USAID). The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Chargers/McDaniel post (NFL holds a place); the Color AI funding post (advertisement); the "Karen" clip and Rufo post (private_individual flag); the KetaMeanGal post (insults aimed at a religion); the "What's Up Danger" and Mutemarymommy posts (point unclear without the video or quoted post); Premier League and Rodri posts (sports full).
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

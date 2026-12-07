@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T17:40:00Z",
-  "capture": "2026-12-07T1706Z",
+  "updated_at": "2026-12-07T18:25:00Z",
+  "capture": "2026-12-07T1807Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -12,11 +12,6 @@
       "id": "2129601515660935339",
       "desk": "markets",
       "line": "The Kobeissi Letter, a markets news account, says US Attorney General Todd Blanche says the Justice Department has \"no evidence\" that Nvidia or its chief executive Jensen Huang committed any crimes. The post gives no date or interview. Not checked here."
-    },
-    {
-      "id": "2129474006092832830",
-      "desk": "politics",
-      "line": "Elon Musk posts that USAID \"was a Bill Gates slush fund\". He gives no evidence in the post. Not checked here."
     },
     {
       "id": "2129523770100457540",
@@ -215,6 +210,21 @@
       "id": "2129742690116149433",
       "desk": "ai",
       "line": "Tim Pool, host of Timcast, posts a video of an interview with Elon Musk. His description says Musk predicts billions of robots and a \"Universal Epic Income\" within five to ten years. These are predictions as the post describes them. Not checked here."
+    },
+    {
+      "id": "2129990050645688446",
+      "desk": "sports",
+      "line": "Sam Blum, a sports reporter account, says baseball pitcher Emmanuel Clase was found guilty on all counts, and that Luis Ortiz was found not guilty on three counts and guilty on the fourth. The post names no court. Not checked here."
+    },
+    {
+      "id": "2129778847562473609",
+      "desk": "world",
+      "line": "A traveller says a video shows the immigration line at Mumbai airport at midnight, that clearing it took three hours although they hold an Indian overseas citizen card, and that this is why they left India. The video has no description in the record. Not checked here."
+    },
+    {
+      "id": "2129679444260663491",
+      "desk": "medicine",
+      "line": "A user says it is a \"hot take\" that there is nothing wrong with not wanting to be an organ donor. The post is an opinion and gives no source or news event."
     }
   ]
 }
