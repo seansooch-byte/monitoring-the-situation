@@ -10823,3 +10823,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T07:35Z
+- Captures read: 0702Z. Last read: 0702Z.
+- X's check: 0702Z 29 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four. I did not re-run `--moments` (slow, no story changed).
+- Pulse: 39 items (1 new, 3 dropped). New: DailyLoud's rat-on-the-pitch clip (offbeat, which would otherwise have had no item). Dropped, all past 36 hours: 2129296219973259428 (justice), 2129292598212972944 (music), 2129292784524030108 (offbeat). Justice now has no item. The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: the _Green_Shoot dog-door clip (point not clear from its words); anish_koka "That's attempted murder" (no context in the post); the ICE agent kick clip, the Brooklyn Bridge march and the Asian-business boycott (private persons, pile-on); the DarkoStateNews Michigan receiver post (accuses a private person); Reuters on Schumer (small; Reuters already placed on tech). Note for a story pass: Schumer will not seek reelection in 2028 (Reuters).
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T06:30:00Z",
-  "capture": "2026-12-07T0603Z",
+  "updated_at": "2026-12-07T07:35:00Z",
+  "capture": "2026-12-07T0702Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -14,19 +14,9 @@
       "line": "Bleacher Report says Wake Forest beat Miami 34-31 to win the ACC title, and that Gio Lopez scored three touchdowns."
     },
     {
-      "id": "2129296219973259428",
-      "desk": "justice",
-      "line": "The New York Post says Nidal Hasan, the former Army major convicted over the 2009 Fort Hood shooting, was executed by firing squad on Saturday. A story on this page covers the execution."
-    },
-    {
       "id": "2129304826320167403",
       "desk": "entertainment",
       "line": "Variety reports that Marlyne Barrett, an actor on the NBC series Chicago Med, has died at 48. Not checked here."
-    },
-    {
-      "id": "2129292598212972944",
-      "desk": "music",
-      "line": "Kurrco, an account that reposts viral clips, posts a 67-second video captioned \"Drake ... live from Fortnite\". The post does not describe the video or say when it was filmed. Not checked here."
     },
     {
       "id": "2129342956503212539",
@@ -186,11 +176,6 @@
       "line": "RT posts a 10-second video and says the whole sky turned pink over Osaka, Japan, and a deafening explosion was heard. The post gives no cause. Not checked here."
     },
     {
-      "id": "2129292784524030108",
-      "desk": "offbeat",
-      "line": "The account Nature is Amazing posts a photo it credits to photographer Eric Austin Yee, and says it shows a killer whale named Orion, CA51, leaping out of the water. Not checked here."
-    },
-    {
       "id": "2129674865745523185",
       "desk": "defense",
       "line": "US Central Command says its preliminary assessment is that a US F-16 pilot ejected on 4 December because of incorrect targeting by another US aircraft, amid Iranian drone and missile threats near the Strait of Hormuz. It says an investigation is ongoing. Not checked here."
@@ -214,6 +199,11 @@
       "id": "2129808169949884899",
       "desk": "tech",
       "line": "Reuters reports that a cyberattack has shut LG Energy Solution plants worldwide and that other LG companies report intrusions. The post links to a Reuters article, which has not been checked here."
+    },
+    {
+      "id": "2129667458894110861",
+      "desk": "offbeat",
+      "line": "DailyLoud posts a clip it says shows a Saudi Arabian footballer kicking a rat off the pitch in an amateur match, then being shown a red card. The post gives no date or place for the video. Not checked here."
     }
   ]
 }
