@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T00:35:00Z",
-  "capture": "2026-12-07T0002Z",
+  "updated_at": "2026-12-07T01:30:00Z",
+  "capture": "2026-12-07T0101Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -204,11 +204,6 @@
       "line": "Sean Parnell posts that, in consultation with the President, the Department of War will retire the term \"friendly fire\" and use \"Incorrect Targeting\" instead, saying warfighters are owed the most accurate terminology. Not checked here."
     },
     {
-      "id": "2129640828326867284",
-      "desk": "markets",
-      "line": "Joinautopilot, a markets account, says US stock trading moves to 23 hours a day, five days a week from 9 p.m. Eastern tonight, starting with Nasdaq and NYSE Arca, with a daily pause from 8 to 9 p.m. Not checked here."
-    },
-    {
       "id": "2129648335527244047",
       "desk": "world",
       "line": "Tucker Carlson posts a photo and says Iran’s foreign minister explains what a path to peace with Iran looks like, in an interview to be published at 8 AM ET on Monday 7 December. The interview itself is not in the post, so what the minister says is not known here."
@@ -237,6 +232,11 @@
       "id": "2129292784524030108",
       "desk": "offbeat",
       "line": "The account Nature is Amazing posts a photo it credits to photographer Eric Austin Yee, and says it shows a killer whale named Orion, CA51, leaping out of the water. Not checked here."
+    },
+    {
+      "id": "2129674865745523185",
+      "desk": "defense",
+      "line": "US Central Command says its preliminary assessment is that a US F-16 pilot ejected on 4 December because of incorrect targeting by another US aircraft, amid Iranian drone and missile threats near the Strait of Hormuz. It says an investigation is ongoing. Not checked here."
     }
   ]
 }
