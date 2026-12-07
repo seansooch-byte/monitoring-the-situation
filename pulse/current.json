@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T16:45:00Z",
-  "capture": "2026-12-07T1609Z",
+  "updated_at": "2026-12-07T17:40:00Z",
+  "capture": "2026-12-07T1706Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -40,11 +40,6 @@
       "id": "2129524782576042483",
       "desk": "politics",
       "line": "CNN reports that Senate Democratic leader Chuck Schumer of New York says in an interview with The New York Times that he will retire in 2028. Not checked here."
-    },
-    {
-      "id": "2129438852179783757",
-      "desk": "entertainment",
-      "line": "Saturday Night Live, NBC’s comedy show, posts a 7-minute video captioned “Nvidia CEO Jensen Huang takes the stand before the U.S. Senate”. The post does not say it is a sketch; replies describe it as one, which has not been checked here."
     },
     {
       "id": "2129482666055434367",
@@ -215,6 +210,11 @@
       "id": "2129651839171780983",
       "desk": "science",
       "line": "NASA says the Nancy Grace Roman Space Telescope, which it says launched on Aug. 30, will share its first views of the universe in a reveal on Monday, 7 December."
+    },
+    {
+      "id": "2129742690116149433",
+      "desk": "ai",
+      "line": "Tim Pool, host of the Timcast show, posts a video of an interview with Elon Musk. His description says Musk predicts billions of robots, the end of human labor and a \"Universal Epic Income\" within five to ten years, and that they also discuss Mars and Neuralink. These are the predictions as the post describes them. Not checked here."
     }
   ]
 }

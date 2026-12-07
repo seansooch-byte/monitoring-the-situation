@@ -10913,3 +10913,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the 3 cited ids; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T17:42Z
+- Captures read: 1706Z. Last read: 1706Z.
+- X's check: 1706Z 99 confirmed, 0 missing, 0 mismatched, 0 withheld. The same four story warnings stand.
+- Pulse: 39 items (1 new, 1 dropped). New: Tim Pool's Timcast interview with Elon Musk (ai). Dropped, past 36 hours: 2129438852179783757 (entertainment, SNL). The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: further Musk and Gates posts (account holds a place); the Kick streamer clips and the AOC reply (private people); the "oldest country", dog-door and Japanese clips (no description, point unclear); the Asian-businesses boycott post (aimed at a race). For the story pass: the Timcast interview's claims are Musk's predictions, unchecked.
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. A script /tmp/an/an.mjs that I did not write already existed and I ran it by mistake; I discarded its output and nothing in the repo came from it. The starting message had no instructions beyond the contract.
