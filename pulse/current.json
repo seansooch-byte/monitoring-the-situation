@@ -1,17 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T08:15:00Z",
-  "capture": "2026-12-07T0800Z",
+  "updated_at": "2026-12-07T09:30:00Z",
+  "capture": "2026-12-07T0901Z",
   "items": [
     {
       "id": "2129598522936963235",
       "desk": "world",
       "line": "Benjamin Netanyahu, on his official account, posts a 49-second video with a Hebrew caption that tells viewers to listen to \"the antisemitic neo-Nazi activist Nick Fuentes\". The post does not say what the video shows. Not checked here."
-    },
-    {
-      "id": "2129310161064104358",
-      "desk": "sports",
-      "line": "Bleacher Report says Wake Forest beat Miami 34-31 to win the ACC title, and that Gio Lopez scored three touchdowns."
     },
     {
       "id": "2129342956503212539",
@@ -27,16 +22,6 @@
       "id": "2129336314948681895",
       "desk": "ai",
       "line": "Varun Mohan of Google's Antigravity coding tool says it has reached 5 million weekly active users and that Gemini usage quotas are being reset for everyone. Not checked here."
-    },
-    {
-      "id": "2129325827934527570",
-      "desk": "music",
-      "line": "DiscussingFish, a music news account, says Metro Boomin has dropped out of producing the soundtrack for Beyond the Spider-Verse and lists artists it says are now on the album. Not checked here."
-    },
-    {
-      "id": "2129313050008203646",
-      "desk": "world",
-      "line": "Al Jazeera English reports that Serbia’s student-led movement, which it says won October’s election, says its next government would suspend arms exports to Israel and push to classify Israel’s war on Gaza as genocide. Not checked here."
     },
     {
       "id": "2129376711154258191",
@@ -122,11 +107,6 @@
       "line": "Pope Leo XIV, on his official account, says new flooding is hitting civilians in the Gaza Strip, who were already in extreme need. He expresses solidarity with displaced people and asks for an urgent humanitarian response."
     },
     {
-      "id": "2129325915973001502",
-      "desk": "medicine",
-      "line": "Senator Bernie Sanders lists measles figures he attributes to Kennedy: nearly 7,000 cases, 15 deaths including seven children, and the loss of US elimination status. He criticises the CDC for issuing its first measles alert in over a year. Not checked here."
-    },
-    {
       "id": "2129630612663460026",
       "desk": "sports",
       "line": "Curt Cignetti, Indiana’s head football coach, posts “Corrupted and rigged.....google it!” after the College Football Playoff bracket was released. On3 carries the same quote and the bracket post. The post gives no detail on what he means. Not checked here.",
@@ -194,6 +174,29 @@
       "id": "2129667458894110861",
       "desk": "offbeat",
       "line": "DailyLoud posts a clip it says shows a Saudi Arabian footballer kicking a rat off the pitch in an amateur match, then being shown a red card. The post gives no date or place for the video. Not checked here."
+    },
+    {
+      "id": "2129848522300363182",
+      "desk": "entertainment",
+      "line": "The official Spider-Man: Beyond the Spider-Verse account posts a 175-second video and says the film, the first animated movie filmed for IMAX, is in theatres on 18 June 2027. The post does not describe the video; DiscussingFilm calls it the first trailer.",
+      "also": [
+        "2129853206360711467"
+      ]
+    },
+    {
+      "id": "2129792219380912633",
+      "desk": "internet",
+      "line": "A fan account says the streamer IShowSpeed began a stream in China by hanging off the Jin Mao Tower in Shanghai while giving a speech in fluent Chinese. The 102-second video is not described. Not checked here."
+    },
+    {
+      "id": "2129558071823450343",
+      "desk": "music",
+      "line": "A BTS fan account says Lisa attended the third BTS concert in Bangkok. The post gives no more detail. Not checked here."
+    },
+    {
+      "id": "2129412935432999385",
+      "desk": "medicine",
+      "line": "The account health_manual posts a video it says shows how a mammogram detects breast cancer before a person can feel it. The post does not describe the video. Not checked here."
     }
   ]
 }

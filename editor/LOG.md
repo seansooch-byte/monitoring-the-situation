@@ -10833,3 +10833,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T09:30Z
+- Captures read: 0800Z, 0901Z. Last read: 0901Z.
+- X's check: 0800Z 37 confirmed, 0 missing, 0 mismatched, 0 withheld; 0901Z 32 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four. I did not re-run `--moments` (slow, no story changed).
+- Pulse: 37 items (4 new, 4 dropped). New: the Spider-Man: Beyond the Spider-Verse trailer post with DiscussingFilm attached (entertainment); IShowSpeed on the Jin Mao Tower (internet); a Lisa at BTS Bangkok post (music); a mammogram video (medicine). Dropped, all past 36 hours: Wake Forest ACC title (sports), Al Jazeera on Serbia (world), Metro Boomin soundtrack (music), Sanders on measles (medicine). Justice still has no item. The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: the man charged over the Hemsworth event, the ICE agent kick clip, the Brooklyn Bridge march and the Asian-business boycott (private persons, pile-on); Taylor Swift pregnancy post (speculation); the BTS Jin post (rumour about a person's body); the Timcast Musk interview (ai already has items). Note for a story pass: first trailer for Spider-Man: Beyond the Spider-Verse (18 June 2027 release).
+- Requests: none filed or removed; watch list gained 5 ids; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
