@@ -10883,3 +10883,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 14Z.
 - Shipped: yes, commit 1032f413, live audit clean (440 files match).
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T14:55Z
+- Captures read: 1407Z. Last read: 1407Z.
+- X's check: 1407Z 126 confirmed, 1 missing (2125957872651743288, glassnode), 2 mismatched (2114826576101863495 shesgotnosoul, 2129581455357403275 ch1bbll), 0 withheld. None is on the pulse or in a story. The same four story warnings stand.
+- Pulse: 39 items (0 new, 1 dropped). Dropped, past 36 hours: 2129406774214299694 (ideas, Raw Alerts); ideas is quiet. The build holds one elonmusk post off the front page. The medicine item (health_manual) leaves next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Toby Fox marriage post (names a spouse and child); the "oldest country" and dog-door videos (no description, point unclear); 12Palehorse's AOC reply (a person who may be private); further Musk posts (account already holds a place).
+- Requests: none filed or removed; watch list unchanged (no new pulse ids), plan not rebuilt.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
