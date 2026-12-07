@@ -1,17 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T10:30:00Z",
-  "capture": "2026-12-07T1005Z",
+  "updated_at": "2026-12-07T11:25:00Z",
+  "capture": "2026-12-07T1106Z",
   "items": [
     {
       "id": "2129598522936963235",
       "desk": "world",
       "line": "Benjamin Netanyahu, on his official account, posts a 49-second video with a Hebrew caption that tells viewers to listen to \"the antisemitic neo-Nazi activist Nick Fuentes\". The post does not say what the video shows. Not checked here."
-    },
-    {
-      "id": "2129342956503212539",
-      "desk": "entertainment",
-      "line": "Prime Video posts the official trailer for Vought Rising, a prequel series from the world of The Boys, and says it arrives on Prime on March 3. The post gives no description of the video."
     },
     {
       "id": "2129601515660935339",
@@ -60,11 +55,6 @@
       "id": "2129438852179783757",
       "desk": "entertainment",
       "line": "Saturday Night Live, NBC’s comedy show, posts a 7-minute video captioned “Nvidia CEO Jensen Huang takes the stand before the U.S. Senate”. The post does not say it is a sketch; replies describe it as one, which has not been checked here."
-    },
-    {
-      "id": "2129344112021131428",
-      "desk": "entertainment",
-      "line": "Coleen Rooney posts an 88-second video and says she loved seeing Wayne Rooney in the jungle. She thanks his supporters and asks for votes to get him to the final. The post does not name the show."
     },
     {
       "id": "2129380729410711671",
@@ -197,6 +187,19 @@
       "id": "2129774219688812555",
       "desk": "politics",
       "line": "New York City Mayor Zohran Mamdani says on the city's official account that he asked President Trump by phone to grant visas to the families of New Yorkers killed in the Flatbush building collapse and to the family of a man who died, and the captured text breaks off at \"brutally\". Not checked here."
+    },
+    {
+      "id": "2129869775803163047",
+      "desk": "sports",
+      "line": "The football reporter Fabrizio Romano posts quotes from the player Morgan Rogers, who says the team has \"held each other more accountable, looked each other in the eye\". A second post carries his defence of his teammate Cole Palmer against criticism.",
+      "also": [
+        "2129877828812611621"
+      ]
+    },
+    {
+      "id": "2129734512137674873",
+      "desk": "sports",
+      "line": "The NFL account posts an 8-second clip of a pass from DeVito to Hollins in the Buffalo and New England game, calling it a great play from the Patriots."
     }
   ]
 }

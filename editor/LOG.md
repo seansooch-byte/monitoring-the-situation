@@ -10853,3 +10853,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T11:25Z
+- Captures read: 1106Z. Last read: 1106Z.
+- X's check: all captured posts already checked by the hourly script (no new run needed). I did not re-run `--moments`; the build lists the same four unconfirmed story posts.
+- Pulse: 37 items (2 new, 2 dropped). New: Fabrizio Romano's Morgan Rogers quotes with the Palmer post attached (sports); the NFL's DeVito to Hollins clip (sports). Dropped, past 36 hours: 2129342956503212539 and 2129344112021131428 (entertainment). The build holds one elonmusk post off the front page.
+- Added: none. Updated: none. No story: the Reko Diq attack (4 to 5 December) has only small posts in the record and I found only wire reprints, so it was left out.
+- Left out: the TMZ Kardashian post (shows her children); the MarioNawfal Malcolm Nance F-16 post (claim rests on a post, the live F-16 story covers the conflict); the stabbing-chase clip (flagged private_individual); the Avengers posts (entertainment already full).
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
