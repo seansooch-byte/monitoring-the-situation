@@ -10903,3 +10903,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 16Z (the 14Z pass had not rebuilt it).
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T16:50Z
+- Captures read: 1609Z. Last read: 1609Z.
+- X's check: 1609Z 55 confirmed, 0 missing, 0 mismatched, 0 withheld. The same four story warnings stand (withheld or missing posts in older stories).
+- Pulse: 40 items (0 new, 0 dropped; nothing yet past 36 hours). Stamp and capture id updated. The build holds one elonmusk post off the front page.
+- Added: 2026-12-07-tesla-spacex-end-merger-talks (business, markets; Tesla 8-K and CNBC; xAI disclosure included), 2026-12-07-nyt-to-buy-letterboxd (business, entertainment; TechCrunch, I did not find the Times' own release). Updated: none.
+- Left out: MH370 search "resumes" (searches found only the Dec 2025 restart, nothing confirming a new one); the Hormuz tanker projectile and Iran IAEA posts (aggregator only, small); Golden Globe nominations (entertainment pulse full, not researched); the $600 billion stocks post (no source found); the Jacky Liang minor-suspect post (private people).
+- Requests: none filed or removed; watch list gained the 3 cited ids; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

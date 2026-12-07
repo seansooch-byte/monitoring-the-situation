@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-nyt-to-buy-letterboxd",
+  "title": "The New York Times Company agrees to buy the film site Letterboxd for $330 million",
+  "dek": "The Times is adding a social network for film fans to its subscription products. It is the company's largest purchase since The Athletic.",
+  "desks": ["business", "entertainment"],
+  "standing": "established",
+  "started_at": "2026-12-07T16:12:39Z",
+  "updated_at": "2026-12-07T16:45:00Z",
+  "what": [
+    "On Monday 7 December, The New York Times Company announced it has agreed to buy Letterboxd, a site where people log, rate and review films. TechCrunch reports the deal is all cash at $330 million and is expected to close in the first quarter of 2027, subject to customary adjustments.",
+    "TechCrunch says the seller is Tiny, a holding company that bought Letterboxd in 2023, and that the site has more than 35 million members. It says the founders and current leaders stay on, the site keeps running as its own product from Auckland, New Zealand, and it remains free with paid options. Co-founder Matthew Buchanan will report to Joy Robins of the Times' executive committee.",
+    "TechCrunch calls it the Times' largest purchase since The Athletic in 2022, for $550 million. Earlier reports said A24 and Sony had also shown interest. The post cited here, from the film account DiscussingFilm, states the price and closing date.",
+    "I could not find the Times' own press release; the figures above come from TechCrunch's report of it."
+  ],
+  "why": "TechCrunch says more than half of Letterboxd's members are under 35. The Times has been buying outside its news business, and film accounts on X posted the deal as it was announced.",
+  "next": "The deal is not closed until the first quarter of 2027.",
+  "posts": [
+    { "id": "2129972367250067683", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "TechCrunch: The New York Times is acquiring Letterboxd for $330M", "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/" }
+  ]
+}
