@@ -10863,3 +10863,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T12:30Z
+- Captures read: 1200Z. Last read: 1200Z.
+- X's check: 1200Z 47 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four. I did not re-run `--moments` (no story changed).
+- Pulse: 40 items (3 new, 0 dropped). New: Polymarket on Meta's "IRL" app (tech); Tim Sweeney on Epic being "all in on AI" (ai); Lil Pump on Bitcoin and post-quantum signatures (markets). None past 36 hours yet; the Barstool post (life) leaves next pass. The build holds one elonmusk post off the front page.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Gunther Eagleman Lincoln Memorial and NYC visa posts (small, politics full); WatcherGuru's Tesla-SpaceX talks post (a claim only on a post, small); IShowSpeed Rolex post (account already holds a place); Giannis birthday clip (sports full); the Kevin Feige no-AI quote (entertainment full); the Andy Ngo crime-statistics post (race); RabbiJeffx (religious insult); IShowSpeed reply posts (private_individual). Note for a story pass: Tesla and SpaceX merger talks (needs a source outside X); Eisenkot telling Israel's president he has formed a government (Reuters).
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T11:25:00Z",
-  "capture": "2026-12-07T1106Z",
+  "updated_at": "2026-12-07T12:30:00Z",
+  "capture": "2026-12-07T1200Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -200,6 +200,21 @@
       "id": "2129734512137674873",
       "desk": "sports",
       "line": "The NFL account posts an 8-second clip of a pass from DeVito to Hollins in the Buffalo and New England game, calling it a great play from the Patriots."
+    },
+    {
+      "id": "2129709807334821907",
+      "desk": "tech",
+      "line": "Polymarket posts \"JUST IN\" that Meta is developing a new social app called \"IRL\", designed to get people off their phones and socialising in real life. The post names no source. Not checked here."
+    },
+    {
+      "id": "2129876054424887569",
+      "desk": "ai",
+      "line": "Tim Sweeney (@TimSweeneyEpic) replies to another user that \"Epic is all in on AI\" and will use it for anything it can make \"better and faster\". He is quoting a post that is not in the record."
+    },
+    {
+      "id": "2129701849154400422",
+      "desk": "markets",
+      "line": "Lil Pump posts a long argument that Bitcoin needs post-quantum signatures \"ASAP\". He says he is undecided about the coins attributed to Satoshi. It is his opinion, and the post offers no evidence for the research it cites."
     }
   ]
 }
