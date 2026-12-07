@@ -1,17 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T02:50:00Z",
-  "capture": "2026-12-07T0206Z",
+  "updated_at": "2026-12-07T03:15:00Z",
+  "capture": "2026-12-07T0302Z",
   "items": [
     {
       "id": "2129598522936963235",
       "desk": "world",
       "line": "Benjamin Netanyahu, on his official account, posts a 49-second video with a Hebrew caption that tells viewers to listen to \"the antisemitic neo-Nazi activist Nick Fuentes\". The post does not say what the video shows. Not checked here."
-    },
-    {
-      "id": "2129243969599254697",
-      "desk": "science",
-      "line": "SpaceX posts three photos of a Super Heavy booster laid horizontally in its Starbase Gigabay, and says it is being prepared for transport to Florida."
     },
     {
       "id": "2129265016436334731",
@@ -20,11 +15,6 @@
       "also": [
         "2129264898932899987"
       ]
-    },
-    {
-      "id": "2129240475294937281",
-      "desk": "politics",
-      "line": "Representative Thomas Massie, a Kentucky Republican, says the second Epstein files bill was presented to President Trump on Friday and that he has ten days, Sundays excepted, to sign or veto it. A story on this page covers it."
     },
     {
       "id": "2129310161064104358",
@@ -45,11 +35,6 @@
       "id": "2129304826320167403",
       "desk": "entertainment",
       "line": "Variety reports that Marlyne Barrett, an actor on the NBC series Chicago Med, has died at 48. Not checked here."
-    },
-    {
-      "id": "2129235751892127884",
-      "desk": "medicine",
-      "line": "The account atrupar posts a 32-second clip in which Robert F. Kennedy Jr. says the measles outbreak is global and began before he took office, that some of it is vaccine hesitancy, and that 80% of \"that drop\" took place under the Biden administration. These are his claims. Not checked here."
     },
     {
       "id": "2129292598212972944",
@@ -237,6 +222,11 @@
       "id": "2129575178774450397",
       "desk": "sports",
       "line": "Journalist David Ornstein of The Athletic says the Premier League has published the independent commission's full 958-page report on its Manchester City guilty verdict. He says City's appeal goes to a new three-person panel with a decision in the new year, then a sanctions hearing. A story on this page has the detail."
+    },
+    {
+      "id": "2129706654359036267",
+      "desk": "business",
+      "line": "Elon Musk tells people to claim their child’s account, says he hopes to distribute the first SpaceX shares within a week or so, and says he will give another SpaceX share personally when his lockup expires in June next year. SpaceX and X are both his companies. Not checked here."
     }
   ]
 }

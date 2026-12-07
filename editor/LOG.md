@@ -10783,3 +10783,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T03:16Z
+- Captures read: 0302Z. Last read: 0302Z.
+- X's check: 0302Z 90 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier withheld and missing story posts stand; the build lists the same four.
+- Pulse: 43 items (1 new, 3 dropped). New: Elon Musk on claiming children's SpaceX share accounts (business; second place for the account, held off the front page, stands on the business desk). Dropped: SpaceX Super Heavy booster, Massie on the Epstein files bill, atrupar (all about to pass 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: Sam Altman "Singularity" posts (aggregators); Dan Bilzerian ChatGPT post (claim unclear); Taylor Swift pregnancy post (speculation about a real person); Brooklyn Bridge march (private person); parti_king clip (slur).
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
