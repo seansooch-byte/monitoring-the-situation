@@ -1,17 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T22:20:00Z",
-  "capture": "2026-12-07T2201Z",
+  "updated_at": "2026-12-07T23:20:00Z",
+  "capture": "2026-12-07T2303Z",
   "items": [
     {
       "id": "2129598522936963235",
       "desk": "world",
       "line": "Benjamin Netanyahu, on his official account, posts a 49-second video with a Hebrew caption that tells viewers to listen to \"the antisemitic neo-Nazi activist Nick Fuentes\". The post does not say what the video shows. Not checked here."
-    },
-    {
-      "id": "2129601515660935339",
-      "desk": "markets",
-      "line": "The Kobeissi Letter, a markets news account, says US Attorney General Todd Blanche says the Justice Department has \"no evidence\" that Nvidia or its chief executive Jensen Huang committed any crimes. The post gives no date or interview. Not checked here."
     },
     {
       "id": "2129618653801033917",
@@ -142,11 +137,6 @@
       ]
     },
     {
-      "id": "2129734512137674873",
-      "desk": "sports",
-      "line": "The NFL account posts an 8-second clip of a pass from DeVito to Hollins in the Buffalo and New England game, calling it a great play from the Patriots."
-    },
-    {
       "id": "2129709807334821907",
       "desk": "tech",
       "line": "Polymarket posts \"JUST IN\" that Meta is developing a new social app called \"IRL\", designed to get people off their phones and socialising in real life. The post names no source. Not checked here."
@@ -239,6 +229,16 @@
       "id": "2129932857951039699",
       "desk": "music",
       "line": "Pop Base, a pop culture news account, lists the nominees it says were announced for Best Original Song, Motion Picture, at the 2027 Golden Globes, with Taylor Swift's \"I Knew It, I Knew You\" first. The post gives no source. Not checked here."
+    },
+    {
+      "id": "2130029427794780342",
+      "desk": "politics",
+      "line": "Samantha Power says a federal judge has temporarily blocked the administration from releasing any more of the \"USAID Files\", citing the risk of harm to people named in them. She says the files should be taken down and the USAID website restored. Not checked here."
+    },
+    {
+      "id": "2129646706061123641",
+      "desk": "ideas",
+      "line": "Overton News posts a transcript of what it calls a heated exchange on a Jubilee video, in which Konstantin Kisin says he remembers Soviet bread lines from childhood and another participant disputes his account. The post gives no date for the video. Not checked here."
     }
   ]
 }

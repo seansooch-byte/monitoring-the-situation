@@ -10974,3 +10974,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped 4 ids for 3; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-07T23:20Z
+- Captures read: 2303Z. Last read: 2303Z.
+- X's check: 2303Z 93 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse or cited). The 2201Z mismatch (2129948202052804886) was already logged. Same four story warnings stand.
+- Pulse: 44 items (2 new, 2 dropped). New: Samantha Power on the USAID Files court block (politics), Overton News on the Kisin Jubilee exchange (ideas, which had no item). Dropped: NFL clip and Kobeissi/Blanche post (small).
+- Added: none. Updated: none (pulse pass).
+- Left out: Jacky Liang case posts including AOC's (a named private person, a victim); Kick streamer clips and the Asian-owned-business boycott post (private people, pile-on, race); "oldest country" video (no description, point unclear); Hurts medical posts (sports full, Schefter holds a place).
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
