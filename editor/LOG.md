@@ -10964,3 +10964,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Verify: `verify-posts --moments` ran too slowly to finish (about one post per 15 seconds); I stopped it. The three new stories cite only posts already confirmed ok in the ledger.
 - Shipped: see report.
 - For the main editor: `verify-posts --moments` is very slow now; may need a look.
+
+## 2026-12-07T22:25Z
+- Captures read: 2201Z. Last read: 2201Z.
+- X's check: 2201Z 122 confirmed, 0 missing, 1 mismatched (2129948202052804886, NYCMayor "Tax the Rich" post; not cited anywhere), 0 withheld. Same four story warnings stand.
+- Pulse: 44 items (3 new, 4 dropped). New: Asmongold on posting to X (internet), Letterboxd sale per Pop Crave (business), Golden Globes song nominees per Pop Base (music). Dropped: Dexerto/Ninja and CNN/Schumer (about to pass 36 hours), Reuters/LG cyberattack and Chief Nerd/Altman (small). NASA Roman images post not added: NASA already holds its place with a larger post.
+- Added: none. Updated: none (pulse pass).
+- Left out: further Tucker Carlson and Musk posts (account holds a place); Brooklyn child-assault posts and Kick clips (private people, minor); Clase and Chargers posts (covered by stories, sports full); Paul Graham on Musk (ai full).
+- Requests: none filed or removed; watch list swapped 4 ids for 3; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

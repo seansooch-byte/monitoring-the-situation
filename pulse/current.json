@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T21:55:00Z",
-  "capture": "2026-12-07T2100Z",
+  "updated_at": "2026-12-07T22:20:00Z",
+  "capture": "2026-12-07T2201Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -12,11 +12,6 @@
       "id": "2129601515660935339",
       "desk": "markets",
       "line": "The Kobeissi Letter, a markets news account, says US Attorney General Todd Blanche says the Justice Department has \"no evidence\" that Nvidia or its chief executive Jensen Huang committed any crimes. The post gives no date or interview. Not checked here."
-    },
-    {
-      "id": "2129523770100457540",
-      "desk": "internet",
-      "line": "Dexerto, a gaming and streaming news account, says the Twitch streamer Ninja has announced the end of regular streaming to focus on raising his daughter, and that future streams will be for special occasions. Not checked here."
     },
     {
       "id": "2129618653801033917",
@@ -30,11 +25,6 @@
       "also": [
         "2129619469206954469"
       ]
-    },
-    {
-      "id": "2129524782576042483",
-      "desk": "politics",
-      "line": "CNN reports that Senate Democratic leader Chuck Schumer of New York says in an interview with The New York Times that he will retire in 2028. Not checked here."
     },
     {
       "id": "2129813875638100084",
@@ -116,11 +106,6 @@
       "line": "An account with a small following posts a two-minute video, quoting an earlier post, and says there will never be another reality TV show like Jersey Shore. The post does not describe the video."
     },
     {
-      "id": "2129808169949884899",
-      "desk": "tech",
-      "line": "Reuters reports that a cyberattack has shut LG Energy Solution plants worldwide and that other LG companies report intrusions. The post links to a Reuters article, which has not been checked here."
-    },
-    {
       "id": "2129667458894110861",
       "desk": "offbeat",
       "line": "DailyLoud posts a clip it says shows a Saudi Arabian footballer kicking a rat off the pitch in an amateur match, then being shown a red card. The post gives no date or place for the video. Not checked here."
@@ -187,11 +172,6 @@
       "line": "Ashley Ray posts that the saying \"crime is caused by unmet needs\" is something people heard in 2020 and kept repeating without thinking. It is an opinion. The post cites no data."
     },
     {
-      "id": "2129675673228788009",
-      "desk": "ai",
-      "line": "The account Chief Nerd posts a 104-second video and says Sam Altman says AI will make society feel richer, cure the common cold and end the need to work jobs people dislike. The post does not say when the clip was recorded. Not checked here."
-    },
-    {
       "id": "2129625872361525345",
       "desk": "science",
       "line": "SpaceX posts a 75-second video and says it shows a full-duration static fire of Starship 43 with six engines."
@@ -244,6 +224,21 @@
       "desk": "entertainment",
       "line": "The film account DiscussingFilm says the first teaser for \"The Simpsons Movie 2\" has been released, with a 63-second video, and that the film opens in theaters on September 3, 2027.",
       "also": []
+    },
+    {
+      "id": "2130028661549957121",
+      "desk": "internet",
+      "line": "Asmongold, a streamer and commentator, asks in his own post whether X still works for him and says he is considering posting there more often. He says the community has nearly 50,000 members and he is unsure how many are active."
+    },
+    {
+      "id": "2129936247791763686",
+      "desk": "business",
+      "line": "Pop Crave, a pop culture news account, says The New York Times is buying the film-review site Letterboxd for $330 million. The post gives no source. Not checked here."
+    },
+    {
+      "id": "2129932857951039699",
+      "desk": "music",
+      "line": "Pop Base, a pop culture news account, lists the nominees it says were announced for Best Original Song, Motion Picture, at the 2027 Golden Globes, with Taylor Swift's \"I Knew It, I Knew You\" first. The post gives no source. Not checked here."
     }
   ]
 }
