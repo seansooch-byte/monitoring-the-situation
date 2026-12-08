@@ -11034,3 +11034,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse id; plan unchanged.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T05:25Z
+- Captures read: 0504Z. Last read: 0504Z.
+- X's check: 0504Z 91 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 45 items listed, 44 shown (1 new, 3 dropped). New: SynthPotato on GTA 6 roleplay (gaming). Dropped, at or past 36 hours: Keighley Game Awards trailer, Joeythebigboss, SpaceX (science). The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Kick streamer clips, boycott post, amusement-park and Lagos clips, Jacky Liang posts (private people, pile-on, race, graphic); Zach Galifianakis clip (nonverbal person with a disability); Dexerto on Toby Fox (family details of a person); NYC subway killing posts and ABC on China (private victim, for the story pass).
+- Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 06Z.
+- Shipped: yes, see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
