@@ -1,21 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T20:30:00Z",
-  "capture": "2026-12-08T2008Z",
+  "updated_at": "2026-12-08T21:45:00Z",
+  "capture": "2026-12-08T2107Z",
   "items": [
-    {
-      "id": "2129869775803163047",
-      "desk": "sports",
-      "line": "The football reporter Fabrizio Romano posts quotes from the player Morgan Rogers, who says the team has \"held each other more accountable, looked each other in the eye\". A second post carries his defence of his teammate Cole Palmer against criticism.",
-      "also": [
-        "2129877828812611621"
-      ]
-    },
-    {
-      "id": "2129876054424887569",
-      "desk": "ai",
-      "line": "Tim Sweeney (@TimSweeneyEpic) replies to another user that \"Epic is all in on AI\" and will use it for anything it can make \"better and faster\". He is quoting a post that is not in the record."
-    },
     {
       "id": "2129891728740266483",
       "desk": "internet",
@@ -115,11 +102,6 @@
       "line": "The Daily Mail reports that baseball pitcher Emmanuel Clase was found guilty on all charges, faces 65 years in prison, and that the case followed an FBI investigation into rigged pitches. The verdict came on Monday 7 December; the site has a story on it."
     },
     {
-      "id": "2129865741776081021",
-      "desk": "gaming",
-      "line": "SynthPotato says someone claimed GTA 6 is not a sandbox because it is restrictive, and that players roleplaying as Somali pirates and John Wick show it is the freest GTA yet. The post includes a 37-second video. The game is not checked here."
-    },
-    {
       "id": "2130067078543495497",
       "desk": "world",
       "line": "PolitlcsUK says the UK will ban under-16s from a list of 13 platforms from 26 May 2027, including YouTube, Instagram, TikTok and Reddit, with age checks for all users. The post names no source. Not checked here."
@@ -195,6 +177,30 @@
       "id": "2130265115429646655",
       "desk": "world",
       "line": "Peter Obi, a Nigerian politician, posts the text of a plan for government for 2027 to 2031 that he and Rabiu Musa Kwankwaso issue under the Nigeria Democratic Congress. The post says they will share one ticket and serve one term, with Obi as president. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130382357756879040",
+      "desk": "politics",
+      "line": "Steven Cheung, the White House communications director, says in a post that he will leave the White House at the beginning of the new year for the private sector. He thanks President Trump. CNBC and TIME report the announcement.",
+      "also": []
+    },
+    {
+      "id": "2130401180509507805",
+      "desk": "music",
+      "line": "Pop Crave quotes the singer Bad Bunny speaking to TIME about the White House using his song \"La MuDANZA\" in a TikTok celebrating ICE. He says the US government has been turned into a comedy show. I did not check the quote against TIME.",
+      "also": []
+    },
+    {
+      "id": "2130385483024982441",
+      "desk": "sports",
+      "line": "NBA reporter Shams Charania says, citing sources, that the Indiana Fever are hiring Orlando Magic executive Becky Bonner as their new general manager. Not confirmed by the team in this post.",
+      "also": []
+    },
+    {
+      "id": "2130383427874488543",
+      "desk": "defense",
+      "line": "Annelle Sheline says Congress has rejected two provisions, Section 219 and Section 1217, that she describes as integrating the US and Israeli defense industrial bases, citing a Washington Post report. Not checked here.",
       "also": []
     }
   ]

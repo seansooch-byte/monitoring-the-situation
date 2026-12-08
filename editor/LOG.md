@@ -11195,3 +11195,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the Obi post; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T21:55Z
+- Captures read: 2107Z. Last read: 2107Z.
+- X's check: 2107Z 100 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 37 items listed, 34 shown (4 new, 3 dropped). Added: Cheung departure (politics), Bad Bunny on TIME (music), Fever GM hire (sports), Section 219/1217 post (defense). Dropped, near 36 hours: Romano, Sweeney, SynthPotato. The build holds three back under the one-place rule (popbase, shamscharania, popcrave).
+- Added: 2026-12-08-cheung-leaving-white-house (politics). Updated: none (live stories not re-checked in depth this pass).
+- Left out: Brian Cole suppression motion (accused person, medical claim, not researched); Jacky Liang GoFundMe (private victim); Spider-Verse trailer record (no outside source found for the figure; entertainment full); Fever hire not confirmed outside X, kept on the pulse as a reported claim only.
+- Requests: none filed or removed; watch list gained the Cheung post and new pulse posts; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
