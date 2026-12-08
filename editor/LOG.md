@@ -11004,3 +11004,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped 2 ids for 1; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T02:45Z
+- Captures read: 0200Z. Last read: 0200Z.
+- X's check: 0200Z 135 confirmed, 0 missing, 1 mismatched, 1 withheld (neither on the pulse or cited; ids not read from the tool summary). Same four story warnings stand.
+- Pulse: 46 items (5 new, 2 dropped). New: Bessent on Iran oil income (world), __alpoge__ on number theory results with Claude (ai, notes Anthropic), Neuralink robot arm (tech), Xbox sign-in (gaming), MeidasTouch Navy records (defense). Dropped: Pontifex and Ornstein items (past 36 hours).
+- Added: 2026-12-07-usaid-files-release-blocked-by-judge (politics), 2026-12-07-state-department-shifts-payment-system-hack (tech). Updated: 2026-12-03-post-quantum-statement-bitcoin-falls (Bitcoin developers' 3 December plan, correction added).
+- Left out: Trump remarks about a child (a minor); Merz hiring post and Hegseth/Ukraine WSJ post (not researched this pass, for the next); Vance on Huang (existing 12-03 story not updated); Jacky Liang case posts (private person); Bessent claim unconfirmed outside X.
+- Requests: none filed or removed; watch list gained 9 ids; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

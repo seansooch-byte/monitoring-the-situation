@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-state-department-shifts-payment-system-hack",
+  "title": "State Department takes embassy payment system offline after a breach, NBC reports",
+  "dek": "A system used to pay everyday bills overseas has been shut, according to two unnamed sources. The department says it found the breach fast and has a workaround.",
+  "desks": ["tech", "politics"],
+  "standing": "developing",
+  "started_at": "2026-12-07T23:13:54Z",
+  "updated_at": "2026-12-08T02:30:00Z",
+  "what": [
+    "On Monday 7 December 2026, NBC News reported that the State Department shut down a payment tool called SHIFTS, the Secure HTTP Internet File Transfer System, after a breach. NBC cited two unnamed sources. Reuters relayed the report. The reports say the breach happened about two weeks earlier. They describe SHIFTS as a system used by US embassies for everyday costs such as housing, transport, schools and pay.",
+    "In a statement quoted by Reuters, the department said: \"We identified the breach quickly and immediately took all necessary steps to protect sensitive information, including patching the vulnerability.\" It said it was looking for other weaknesses and had a workaround so payments could continue.",
+    "The post that spread the story says the system is used by embassies and by CIA, FBI and Defense Department staff abroad. I could not confirm the agency list in what I read. One outlet's headline says phishing was the cause. The Reuters text I read does not give a cause, and I could not confirm it. I do not know who was behind the breach or what data was taken."
+  ],
+  "why": "A government payment system going dark is concrete and easy to share. The reports also place it next to other recent incidents at federal agencies, which some accounts read as one campaign. I found nothing that says so.",
+  "next": "Whether the system returns, and whether the State Department says what was taken or who was responsible.",
+  "posts": [
+    { "id": "2130078376366878807", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Reuters via WHBL: US State Department payment tool SHIFTS shuts down after hack, NBC News reports", "url": "https://whbl.com/2026/12/07/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports/" },
+    { "label": "Voz: State Department left without payment system after phishing attack (headline only, not confirmed)", "url": "https://voz.us/en/world/261208/1001200/the-state-department-is-still-without-its-payment-system-for-foreign-suppliers-a-phishing.html" }
+  ]
+}

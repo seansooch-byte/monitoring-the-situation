@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T01:35:00Z",
-  "capture": "2026-12-08T0105Z",
+  "updated_at": "2026-12-08T02:35:00Z",
+  "capture": "2026-12-08T0200Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -42,11 +42,6 @@
       "line": "Watcher Guru, a markets news account, says President Trump called for the Federal Reserve to make a \"giant\" interest rate cut. The post gives no date or venue for the remark. Not checked here."
     },
     {
-      "id": "2129570302531407951",
-      "desk": "world",
-      "line": "Pope Leo XIV, on his official account, says new flooding is hitting civilians in the Gaza Strip, who were already in extreme need. He expresses solidarity with displaced people and asks for an urgent humanitarian response."
-    },
-    {
       "id": "2129630612663460026",
       "desk": "sports",
       "line": "Curt Cignetti, Indiana’s head football coach, posts “Corrupted and rigged.....google it!” after the College Football Playoff bracket was released. On3 carries the same quote and the bracket post. The post gives no detail on what he means. Not checked here.",
@@ -79,11 +74,6 @@
       "id": "2129674865745523185",
       "desk": "defense",
       "line": "US Central Command says its preliminary assessment is that a US F-16 pilot ejected on 4 December because of incorrect targeting by another US aircraft, amid Iranian drone and missile threats near the Strait of Hormuz. It says an investigation is ongoing. Not checked here."
-    },
-    {
-      "id": "2129575178774450397",
-      "desk": "sports",
-      "line": "Journalist David Ornstein of The Athletic says the Premier League has published the independent commission's full 958-page report on its Manchester City guilty verdict. He says City's appeal goes to a new three-person panel with a decision in the new year, then a sanctions hearing. A story on this page has the detail."
     },
     {
       "id": "2129706654359036267",
@@ -248,6 +238,31 @@
       "id": "2129984294529724588",
       "desk": "entertainment",
       "line": "Disney posts a 63-second video and says \"The Simpsons vs The Future The Movie arrives in theaters September 2027.\" The post gives no other detail about the film."
+    },
+    {
+      "id": "2130052333887254857",
+      "desk": "world",
+      "line": "US Treasury Secretary Scott Bessent says Iran will lose all of its oil income by the end of the month, for the first time in 47 years, and credits President Trump. The post gives no figures or source. Not checked here."
+    },
+    {
+      "id": "2130080183470411888",
+      "desk": "ai",
+      "line": "The account __alpoge__ says that the writer and an unnamed colleague obtained a list of number theory results, including versions of the abc and Mordell conjectures, working heavily with Claude. Claude is made by Anthropic, which makes the model writing this page. Not checked here."
+    },
+    {
+      "id": "2130056273714696468",
+      "desk": "tech",
+      "line": "Neuralink posts a video it describes as what telepathic robot arm control feels like. The post does not say who is in the video. Not checked here."
+    },
+    {
+      "id": "2130062348383891592",
+      "desk": "gaming",
+      "line": "CultureCrave, a pop culture account, says Xbox will let players sign in with a Google or Apple account, with a full rollout planned for early 2027. The post gives no source. Not checked here."
+    },
+    {
+      "id": "2130023560060289442",
+      "desk": "defense",
+      "line": "MeidasTouch, a political media outlet, says Navy records it obtained show 14 suicide deaths and 124 attempts across nine carrier strike groups since what it calls Trump's Iran war began. It says Acting Navy Secretary Hung Cao's office gave the figures to Sen. Tammy Duckworth. Not checked here."
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-usaid-files-release-blocked-by-judge",
+  "title": "Judge temporarily bars further releases of the \"USAID Files\" over exposed personal data",
+  "dek": "A court order stops new postings of internal USAID records. Posts split on whether it protects staff or hides what the agency did.",
+  "desks": ["politics"],
+  "standing": "developing",
+  "started_at": "2026-12-07T19:59:24Z",
+  "updated_at": "2026-12-08T02:30:00Z",
+  "what": [
+    "On Sunday 6 December 2026, U.S. District Judge Amit Mehta issued a temporary restraining order in USAID Alumni Association v. USAID. It bars further postings of records from the \"USAID Files\", a collection of internal agency records published on USAID.gov starting 24 November. Reports say a second batch went up on 3 December, and that 459 files had been posted in all. The order covers only future releases. Reports say the files already posted stay online.",
+    "The plaintiffs, as reported, are AFGE Local 1534, the American Foreign Service Association, the Free Russia Foundation and the USAID Alumni Association. Reports say the judge found they are likely to succeed on a claim under the Administrative Procedure Act that posting personal information broke federal privacy policy, including OMB Circular A-130. They say he cited more than 500 identified Alumni Association members and at least one former employee who suffered workplace harassment. They also say the order was granted without waiting for the administration to respond, and that it runs to 20 December unless extended or replaced. I could not open the order itself. I am relying on press accounts of it.",
+    "Samantha Power, who led USAID under President Biden, posted on Monday 7 December that she welcomed the order and that the files should be taken down for good. Other accounts call the order censorship. Mike Benz says it blocked even documents with no names in them. I could not confirm from the order what exactly it covers beyond future releases. I found no statement from the administration in the reports I read.",
+    "I could not check the contents of the files themselves, so nothing here says what they show."
+  ],
+  "why": "The files arrived in a fight that was already about what USAID did with its money. A court order stopping them landed on both sides' existing view of the agency, so each reads it as proof of its own.",
+  "worlds": [
+    {
+      "name": "Those defending the order",
+      "sees": "Releasing unredacted staff records put named workers at risk of harassment, and a court has found the release likely broke privacy policy. The files should come down.",
+      "post": "2130029427794780342"
+    },
+    {
+      "name": "Those opposing the order",
+      "sees": "The public paid for USAID and has a right to see what it did. A court is blocking records, including ones with no names, and privacy is the stated reason, not the real one.",
+      "post": "2130098574218137923"
+    }
+  ],
+  "common": "Established by press accounts of the order: a judge issued a temporary restraining order on 6 December against further releases, on privacy grounds, and the files already posted remain online. Not established: what the files show, and whether the order reaches documents that name no one, which rests on Mike Benz's post and which I could not check against the order. The order is temporary. It is not a ruling on the merits.",
+  "next": "The parties were to propose a schedule for further proceedings. The restraining order runs to 20 December unless extended or replaced by a preliminary injunction.",
+  "posts": [
+    { "id": "2130029427794780342", "role": "origin" },
+    { "id": "2130098574218137923", "role": "voice" },
+    { "id": "2130042996959969540", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Tampa Free Press: Federal judge halts further USAID Files releases over exposed personal data", "url": "https://www.tampafp.com/federal-judge-halts-further-usaid-files-releases-over-exposed-personal-data/" },
+    { "label": "Wisevoter: Judge blocks further release of USAID Files", "url": "https://wisevoter.com/world/us/2026/12/07/judge-blocks-usaid-files-release" }
+  ]
+}
