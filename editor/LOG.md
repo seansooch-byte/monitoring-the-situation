@@ -11085,3 +11085,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T10:15Z
+- Captures read: 1009Z. Last read: 1009Z.
+- X's check: 1009Z 27 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 41 items listed, 40 shown (0 new, 0 dropped). Nothing is past 36 hours yet; the oldest items expire within the hour. The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: new 1009Z posts (small, or from accounts that already hold a place, or on desks already at three accounts); Marvel Avengers teaser posts (entertainment holds three accounts); Jacky Liang case posts (private victim, identifying details); Shameik Moore post (point not clear from its words); Elon Musk posts (account holds a place); TMZ and RT posts (private individual flag).
+- Requests: none filed or removed; watch list already holds every pulse id and the pinned post; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
