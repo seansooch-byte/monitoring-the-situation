@@ -1,13 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T22:17:00Z",
-  "capture": "2026-12-08T2205Z",
+  "updated_at": "2026-12-08T23:13:00Z",
+  "capture": "2026-12-08T2303Z",
   "items": [
-    {
-      "id": "2129891728740266483",
-      "desk": "internet",
-      "line": "The Hololive streamer Kureiji Ollie posts an apology in English and Japanese. The streamer says a guest on the anniversary stream supported the creative work, and that the guest was never introduced to other talents, including Otonose Kanade, who had been mentioned. The post does not say what the complaint was."
-    },
     {
       "id": "2130002895244570676",
       "desk": "justice",
@@ -240,6 +235,11 @@
       "id": "2129942563649970366",
       "desk": "offbeat",
       "line": "The account Niiaxoxo posts a 51-second video and says it shows the moment an atomic bomb detonated underwater. The post gives no date, place or source for the footage. Not checked here."
+    },
+    {
+      "id": "2130203489401790894",
+      "desk": "internet",
+      "line": "The fan account Speedy HQ posts a video it says shows the streamer IShowSpeed shocked as a row of dominoes he knocked down stood back up on their own. The post carries a China flag emoji. The capture has no description of the video. Not checked here."
     }
   ]
 }
