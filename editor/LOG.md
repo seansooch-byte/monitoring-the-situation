@@ -11165,3 +11165,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T18:40Z
+- Captures read: 1805Z. Last read: 1805Z.
+- X's check: 1805Z 138 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier runs today show mismatches (1306Z 1, 1405Z 2, 1502Z 2), none on the pulse. Same story warnings stand (older stories).
+- Pulse: 36 items listed (1 new, 1 dropped). Dropped, past 36 hours: Dario Amodei reply (ai). Added: Tucker Carlson's interview of Iran's foreign minister (world). Tried and removed: NYCMayor "Tax the Rich. Rally. Tomorrow." (id 2129948202052804886): the build shows X's text carries hidden characters the record lacks, so it is a mismatch the verifier did not flag; for the grabber.
+- Added: none. Updated: none (pulse pass).
+- Left out: jeeryxv ride clip (private individual); itsnoorish "how fast life can end" video (no description, point unclear); elonmusk "Yes", "We're so BACK", "Humanity is disappearing" (quote posts whose point is not clear from the words); Nicky Hilton Rothschild nanny post (names a private person's job); Jacky Liang killing posts (name a private person); Trump on the 12-year-old (a minor); Avengers and IShowSpeed posts (desks already hold three).
+- Requests: none filed or removed; watch list gained the Tucker post; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
