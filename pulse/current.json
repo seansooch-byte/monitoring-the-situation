@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T06:17:00Z",
-  "capture": "2026-12-08T0609Z",
+  "updated_at": "2026-12-08T07:07:00Z",
+  "capture": "2026-12-08T0701Z",
   "items": [
     {
       "id": "2129813875638100084",
@@ -17,11 +17,6 @@
       "id": "2129675585991418085",
       "desk": "defense",
       "line": "Sean Parnell posts that, in consultation with the President, the Department of War will retire the term \"friendly fire\" and use \"Incorrect Targeting\" instead, saying warfighters are owed the most accurate terminology. Not checked here."
-    },
-    {
-      "id": "2129648335527244047",
-      "desk": "world",
-      "line": "Tucker Carlson posts a photo and says Iran’s foreign minister explains what a path to peace with Iran looks like, in an interview to be published at 8 AM ET on Monday 7 December. The interview itself is not in the post, so what the minister says is not known here."
     },
     {
       "id": "2129674865745523185",
@@ -139,11 +134,6 @@
       "line": "Samantha Power says a federal judge has temporarily blocked the administration from releasing any more of the \"USAID Files\", citing the risk of harm to people named in them. She says the files should be taken down and the USAID website restored. Not checked here."
     },
     {
-      "id": "2129646706061123641",
-      "desk": "ideas",
-      "line": "Overton News posts a transcript of what it calls a heated exchange on a Jubilee video, in which Konstantin Kisin says he remembers Soviet bread lines from childhood and another participant disputes his account. The post gives no date for the video. Not checked here."
-    },
-    {
       "id": "2130068330333544460",
       "desk": "tech",
       "line": "Watcher Guru, a markets news account, says the US State Department shut down a global payment tool after it was hacked. BNO News, in the post attached, attributes the hack to NBC News. Not checked here.",
@@ -241,6 +231,21 @@
       "id": "2130014482479165860",
       "desk": "gaming",
       "line": "The FNAF games account says Five Laps at Freddy's is cancelled in its current state but not dead as a project. It says the game will likely be rebuilt from the ground up after the current slate of games is complete."
+    },
+    {
+      "id": "2129938982070788173",
+      "desk": "gaming",
+      "line": "VALORANT's official account says a 24-minute short film made with the animation studio Fortiche arrives in January 2027, and that a trailer drops three days after this post."
+    },
+    {
+      "id": "2129848390129184838",
+      "desk": "offbeat",
+      "line": "Rainmaker1973 posts a video of a tiger puppet that it says is operated by playwright Lolita Chakrabarti and puppet and movement director Finn Caldwell. The post gives no date or production for the video. Not checked here."
+    },
+    {
+      "id": "2130073338617762126",
+      "desk": "justice",
+      "line": "RT says a video shows advice from police in China on how the public can survive a knife attack. The post gives no date or place for the video. Not checked here."
     }
   ]
 }
