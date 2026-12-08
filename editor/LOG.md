@@ -11115,3 +11115,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T13:55Z
+- Captures read: 1306Z. Last read: 1306Z.
+- X's check: 1306Z 97 confirmed, 0 missing, 1 mismatched (2130228054878527976, a Formula2 post, not used), 1 withheld (a visegrad24 post, not used). Same four story warnings stand (older stories).
+- Pulse: 39 items listed, 38 shown (2 new, 0 dropped). New: LeadingReport on a COVID variant in Ontario (medicine), Durov on the "independent press" (ideas). Nothing is past 36 hours. The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: CZ donation post (names a private victim and family); RDJ/Simu Liu, Arsenal, Declan Rice, Messi and Esposito posts (desks already at three accounts); old-content posts (Glenn Beck, Norris, visegrad24); Elon Musk one-word replies (point not clear from the words); thewakeninq Dior post (pile-on against a person); OgodoSandra post (private individual).
+- Requests: none filed or removed; two new pulse ids added to the watch list; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T12:30:00Z",
-  "capture": "2026-12-08T1203Z",
+  "updated_at": "2026-12-08T13:50:00Z",
+  "capture": "2026-12-08T1306Z",
   "items": [
     {
       "id": "2129813875638100084",
@@ -201,6 +201,16 @@
       "id": "2130073338617762126",
       "desk": "justice",
       "line": "RT says a video shows advice from police in China on how the public can survive a knife attack. The post gives no date or place for the video. Not checked here."
+    },
+    {
+      "id": "2129947035050917989",
+      "desk": "medicine",
+      "line": "The news account Leading Report says CP24 reports that a highly mutated COVID-19 variant was first detected in Ontario. The post gives no further detail. Not checked here."
+    },
+    {
+      "id": "2129982752133095929",
+      "desk": "ideas",
+      "line": "Pavel Durov, who founded Telegram, compares belief in an \"independent press\" to belief in Santa, saying someone else is paying for both. He is quoting another post and lists ways he says Santa is better."
     }
   ]
 }
