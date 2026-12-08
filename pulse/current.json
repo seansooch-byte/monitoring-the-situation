@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T21:45:00Z",
-  "capture": "2026-12-08T2107Z",
+  "updated_at": "2026-12-08T22:17:00Z",
+  "capture": "2026-12-08T2205Z",
   "items": [
     {
       "id": "2129891728740266483",
@@ -202,6 +202,44 @@
       "desk": "defense",
       "line": "Annelle Sheline says Congress has rejected two provisions, Section 219 and Section 1217, that she describes as integrating the US and Israeli defense industrial bases, citing a Washington Post report. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2130293619273994650",
+      "desk": "entertainment",
+      "line": "The account delbyher posts a 41-second video and says a new clip from \"Avengers: Doomsday\" was shown on GMA. The post does not say where the clip came from."
+    },
+    {
+      "id": "2130332001689292905",
+      "desk": "ai",
+      "line": "Elon Musk says he met Obama in 2015 to ask for a safety regulatory agency for AI, like those for other matters of public safety. He is quoting Ezra Klein, who says Obama recalls that meeting in a podcast episode due out the next day. Neither claim is checked here.",
+      "also": [
+        "2130317957096149020"
+      ]
+    },
+    {
+      "id": "2130320260343411166",
+      "desk": "markets",
+      "line": "S&P Global announces its first index launch with Kalshi, the S&P Kalshi Basketball Indices. It says they are based on Kalshi markets and track how each of the 30 pro basketball teams' projected season performance changes."
+    },
+    {
+      "id": "2129988082686476612",
+      "desk": "business",
+      "line": "CBS News reports that Nvidia made a \"secret agreement\" with the Chinese government in 2020 that helped state-controlled companies get around U.S. export controls, citing Chinese corporate and government filings. Not checked here."
+    },
+    {
+      "id": "2129984928138047499",
+      "desk": "gaming",
+      "line": "Geoff Keighley posts the final five nominees for the Players' Voice award at The Game Awards. He says voting runs through Wednesday night and the winner is announced Thursday."
+    },
+    {
+      "id": "2130347348953845824",
+      "desk": "ai",
+      "line": "Google DeepMind announces Nano Banana 3, which it calls its most precise image model yet, built for step-by-step editing. It says the model can isolate objects, split scenes into layers and make transparent backgrounds."
+    },
+    {
+      "id": "2129942563649970366",
+      "desk": "offbeat",
+      "line": "The account Niiaxoxo posts a 51-second video and says it shows the moment an atomic bomb detonated underwater. The post gives no date, place or source for the footage. Not checked here."
     }
   ]
 }

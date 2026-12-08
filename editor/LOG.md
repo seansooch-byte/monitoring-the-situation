@@ -11205,3 +11205,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the Cheung post and new pulse posts; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T22:25Z
+- Captures read: 2205Z. Last read: 2205Z.
+- X's check: 2205Z 137 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 44 items listed, 41 shown (7 new, 0 dropped). Added: delbyher Avengers clip (entertainment), Musk on meeting Obama with Klein attached (ai), S&P Kalshi indices (markets), CBS on Nvidia (business), Keighley Players' Voice nominees (gaming), Google DeepMind Nano Banana 3 (ai), atomic bomb footage post (offbeat). The next pass drops Kureiji Ollie at 36 hours. The build holds three back under the one-place rule (shamscharania, popbase, popcrave).
+- Added: none. Updated: none (pulse pass).
+- Left out: Nicky Hilton Rothschild nanny post, Jacky Liang posts, JoeyMannarino and MrAndyNgo clips, tunnel CCTV, Trump on the 12-year-old (private person, minor or graphic); itsnoorish video and other one-word Elon Musk posts (point not clear); Sonic, Godzilla and more Avengers posts (entertainment already full); NewJeans post (Pop Base already holds its place).
+- Requests: none filed or removed; watch list gained the new pulse posts; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
