@@ -11125,3 +11125,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; two new pulse ids added to the watch list; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T14:40Z
+- Captures read: 1405Z. Last read: 1405Z.
+- X's check: 1405Z 106 confirmed, 0 missing, 2 mismatched (2098910005315674379 NielLart_, 2130286435509104834 NCTsmtown_127; neither used), 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 39 items listed, 38 shown (1 new, 1 dropped). New: Alexandria Ocasio-Cortez announcing a 2028 Senate run (politics). Dropped to keep politics at three accounts: Sanders on baseball owners (now the smallest there). Nothing is past 36 hours. The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Jun Maeda death report (entertainment already at three accounts; no outside source checked, for the story pass); RepAOC and ScooterCasterNY posts on the Brooklyn killing (a minor is accused); Tucker Carlson Iran interview (not checked); jeeryxv, guccistartboi and knstories11 clips (private individual flags); Elon Musk posts (account holds a place elsewhere or point unclear).
+- Requests: none filed or removed; AOC post added to the watch list; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
