@@ -11055,3 +11055,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Process note: I ran an old script left in /tmp/s without reading it first. It added a stale item and set a wrong capture id. I saw it in the diff and reverted pulse/current.json before anything was committed.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T07:10Z
+- Captures read: 0701Z. Last read: 0701Z.
+- X's check: 0701Z 28 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 46 items listed, 45 shown (3 new, 2 dropped). New: VALORANT's 24-minute short film (gaming), a tiger puppet video from Rainmaker1973 (offbeat), RT on Chinese police knife-attack advice (justice). Dropped, at or past 36 hours: Tucker Carlson on Iran (world), Overton on a Kisin exchange (ideas, desk now quiet). The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: NewJeans, Messi and Luis Enrique posts (PopBase and Fabrizio Romano already hold their places); Scottie Barnes and Seahawks-Cowboys posts (small); old NFL clip of Shedeur Sanders (old_content, NFL account); nickshirleyy on the NYC subway death (private victim, racial framing); Elon "Yes" (account holds a place, quoted post not seen); Kick streamer clips, amusement-park and Lagos clips, Gadi Eisenkot (private people, pile-on, graphic, race, Hebrew only); posts with no desk (unviewed clips).
+- Requests: none filed or removed; watch list gained 3 ids so it holds every pulse id; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
