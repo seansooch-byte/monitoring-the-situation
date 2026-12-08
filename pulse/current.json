@@ -1,13 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T04:30:00Z",
-  "capture": "2026-12-08T0405Z",
+  "updated_at": "2026-12-08T05:20:00Z",
+  "capture": "2026-12-08T0504Z",
   "items": [
-    {
-      "id": "2129618653801033917",
-      "desk": "gaming",
-      "line": "Geoff Keighley, who runs The Game Awards, posts the show's trailer, which he says he edited himself, and says the show is this Thursday."
-    },
     {
       "id": "2129813875638100084",
       "desk": "ai",
@@ -51,11 +46,6 @@
       "id": "2129706654359036267",
       "desk": "business",
       "line": "Elon Musk tells people to claim their child’s account, says he hopes to distribute the first SpaceX shares within a week or so, and says he will give another SpaceX share personally when his lockup expires in June next year. SpaceX and X are both his companies. Not checked here."
-    },
-    {
-      "id": "2129617892916552071",
-      "desk": "entertainment",
-      "line": "An account with a small following posts a two-minute video, quoting an earlier post, and says there will never be another reality TV show like Jersey Shore. The post does not describe the video."
     },
     {
       "id": "2129667458894110861",
@@ -112,11 +102,6 @@
       "id": "2129636080811147407",
       "desk": "justice",
       "line": "Ashley Ray posts that the saying \"crime is caused by unmet needs\" is something people heard in 2020 and kept repeating without thinking. It is an opinion. The post cites no data."
-    },
-    {
-      "id": "2129625872361525345",
-      "desk": "science",
-      "line": "SpaceX posts a 75-second video and says it shows a full-duration static fire of Starship 43 with six engines."
     },
     {
       "id": "2129651839171780983",
@@ -255,6 +240,11 @@
       "id": "2129994166876676471",
       "desk": "justice",
       "line": "The Daily Mail reports that baseball pitcher Emmanuel Clase was found guilty on all charges, faces 65 years in prison, and that the case followed an FBI investigation into rigged pitches. The verdict came on Monday 7 December; the site has a story on it."
+    },
+    {
+      "id": "2129865741776081021",
+      "desk": "gaming",
+      "line": "SynthPotato says someone claimed GTA 6 is not a sandbox because it is restrictive, and that players roleplaying as Somali pirates and John Wick show it is the freest GTA yet. The post includes a 37-second video. The game is not checked here."
     }
   ]
 }
