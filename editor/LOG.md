@@ -11105,3 +11105,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T12:30Z
+- Captures read: 1203Z. Last read: 1203Z.
+- X's check: 1203Z 51 confirmed, 0 missing, 0 mismatched, 2 withheld (an old-content Jaex_galore27 post and a visegrad24 post about a killing in Spain; neither used). Same four story warnings stand (older stories).
+- Pulse: 37 items listed, 36 shown (0 new, 1 dropped). Dropped, near 36 hours: Timcast interview with Elon Musk (ai). The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: new 1203Z posts (all small or young: Zelensky on ships in Romania, Gosling Oscars, BBC on the German state leader, Reuters gallium and Kenya items, Nvidia report, crypto posts; Zelensky and BBC could go to the story pass); ABC on China and the New York subway case (private victim); cb_doge and Elon Musk posts (account holds a place); visegrad24 killing post (withheld by X, private person).
+- Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
