@@ -1,0 +1,34 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-nasa-roman-telescope-first-images",
+  "title": "NASA shows the first seven images from its Roman Space Telescope",
+  "dek": "The new wide-view space telescope has released its first pictures, a step before science work starts in January.",
+  "desks": [
+    "science"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-07T20:31:23Z",
+  "what": [
+    "On Monday 7 December, NASA released the first seven images from the Nancy Grace Roman Space Telescope in a live stream from the American Geophysical Union meeting in San Francisco. NASA's post says: \"Seven images. Hundreds of thousands of light-years in view.\"",
+    "The European Space Agency, a partner on the mission, lists the seven as the Carina Nebula Complex, a coronagraph test on the star Beta Carinae, the core of the Milky Way, the galaxy cluster Abell 3128, the core of the Large Magellanic Cloud, the galaxy Fornax A and the Orion Nebula. NASA's description of the Carina image says it is covered in millions of stars.",
+    "ESA says the telescope launched on 30 August 2026 and that full science operations begin on 1 January 2027. Sources differ on the pixel count of the largest image, so I give none."
+  ],
+  "why": "First pictures from a new space telescope are easy to share, and the images are large and colourful.",
+  "posts": [
+    {
+      "id": "2130037478379663637",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NASA: media and public invited to view Roman's first images",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
+    },
+    {
+      "label": "ESA: First images from Roman Space Telescope unveiled",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled"
+    }
+  ],
+  "updated_at": "2026-12-08T16:40:00Z"
+}

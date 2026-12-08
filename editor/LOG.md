@@ -11145,3 +11145,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T16:45Z
+- Captures read: 1602Z (1502Z and earlier were read by the pulse passes). Last read: 1602Z.
+- X's check: 1602Z 65 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: unchanged this pass (38 items listed, 37 shown). The three new stories cite posts already on it.
+- Added: 2026-12-08-ocasio-cortez-will-run-for-schumer-senate-seat (politics), 2026-12-07-pentagon-plans-to-cut-canada-from-us-led-exercises (defense, world; developing), 2026-12-07-nasa-roman-telescope-first-images (science). Updated: 2026-12-06-schumer-will-not-seek-reelection-2028 (correction: a candidate has now declared).
+- Left out: Bessent on Iran oil income (an official's claim, not checked outside X); Super Bowl LXI performers (search found no outside report); Ontario COVID variant, Simpsons teaser, Starship Florida (not researched this pass).
+- Requests: none filed or removed; the three cited posts were already on the watch list; plan unchanged.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,0 +1,37 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-pentagon-plans-to-cut-canada-from-us-led-exercises",
+  "title": "Pentagon plans to remove Canadian forces from some US-hosted exercises, the New York Times reports",
+  "dek": "Internal Defense Department messages describe a cut in Canada's part in American-run war games. NATO and NORAD are said to be unaffected.",
+  "desks": [
+    "defense",
+    "world"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-08T01:30:04Z",
+  "what": [
+    "Late on Monday 7 December (Eastern time), The New York Times posted that the United States is planning to oust the Canadian military from key American-led exercises, \"according to internal documents.\"",
+    "Other outlets that cite the same documents report this. A 3 December email from Pentagon press operations director Col. Alexandra Weiskopf says \"select COCOMs will eliminate Canadian participation in US-hosted exercises.\" A briefing card dated 23 November is said to give the reason as years of concern over Canadian defense spending, readiness and capability gaps. Which exercises are affected is said to be classified, and the reports do not name them.",
+    "The Deep Dive reports that NATO operations and NORAD are not affected. It also reports that Canada has been reconsidering a purchase of 88 F-35 jets, and that a fact sheet with the documents criticises Canadian leaders over that.",
+    "The Deep Dive reports that the Pentagon declined to comment on leaked material, and that Canadian Defence Minister David McGuinty said he sees \"no daylight\" between the two militaries. I could not open the Times article or the documents, so these details come from secondary reports."
+  ],
+  "why": "It touches a long alliance, a pending fighter-jet purchase and months of tense US-Canada relations. The Times post gave the news with no detail.",
+  "next": "Whether the Pentagon or the Canadian government confirms the documents or names the exercises.",
+  "posts": [
+    {
+      "id": "2130112643478229445",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Deep Dive: Pentagon will cut Canada from some US-hosted exercises, internal email says",
+      "url": "https://thedeepdive.ca/pentagon-will-cut-canada-from-some-us-hosted-exercises-internal-email-says/"
+    },
+    {
+      "label": "Washington Times: Pentagon planning to remove Canada from U.S. military-run war games and exercises (search result only; the page would not open)",
+      "url": "https://www.washingtontimes.com/news/2026/dec/8/pentagon-planning-remove-canada-us-military-run-war-games-exercises/"
+    }
+  ],
+  "updated_at": "2026-12-08T16:40:00Z"
+}
