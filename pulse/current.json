@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T00:30:00Z",
-  "capture": "2026-12-08T0007Z",
+  "updated_at": "2026-12-08T01:35:00Z",
+  "capture": "2026-12-08T0105Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -71,11 +71,6 @@
       "line": "Tucker Carlson posts a photo and says Iran’s foreign minister explains what a path to peace with Iran looks like, in an interview to be published at 8 AM ET on Monday 7 December. The interview itself is not in the post, so what the minister says is not known here."
     },
     {
-      "id": "2129554358308048912",
-      "desk": "world",
-      "line": "Ukraine's president, Volodymyr Zelenskyy, asks who the boss is, Trump or Putin, and says the US invited Putin to the G20 Summit in Florida and did not invite him. The captured post is cut off mid-sentence, so his full reason is not shown here."
-    },
-    {
       "id": "2129628373471440926",
       "desk": "disaster",
       "line": "RT posts a 10-second video and says the whole sky turned pink over Osaka, Japan, and a deafening explosion was heard. The post gives no cause. Not checked here."
@@ -117,11 +112,6 @@
       "id": "2129792219380912633",
       "desk": "internet",
       "line": "A fan account says the streamer IShowSpeed began a stream in China by hanging off the Jin Mao Tower in Shanghai while giving a speech in fluent Chinese. The 102-second video is not described. Not checked here."
-    },
-    {
-      "id": "2129558071823450343",
-      "desk": "music",
-      "line": "A BTS fan account says Lisa attended the third BTS concert in Bangkok. The post gives no more detail. Not checked here."
     },
     {
       "id": "2129774219688812555",
@@ -253,6 +243,11 @@
       "desk": "disaster",
       "line": "Pop Base, a pop culture news account, says Chicago has set a record for the latest first snowfall in recorded history, with the ground still bare in December, and that the old record was 5 December 1999. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2129984294529724588",
+      "desk": "entertainment",
+      "line": "Disney posts a 63-second video and says \"The Simpsons vs The Future The Movie arrives in theaters September 2027.\" The post gives no other detail about the film."
     }
   ]
 }

@@ -10994,3 +10994,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T01:40Z
+- Captures read: 0105Z. Last read: 0105Z.
+- X's check: 0105Z 94 confirmed, 0 missing, 1 mismatched (2130078619166708207, Hayesfawcett3; not on the pulse or cited), 0 withheld. Same four story warnings stand.
+- Pulse: 45 items (1 new, 2 dropped). New: Disney on The Simpsons vs The Future movie (entertainment). Dropped: world item 2129554358308048912 and music item 2129558071823450343 (both past 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: Kick streamer clips and the Asian-owned-business boycott post (private people, pile-on, race); AOC/Jacky case posts (named private person); nickshirleyy subway-assault video post (private people, race claims, no source); Gadi Eisenkot Hebrew post (point unclear); VideoArtGame clip (no description, point unclear); further Musk posts (account holds a place).
+- Requests: none filed or removed; watch list swapped 2 ids for 1; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
