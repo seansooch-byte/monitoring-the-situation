@@ -11135,3 +11135,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; AOC post added to the watch list; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T15:20Z
+- Captures read: 1502Z. Last read: 1502Z.
+- X's check: 1502Z 97 confirmed, 0 missing, 2 mismatched (ids not used on the pulse), 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 38 items listed, 37 shown (0 new, 1 dropped). Dropped, past 36 hours: NYCMayor on visas for Flatbush families (politics). The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: new 1502Z posts, all under the smallest pulse item or from accounts that hold a place: DiscussingFilm Avengers clip, WWE Cena Classic, Fabrizio Romano Arteta posts, PopBase time traveler day; Nicky Hilton Rothschild nanny post (names a private person's job); WescottAmerica video (point not clear from the words); eumarwen Beyonce film upload (not English, a full-film upload); replies under the Avengers clip (private individual flags).
+- Requests: none filed or removed; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
