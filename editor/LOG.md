@@ -11075,3 +11075,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T09:30Z
+- Captures read: 0902Z. Last read: 0902Z.
+- X's check: 0902Z 15 confirmed, 0 missing, 0 mismatched, 1 withheld (the RT Pennsylvania porch attack post, private individual flag; not used). Same four story warnings stand (older stories).
+- Pulse: 41 items listed, 40 shown (0 new, 3 dropped). Dropped, past 36 hours: Sean Parnell on "friendly fire" (defense), CENTCOM on the F-16 ejection (defense), viktheseal organ donor post (medicine, desk now quiet). The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: new 0902Z posts (Jun Maeda's death via Dexerto, UK under-16 social media ban via PopBase, IShowSpeed in Hangzhou, Taylor Swift, De Bruyne, Mendes, Martinez, NFL clips, tiger escape, chainsaw clip: all young and small so far, not among the largest; Jun Maeda and the UK ban could go to the story pass); Calabasas mountain lion clip (private_individual flag); RT porch attack (withheld by X, private person); Elon Musk posts (account holds a place); Kick streamer, amusement-park, Lagos clips (private people, pile-on, graphic, race).
+- Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
