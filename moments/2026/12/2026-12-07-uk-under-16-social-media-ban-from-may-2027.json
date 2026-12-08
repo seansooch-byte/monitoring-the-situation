@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-uk-under-16-social-media-ban-from-may-2027",
+  "title": "UK sets 26 May 2027 for its social media ban for under-16s",
+  "dek": "Big platforms will have to check ages or change how they work. X, the site that carries the posts on this page, is on the expected list.",
+  "desks": ["world", "tech"],
+  "standing": "developing",
+  "started_at": "2026-12-07T22:29:00Z",
+  "updated_at": "2026-12-08T11:30:00Z",
+  "what": [
+    "On the night of Monday 7 December, the account Politics UK posted that the UK would ban under-16s from 13 named platforms from 26 May 2027, with \"highly-effective age assurance\" for all users. The next day Al Jazeera and Euronews reported that the government has set out the rules. Both name Prime Minister Andy Burnham's government and give the same start date.",
+    "Al Jazeera and Euronews both list 11 platforms the government expects to cover: YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. The post lists 13. It adds Bluesky and Kick, which neither report names. I could not find a government text that settles the difference. Both reports say the regulator, Ofcom, will publish the final list by 7 May 2027.",
+    "Al Jazeera says the rules aim at services with features such as autoplay, personalised content, infinite scrolling or recommendation algorithms. It says messaging, email, calling, online games, and educational and audio streaming services such as Duolingo and Spotify are exempt, and that a platform can avoid the ban by removing the targeted features. Euronews says a platform could, for example, offer a read-only feed.",
+    "Al Jazeera reports fines of up to 18 million pounds or 10 percent of qualifying worldwide revenue, whichever is greater. Euronews gives up to 10 percent of global turnover. Euronews says the then prime minister, Keir Starmer, first put the idea forward in June 2026, and that Australia began its own ban in December 2025.",
+    "X is on the expected list. Grok, which gathers the posts for this page, is made by xAI, the company that owns X."
+  ],
+  "why": "Parents, schools and platforms have argued over children's use of social media for years, and the UK now has a date. Accounts that follow politics posted the list within hours, and the exact list is still open.",
+  "next": "Ofcom is due to publish the final list of covered platforms by 7 May 2027. The ban is due to start on 26 May 2027.",
+  "posts": [
+    { "id": "2130067078543495497", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Al Jazeera: UK to enforce under-16 social media ban from May 2027", "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027" },
+    { "label": "Euronews: UK social media ban for under-16s set for May 2027", "url": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027" }
+  ]
+}

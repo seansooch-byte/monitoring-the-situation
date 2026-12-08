@@ -11095,3 +11095,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse id and the pinned post; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T11:35Z
+- Captures read: 1106Z. Last read: 1106Z.
+- X's check: 1106Z 24 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 37 items listed (0 new, 3 dropped). Dropped, past 36 hours: Musk on SpaceX shares (business), Polymarket on Meta IRL (tech), Lil Pump on post-quantum Bitcoin (markets). The build holds one PopBase post back under the one-place rule.
+- Added: 2026-12-07-uk-under-16-social-media-ban-from-may-2027 (world). Updated: none. I did not re-check the three developing stories (Man City ruling, USAID files, State Department payment tool): my web search returned nothing recent on them.
+- Left out: new 1106Z posts (all small or from accounts already placed); Sauce Walka case, Korean store and MMA clips (private individual flags or identifying detail); Jun Maeda, Bessent on Iran oil, NYT on the Canadian military, Roman telescope images, Super Bowl LXI performers (no outside source confirmed this pass; for the next story pass).
+- Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
