@@ -11014,3 +11014,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 9 ids; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T03:45Z
+- Captures read: 0307Z. Last read: 0307Z.
+- X's check: 0307Z 81 confirmed, 0 missing, 1 mismatched (id not read from the tool summary; not on the pulse or cited), 0 withheld. Same four story warnings stand.
+- Pulse: 45 items (3 new, 5 dropped). New: Chargers parting with OC Mike McDaniel (sports), Schefter on Austin Simmons declaring for the draft (sports), Kai Cenat's Marvel stream plan (internet). Dropped, all past 36 hours: Netanyahu video (world), Schumer with Obama attached (politics), F1 Abu Dhabi (sports), Schefter on Whittingham (sports), WatcherGuru markets.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Kick streamer clips and Asian-owned-business boycott post (private people, pile-on, race); amusement-park ride clip (private individual); Lagos beating clip (private person, graphic); Gadi Eisenkot Hebrew post (point unclear); further Musk posts (account holds a place); Altcap Trump Accounts post (promotional, not researched); ABC on China and the chef's death (a private victim, for the next story pass).
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

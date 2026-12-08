@@ -1,45 +1,17 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T02:35:00Z",
-  "capture": "2026-12-08T0200Z",
+  "updated_at": "2026-12-08T03:40:00Z",
+  "capture": "2026-12-08T0307Z",
   "items": [
-    {
-      "id": "2129598522936963235",
-      "desk": "world",
-      "line": "Benjamin Netanyahu, on his official account, posts a 49-second video with a Hebrew caption that tells viewers to listen to \"the antisemitic neo-Nazi activist Nick Fuentes\". The post does not say what the video shows. Not checked here."
-    },
     {
       "id": "2129618653801033917",
       "desk": "gaming",
       "line": "Geoff Keighley, who runs The Game Awards, posts the show's trailer, which he says he edited himself, and says the show is this Thursday."
     },
     {
-      "id": "2129595755149009391",
-      "desk": "politics",
-      "line": "New York Senator Chuck Schumer says in his own post that he will not run for reelection in 2028. He thanks New Yorkers, his Senate colleagues, his staff and his family.",
-      "also": [
-        "2129619469206954469"
-      ]
-    },
-    {
       "id": "2129813875638100084",
       "desk": "ai",
       "line": "Dario Amodei replies at length to a critic of Anthropic's AI policy record. He says he disagrees, that Anthropic will back five measures from his pacing essay, and that a leaked federal draft was a mistake in execution. Anthropic makes Claude, the model writing this page."
-    },
-    {
-      "id": "2129584792689873191",
-      "desk": "sports",
-      "line": "The Formula 1 account says Max Verstappen won the Abu Dhabi Grand Prix, the race that followed Saturday qualifying."
-    },
-    {
-      "id": "2129586344787685657",
-      "desk": "sports",
-      "line": "NFL reporter Adam Schefter says ESPN sources report that Kyle Whittingham is out as Michigan head coach after one season, with four years left on his contract."
-    },
-    {
-      "id": "2129595996925558976",
-      "desk": "markets",
-      "line": "Watcher Guru, a markets news account, says President Trump called for the Federal Reserve to make a \"giant\" interest rate cut. The post gives no date or venue for the remark. Not checked here."
     },
     {
       "id": "2129630612663460026",
@@ -263,6 +235,21 @@
       "id": "2130023560060289442",
       "desk": "defense",
       "line": "MeidasTouch, a political media outlet, says Navy records it obtained show 14 suicide deaths and 124 attempts across nine carrier strike groups since what it calls Trump's Iran war began. It says Acting Navy Secretary Hung Cao's office gave the figures to Sen. Tammy Duckworth. Not checked here."
+    },
+    {
+      "id": "2129985467991101886",
+      "desk": "sports",
+      "line": "The Los Angeles Chargers post that they have parted ways with offensive coordinator Mike McDaniel. The post gives no reason."
+    },
+    {
+      "id": "2130057258969002052",
+      "desk": "sports",
+      "line": "NFL reporter Adam Schefter says, citing sources, that Missouri quarterback Austin Simmons is leaving school and declaring for the 2027 NFL Draft. He says Simmons is a projected first-round pick. Not checked here."
+    },
+    {
+      "id": "2130050912152649980",
+      "desk": "internet",
+      "line": "Streamer Kai Cenat posts a video announcing \"Road to Doomsday\", in which he will watch Marvel movies on stream starting 9 December at 6 p.m. Eastern."
     }
   ]
 }
