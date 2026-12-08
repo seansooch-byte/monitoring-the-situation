@@ -11024,3 +11024,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T04:30Z
+- Captures read: 0405Z. Last read: 0405Z.
+- X's check: 0405Z 56 confirmed, 0 missing, 0 mismatched, 0 withheld. Four story warnings stand (posts withheld or missing on X, in older stories).
+- Pulse: 47 items listed, 46 shown (1 new, 0 dropped). New: Daily Mail on Emmanuel Clase's verdict (justice; a published story already cites it). The build holds one PopBase post back under the one-place rule. The Joeythebigboss item is 36 hours old and goes next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: Kick streamer clips, boycott post, amusement-park and Lagos clips (private people, pile-on, race, graphic); Zach Galifianakis clip (a nonverbal person with a disability, identity unclear); ABC on China and the chef's death (private victim); Elon "Correct" (account holds a place); Hegseth/Ukraine memo and State Department hack posts (smaller than their desks' items; for the story pass).
+- Requests: none filed or removed; watch list already holds every pulse id; plan unchanged.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

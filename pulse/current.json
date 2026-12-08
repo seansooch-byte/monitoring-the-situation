@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T03:40:00Z",
-  "capture": "2026-12-08T0307Z",
+  "updated_at": "2026-12-08T04:30:00Z",
+  "capture": "2026-12-08T0405Z",
   "items": [
     {
       "id": "2129618653801033917",
@@ -250,6 +250,11 @@
       "id": "2130050912152649980",
       "desk": "internet",
       "line": "Streamer Kai Cenat posts a video announcing \"Road to Doomsday\", in which he will watch Marvel movies on stream starting 9 December at 6 p.m. Eastern."
+    },
+    {
+      "id": "2129994166876676471",
+      "desk": "justice",
+      "line": "The Daily Mail reports that baseball pitcher Emmanuel Clase was found guilty on all charges, faces 65 years in prison, and that the case followed an FBI investigation into rigged pitches. The verdict came on Monday 7 December; the site has a story on it."
     }
   ]
 }
