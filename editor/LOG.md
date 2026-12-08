@@ -11065,3 +11065,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids so it holds every pulse id; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T08:20Z
+- Captures read: 0808Z. Last read: 0808Z.
+- X's check: 0808Z 31 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 44 items listed, 43 shown (0 new, 2 dropped). Dropped, past 36 hours: THR on a Spider-Verse item (entertainment), DailyLoud (offbeat). The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk posts (account holds a place); F1 Verstappen post (small); TMZ (private individual flag); NYT suit over Grok training and the Anthropic elliptic-curve claims (xAI and Anthropic involved, small, unchecked; for the story pass); Principal Financial cyber incident and Toronto mpox outbreak (small; for the story pass).
+- Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
