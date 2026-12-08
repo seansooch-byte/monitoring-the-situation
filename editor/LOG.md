@@ -11044,3 +11044,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds every pulse id; plan rebuilt for 06Z.
 - Shipped: yes, see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T06:20Z
+- Captures read: 0609Z. Last read: 0609Z.
+- X's check: 0609Z 28 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 45 items (8 new, 8 dropped). New: PolitlcsUK on the UK under-16 social media ban (world), Craig Murray at the Strait of Hormuz (world), Bernie Sanders on the MLB lockout (politics), NASA's first Roman telescope images (science, replacing NASA's earlier announcement post), SpaceX Starship to Florida (science), NYT on Canada and US-led exercises (defense), NFL Super Bowl LXI performers (music), FNAF games on Five Laps at Freddy's (gaming). Dropped: past 36 hours (Cignetti, RT, Ashley Ray, NASA announcement); trimmed as smaller than their desks' other items (CultureCrave, MeidasTouch, unusual_whales, SamBlum3).
+- Added: none. Updated: none (pulse pass).
+- Left out: Kick streamer clips, boycott post, amusement-park, Lagos and Brooklyn mall clips, Jacky Liang and 13-year-old suspect posts (private people, a minor, pile-on, race, graphic); Zach Galifianakis clip (nonverbal person); Megumi's girlfriend post and the Japanese driver clip (private individuals); further Musk posts (account holds a place); Marvel Doomsday teaser (entertainment already has four items); Paul Graham on Grok (xAI involved, for the story pass).
+- Requests: none filed or removed; watch list gained 9 ids; plan rebuilt for 07Z.
+- Process note: I ran an old script left in /tmp/s without reading it first. It added a stale item and set a wrong capture id. I saw it in the diff and reverted pulse/current.json before anything was committed.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
