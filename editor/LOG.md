@@ -10984,3 +10984,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T00:30Z
+- Captures read: 0007Z. Last read: 0007Z.
+- X's check: 0007Z 64 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand.
+- Pulse: 46 items (2 new, 0 dropped). New: Watcher Guru on the State Department payment tool hack (tech, BNO News attached), Pop Base on Chicago's latest first snowfall (disaster). Both accounts already hold a front place on another desk, so the build holds them to their desk pages.
+- Added: none. Updated: none (pulse pass).
+- Left out: Galifianakis clip (shows a nonverbal person, probably a private individual); TMZ deputy arrest (a named person arrested); NYC shooting-suspect race statistics posts (pile-on on race, no source); Brooklyn child-assault posts (private people); AshCrypto FOMC post (old, September 2025).
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

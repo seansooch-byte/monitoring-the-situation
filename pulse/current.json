@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-07T23:20:00Z",
-  "capture": "2026-12-07T2303Z",
+  "updated_at": "2026-12-08T00:30:00Z",
+  "capture": "2026-12-08T0007Z",
   "items": [
     {
       "id": "2129598522936963235",
@@ -239,6 +239,20 @@
       "id": "2129646706061123641",
       "desk": "ideas",
       "line": "Overton News posts a transcript of what it calls a heated exchange on a Jubilee video, in which Konstantin Kisin says he remembers Soviet bread lines from childhood and another participant disputes his account. The post gives no date for the video. Not checked here."
+    },
+    {
+      "id": "2130068330333544460",
+      "desk": "tech",
+      "line": "Watcher Guru, a markets news account, says the US State Department shut down a global payment tool after it was hacked. BNO News, in the post attached, attributes the hack to NBC News. Not checked here.",
+      "also": [
+        "2130075678347604116"
+      ]
+    },
+    {
+      "id": "2130025839366447387",
+      "desk": "disaster",
+      "line": "Pop Base, a pop culture news account, says Chicago has set a record for the latest first snowfall in recorded history, with the ground still bare in December, and that the old record was 5 December 1999. Not checked here.",
+      "also": []
     }
   ]
 }
