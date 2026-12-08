@@ -11155,3 +11155,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; the three cited posts were already on the watch list; plan unchanged.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T17:30Z
+- Captures read: 1707Z. Last read: 1707Z.
+- X's check: 1707Z 105 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier runs today show mismatches (0307Z 1, 1306Z 1, 1405Z 2, 1502Z 2), none on the pulse. Same story warnings stand (older stories).
+- Pulse: 36 items listed, 35 shown (0 new, 2 dropped, past 36 hours: IShowSpeed Jin Mao Tower stream (internet), Mumbai airport immigration line (world)). Quiet: life. The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: new 1707Z posts under the smallest items or from accounts that hold a place; WeatherMonitors tunnel crash CCTV (unverified, possibly graphic); BBC inquest on a 16-year-old girl (a minor); Nicky Hilton Rothschild nanny post (names a private person's job).
+- Requests: none filed or removed; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
