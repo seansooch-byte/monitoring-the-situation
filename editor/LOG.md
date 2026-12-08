@@ -11185,3 +11185,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the Harry Potter post; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T20:30Z
+- Captures read: 2008Z. Last read: 2008Z.
+- X's check: 2008Z 66 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories). Earlier mismatches today (1306Z 1, 1405Z 2, 1502Z 2), none on the pulse.
+- Pulse: 36 items listed (1 new, 2 dropped). Added: Peter Obi's post of the Obi-Kwankwaso plan for government (world). Dropped, past 36 hours: Spider-Verse trailer post (entertainment), Rainmaker1973 tiger puppet (offbeat). The next pass drops Fabrizio Romano and SynthPotato at 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: NYCMayor rally post (X text differs from the record, mismatch); itsnoorish video and Elon Musk quote posts (point not clear); Nicky Hilton Rothschild nanny post, Jacky Liang posts, MrAndyNgo and JoeyMannarino clips (private person or minor); Trump on the 12-year-old (a minor); tunnel crash CCTV (graphic); more Avengers, Sonic and Godzilla posts (entertainment already full).
+- Requests: none filed or removed; watch list gained the Obi post; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

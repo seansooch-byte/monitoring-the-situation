@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T19:25:00Z",
-  "capture": "2026-12-08T1908Z",
+  "updated_at": "2026-12-08T20:30:00Z",
+  "capture": "2026-12-08T2008Z",
   "items": [
-    {
-      "id": "2129848522300363182",
-      "desk": "entertainment",
-      "line": "The official Spider-Man: Beyond the Spider-Verse account posts a 175-second video and says the film, the first animated movie filmed for IMAX, is in theatres on 18 June 2027. The post does not describe the video; DiscussingFilm calls it the first trailer.",
-      "also": [
-        "2129853206360711467"
-      ]
-    },
     {
       "id": "2129869775803163047",
       "desk": "sports",
@@ -168,11 +160,6 @@
       "line": "VALORANT's official account says a 24-minute short film made with the animation studio Fortiche arrives in January 2027, and that a trailer drops three days after this post."
     },
     {
-      "id": "2129848390129184838",
-      "desk": "offbeat",
-      "line": "Rainmaker1973 posts a video of a tiger puppet that it says is operated by playwright Lolita Chakrabarti and puppet and movement director Finn Caldwell. The post gives no date or production for the video. Not checked here."
-    },
-    {
       "id": "2130073338617762126",
       "desk": "justice",
       "line": "RT says a video shows advice from police in China on how the public can survive a knife attack. The post gives no date or place for the video. Not checked here."
@@ -202,6 +189,12 @@
       "id": "2130332004432707969",
       "desk": "entertainment",
       "line": "The account Wizarding World Direct posts a 174-second video it calls the new trailer for HBO's Harry Potter series, and says the first two episodes premiere on 25 December on HBO and HBO Max.",
+      "also": []
+    },
+    {
+      "id": "2130265115429646655",
+      "desk": "world",
+      "line": "Peter Obi, a Nigerian politician, posts the text of a plan for government for 2027 to 2031 that he and Rabiu Musa Kwankwaso issue under the Nigeria Democratic Congress. The post says they will share one ticket and serve one term, with Obi as president. Not checked here.",
       "also": []
     }
   ]
