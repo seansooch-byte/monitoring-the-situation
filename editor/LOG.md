@@ -11175,3 +11175,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the Tucker post; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-08T19:35Z
+- Captures read: 1908Z. Last read: 1908Z.
+- X's check: 1908Z 92 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 37 items listed, 36 shown (1 new, 0 dropped; none past 36 hours). Added: Wizarding World Direct's trailer post for HBO's Harry Potter series (entertainment; origin of the clip PopBase also posted). The build holds one PopBase post back under the one-place rule.
+- Added: none. Updated: none (pulse pass).
+- Left out: Nicky Hilton Rothschild nanny post, jeeryxv ride clip, Jacky Liang posts, ABC on China and the chef, Trump on the 12-year-old, tunnel crash CCTV (private person, minor or graphic); itsnoorish and Elon Musk quote posts (point not clear); Sonic and Godzilla trailer teasers, Jun Maeda death post (entertainment already full).
+- Requests: none filed or removed; watch list gained the Harry Potter post; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T18:35:00Z",
-  "capture": "2026-12-08T1805Z",
+  "updated_at": "2026-12-08T19:25:00Z",
+  "capture": "2026-12-08T1908Z",
   "items": [
     {
       "id": "2129848522300363182",
@@ -197,6 +197,12 @@
       "id": "2129999793066029431",
       "desk": "world",
       "line": "Tucker Carlson posts a video interview of about 43 minutes with Abbas Araghchi, whom he names as Iran's Foreign Minister. He introduces it as the other side of \"the war with Iran\" and lists topics including sanctions, nuclear claims and a settlement. What Araghchi says is not summarised here."
+    },
+    {
+      "id": "2130332004432707969",
+      "desk": "entertainment",
+      "line": "The account Wizarding World Direct posts a 174-second video it calls the new trailer for HBO's Harry Potter series, and says the first two episodes premiere on 25 December on HBO and HBO Max.",
+      "also": []
     }
   ]
 }
