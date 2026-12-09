@@ -1,26 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T07:20:00Z",
-  "capture": "2026-12-09T0704Z",
+  "updated_at": "2026-12-09T08:08:00Z",
+  "capture": "2026-12-09T0802Z",
   "items": [
-    {
-      "id": "2130024838094111018",
-      "desk": "sports",
-      "line": "NBA reporter Shams Charania says Knicks owner James Dolan is presenting President Trump with a 2026 NBA championship ring and a Finals jersey in the Oval Office on Monday. He quotes a Knicks statement calling Trump a native New Yorker and long-time fan.",
-      "also": [
-        "2130031586296914420"
-      ]
-    },
-    {
-      "id": "2130028661549957121",
-      "desk": "internet",
-      "line": "Asmongold, a streamer and commentator, asks in his own post whether X still works for him and says he is considering posting there more often. He says the community has nearly 50,000 members and he is unsure how many are active."
-    },
-    {
-      "id": "2130029427794780342",
-      "desk": "politics",
-      "line": "Samantha Power says a federal judge has temporarily blocked the administration from releasing any more of the \"USAID Files\", citing the risk of harm to people named in them. She says the files should be taken down and the USAID website restored. Not checked here."
-    },
     {
       "id": "2130068330333544460",
       "desk": "tech",
@@ -28,12 +10,6 @@
       "also": [
         "2130075678347604116"
       ]
-    },
-    {
-      "id": "2130025839366447387",
-      "desk": "disaster",
-      "line": "Pop Base, a pop culture news account, says Chicago has set a record for the latest first snowfall in recorded history, with the ground still bare in December, and that the old record was 5 December 1999. Not checked here.",
-      "also": []
     },
     {
       "id": "2130052333887254857",
@@ -219,6 +195,12 @@
       "id": "2130544974693564604",
       "desk": "sports",
       "line": "Football reporter Fabrizio Romano posts coach Vincent Kompany speaking after a 5-3 loss to Slavia. Kompany says no team is too big to lose matches and that the only priority is how the team performs in the next game."
+    },
+    {
+      "id": "2130357825738260988",
+      "desk": "business",
+      "line": "PopBase says the music video service Vevo is shutting down after 17 years, and that artists’ videos will stay on their YouTube pages. Not checked here.",
+      "also": []
     }
   ]
 }

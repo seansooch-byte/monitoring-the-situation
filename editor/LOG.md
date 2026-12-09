@@ -11295,3 +11295,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the new id; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T08:15Z
+- Captures read: 0802Z. Last read: 0802Z.
+- X's check: 0802Z 26 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 36 items listed (1 new, 4 dropped). Added: PopBase on Vevo shutting down (business, "Not checked here"). Dropped at 36 hours: PopBase Chicago record, Asmongold, Samantha Power, Shams Knicks ring. The next pass drops the NASA and Bessent posts near 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: Reuters Hamilton headline (subject unclear, no desk); Reuters Houthi and Australia posts, Osint613 Hezbollah, Zelensky and Rosneft posts, crypto aggregator posts, Burry, Cloudflare, Megaport, CIA AI posts (small, mostly aggregators or unconfirmed, for the next story pass); posts from RpsAgainstTrump, EricLDaugh, GuntherEagleman (small, desk already full); F1 Milan show (small).
+- Requests: none filed or removed; watch list gained the new id; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
