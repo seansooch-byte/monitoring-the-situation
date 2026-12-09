@@ -1,13 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T14:35:00Z",
-  "capture": "2026-12-09T1409Z",
+  "updated_at": "2026-12-09T15:30:00Z",
+  "capture": "2026-12-09T1509Z",
   "items": [
-    {
-      "id": "2130134707941908754",
-      "desk": "music",
-      "line": "The NFL names the Super Bowl LXI performers: Mariah Carey for the national anthem, Lainey Wilson for America the Beautiful and John Legend for Lift Every Voice and Sing. The game is on Sunday 14 February 2027 in Los Angeles, the post says."
-    },
     {
       "id": "2130287574820487242",
       "desk": "politics",
@@ -168,6 +163,12 @@
       "id": "2130415726422802618",
       "desk": "science",
       "line": "NASA says the first images from its Roman telescope are now available as phone backgrounds, and links to the download."
+    },
+    {
+      "id": "2130335111786930595",
+      "desk": "science",
+      "line": "The account X Freeze says China added 110.3 GW of solar capacity to the United States' 22.2 GW in the first nine months of 2026, and that China's own installations fell about 54% from last year. The post names no source. Not checked here.",
+      "also": []
     },
     {
       "id": "2130399609948098676",
