@@ -11235,3 +11235,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the two new pulse posts; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T01:20Z
+- Captures read: 0104Z. Last read: 0104Z.
+- X's check: 0104Z 108 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 46 items listed, 43 shown (0 new, 0 dropped). Nothing new in the capture beat what is already on the page. The build holds three back under the one-place rule (shamscharania, popbase, popcrave). The next pass drops PopCrave, PopBase, VALORANT, Leading Report and Niiaxoxo posts at 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: LeakWireQ Trump clip (aggregator, politics already has three); Hali link-only post (point not clear); animeupdates game release (gaming full); Nicky Hilton Rothschild posts, Jacky Liang case posts, Trump on the 12-year-old, tunnel CCTV (private persons, minors or graphic); NYCMayor post (X shows different words, mismatch earlier).
+- Requests: none filed or removed; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
