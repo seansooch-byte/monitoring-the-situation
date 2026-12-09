@@ -11435,3 +11435,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the new story and pulse ids; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T22:45Z
+- Captures read: 2205Z. Last read: 2205Z.
+- X's check: 2205Z 137 confirmed, 0 missing, 1 mismatched (2130679113895621014, hololive_En, text differs from X's; not cited, grabber's record), 1 withheld (2130558063459410302, A1_2026). Earlier runs today: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 45 items listed, 42 shown (2 new, 2 dropped; the build holds 3 off the front page under the one-place rule: elonmusk, skynews, foxnews). Added: Fabrizio Romano on Eriksen's retirement (replaces his Mbappe item, one place per account) and the official Sonic 4 trailer (replaces Illumination's Not Alone trailer, much smaller). Peter Obi (34.8h) and BBC Breaking (34.6h) drop at the next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: Collin Rugg and ardenmoz posts (private individuals, flagged); the D4vd family filing (TMZ, involves a minor who died); Cole Palmer hotel posts (not checked); McConnell Senate floor post (health, "labored speech" is the poster's description). For the next story pass: Eriksen retirement; Sonic 4 trailer; Tate charges follow-up.
+- Requests: none filed or removed; watch list swapped the two dropped ids for the two new ones; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

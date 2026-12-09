@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T21:40:00Z",
-  "capture": "2026-12-09T2106Z",
+  "updated_at": "2026-12-09T22:40:00Z",
+  "capture": "2026-12-09T2205Z",
   "items": [
     {
       "id": "2130287574820487242",
@@ -222,21 +222,9 @@
       ]
     },
     {
-      "id": "2130759327921103113",
-      "desk": "sports",
-      "line": "Fabrizio Romano, a football reporter, posts that Kylian Mbappé has passed Lionel Messi's record for Champions League goals before the age of 28, reaching 78. It was written during Real Madrid's match at Arsenal on Wednesday 9 December.",
-      "also": []
-    },
-    {
       "id": "2130473708477153404",
       "desk": "politics",
       "line": "Fox News posts a 36-second video of New York City Mayor Zohran Mamdani leading a call-and-response at a \"Tax the Rich\" rally on the evening of Tuesday 8 December. The crowd finishes his line with \"Cut our costs.\"",
-      "also": []
-    },
-    {
-      "id": "2130693638174982251",
-      "desk": "entertainment",
-      "line": "Illumination, the film studio, posts the trailer for \"Not Alone\", starring Timothée Chalamet and Selena Gomez. A post from PopBase says the film opens in theaters on 16 April.",
       "also": []
     },
     {
@@ -255,6 +243,18 @@
       "id": "2130754331624575098",
       "desk": "gaming",
       "line": "Charlie INTEL, passing on a Kotaku report, says the online mode of Grand Theft Auto VI may not launch until summer 2027 or later, and that Rockstar is reportedly not rushing it. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130637397960372343",
+      "desk": "sports",
+      "line": "Fabrizio Romano, a football reporter, posts \"OFFICIAL\" and says the Danish midfielder Christian Eriksen retires from professional football. The post has one photo and no further detail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130663349147058612",
+      "desk": "entertainment",
+      "line": "The official Sonic the Hedgehog movie account posts a 198-second video, which it calls the new trailer for \"Sonic Movie 4\", and says the film arrives in theatres on 19 March 2027.",
       "also": []
     }
   ]
