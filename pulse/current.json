@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T04:20:00Z",
-  "capture": "2026-12-09T0402Z",
+  "updated_at": "2026-12-09T05:15:00Z",
+  "capture": "2026-12-09T0500Z",
   "items": [
     {
       "id": "2130002895244570676",
@@ -15,12 +15,6 @@
       "also": [
         "2130031586296914420"
       ]
-    },
-    {
-      "id": "2129984472137556181",
-      "desk": "entertainment",
-      "line": "The film account DiscussingFilm says the first teaser for \"The Simpsons Movie 2\" has been released, with a 63-second video, and that the film opens in theaters on September 3, 2027.",
-      "also": []
     },
     {
       "id": "2130028661549957121",
@@ -47,11 +41,6 @@
       "also": []
     },
     {
-      "id": "2129984294529724588",
-      "desk": "entertainment",
-      "line": "Disney posts a 63-second video and says \"The Simpsons vs The Future The Movie arrives in theaters September 2027.\" The post gives no other detail about the film."
-    },
-    {
       "id": "2130052333887254857",
       "desk": "world",
       "line": "US Treasury Secretary Scott Bessent says Iran will lose all of its oil income by the end of the month, for the first time in 47 years, and credits President Trump. The post gives no figures or source. Not checked here."
@@ -65,11 +54,6 @@
       "id": "2130056273714696468",
       "desk": "tech",
       "line": "Neuralink posts a video it describes as what telepathic robot arm control feels like. The post does not say who is in the video. Not checked here."
-    },
-    {
-      "id": "2129985467991101886",
-      "desk": "sports",
-      "line": "The Los Angeles Chargers post that they have parted ways with offensive coordinator Mike McDaniel. The post gives no reason."
     },
     {
       "id": "2130057258969002052",
@@ -125,11 +109,6 @@
       "id": "2130073338617762126",
       "desk": "justice",
       "line": "RT says a video shows advice from police in China on how the public can survive a knife attack. The post gives no date or place for the video. Not checked here."
-    },
-    {
-      "id": "2129982752133095929",
-      "desk": "ideas",
-      "line": "Pavel Durov, who founded Telegram, compares belief in an \"independent press\" to belief in Santa, saying someone else is paying for both. He is quoting another post and lists ways he says Santa is better."
     },
     {
       "id": "2130287574820487242",
@@ -197,16 +176,6 @@
       "line": "S&P Global announces its first index launch with Kalshi, the S&P Kalshi Basketball Indices. It says they are based on Kalshi markets and track how each of the 30 pro basketball teams' projected season performance changes."
     },
     {
-      "id": "2129988082686476612",
-      "desk": "business",
-      "line": "CBS News reports that Nvidia made a \"secret agreement\" with the Chinese government in 2020 that helped state-controlled companies get around U.S. export controls, citing Chinese corporate and government filings. Not checked here."
-    },
-    {
-      "id": "2129984928138047499",
-      "desk": "gaming",
-      "line": "Geoff Keighley posts the final five nominees for the Players' Voice award at The Game Awards. He says voting runs through Wednesday night and the winner is announced Thursday."
-    },
-    {
       "id": "2130347348953845824",
       "desk": "ai",
       "line": "Google DeepMind announces Nano Banana 3, which it calls its most precise image model yet, built for step-by-step editing. It says the model can isolate objects, split scenes into layers and make transparent backgrounds."
@@ -255,6 +224,21 @@
       "id": "2130494007163654554",
       "desk": "music",
       "line": "Former President Barack Obama posts two images and says these are the songs he had on repeat this year, and asks people to send him their favorites."
+    },
+    {
+      "id": "2130224734721962125",
+      "desk": "disaster",
+      "line": "The account WeatherMonitors posts CCTV footage of what it calls a tunnel accident on the Shenhai Expressway in China and says 26 people died and 10 were injured. The post gives no date for the footage. Not checked here."
+    },
+    {
+      "id": "2130330601438015791",
+      "desk": "offbeat",
+      "line": "A post in Portuguese from the account itimaliasof, with two photos. It says a man has a hamburger tattooed on his arm."
+    },
+    {
+      "id": "2130346683019993586",
+      "desk": "gaming",
+      "line": "The official Star Wars account posts a 46-second video with the line \"Gathering to a galaxy far, far away...\" and the tag #MTGxStarWars, a Magic: The Gathering and Star Wars crossover."
     }
   ]
 }
