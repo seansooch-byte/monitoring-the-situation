@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-08T23:13:00Z",
-  "capture": "2026-12-08T2303Z",
+  "updated_at": "2026-12-09T00:35:00Z",
+  "capture": "2026-12-09T0007Z",
   "items": [
     {
       "id": "2130002895244570676",
@@ -240,6 +240,18 @@
       "id": "2130203489401790894",
       "desk": "internet",
       "line": "The fan account Speedy HQ posts a video it says shows the streamer IShowSpeed shocked as a row of dominoes he knocked down stood back up on their own. The post carries a China flag emoji. The capture has no description of the video. Not checked here."
+    },
+    {
+      "id": "2130331769472008558",
+      "desk": "entertainment",
+      "line": "The Hollywood Reporter reports that Frank Miller, the comic book creator behind \"Batman: The Dark Knight Returns\", \"Sin City\" and \"300\", has died at 69. The post links the full report. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130435008422699242",
+      "desk": "business",
+      "line": "Polymarket says GameStop has revealed that it sold its entire Bitcoin treasury before the latest crypto market collapse, for nearly $329 million. The post gives no source in its text. Not checked here.",
+      "also": []
     }
   ]
 }

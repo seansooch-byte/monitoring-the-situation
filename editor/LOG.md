@@ -11225,3 +11225,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the Speedy HQ post; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T00:40Z
+- Captures read: 0007Z. Last read: 0007Z.
+- X's check: 0007Z 68 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 43 items listed, 40 shown (2 new, 0 dropped). Added: Frank Miller's death as reported by THR (entertainment), GameStop's Bitcoin sale as reported by Polymarket (business). The build holds three back under the one-place rule (shamscharania, popbase, popcrave). The next pass drops PopBase, PopCrave and VALORANT posts near 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: NYCMayor "Tax the Rich" post (X shows different hidden characters, mismatch); Nicky Hilton Rothschild posts, Jacky Liang case posts, Trump on the 12-year-old, Columbus school shooting, tunnel CCTV (private persons, minors or graphic); one-word Elon Musk posts (point not clear); Sonic, Godzilla, Avengers and Nickelodeon trailers (entertainment and gaming full); Houthi strike on Riyadh and Bolivia hospital raid (small or unconfirmed, not researched).
+- Requests: none filed or removed; watch list gained the two new pulse posts; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
