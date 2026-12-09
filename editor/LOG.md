@@ -11275,3 +11275,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the two new ids; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T06:20Z
+- Captures read: 0500Z (already read in the last pass), 0608Z. Last read: 0608Z.
+- X's check: 0608Z 25 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched.
+- Pulse: 40 items (0 new, 3 dropped). Dropped at 36 hours: the White House healthcare fraud post, the Daily Mail Clase verdict post, the Tucker Carlson Araghchi interview. Nothing in 0608Z (25 posts, the largest under a million views) beat the smallest item on the page.
+- Added: none. Updated: none (pulse pass).
+- Left out: two Elon Musk posts reading "True" and "Beautiful" (point cannot be worked out from the words); Trump letter to the Fed (unusual_whales, small, for the next story pass); Congress and the "Department of War" rename (sentdefender, small, for the next story pass); Ethereum "war mode" and Bitcoin wallet posts (crypto aggregators, small).
+- Requests: none filed or removed; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
