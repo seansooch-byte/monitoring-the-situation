@@ -11255,3 +11255,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the five new ids; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. The DOL and Anthropic policy pages would not load for me; both stories say so.
+
+## 2026-12-09T03:25Z
+- Captures read: 0308Z. Last read: 0308Z.
+- X's check: 0308Z 84 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 44 items listed (0 new, 0 dropped). Nothing in the capture beat what is already on the page, and nothing is past 36 hours yet. The next pass drops the Disney, DiscussingFilm Simpsons, chargers and geoffkeighley posts near 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: Neuralink participant post (a named private person, medicine); Dario Amodei post on state AI safety bills (ai already full, and it would need the Anthropic note; for the next story pass); Microsoft "evading human control" post (aggregator, ai full); Real Madrid bus crash (tabloid, not confirmed); Sonic and Avengers trailer posts (entertainment full); CollinRugg school post (private person).
+- Requests: none filed or removed; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
