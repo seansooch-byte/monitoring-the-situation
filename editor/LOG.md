@@ -11345,3 +11345,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 11 ids and lost the dropped one; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T13:35Z
+- Captures read: 1302Z. Last read: 1302Z.
+- X's check: 1302Z 87 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 38 items listed, 37 shown (2 new, 2 dropped; the build holds 1 off the front page under the one-place rule: elonmusk). Added: Al Jazeera English on the Houthi strike on Riyadh's Kingdom Tower (world), Reuters on the Toronto mpox outbreak (medicine, written 8 December). Dropped at 36 hours: NYT Canada exercises, Dom Lucre Bolivia hospital. Defense keeps one item; justice has none now.
+- Added: none. Updated: none (pulse pass).
+- Left out: Nicky Hilton nanny clip and the Jacky Liang case posts (private individuals, accused minors); NYT Trump letter to the Fed board (politics desk full); GameStop Bitcoin sale (unchecked, for the next story pass); Cloudflare outage posts (aggregators and an unverified self-described engineer); Max Rushden Galatasaray post (video with no description, point unclear); SkyNews Nowak case and JPMorgan lawsuit posts (name private people); Eriksen retirement (Romano already holds his place).
+- Requests: none filed or removed; watch list swapped the two dropped ids for the two new ones; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
