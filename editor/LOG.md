@@ -11425,3 +11425,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped the two dropped ids for the Fox id; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T21:50Z
+- Captures read: 2106Z. Last read: 2106Z.
+- X's check: 2106Z 95 confirmed, 0 missing, 0 mismatched, 1 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 45 items listed, 42 shown (6 new, 1 dropped; the build holds 3 off the front page under the one-place rule: elonmusk, skynews, foxnews). Added: Mbappe record (replaces the older Romano Hojlund item), Mamdani rally (Fox), Not Alone trailer, YouGov Musk-stock poll, CNN on Zelensky, GTA 6 online delay (Kotaku via charlieINTEL, marked not checked).
+- Added: 2026-12-09-fed-raises-rates-quarter-point-12-0 (markets, politics); 2026-12-09-houthi-missile-hits-riyadh-kingdom-tower-13-hurt (world); 2026-12-09-andrew-tate-charged-four-counts-uk (justice). Updated: none.
+- Left out: Beasley guilty plea (only the AP-via-post report; I opened no report of the hearing itself, only the earlier notice of intent); Real Madrid at Arsenal (match not finished in anything I could open; Madrid led 4-2 at half-time per ESPN); Vevo shutdown (search found only the 2018 shutdown, nothing confirming the 2026 claim); Mamdani rally, Zelensky and GTA 6 online (pulse only, no story research this pass).
+- Requests: none filed or removed; watch list gained the new story and pulse ids; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
