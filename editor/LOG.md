@@ -11395,3 +11395,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; the watch list already covers every pulse id, so the plan is unchanged.
 - Shipped: no, the pulse did not change.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T18:40Z
+- Captures read: 1807Z. Last read: 1807Z.
+- X's check: 1807Z 124 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 42 items listed, 39 shown (2 new, 1 dropped; the build holds 3 off the front page under the one-place rule: elonmusk, skynews, watcherguru). Added: Sky News on the Andrew Tate charges (justice; a public figure, attributed, a second Sky post on a different desk); Kalshi on the Apple outage with HormuzLetter in also (tech). Dropped at 36 hours: the Reuters Toronto mpox item. The IShowSpeed item (35 hours) drops next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: Pentagon sailors suicide post (HerryNews, aggregator, sensitive, not checked); Neuralink documentary posts (tech has its three); Biden on Pelosi, Saylor (desks full); Collin Rugg clip, ardenmoz dad post, Nicky Hilton clip (private individuals, minors). For the next story pass: the Andrew Tate charges; the Apple and Cloudflare outage.
+- Requests: none filed or removed; watch list swapped the dropped id for the three new ids; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: the 1807Z run found the 17Z plan stale because the 17Z pulse pass shipped nothing and did not rebuild it. This pass rebuilt it. The starting message had no instructions beyond the contract.
