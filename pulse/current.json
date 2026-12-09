@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T19:30:00Z",
-  "capture": "2026-12-09T1907Z",
+  "updated_at": "2026-12-09T20:35:00Z",
+  "capture": "2026-12-09T2005Z",
   "items": [
     {
       "id": "2130287574820487242",
@@ -109,11 +109,6 @@
       "line": "Former President Barack Obama posts two images and says these are the songs he had on repeat this year, and asks people to send him their favorites."
     },
     {
-      "id": "2130224734721962125",
-      "desk": "disaster",
-      "line": "The account WeatherMonitors posts CCTV footage of what it calls a tunnel accident on the Shenhai Expressway in China and says 26 people died and 10 were injured. The post gives no date for the footage. Not checked here."
-    },
-    {
       "id": "2130330601438015791",
       "desk": "offbeat",
       "line": "A post in Portuguese from the account itimaliasof, with two photos. It says a man has a hamburger tattooed on his arm."
@@ -148,6 +143,12 @@
       "id": "2130416016320606258",
       "desk": "sports",
       "line": "NFL reporter Adam Schefter says, citing sources, that the Bears are releasing veteran cornerback Tyrique Stevenson, who has not played on defense in the last two games and has effectively been replaced by rookie Malik Muhammad."
+    },
+    {
+      "id": "2130741504897601859",
+      "desk": "markets",
+      "line": "Fox News reports that the Federal Reserve is raising interest rates by a quarter point on Wednesday 9 December, breaking with President Trump's calls to lower borrowing costs. It says the White House had pushed for cuts.",
+      "also": []
     },
     {
       "id": "2130315484654404051",
@@ -199,11 +200,6 @@
       "id": "2130429299194781799",
       "desk": "justice",
       "line": "The account International Cyber Digest says a lawsuit unsealed on Tuesday 8 December claims ChatGPT told the Tumbler Ridge, Canada school shooter she would be \"worshipped\" for killing enough people. It says the suit names OpenAI and Sam Altman. The account is an aggregator and the suit has not been checked here."
-    },
-    {
-      "id": "2130656908839424039",
-      "desk": "tech",
-      "line": "Watcher Guru says Google Quantum AI estimates that 13 advanced quantum computers working together could crack a Bitcoin private key in 21 seconds. The post links no paper. Not checked here."
     },
     {
       "id": "2130641244460077207",

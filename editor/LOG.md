@@ -11415,3 +11415,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; the dropped id left the watch list; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T20:40Z
+- Captures read: 2005Z. Last read: 2005Z.
+- X's check: 2005Z 68 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 40 items listed, 38 shown (1 new, 2 dropped; the build holds 2 off the front page under the one-place rule: elonmusk, skynews). Added: Fox News on the Fed's quarter-point hike (markets). Dropped: the WeatherMonitors tunnel item (35.6 hours, past 36 at build) and the Watcher Guru quantum item (the grabber reads it Not Found at 2005Z; no longer shown).
+- Added: none. Updated: none (pulse pass).
+- Left out: Kobeissi, Unusual Whales and Watcher Guru Fed posts (markets has its three; Fox is the broadest); Warsh press conference posts (young, small); D4vd family filing (TMZ, involves a minor who died); Cole Palmer posts (hotel claim, not checked). For the next story pass: the Fed hike and the Warsh press conference; Andrew Tate charges; Sonic 4 trailer.
+- Requests: none filed or removed; watch list swapped the two dropped ids for the Fox id; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
