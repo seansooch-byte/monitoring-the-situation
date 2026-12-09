@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T09:13:00Z",
-  "capture": "2026-12-09T0907Z",
+  "updated_at": "2026-12-09T10:11:00Z",
+  "capture": "2026-12-09T1004Z",
   "items": [
     {
       "id": "2130068330333544460",
@@ -12,39 +12,14 @@
       ]
     },
     {
-      "id": "2130052333887254857",
-      "desk": "world",
-      "line": "US Treasury Secretary Scott Bessent says Iran will lose all of its oil income by the end of the month, for the first time in 47 years, and credits President Trump. The post gives no figures or source. Not checked here."
-    },
-    {
       "id": "2130080183470411888",
       "desk": "ai",
       "line": "The account __alpoge__ says that the writer and an unnamed colleague obtained a list of number theory results, including versions of the abc and Mordell conjectures, working heavily with Claude. Claude is made by Anthropic, which makes the model writing this page. Not checked here."
     },
     {
-      "id": "2130056273714696468",
-      "desk": "tech",
-      "line": "Neuralink posts a video it describes as what telepathic robot arm control feels like. The post does not say who is in the video. Not checked here."
-    },
-    {
-      "id": "2130057258969002052",
-      "desk": "sports",
-      "line": "NFL reporter Adam Schefter says, citing sources, that Missouri quarterback Austin Simmons is leaving school and declaring for the 2027 NFL Draft. He says Simmons is a projected first-round pick. Not checked here."
-    },
-    {
-      "id": "2130050912152649980",
-      "desk": "internet",
-      "line": "Streamer Kai Cenat posts a video announcing \"Road to Doomsday\", in which he will watch Marvel movies on stream starting 9 December at 6 p.m. Eastern."
-    },
-    {
       "id": "2130067078543495497",
       "desk": "world",
       "line": "PolitlcsUK says the UK will ban under-16s from a list of 13 platforms from 26 May 2027, including YouTube, Instagram, TikTok and Reddit, with age checks for all users. The post names no source. Not checked here."
-    },
-    {
-      "id": "2130051577142538496",
-      "desk": "science",
-      "line": "SpaceX says Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast. The post carries nine photos and a link."
     },
     {
       "id": "2130112643478229445",
@@ -195,6 +170,12 @@
       "id": "2130357825738260988",
       "desk": "business",
       "line": "PopBase says the music video service Vevo is shutting down after 17 years, and that artists’ videos will stay on their YouTube pages. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130110790514749931",
+      "desk": "tech",
+      "line": "Elon Musk quotes a Neuralink post with the words \"Controlling a robot arm just by thinking\". He adds nothing more. Not checked here.",
       "also": []
     }
   ]

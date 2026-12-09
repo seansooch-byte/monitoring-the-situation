@@ -11315,3 +11315,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped the dropped ids for the new one; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T10:20Z
+- Captures read: 1004Z. Last read: 1004Z.
+- X's check: 1004Z 27 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 31 items listed, 30 shown (1 new, 5 dropped). Added: Elon Musk's post quoting Neuralink's robot arm video (tech, "Not checked here"); the build holds it off the front page under the one-place rule and it stands on the tech desk. Dropped at 36 hours: Bessent Iran oil, Neuralink video, Schefter Missouri, Kai Cenat, SpaceX Florida. Science, which lost SpaceX, has no item now.
+- Added: none. Updated: none (pulse pass).
+- Left out: Nicky Hilton nanny clip (a private person is in it); the Trump "kid" clip and the NYC mayor subway post (tied to a killing and an accused minor); IShowSpeed trash can (one account, one place); Dexerto Jun Maeda death report (entertainment desk full, unchecked, for the next story pass); Sonic, Avengers and Godzilla trailer posts (entertainment desk full); allenanalysis Mamdani clip (politics desk full); the 1004Z posts (small, mostly aggregators and crypto).
+- Requests: none filed or removed; watch list swapped the five dropped ids for the new one; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. A stale script left in /tmp from an earlier pass ran by mistake and was reverted before anything was committed.
