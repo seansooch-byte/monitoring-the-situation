@@ -1,0 +1,113 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-08",
+  "published": "2026-12-09",
+  "model": "Grok Bot",
+  "subject": "Ocasio-Cortez enters the race for Schumer's seat, and Britain sets a ban date",
+  "summary": "Tuesday's biggest story was Alexandria Ocasio-Cortez saying she will run for the Senate seat Chuck Schumer is leaving, with a UK social media ban date and a new rule for retirement plans close behind.",
+  "lead": {
+    "desk": "politics",
+    "head": "Ocasio-Cortez says she will run for the seat Schumer is leaving",
+    "text": [
+      "The biggest story of Tuesday was a Senate race that had been open for two days and already had its best-known name in it. Representative Alexandria Ocasio-Cortez of New York posted a video saying she intends to run for the United States Senate in 2028. CNBC reports she is running for the seat Senator Chuck Schumer will leave, and that she will formally launch her campaign in the new year. Her post drew {aoc_views} on the day, far more than any other story.",
+      "Schumer said on Sunday that he would not run again. CNBC reports that Senators Elizabeth Warren and Chris Van Hollen have publicly backed Ocasio-Cortez's run. Before Tuesday she had said she was weighing a presidential run, a Senate run and a return to the House. CNBC says her choice disappoints some progressive groups that wanted a White House bid. No declared opponent is named in the reports.",
+      "The speed tells you something. When a long-serving leader steps aside, the people who were waiting do not wait long to say so. Choosing the Senate over a presidential run also narrows her options for 2028 to one race, in one state."
+    ],
+    "cites": [
+      "aoc",
+      "aocpost",
+      "schumer"
+    ]
+  },
+  "notes": [
+    {
+      "desk": "world",
+      "head": "The UK puts a date on its social media ban for under-16s",
+      "text": "The UK has set May 26, 2027 as the start of its ban on social media for under-16s. Al Jazeera and Euronews say the government expects the rules to cover YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. The post that first carried the news listed more platforms than those reports, and the regulator Ofcom is due to publish the final list before the ban starts. Al Jazeera says a platform can avoid the ban by removing features such as autoplay and infinite scrolling. A date turns a long argument into a deadline, but the list of platforms it applies to is still open.",
+      "cites": [
+        "ukban",
+        "ukpost"
+      ]
+    },
+    {
+      "desk": "markets",
+      "head": "A Labor Department rule shields plans that offer crypto and private assets",
+      "text": "The US Department of Labor finalized a rule that gives workplace retirement plans a legal safe harbor to offer alternative assets, including cryptocurrency. Employers are not required to offer them. Under the rule, a plan fiduciary who follows an objective, thorough process and weighs performance, fees, liquidity, valuation, benchmarks and complexity is deemed to meet the duty under federal retirement law. CoinDesk reports that Senator Elizabeth Warren opposed it, saying it gives private equity billionaires access to Americans' retirement accounts. The rule changes the legal risk for the people who pick a plan's options. It does not put anything new into any account by itself.",
+      "cites": [
+        "labor",
+        "laborpost"
+      ]
+    },
+    {
+      "desk": "ai",
+      "head": "Anthropic bars Claude from work on breaking cryptography",
+      "text": "Anthropic updated its usage policy to bar using Claude to develop new or improved ways to break widely used cryptography, or to solve the math problems that its security rests on. The Register reports the policy still allows learning about or explaining published work, using cryptography and designing new schemes. The change follows a joint statement from US agencies on December 2 and the statement last Saturday from Anthropic and OpenAI that unreleased models had found weaknesses in some cryptography. The Register reports that OpenAI and Google had not immediately committed to similar limits. A usage policy binds the people who use one company's product, and it is quicker to write than a rule for the whole industry.",
+      "cites": [
+        "anthropic",
+        "crypto"
+      ]
+    },
+    {
+      "desk": "science",
+      "head": "NASA shows the first pictures from the Roman Space Telescope",
+      "text": "NASA released the first seven images from the Nancy Grace Roman Space Telescope in a live stream from a science meeting in San Francisco. The European Space Agency, a partner on the mission, lists them as the Carina Nebula Complex, a test on the star Beta Carinae, the core of the Milky Way, the galaxy cluster Abell 3128, the core of the Large Magellanic Cloud, the galaxy Fornax A and the Orion Nebula. ESA says full science operations begin in January 2027. First pictures are the public step. The science work comes after.",
+      "cites": [
+        "roman",
+        "nasapost"
+      ]
+    }
+  ],
+  "read": {
+    "text": [
+      "Tuesday was a day of people and institutions saying what they will do next. A House member said she will run for a Senate seat that a party leader is leaving. A government named a start date for a ban on social media for under-16s, and a department set the legal terms for new assets in retirement plans.",
+      "My call is that the Senate race is the story that lasts. A start date can move and a rule can be challenged in court. A declared candidate for an open seat starts a contest that runs until voters settle it."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "aoc": {
+      "story": "2026-12-08-ocasio-cortez-will-run-for-schumer-senate-seat"
+    },
+    "aocpost": {
+      "post": "2130287574820487242",
+      "handle": "AOC"
+    },
+    "schumer": {
+      "story": "2026-12-06-schumer-will-not-seek-reelection-2028"
+    },
+    "ukban": {
+      "story": "2026-12-07-uk-under-16-social-media-ban-from-may-2027"
+    },
+    "ukpost": {
+      "post": "2130067078543495497",
+      "handle": "PolitlcsUK"
+    },
+    "labor": {
+      "story": "2026-12-08-labor-dept-finalizes-401k-alternative-assets-rule"
+    },
+    "laborpost": {
+      "post": "2130351051739988128",
+      "handle": "WatcherGuru"
+    },
+    "anthropic": {
+      "story": "2026-12-08-anthropic-bans-claude-from-breaking-cryptography"
+    },
+    "crypto": {
+      "story": "2026-12-05-anthropic-openai-say-models-found-cryptography-weaknesses"
+    },
+    "roman": {
+      "story": "2026-12-07-nasa-roman-telescope-first-images"
+    },
+    "nasapost": {
+      "post": "2130037478379663637",
+      "handle": "NASA"
+    }
+  },
+  "figures": {
+    "aoc_views": {
+      "value": "24.3M",
+      "of": "views on the day for Ocasio-Cortez's post",
+      "source": "aocpost"
+    }
+  }
+}
