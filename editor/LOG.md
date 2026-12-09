@@ -11265,3 +11265,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T04:25Z
+- Captures read: 0402Z. Last read: 0402Z.
+- X's check: 0402Z 56 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 46 items listed, 45 shown (2 new, 0 dropped). Added: Anthropic on the dwarf planet candidate found with Claude (ai, carries the Anthropic note), Obama's songs of the year (music). The build holds one back under the one-place rule (shamscharania). The next pass drops the Disney, DiscussingFilm, chargers, geoffkeighley, durov and CBS News posts at 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: Nicky Hilton nanny posts (private person involved); Melania hospital visit (children shown); NAZA documentary (PopBase already placed); Apple outage and Cloudflare posts (Polymarket already placed; Cointelegraph and rawsalerts posts small and unconfirmed, for the next story pass); Celtics advance, Massie, Bessent tax posts (below the pulse's smallest item or desk full); Reuters Hamilton headline (subject unclear); old-content posts.
+- Requests: none filed or removed; watch list gained the two new ids; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
