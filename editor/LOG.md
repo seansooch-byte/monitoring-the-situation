@@ -11285,3 +11285,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T07:20Z
+- Captures read: 0704Z. Last read: 0704Z.
+- X's check: 0704Z 27 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 39 items listed, 38 shown (1 new, 2 dropped). Added: Fabrizio Romano's post of Vincent Kompany after the 5-3 loss to Slavia (sports). Dropped at 36 hours: the FNAF games post and the Craig Murray Hormuz video. The build holds one back under the one-place rule (shamscharania). The next pass drops the Shams Knicks ring, Asmongold, Samantha Power and PopBase posts near 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: other Romano posts (one account, one place; the Adeyemi post does not say which club); PopBase, PopCrave, billboard and IGN posts (small); MarioNawfal Houthi missile claim (aggregator, unconfirmed, for the next story pass); Isaiah Stewart ejection (small).
+- Requests: none filed or removed; watch list gained the new id; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
