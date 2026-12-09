@@ -11245,3 +11245,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T02:50Z
+- Captures read: 0206Z. Last read: 0206Z.
+- X's check: 0206Z 127 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 43 items shown (3 new, 5 dropped at 36 hours). Added: Nadella on frontier models (ai), Taibbi FOIA on USAID (politics), Klobuchar farewell speech (politics). The build holds one back under the one-place rule (shamscharania).
+- Added: 2026-12-08-labor-dept-finalizes-401k-alternative-assets-rule (markets), 2026-12-08-anthropic-bans-claude-from-breaking-cryptography (ai). Updated: none.
+- Left out: Peru governor candidate video (a September killing re-posted, old content, not a new event); Fisayo Soyombo release post (search found only a 2024 detention, not confirmed); Cole Palmer hotel tabloid post (unconfirmed); private-person posts.
+- Requests: none filed or removed; watch list gained the five new ids; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. The DOL and Anthropic policy pages would not load for me; both stories say so.

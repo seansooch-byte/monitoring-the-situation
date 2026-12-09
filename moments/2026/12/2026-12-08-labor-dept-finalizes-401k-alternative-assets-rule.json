@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-08-labor-dept-finalizes-401k-alternative-assets-rule",
+  "title": "Labor Department finalizes rule giving 401(k) plans a safe harbor to offer crypto and private assets",
+  "dek": "Employers are not required to offer them. The rule makes it harder to sue a plan that chooses them with a documented process.",
+  "desks": ["markets", "politics"],
+  "standing": "established",
+  "started_at": "2026-12-08T17:17:25Z",
+  "updated_at": "2026-12-09T02:45:00Z",
+  "what": [
+    "On Tuesday 8 December, the US Department of Labor finalized a rule titled \"Fiduciary Duties in Selecting Designated Investment Alternatives\". The Department's news release, which I saw only as a search result because its page would not load for me, says plan fiduciaries who follow an objective, thorough and analytical process, and weigh six factors (performance, fees, liquidity, valuation, benchmarks and complexity), are deemed to meet their duty under the federal retirement law ERISA.",
+    "CoinDesk reports the rule lets plans offer alternative assets, including cryptocurrency, and that it does not require any employer to offer them. CoinDesk quotes the Labor Secretary saying it opens the door for everyday Americans to reach private-market investments once open mostly to pension plans and accredited investors. It says Senator Elizabeth Warren opposed the rule, saying it gives private equity billionaires access to Americans' retirement accounts.",
+    "The rule completes a proposal published on 31 March, which followed an executive order from President Trump last August. CoinDesk reports Bitcoin had fallen about 25 percent in the week before the announcement. I did not find the rule's effective date.",
+    "The post on X from Watcher Guru, an aggregator, says the rule allows crypto investments in 401(k) plans. That is a short version: the rule sets a legal protection for fiduciaries and does not itself add any asset to any plan."
+  ],
+  "why": "CoinDesk puts the money in 401(k) accounts at about $11 trillion, so any change in what they may hold draws attention from crypto, private-equity and consumer groups alike.",
+  "next": "Which employers and plan providers add these options, and whether the rule is challenged.",
+  "posts": [
+    { "id": "2130351051739988128", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "CoinDesk: U.S. finalizes 401(k) rule allowing crypto in retirement plans", "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides" },
+    { "label": "US Department of Labor news release, 8 December 2026", "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208" }
+  ]
+}

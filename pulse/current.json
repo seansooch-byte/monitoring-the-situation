@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T01:20:00Z",
-  "capture": "2026-12-09T0104Z",
+  "updated_at": "2026-12-09T02:45:00Z",
+  "capture": "2026-12-09T0206Z",
   "items": [
     {
       "id": "2130002895244570676",
@@ -26,16 +26,6 @@
       "id": "2130028661549957121",
       "desk": "internet",
       "line": "Asmongold, a streamer and commentator, asks in his own post whether X still works for him and says he is considering posting there more often. He says the community has nearly 50,000 members and he is unsure how many are active."
-    },
-    {
-      "id": "2129936247791763686",
-      "desk": "business",
-      "line": "Pop Crave, a pop culture news account, says The New York Times is buying the film-review site Letterboxd for $330 million. The post gives no source. Not checked here."
-    },
-    {
-      "id": "2129932857951039699",
-      "desk": "music",
-      "line": "Pop Base, a pop culture news account, lists the nominees it says were announced for Best Original Song, Motion Picture, at the 2027 Golden Globes, with Taylor Swift's \"I Knew It, I Knew You\" first. The post gives no source. Not checked here."
     },
     {
       "id": "2130029427794780342",
@@ -132,19 +122,9 @@
       "line": "The FNAF games account says Five Laps at Freddy's is cancelled in its current state but not dead as a project. It says the game will likely be rebuilt from the ground up after the current slate of games is complete."
     },
     {
-      "id": "2129938982070788173",
-      "desk": "gaming",
-      "line": "VALORANT's official account says a 24-minute short film made with the animation studio Fortiche arrives in January 2027, and that a trailer drops three days after this post."
-    },
-    {
       "id": "2130073338617762126",
       "desk": "justice",
       "line": "RT says a video shows advice from police in China on how the public can survive a knife attack. The post gives no date or place for the video. Not checked here."
-    },
-    {
-      "id": "2129947035050917989",
-      "desk": "medicine",
-      "line": "The news account Leading Report says CP24 reports that a highly mutated COVID-19 variant was first detected in Ontario. The post gives no further detail. Not checked here."
     },
     {
       "id": "2129982752133095929",
@@ -232,11 +212,6 @@
       "line": "Google DeepMind announces Nano Banana 3, which it calls its most precise image model yet, built for step-by-step editing. It says the model can isolate objects, split scenes into layers and make transparent backgrounds."
     },
     {
-      "id": "2129942563649970366",
-      "desk": "offbeat",
-      "line": "The account Niiaxoxo posts a 51-second video and says it shows the moment an atomic bomb detonated underwater. The post gives no date, place or source for the footage. Not checked here."
-    },
-    {
       "id": "2130203489401790894",
       "desk": "internet",
       "line": "The fan account Speedy HQ posts a video it says shows the streamer IShowSpeed shocked as a row of dominoes he knocked down stood back up on their own. The post carries a China flag emoji. The capture has no description of the video. Not checked here."
@@ -251,6 +226,24 @@
       "id": "2130435008422699242",
       "desk": "business",
       "line": "Polymarket says GameStop has revealed that it sold its entire Bitcoin treasury before the latest crypto market collapse, for nearly $329 million. The post gives no source in its text. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130367291191968139",
+      "desk": "ai",
+      "line": "Satya Nadella, Microsoft's chief executive, says frontier models are gaining abilities such as cryptography and cyber, and that rules should be formalized. Anthropic, which makes Claude, the model writing this page, changed its cryptography usage policy the same day.",
+      "also": []
+    },
+    {
+      "id": "2130298690917310484",
+      "desk": "politics",
+      "line": "Journalist Matt Taibbi says he will file a Freedom of Information Act request within the hour for all documents USAID had already slated for release. A federal judge blocked that release, as the story on this page reports.",
+      "also": []
+    },
+    {
+      "id": "2130410365003465100",
+      "desk": "politics",
+      "line": "Burgess Everett, a reporter, posts a line from Senator Amy Klobuchar's farewell speech in which she recalls her first Senate Democratic lunch and a mix-up over salad dressing.",
       "also": []
     }
   ]
