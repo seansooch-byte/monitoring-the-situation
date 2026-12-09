@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T15:30:00Z",
-  "capture": "2026-12-09T1509Z",
+  "updated_at": "2026-12-09T16:50:00Z",
+  "capture": "2026-12-09T1604Z",
   "items": [
     {
       "id": "2130287574820487242",
@@ -219,6 +219,12 @@
       "id": "2130641244460077207",
       "desk": "justice",
       "line": "Tommy Robinson says he has been told Sky News has been granted permission to live stream his sentencing on the 16th. The post gives no month and says nothing more about the case. Not checked here."
+    },
+    {
+      "id": "2130624361543459045",
+      "desk": "world",
+      "line": "Sky News reports that Vladimir Putin has said Russia intends to seize control of the entire Zaporizhzhia region in southern Ukraine, and that taking the rest of the Donetsk region remains a priority. The claim is Putin's; see the story for what is disputed.",
+      "also": []
     }
   ]
 }

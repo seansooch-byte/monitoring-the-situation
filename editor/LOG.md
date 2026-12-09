@@ -11375,3 +11375,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped the dropped id for the new one; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T16:55Z
+- Captures read: 1604Z. Last read: 1604Z.
+- X's check: 1604Z 65 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 41 items listed, 39 shown (1 new, 0 dropped; the build holds 2 off the front page under the one-place rule: elonmusk, watcherguru). Added: Sky News on Putin's Zaporizhzhia statement (world).
+- Added: 2026-12-09-putin-says-russia-will-take-all-of-zaporizhzhia (world), 2026-12-08-afd-siegmund-elected-saxony-anhalt-premier (world). Updated: none. I checked the Pentagon-Canada and USAID files stories and found no new facts, so they stand.
+- Left out: Jacky Liang deportation post and Collin Rugg school clip (private individuals, minors); Cole Palmer hotel story (tabloid, no outside confirmation); Bank of Canada rate, FedNow cross-border, Nvidia 10-Q, Spotify cuts (small posts, not researched this pass; for the next story pass); Ezra Klein's Obama filibuster post (podcast not out, not checked).
+- Requests: none filed or removed; watch list gained the two origin posts; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: the Siegmund vote counts differ between sources; the story says only that he fell one vote short in the first round and won 44 in the second. The starting message had no instructions beyond the contract.

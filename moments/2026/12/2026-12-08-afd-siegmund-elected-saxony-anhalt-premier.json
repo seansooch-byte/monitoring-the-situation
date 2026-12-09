@@ -1,0 +1,23 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-08-afd-siegmund-elected-saxony-anhalt-premier",
+  "title": "Far-right AfD's Ulrich Siegmund is elected premier of Saxony-Anhalt",
+  "dek": "He is the first far-right state leader in Germany since the Second World War. He won on the second ballot, after other parties said they would not back him.",
+  "desks": ["world", "politics"],
+  "standing": "established",
+  "started_at": "2026-12-08T11:50:46Z",
+  "updated_at": "2026-12-09T16:50:00Z",
+  "what": [
+    "On Tuesday 8 December, the state parliament in Magdeburg elected Ulrich Siegmund of the Alternative for Germany (AfD) as minister-president of Saxony-Anhalt. BBC Breaking News reported it that day as the first time since World War Two that a far-right politician has led a German regional state.",
+    "The AfD won 43.8 per cent in the state election on 6 September and holds 39 of the 83 seats. A majority needs 42. Reports say he fell one vote short in the first ballot and won 44 votes in the second. The ballot is secret, so it is not known which lawmakers from other parties voted for him, but 44 is five more than the AfD has seats. I read these counts in the Hungarian Conservative and in search summaries of EUobserver and Israel Hayom. I did not open the last two pages.",
+    "Reports say the CDU put up its own candidate in the second round with support from the SPD and Greens, and that other parties had said publicly they would not back Siegmund."
+  ],
+  "why": "German parties had kept the AfD out of government for years. A secret ballot let some votes cross that line without anyone saying so, and readers inside and outside Germany are asking what that means for the rest of the country.",
+  "next": "Which ministers Siegmund names, and how the parties that opposed him respond.",
+  "posts": [{ "id": "2130268846929887613", "role": "origin" }],
+  "sources": [
+    { "label": "EUobserver: Secret ballot hands far-right AfD party power in Saxony-Anhalt (seen in search results only)", "url": "https://euobserver.com/254363/secret-ballot-hands-far-right-afd-party-power-in-saxony-anhalt-breaking-germanys-post-ww2-taboo/" },
+    { "label": "Israel Hayom: AfD's Ulrich Siegmund wins Saxony-Anhalt premiership (seen in search results only)", "url": "https://www.israelhayom.com/2026/12/08/afd-ulrich-siegmund-saxony-anhalt-premier/" },
+    { "label": "Hungarian Conservative: Ulrich Siegmund Elected Germany's First AfD Minister-President", "url": "https://www.hungarianconservative.com/articles/current/ulrich-siegmund-afd-germany-saxony-anhalt/" }
+  ]
+}
