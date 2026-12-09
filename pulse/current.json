@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T22:40:00Z",
-  "capture": "2026-12-09T2205Z",
+  "updated_at": "2026-12-09T23:40:00Z",
+  "capture": "2026-12-09T2301Z",
   "items": [
     {
       "id": "2130287574820487242",
@@ -13,12 +13,6 @@
       "id": "2130332004432707969",
       "desk": "entertainment",
       "line": "The account Wizarding World Direct posts a 174-second video it calls the new trailer for HBO's Harry Potter series, and says the first two episodes premiere on 25 December on HBO and HBO Max.",
-      "also": []
-    },
-    {
-      "id": "2130265115429646655",
-      "desk": "world",
-      "line": "Peter Obi, a Nigerian politician, posts the text of a plan for government for 2027 to 2031 that he and Rabiu Musa Kwankwaso issue under the Nigeria Democratic Congress. The post says they will share one ticket and serve one term, with Obi as president. Not checked here.",
       "also": []
     },
     {
@@ -123,11 +117,6 @@
       "desk": "business",
       "line": "PopBase says the music video service Vevo is shutting down after 17 years, and that artists’ videos will stay on their YouTube pages. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2130268846929887613",
-      "desk": "world",
-      "line": "BBC Breaking News reports that a far-right politician has been elected leader of a German regional state, the first time that has happened since World War Two. The post names neither the politician nor the state."
     },
     {
       "id": "2130333190682227171",
@@ -255,6 +244,18 @@
       "id": "2130663349147058612",
       "desk": "entertainment",
       "line": "The official Sonic the Hedgehog movie account posts a 198-second video, which it calls the new trailer for \"Sonic Movie 4\", and says the film arrives in theatres on 19 March 2027.",
+      "also": []
+    },
+    {
+      "id": "2130666777478852785",
+      "desk": "entertainment",
+      "line": "Variety posts a 137-second clip from its Actors on Actors series with CNN. In it, Léa Seydoux and Adèle Exarchopoulos say they were pressured to stay silent about their experiences filming \"Blue Is the Warmest Colour\" so the film would keep its awards chances. Their account is not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130741303453311243",
+      "desk": "world",
+      "line": "BBC News (World) reports that Rubio calls Ukraine's President Zelensky \"ungrateful\" for questioning Trump's support. The post gives only the headline and a link. Not checked here.",
       "also": []
     }
   ]

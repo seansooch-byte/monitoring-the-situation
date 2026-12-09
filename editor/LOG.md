@@ -11445,3 +11445,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped the two dropped ids for the two new ones; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T23:40Z
+- Captures read: 2301Z. Last read: 2301Z.
+- X's check: 2301Z 99 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 42 items listed, 39 shown (2 new, 2 dropped; the build holds 3 off the front page under the one-place rule: elonmusk, skynews, foxnews). Added: Variety on the Seydoux and Exarchopoulos interview clip; BBC World on Rubio calling Zelensky "ungrateful". Peter Obi (36.0h) and BBC Breaking (35.7h) dropped as past 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: Speaker Johnson hot-mic post (leaked phone number); Jackie Chan and Jacky Liang family post (private person); MrBeast Beast Games post (promotion); DiscussingFilm trailer posts (aggregator, origins listed); the flagged private-individual replies under Fabrizio Romano's Konate post. For the next story pass: Rubio and Zelensky; Tyreek Hill suspension; Dune 3 reviews; Hawley AI data centre moratorium bill.
+- Requests: none filed or removed; watch list swapped the two dropped ids for the two new ones; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
