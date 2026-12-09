@@ -11305,3 +11305,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the new id; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T09:20Z
+- Captures read: 0907Z. Last read: 0907Z.
+- X's check: 0907Z 16 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 35 items (0 new, 1 dropped, 1 swapped). Dropped at 36 hours: the NASA Roman telescope post. Romano's place moved from the Kompany post to his larger Hojlund post (one account, one place).
+- Added: none. Updated: none (pulse pass).
+- Left out: other Romano posts (one account, one place); MarioNawfal AI and Fed posts (aggregator, small, unconfirmed claims, for the next story pass); EricLDaugh SNAP post, IGN, billboard, Dexerto, FearedBuck, NoContextHumans posts (small).
+- Requests: none filed or removed; watch list swapped the dropped ids for the new one; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
