@@ -1,0 +1,23 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-08-frank-miller-dies-at-69",
+  "title": "Comic book writer and artist Frank Miller dies at 69",
+  "dek": "Miller wrote and drew \"Batman: The Dark Knight Returns\" and \"Sin City\" and wrote \"300\". Film and comics accounts posted the news on Tuesday.",
+  "desks": ["entertainment"],
+  "standing": "established",
+  "started_at": "2026-12-08T16:00:48Z",
+  "updated_at": "2026-12-09T11:30:00Z",
+  "what": [
+    "On Tuesday 8 December, The Hollywood Reporter and the film account DiscussingFilm posted that the comic book creator Frank Miller had died at 69.",
+    "UPI, in a report dated 8 December, says Miller died on Sunday in New York. It says his official Instagram account confirmed the news on Tuesday. By its account, Miller's work includes the Daredevil comics, where he created the character Elektra, \"The Dark Knight Returns\" and \"Year One\" for DC Comics, \"Sin City\" and \"300\", which were adapted into films, and a memoir, \"Push the Wall\", published in July 2026.",
+    "UPI gives the cause as atherosclerotic cardiac disease. I opened the UPI report only; I did not open The Hollywood Reporter's full text."
+  ],
+  "why": "Miller's name is tied to Batman, Daredevil and several films, so the news reached comics, film and general readers at once.",
+  "posts": [
+    { "id": "2130331769472008558", "role": "origin" },
+    { "id": "2130332235169706220", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "UPI: 'Sin City,' '300,' 'Dark Knight Returns' author Frank Miller dies", "url": "https://www.upi.com/Entertainment_News/2026/12/08/Sin-City-300-Dark-Knight-Returns-Frank-Miller-dies/8311796752086/" }
+  ]
+}

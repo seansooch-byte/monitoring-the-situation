@@ -11325,3 +11325,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped the five dropped ids for the new one; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. A stale script left in /tmp from an earlier pass ran by mistake and was reverted before anything was committed.
+
+## 2026-12-09T11:40Z
+- Captures read: 1104Z. Last read: 1104Z.
+- X's check: 1104Z 21 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 27 items listed, 26 shown (0 new, 4 dropped at 36 hours: WatcherGuru State Department payment tool, __alpoge__ number theory, PolitlcsUK under-16 ban, RT China knife advice). Justice has no item now.
+- Added: 2026-12-09-national-film-registry-adds-avengers-finding-nemo (entertainment), 2026-12-08-frank-miller-dies-at-69 (entertainment). Updated: none. Checked for movement and found none: Pentagon-Canada exercises, State Department payment system, UK under-16 ban, USAID files (searches gave no new facts).
+- Left out: GameStop Bitcoin sale (Polymarket post; searches only found a March filing showing it kept its coins, nothing confirms today's claim); NBA Cup final (searches returned only last year's game); Jun Maeda death (not researched); Nicky Hilton clip (private person); Sonic and Godzilla trailers (desk full); animeupdates game post (promotion); Trump "animal" clip and Jacky Liang posts (accused minor, private individuals).
+- Requests: none filed or removed; watch list gained the five story post ids; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. I did not follow a redirect from Variety and Deadline to a tollbit.* host; the Film Registry story rests on a Yahoo report and says so.

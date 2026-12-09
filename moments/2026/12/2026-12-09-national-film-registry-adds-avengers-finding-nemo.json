@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-09-national-film-registry-adds-avengers-finding-nemo",
+  "title": "Library of Congress adds 25 films to the National Film Registry, from \"Three American Beauties\" to \"The Avengers\"",
+  "dek": "The yearly list picks films for lasting preservation. This year's class runs from a 1906 short to a 2012 superhero film.",
+  "desks": ["entertainment"],
+  "standing": "established",
+  "started_at": "2026-12-09T10:01:52Z",
+  "updated_at": "2026-12-09T11:30:00Z",
+  "what": [
+    "On Wednesday 9 December, the Library of Congress announced the 25 films it has added to the National Film Registry this year, according to a Yahoo Entertainment report. It says the announcement came from Acting Librarian of Congress Robert R. Newlen.",
+    "The list, as that report gives it, includes \"The Avengers\" (2012), \"Finding Nemo\" (2003), \"Batman\" (1989), \"Aladdin\" (1992), \"9 to 5\" (1980), \"Stand by Me\" (1986), \"Coming to America\" (1988), \"Rain Man\" (1988), \"Edward Scissorhands\" (1990), \"The Blair Witch Project\" (1999), \"Moulin Rouge!\" (2001) and \"There Will Be Blood\" (2007). It also names older and archival titles, among them \"Grandma's Boy\" (1922), the Our Gang series (1922 to 1944) and \"Arsenic and Old Lace\" (1944).",
+    "The oldest film on the list is \"Three American Beauties\", from 1906, the same report says. Film accounts on X, including PopBase and DiscussingFilm, posted the news from about 10:40 UTC. Billboard posted its own full list at about 10:00 UTC.",
+    "I could not open the Library of Congress's own announcement. The list and the date come from the Yahoo report. Other outlets, including Variety and Deadline, headline the same selections; I did not open them."
+  ],
+  "why": "The list is short, public and made of films many people know, so each fan account posts the title it cares about. Superhero, animation and 1980s comedy fans each found their film on it.",
+  "next": "The Library of Congress's own release should settle any difference in titles or counts.",
+  "posts": [
+    { "id": "2130603831184560424", "role": "origin" },
+    { "id": "2130614377183166865", "role": "voice" },
+    { "id": "2130619020474769750", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Yahoo Entertainment: National Film Registry Adds 'The Avengers', '9 To 5', 'Stand By Me', 'Blair Witch Project' & More", "url": "https://www.yahoo.com/entertainment/movies/articles/national-film-registry-adds-avengers-100000129.html" }
+  ]
+}
