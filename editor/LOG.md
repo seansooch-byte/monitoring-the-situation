@@ -11385,3 +11385,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the two origin posts; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: the Siegmund vote counts differ between sources; the story says only that he fell one vote short in the first round and won 44 in the second. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T17:25Z
+- Captures read: 1708Z. Last read: 1708Z.
+- X's check: 1708Z 102 confirmed, 0 missing, 0 mismatched, 1 withheld. All earlier runs: 0 missing, 0 mismatched.
+- Pulse: unchanged, 41 items listed (0 new, 0 dropped; the oldest is 34.5 hours, so the Reuters Toronto item drops next pass). Nothing in 1708Z beat an item already shown or an account's held place.
+- Added: none. Updated: none (pulse pass).
+- Left out: Dani Daniels' husband (nypost, suicide of a private person); Andrew Tate charges (Dexerto, small, and a minor is involved); Tucker Carlson on Joe Kent's wife (claim about a real person, not confirmed here); Jacky Liang post (private individuals, minors); Tinubu state police post (world already has four); Penix and Montgomery injury posts (Schefter and Rapsheet hold sports places). For the next story pass: Tinubu signing the state police amendment in Nigeria; the Diana "revenge dress" auction.
+- Requests: none filed or removed; the watch list already covers every pulse id, so the plan is unchanged.
+- Shipped: no, the pulse did not change.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
