@@ -11405,3 +11405,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped the dropped id for the three new ids; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: the 1807Z run found the 17Z plan stale because the 17Z pulse pass shipped nothing and did not rebuild it. This pass rebuilt it. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T19:35Z
+- Captures read: 1907Z. Last read: 1907Z.
+- X's check: 1907Z 87 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 41 items listed, 38 shown (0 new, 1 dropped; the build holds 3 off the front page under the one-place rule: elonmusk, skynews, watcherguru). Dropped at 36 hours: the IShowSpeed dominoes item, which leaves the internet desk quiet. Nothing in 1907Z beat an item already shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: D4vd lawsuit post (TMZ, involves a minor who died; not checked); Sonic 4 trailer posts (entertainment has its three); the clipbonkers fight clip and the TikTok boss-complaint post (private individuals). For the next story pass: the Houthi missile strike on Riyadh's Kingdom Tower; Google Quantum AI and Bitcoin keys.
+- Requests: none filed or removed; the dropped id left the watch list; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
