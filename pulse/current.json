@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T06:20:00Z",
-  "capture": "2026-12-09T0608Z",
+  "updated_at": "2026-12-09T07:20:00Z",
+  "capture": "2026-12-09T0704Z",
   "items": [
     {
       "id": "2130024838094111018",
@@ -66,11 +66,6 @@
       "line": "PolitlcsUK says the UK will ban under-16s from a list of 13 platforms from 26 May 2027, including YouTube, Instagram, TikTok and Reddit, with age checks for all users. The post names no source. Not checked here."
     },
     {
-      "id": "2130018962419441783",
-      "desk": "world",
-      "line": "Craig Murray posts a 71-second video. He says he is relaxing by the Strait of Hormuz, invited by the people of Iran, and that Trump, Netanyahu, Hegseth and Reza Pahlavi \"can never, ever get here\". Not checked here."
-    },
-    {
       "id": "2130037478379663637",
       "desk": "science",
       "line": "NASA posts seven images, its first release from the Nancy Grace Roman Space Telescope. The photo described in the post shows the Carina Nebula Complex."
@@ -89,11 +84,6 @@
       "id": "2130134707941908754",
       "desk": "music",
       "line": "The NFL names the Super Bowl LXI performers: Mariah Carey for the national anthem, Lainey Wilson for America the Beautiful and John Legend for Lift Every Voice and Sing. The game is on Sunday 14 February 2027 in Los Angeles, the post says."
-    },
-    {
-      "id": "2130014482479165860",
-      "desk": "gaming",
-      "line": "The FNAF games account says Five Laps at Freddy's is cancelled in its current state but not dead as a project. It says the game will likely be rebuilt from the ground up after the current slate of games is complete."
     },
     {
       "id": "2130073338617762126",
@@ -224,6 +214,11 @@
       "id": "2130346683019993586",
       "desk": "gaming",
       "line": "The official Star Wars account posts a 46-second video with the line \"Gathering to a galaxy far, far away...\" and the tag #MTGxStarWars, a Magic: The Gathering and Star Wars crossover."
+    },
+    {
+      "id": "2130544974693564604",
+      "desk": "sports",
+      "line": "Football reporter Fabrizio Romano posts coach Vincent Kompany speaking after a 5-3 loss to Slavia. Kompany says no team is too big to lose matches and that the only priority is how the team performs in the next game."
     }
   ]
 }
