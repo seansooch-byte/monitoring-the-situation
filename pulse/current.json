@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T20:35:00Z",
-  "capture": "2026-12-09T2005Z",
+  "updated_at": "2026-12-09T21:40:00Z",
+  "capture": "2026-12-09T2106Z",
   "items": [
     {
       "id": "2130287574820487242",
@@ -119,11 +119,6 @@
       "line": "The official Star Wars account posts a 46-second video with the line \"Gathering to a galaxy far, far away...\" and the tag #MTGxStarWars, a Magic: The Gathering and Star Wars crossover."
     },
     {
-      "id": "2130558070338228349",
-      "desk": "sports",
-      "line": "Football reporter Fabrizio Romano posts striker Rasmus Højlund, speaking to RTL Sport. Højlund says that if Kevin De Bruyne leaves in January, he will have had 18 months playing with the best playmaker in history. He says he does not know what De Bruyne will do."
-    },
-    {
       "id": "2130357825738260988",
       "desk": "business",
       "line": "PopBase says the music video service Vevo is shutting down after 17 years, and that artists’ videos will stay on their YouTube pages. Not checked here.",
@@ -225,6 +220,42 @@
       "also": [
         "2130471182780817503"
       ]
+    },
+    {
+      "id": "2130759327921103113",
+      "desk": "sports",
+      "line": "Fabrizio Romano, a football reporter, posts that Kylian Mbappé has passed Lionel Messi's record for Champions League goals before the age of 28, reaching 78. It was written during Real Madrid's match at Arsenal on Wednesday 9 December.",
+      "also": []
+    },
+    {
+      "id": "2130473708477153404",
+      "desk": "politics",
+      "line": "Fox News posts a 36-second video of New York City Mayor Zohran Mamdani leading a call-and-response at a \"Tax the Rich\" rally on the evening of Tuesday 8 December. The crowd finishes his line with \"Cut our costs.\"",
+      "also": []
+    },
+    {
+      "id": "2130693638174982251",
+      "desk": "entertainment",
+      "line": "Illumination, the film studio, posts the trailer for \"Not Alone\", starring Timothée Chalamet and Selena Gomez. A post from PopBase says the film opens in theaters on 16 April.",
+      "also": []
+    },
+    {
+      "id": "2130429291968213225",
+      "desk": "politics",
+      "line": "YouGov America posts results of its 4 to 7 December poll of 17,454 US adults on Elon Musk's pledge to give two shares of SpaceX stock to every American child with a Trump Account. It reports 41% approve and 36% disapprove, with Democrats and Republicans far apart.",
+      "also": []
+    },
+    {
+      "id": "2130589524250022239",
+      "desk": "world",
+      "line": "CNN reports that Ukrainian President Volodymyr Zelensky has said the United States does not want Ukraine to win the war. It describes strain between the Trump administration and Kyiv. The post gives his words second-hand; they are not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130754331624575098",
+      "desk": "gaming",
+      "line": "Charlie INTEL, passing on a Kotaku report, says the online mode of Grand Theft Auto VI may not launch until summer 2027 or later, and that Rockstar is reportedly not rushing it. Not checked here.",
+      "also": []
     }
   ]
 }

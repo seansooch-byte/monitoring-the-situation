@@ -1,0 +1,37 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-09-fed-raises-rates-quarter-point-12-0",
+  "title": "Fed raises rates a quarter point on a 12-0 vote and signals more hikes in 2027",
+  "dek": "The Federal Reserve raised its target rate on Wednesday 9 December while the White House was pushing for cuts. The new range is 4.00% to 4.25%.",
+  "desks": [
+    "markets",
+    "politics"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-09T19:08:56Z",
+  "updated_at": "2026-12-09T21:30:00Z",
+  "what": [
+    "On Wednesday 9 December the Federal Open Market Committee raised the federal funds target range by 0.25 percentage points, to 4.00% to 4.25%. The Fed's statement says the vote was unanimous, 12 to 0. It says economic activity is expanding at a strong pace, that inflation remains elevated, and that the move will help support a timely return of inflation to the Committee's 2 percent goal.",
+    "CNBC reports that this is the second increase of 2026, and that the committee's projections point to at least two more hikes in 2027: nine members projected two and eight projected three. CNBC gives the committee's core inflation forecast for 2027 as 2.7%, up from 2.5% in September.",
+    "At his press conference Chair Kevin Warsh said, in CNBC's account, \"Inflation has been elevated. But I don't believe that the inflation situation is deteriorating.\" On the Fed's independence he said, \"Independent does not mean isolated.\" CNBC reports that the decision came after an email from a Trump aide to Fed governors asked for rate cuts, and that Warsh said he did not receive it directly. Fox News reported the decision as a break with President Trump's repeated calls to lower borrowing costs.",
+    "CNBC reports that US stocks fell after the announcement, with the S&P 500 and the Dow each down about 0.8% and the Nasdaq down 0.7% at the time of its report. I did not check later prices."
+  ],
+  "why": "Rate decisions move borrowing costs and markets, and this one is also a public test between a Fed chair and a president who wants lower rates. The projections for 2027 are what traders and borrowers are reading most closely.",
+  "next": "The next scheduled Fed meeting, and whether the 2027 projections move. Warsh said he expects a \"different practice\" for the dot plot in the new year, per CNBC.",
+  "posts": [
+    {
+      "id": "2130741504897601859",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Federal Reserve: FOMC statement, 9 December 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "label": "CNBC: Fed raises rates, signals two more hikes in 2027 despite Trump's protests (live updates)",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    }
+  ]
+}
