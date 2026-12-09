@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T11:35:00Z",
-  "capture": "2026-12-09T1104Z",
+  "updated_at": "2026-12-09T12:40:00Z",
+  "capture": "2026-12-09T1207Z",
   "items": [
     {
       "id": "2130112643478229445",
@@ -150,10 +150,64 @@
       "also": []
     },
     {
-      "id": "2130110790514749931",
+      "id": "2130268846929887613",
+      "desk": "world",
+      "line": "BBC Breaking News reports that a far-right politician has been elected leader of a German regional state, the first time that has happened since World War Two. The post names neither the politician nor the state."
+    },
+    {
+      "id": "2130333190682227171",
       "desk": "tech",
-      "line": "Elon Musk quotes a Neuralink post with the words \"Controlling a robot arm just by thinking\". He adds nothing more. Not checked here.",
-      "also": []
+      "line": "Elon Musk says the Tesla Christmas Special software release \"is a lot of fun\". The post gives no detail."
+    },
+    {
+      "id": "2130416016320606258",
+      "desk": "sports",
+      "line": "NFL reporter Adam Schefter says, citing sources, that the Bears are releasing veteran cornerback Tyrique Stevenson, who has not played on defense in the last two games and has effectively been replaced by rookie Malik Muhammad."
+    },
+    {
+      "id": "2130315484654404051",
+      "desk": "markets",
+      "line": "CNBC posts a video of its Jim Cramer on Tuesday 8 December reacting to Nvidia chief executive Jensen Huang's Senate testimony: \"Why did you do this, Jensen? Why didn't you listen to people?\""
+    },
+    {
+      "id": "2130415726422802618",
+      "desk": "science",
+      "line": "NASA says the first images from its Roman telescope are now available as phone backgrounds, and links to the download."
+    },
+    {
+      "id": "2130399609948098676",
+      "desk": "gaming",
+      "line": "Dexerto reports that Rockstar says it deliberately left \"6-7\" and other memes out of GTA 6, and names Rob Nelson as saying the team wanted to avoid short-lived trends. Not checked here."
+    },
+    {
+      "id": "2130173993114354062",
+      "desk": "entertainment",
+      "line": "A user posts a seven-second video and asks why \"rdj\" is skipping Simu Liu in it. The post gives no date or place for the video."
+    },
+    {
+      "id": "2130346820597678545",
+      "desk": "entertainment",
+      "line": "The official Godzilla x Kong account posts a 175-second video under the line \"All reigns must end\" and says \"Godzilla x Kong: Supernova\" hits theaters on March 26."
+    },
+    {
+      "id": "2130313249451028497",
+      "desk": "sports",
+      "line": "Sports account Sam C says the Premier League's independent KMI Panel ruled that Arsenal's 83rd-minute goal against Manchester City should have been disallowed for a foul by Gabriel on Gianluigi Donnarumma, and that City should have had a stoppage-time penalty. Not checked here."
+    },
+    {
+      "id": "2130439781788135825",
+      "desk": "sports",
+      "line": "The Sun's football account posts a video, credited to an Instagram account, that it says shows the Real Madrid team bus crashing into a London hotel. Not checked here."
+    },
+    {
+      "id": "2130114621101007304",
+      "desk": "justice",
+      "line": "Dom Lucre says 32 armed men stormed a hospital in Bolivia to free a Brazilian crime boss he calls the \"Pablo Escobar of Goiás\", and that masked gunmen used hostages as human shields. The post has a 135-second video. Not checked here."
+    },
+    {
+      "id": "2130351051739988128",
+      "desk": "markets",
+      "line": "Watcher Guru says the United States has officially finalized a rule allowing crypto investments in 401(k) retirement plans. The post does not say which agency issued it. Not checked here."
     }
   ]
 }

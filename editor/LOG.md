@@ -11335,3 +11335,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the five story post ids; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. I did not follow a redirect from Variety and Deadline to a tollbit.* host; the Film Registry story rests on a Yahoo report and says so.
+
+## 2026-12-09T12:45Z
+- Captures read: 1207Z. Last read: 1207Z.
+- X's check: 1207Z 42 confirmed, 0 missing, 0 mismatched, 0 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 38 items listed, 37 shown (12 new, 1 dropped; the build holds 1 off the front page under the one-place rule: elonmusk). Added: BBC Breaking German state leader, Tesla Christmas release, Schefter Bears, CNBC Cramer on Huang, NASA Roman phone backgrounds, Dexerto GTA 6, RDJ and Simu Liu clip, Godzilla x Kong, KMI Panel Arsenal ruling, Real Madrid bus, Dom Lucre Bolivia hospital, Watcher Guru 401(k) rule. Dropped: Musk quote of the Neuralink arm video (his Tesla post is larger). Science, justice and gaming have an item again; medicine has none.
+- Added: none. Updated: none (pulse pass).
+- Left out: Nicky Hilton clip, school clip, Jacky Liang subway posts and the Trump "kid" clip (private individuals, an accused minor); Neuralink participant story (a patient named by first name); Sonic teaser (advertisement); LeakWireQ Trump and reporter clip (the reporter is a private person); Jun Maeda death and GameStop Bitcoin sale (unchecked, for the next story pass); Microsoft AI "own language" aggregator copies (Nadella's own post is on the pulse).
+- Requests: none filed or removed; watch list gained 11 ids and lost the dropped one; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
