@@ -11355,3 +11355,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped the two dropped ids for the two new ones; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-09T14:40Z
+- Captures read: 1409Z. Last read: 1409Z.
+- X's check: 1409Z 126 confirmed, 0 missing, 0 mismatched, 1 withheld. All earlier runs: 0 missing, 0 mismatched. Same four story warnings stand (older stories).
+- Pulse: 40 items listed, 38 shown (3 new, 1 dropped; the build holds 2 off the front page under the one-place rule: elonmusk, watcherguru). Added: International Cyber Digest on the Tumbler Ridge lawsuit (justice), Watcher Guru on Google Quantum AI and Bitcoin keys (tech, desk page only), Tommy Robinson on the Sky News live stream of his sentencing (justice). Dropped: the RDJ and Simu Liu clip (X now shows it unavailable). The NFL Super Bowl item turns 36 hours old at about 14:57Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Sonic 4 trailer posts (advertisement, entertainment full); Nicky Hilton nanny clip, Collin Rugg school clip, Jacky Liang posts, the "dad shot son" post (private individuals, minors); Alec Baldwin film question (point unclear); Elon Musk one-word replies (point unclear); NYT Trump letter to the Fed (politics full); Eriksen retirement (Romano holds his place).
+- Requests: none filed or removed; watch list swapped the dropped id for the three new ones; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
