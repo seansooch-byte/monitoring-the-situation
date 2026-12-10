@@ -11625,3 +11625,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained eight ids; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T17:30Z
+- Captures read: 1704Z. Last read: 1704Z.
+- X's check: 1704Z 99 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1401Z mismatch (2130950660921143733, JYPETWICE) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 45 items listed, 40 shown (5 new, 5 dropped; the build holds 5 off the front page under the one-place rule). Added: DiscussingFilm on the Dune: Part 3 Rotten Tomatoes score (entertainment), Pop Base on the ABA losing its law school accreditor status (politics), Animate's Japanese data-leak notice (tech), Pop Base on Nvidia's CEO salary (business, unchecked), FIA on F1 returning to V8s (sports). Dropped: aespa "Stop Asian hate" (36 hours), and the four smallest to stay at 45: Reuters (world), Dexerto, Benny Johnson, Al Jazeera "Alfaaz".
+- Added: none. Updated: none (pulse pass).
+- Left out: MrBeast Beast Games (promotion); hennethed set gossip, D4vd, Rufo Medicaid, Cole Palmer posts (as before); Malik Beasley plea and Massie on the Epstein bill (unchecked); Musk "True" and emoji posts (point unclear); IShowSpeed and SmokeAwayyy robot repeats (same clip as the item already on the pulse). For the next story pass: the ABA accreditation claim, the Nvidia CEO salary and "reinstated" claim, the Animate leak, the 17-state unemployment cyberattack claim (Watcher Guru), the NBA expansion bid (Shams).
+- Requests: none filed or removed; watch list gained three ids; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

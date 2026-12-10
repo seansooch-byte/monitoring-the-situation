@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T16:30:00Z",
-  "capture": "2026-12-10T1603Z",
+  "updated_at": "2026-12-10T17:30:00Z",
+  "capture": "2026-12-10T1704Z",
   "items": [
     {
       "id": "2130741504897601859",
@@ -98,18 +98,6 @@
       "also": []
     },
     {
-      "id": "2130857546059596093",
-      "desk": "world",
-      "line": "Reuters posts the headline of its report on Saudis adjusting to life \"in the shadow of war\", quoting the phrase \"Loss of innocence\". The post gives no other detail.",
-      "also": []
-    },
-    {
-      "id": "2130837817659998552",
-      "desk": "politics",
-      "line": "Benny Johnson says Obama made clear today that Democrats will end the Senate filibuster, and argues Republicans should have done so first. The post does not say what Obama said. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2130769873542205743",
       "desk": "ai",
       "line": "OpenAI says it has published a technical report on the energy, water and greenhouse gas emissions of a typical ChatGPT or Codex query, after many questions about it. I did not read the report.",
@@ -132,11 +120,6 @@
       "desk": "business",
       "line": "SpaceX says it builds the world's largest supercomputers and is sharing its commitments to every community where it builds supercomputer campuses. The details are in a linked page, which I did not open.",
       "also": []
-    },
-    {
-      "id": "2130965752366633089",
-      "desk": "gaming",
-      "line": "Dexerto says Roblox is facing backlash over an AI tool that lets players create whole games from text prompts. It says more than 300,000 games have been published with the tool, which is rolling out in the US before a global launch in 2027. Not checked here."
     },
     {
       "id": "2130946559743267157",
@@ -207,14 +190,6 @@
       "also": []
     },
     {
-      "id": "2130541391864266787",
-      "desk": "music",
-      "line": "About Music, a K-pop fan account, says Ningning of aespa shared a new photo with the words “Stop Asian hate”. The post gives no reason. A second post says Anton of RIIZE shared a photo of a “Stop Asian Hate” solidarity march in New York City. Not checked here.",
-      "also": [
-        "2130585873037267296"
-      ]
-    },
-    {
       "id": "2130807242588836237",
       "desk": "defense",
       "line": "The New York Times reports that the top U.S. commander pushed for more planning before attacking Iran, saying the aftermath “could be ugly”. The post does not say when he gave that view. Not checked here.",
@@ -259,15 +234,39 @@
       "also": []
     },
     {
-      "id": "2130920452251947098",
-      "desk": "music",
-      "line": "Al Jazeera English reports that a Pakistani love song, \"Alfaaz\", has passed 100 million Spotify streams and is a shared favourite in India and Pakistan. The post says the artists spoke to Al Jazeera. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2130959204470931576",
       "desk": "sports",
       "line": "TouchlineX, a football account, says Premier League clubs believe the new Champions League format has harmed their teams most, because the extra European fixtures weigh more on English clubs. It names no source. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130789329064649188",
+      "desk": "entertainment",
+      "line": "DiscussingFilm reports that ‘Dune: Part 3’ debuted with 73% on Rotten Tomatoes, which it calls the lowest score of the three films. It links its own review. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130876364995912064",
+      "desk": "politics",
+      "line": "Pop Base reports that the Trump administration has revoked the American Bar Association’s status as the federally recognized accreditor of law schools, after 74 years. The post names no agency and gives no date. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130951187310739678",
+      "desk": "tech",
+      "line": "In a Japanese-language notice, Animate’s online shop account says a third party obtained files in its shop system and that personal information of customers and of staff at Animate and group companies has leaked. It says no secondary harm is confirmed and warns of suspicious emails and calls.",
+      "also": []
+    },
+    {
+      "id": "2130790508834238603",
+      "desk": "business",
+      "line": "Pop Base says Nvidia has announced that its “reinstated” CEO Jensen Huang will receive an annual salary of $1. The post does not say when he left or came back. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130982388993765607",
+      "desk": "sports",
+      "line": "The FIA says Formula 1 is returning to V8 engines from 2030. The post gives no further detail.",
       "also": []
     }
   ]
