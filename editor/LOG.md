@@ -11505,3 +11505,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained nine ids and lost seven; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T05:25Z
+- Captures read: 0501Z. Last read: 0501Z.
+- X's check: 0501Z 95 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 44 items listed, 38 shown (4 new, 4 dropped; the build holds 6 off the front page under the one-place rule: discussingfilm, skynews, nba, variety, foxnews, reuters). Added: Dune Part Three on Rotten Tomatoes, the Fed 25 basis point rise (Watcher Guru), OpenAI's ChatGPT energy and water report, NYT on the ABA losing law school accreditation. Dropped as past 36 hours: four early items from the 04Z pass (ids 2130347348953845824, 2130346683019993586, 2130346820597678545, 2130351051739988128).
+- Added: none. Updated: none (pulse pass).
+- Left out: MrBeast Beast Games post (promotion); Dana White and Eddie Hearn call (abusive language, no news); Nvidia CEO $1 salary (the PopBase wording "reinstated CEO" cannot be checked from the post); flagged private individuals. For the next story pass: Fed rate decision; ABA accreditation; 17 states hit by cyberattacks on unemployment systems; Nvidia filing and CEO pay; Dune 3 reviews; Wake Forest coach and Michigan.
+- Requests: none filed or removed; watch list gained four ids and lost four; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
