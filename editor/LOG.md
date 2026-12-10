@@ -11595,3 +11595,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained four ids; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T14:40Z
+- Captures read: 1401Z. Last read: 1401Z.
+- X's check: 1401Z 110 confirmed, 1 mismatched (2130950660921143733, JYPETWICE, text differs; stands as the grabber's record, not cited), 0 missing, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 45 items listed, 40 shown (6 new, 4 dropped; the build holds 5 off the front page under the one-place rule). Added: Rodemoyer's Anthropic resignation letter (ai, line carries the Anthropic note), Happy Punch on Dana White and Eddie Hearn (sports), Disclose.tv on McConnell (politics), About Music on "Stop Asian hate" with a RIIZE post in also (music), NYT on the Iran planning warning (defense), Reuters on the Paraguay storm (disaster). Dropped: Obama songs (36 hours), Kalshi "Apple is down" (35.5 hours), NBA Wemby (35 hours), Reuters on Germany's mainstream (smallest).
+- Added: none. Updated: none (pulse pass).
+- Left out: Hennethed on a film set (unnamed person, insinuation); Rufo on a Medicaid billing case (private person); Overton and jimmieX on the Jacky Liang case (accused minors); D4vd and Cole Palmer girlfriend posts (private or minor); Massie on the Epstein bill (small, partisan claim); Musk "True" and "Beautiful" (point unclear). For the next story pass: the Rodemoyer letter's origin; the Paraguay storm; the Iran planning report.
+- Requests: none filed or removed; watch list gained seven ids; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Two scratch files (editor/.pulse-edit.tmp.mjs, editor/.watch-edit.tmp.mjs) could not be deleted here and are left uncommitted.
