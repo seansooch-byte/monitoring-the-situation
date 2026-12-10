@@ -11555,3 +11555,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained one id and lost three; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T10:21Z
+- Captures read: 1005Z. Last read: 1005Z.
+- X's check: 1005Z 35 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 37 items listed, 31 shown (0 new, 2 dropped; the build holds 6 off the front page under the one-place rule: discussingfilm, skynews, nba, variety, foxnews, reuters). Dropped as past 36 hours: Adam Schefter on the Bears and Tyrique Stevenson (2130416016320606258), NASA Roman phone backgrounds (2130415726422802618).
+- Added: none. Updated: none (pulse pass).
+- Left out: Neuralink participant post (a named patient's medical story); Dana White and Eddie Hearn clip (no media description); McConnell, Medicaid-claim and Pentagon suicide-count posts (unconfirmed claims or sensitive detail); Musk Robotaxi and FSD posts (small, account holds its place). For the next story pass: Natalie Harp and the CNN piece.
+- Requests: none filed or removed; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
