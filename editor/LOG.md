@@ -11635,3 +11635,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained three ids; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T18:45Z
+- Captures read: 1804Z. Last read: 1804Z.
+- X's check: 1804Z 125 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1401Z mismatch (2130950660921143733, JYPETWICE) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 45 items listed, 40 shown (2 new, 2 dropped; the build holds 5 off the front page under the one-place rule). Added: HTTYDragon trailer for the sequel (entertainment), Game of Thrones account on A Knight of the Seven Kingdoms season 2 (entertainment). Dropped: CNN on Zelensky (oldest, smallest), Sawyer Merritt on Germany (small). None past 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: non-English posts with no desk (point not clear to me); Assange on AI labs and Kemi Badenoch on Manchester City (unchecked, for the next story pass); the D4vd, hennethed, MrBeast and Tate repeats as before.
+- Requests: none filed or removed; watch list gained two ids; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

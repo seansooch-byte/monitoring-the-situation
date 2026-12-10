@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T17:30:00Z",
-  "capture": "2026-12-10T1704Z",
+  "updated_at": "2026-12-10T18:40:00Z",
+  "capture": "2026-12-10T1804Z",
   "items": [
     {
       "id": "2130741504897601859",
@@ -29,12 +29,6 @@
       "id": "2130683358359482855",
       "desk": "justice",
       "line": "Sky News reports that Andrew Tate has been charged with four counts of sexual activity with a child. The post links a Sky News story. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2130589524250022239",
-      "desk": "world",
-      "line": "CNN reports that Ukrainian President Volodymyr Zelensky has said the United States does not want Ukraine to win the war. It describes strain between the Trump administration and Kyiv. The post gives his words second-hand; they are not checked here.",
       "also": []
     },
     {
@@ -135,11 +129,6 @@
       "id": "2130782708909350947",
       "desk": "tech",
       "line": "Florida Governor Ron DeSantis says a Tesla Cybercab in Miami stopped for him without incident as he was getting into an SUV. The post gives no more detail. Not checked here."
-    },
-    {
-      "id": "2130685762324550130",
-      "desk": "tech",
-      "line": "Sawyer Merritt reports that Germany's transport minister said there is a good chance Europe will agree to approve Tesla's FSD driver-assist system in the coming days. This is his account of the minister's remarks. Not checked here."
     },
     {
       "id": "2130785187923390976",
@@ -267,6 +256,18 @@
       "id": "2130982388993765607",
       "desk": "sports",
       "line": "The FIA says Formula 1 is returning to V8 engines from 2030. The post gives no further detail.",
+      "also": []
+    },
+    {
+      "id": "2131057362819780800",
+      "desk": "entertainment",
+      "line": "The official How to Train Your Dragon account posts a 143-second trailer for the sequel and says it is in theaters this summer. DiscussingFilm, in a separate post, gives the date as 11 June 2027. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131056454723600728",
+      "desk": "entertainment",
+      "line": "The Game of Thrones account says Season 2 of A Knight of the Seven Kingdoms premieres on 21 February on HBO Max, and posts a 67-second video. The post does not say which year.",
       "also": []
     }
   ]
