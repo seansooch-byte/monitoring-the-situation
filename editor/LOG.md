@@ -11475,3 +11475,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list dropped the dropped id; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T02:50Z
+- Captures read: 0201Z. Last read: 0201Z.
+- X's check: 0201Z 127 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 44 items listed, 41 shown (1 new, 2 dropped; the build holds 3 off the front page under the one-place rule: elonmusk, skynews, foxnews). Added: NBA clip of Wembanyama. Dropped as past 36 hours: delbyher Avengers clip, Taibbi FOIA post.
+- Added: 2026-12-09-house-passes-steil-stock-ban-296-126 (politics), 2026-12-09-nfl-suspends-tyreek-hill-rest-of-2026 (sports), 2026-12-09-rubio-calls-zelensky-ungrateful (world), 2026-12-07-navy-figures-14-suicides-124-attempts-carrier-groups (defense). Updated: none.
+- Left out: D4vd lawsuit dismissal (involves a minor who died); Rufo Medicaid post (private person); McConnell wheelchair post (health claim, unchecked); Dune 3 Rotten Tomatoes (not researched). For the next story pass: Dune 3 reviews; Hawley AI data centre bill; ABA accreditation; Senate funding vote.
+- Requests: none filed or removed; watch list gained nine ids and lost two; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

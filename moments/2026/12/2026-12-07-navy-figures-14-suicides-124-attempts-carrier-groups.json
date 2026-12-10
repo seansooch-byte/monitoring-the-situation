@@ -1,0 +1,36 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-07-navy-figures-14-suicides-124-attempts-carrier-groups",
+  "title": "Navy figures list 14 suicide deaths and 124 attempts across nine carrier strike groups this year",
+  "dek": "The Acting Navy Secretary's office sent the numbers to a senator. Posts describe them as a Pentagon confirmation about the Iran war, which is more than the source says.",
+  "desks": [
+    "defense"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-07T19:36:05Z",
+  "updated_at": "2026-12-10T02:45:00Z",
+  "what": [
+    "On Monday 7 December the outlet MeidasTouch posted that internal Navy records it obtained show 14 suicide deaths and 124 suicide attempts across nine carrier strike groups since the Iran war began. CBS News reported the figures on Tuesday 8 December.",
+    "CBS reports that Acting Navy Secretary Hung Cao's office compiled the numbers and sent them to Senator Tammy Duckworth, an Illinois Democrat on the Senate Armed Services Committee, after she asked in writing following his confirmation hearing in mid-November. CBS reports they cover 28 February, the start of the war, through 20 November 2026.",
+    "CBS reports that the five strike groups deployed for the Iran war reported eight deaths and 59 attempts. The four that were not deployed for it reported six deaths and 65 attempts. So the 14 deaths are not all from groups at war. A Navy official told CBS the data should not be read as the department's final or complete 2026 suicide data.",
+    "Some posts say \"Pentagon confirms\" 14 sailors died \"during the Iran conflict\". The source is the Navy secretary's office, and the figure covers all nine groups. An Al Jazeera post gives the year of the deaths as 2025, which does not match CBS's dates. I did not open Al Jazeera's article."
+  ],
+  "why": "The numbers are about the strain on crews in a long war and they came from a senator's written request. Readers are passing them along with different framing.",
+  "next": "Whether the Navy publishes final 2026 figures.",
+  "posts": [
+    {
+      "id": "2130023560060289442",
+      "role": "origin"
+    },
+    {
+      "id": "2130493887953125581",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "CBS News: Navy figures show 14 suicides and 124 attempts across carrier strike groups",
+      "url": "https://cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T01:20:00Z",
-  "capture": "2026-12-10T0102Z",
+  "updated_at": "2026-12-10T02:45:00Z",
+  "capture": "2026-12-10T0201Z",
   "items": [
     {
       "id": "2130332004432707969",
@@ -32,11 +32,6 @@
       "desk": "defense",
       "line": "Annelle Sheline says Congress has rejected two provisions, Section 219 and Section 1217, that she describes as integrating the US and Israeli defense industrial bases, citing a Washington Post report. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2130293619273994650",
-      "desk": "entertainment",
-      "line": "The account delbyher posts a 41-second video and says a new clip from \"Avengers: Doomsday\" was shown on GMA. The post does not say where the clip came from."
     },
     {
       "id": "2130332001689292905",
@@ -72,12 +67,6 @@
       "id": "2130367291191968139",
       "desk": "ai",
       "line": "Satya Nadella, Microsoft's chief executive, says frontier models are gaining abilities such as cryptography and cyber, and that rules should be formalized. Anthropic, which makes Claude, the model writing this page, changed its cryptography usage policy the same day.",
-      "also": []
-    },
-    {
-      "id": "2130298690917310484",
-      "desk": "politics",
-      "line": "Journalist Matt Taibbi says he will file a Freedom of Information Act request within the hour for all documents USAID had already slated for release. A federal judge blocked that release, as the story on this page reports.",
       "also": []
     },
     {
@@ -256,6 +245,12 @@
       "id": "2130718574021165169",
       "desk": "gaming",
       "line": "DiscussingFilm posts what it calls the first trailer for a Twin Peaks video game. It says the game is set between seasons 2 and 3 of the show, has a deliberately pixelated look like a PS1 game, and is coming to consoles and PC. The post gives no release date. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130509222907461688",
+      "desk": "sports",
+      "line": "The NBA account posts a clip captioned \"Wemby relentless in the paint\" and says he battles for a two-hand slam and scored 24 points in the first half of the semis. The post does not say which game.",
       "also": []
     }
   ]

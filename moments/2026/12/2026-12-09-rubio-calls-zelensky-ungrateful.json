@@ -1,0 +1,44 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-09-rubio-calls-zelensky-ungrateful",
+  "title": "Rubio calls Zelensky's remarks about US support \"ungrateful\"",
+  "dek": "The US Secretary of State answered the Ukrainian president at a State Department news conference on Wednesday 9 December. The two reports of the exchange name different remarks.",
+  "desks": [
+    "world"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-09T09:05:01Z",
+  "updated_at": "2026-12-10T02:45:00Z",
+  "what": [
+    "Early on Wednesday 9 December CNN reported that Ukrainian President Volodymyr Zelensky had said the United States does not want Ukraine to win its war with Russia. NBC News quotes him: \"No. No, of course they don't want, because they understand that if we will win, Russia will lose.\"",
+    "That afternoon Secretary of State Marco Rubio held a news conference. NBC reports he said: \"I think it's an ungrateful statement. The United States has provided more assistance to Ukraine than any country in the world.\" He added, in a clip posted on X: \"The only expressions towards the United States that I recommend President Zelenskyy make are ones of appreciation and of gratitude.\"",
+    "The Kyiv Independent reports the same word as an answer to Zelensky's criticism of the G20 summit in Miami, to which Trump invited Russian President Vladimir Putin and not Zelensky. The Kyiv Independent reports Zelensky called that \"a mistake\" and asked \"Who is the boss, Trump or Putin?\" It reports Rubio said the G20 agenda is \"entirely driven by economics\" and not by the war. BBC News headlines its report as Rubio calling Zelensky ungrateful for questioning Trump's support. So the sources do not agree on which remark Rubio was answering, and he may have been answering both. The Kyiv Independent also reports Trump said he \"never even thought of\" inviting Zelensky.",
+    "NBC reports that envoys Steve Witkoff and Jared Kushner have failed to advance peace talks. The Kyiv Independent found no response yet from Ukrainian officials or the Kremlin to Rubio's remarks."
+  ],
+  "why": "It is a public exchange between Washington and Kyiv in the week of a summit that Zelensky was not invited to, while talks to end the war are stalled.",
+  "next": "Whether Zelensky or Ukrainian officials answer Rubio, and who attends the G20 meeting in Miami.",
+  "posts": [
+    {
+      "id": "2130589524250022239",
+      "role": "origin"
+    },
+    {
+      "id": "2130719623301439678",
+      "role": "official"
+    },
+    {
+      "id": "2130741303453311243",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NBC News: Rubio calls Zelenskyy's comments 'ungrateful'",
+      "url": "https://www.nbcnews.com/politics/national-security/rubio-calls-zelenskyys-comments-ungrateful-rcna613405"
+    },
+    {
+      "label": "Kyiv Independent: Rubio calls Zelensky 'ungrateful' for questioning Trump's G20 snub",
+      "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/"
+    }
+  ]
+}

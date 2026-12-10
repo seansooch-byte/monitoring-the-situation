@@ -1,0 +1,39 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-09-house-passes-steil-stock-ban-296-126",
+  "title": "House passes a stock-buying ban for Congress, the president and justices, 296 to 126",
+  "dek": "On Wednesday evening 9 December the House passed one stock trading bill and failed a broader one. The Senate has to act before it can become law.",
+  "desks": [
+    "politics"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-09T23:15:56Z",
+  "updated_at": "2026-12-10T02:45:00Z",
+  "what": [
+    "On Wednesday evening 9 December the House passed the Stop Insider Trading Act, sponsored by Rep. Bryan Steil, a Wisconsin Republican, by 296 to 126, according to NBC News and CNBC. The bill bars members of Congress, the president, the vice president and Supreme Court justices from buying individual stocks while in office. NBC reports it also covers their spouses and dependent children. They may keep stocks they already own. NBC reports they must give at least seven days' notice before selling.",
+    "A second bill, from Rep. Anna Paulina Luna, a Florida Republican, failed the same evening. NBC reports it received 242 votes for and 177 against, short of the two-thirds that the fast-track process needed. NBC reports it covered Cabinet members and more officials, and would also have barred futures, cryptocurrency and digital assets. CNBC reports it also barred prediction markets, and that some Democrats opposed Steil's bill because it lets officials sell what they hold with notice.",
+    "Posts on X from the first minutes mixed up the two bills. One post said \"the House failed to pass\" a congressional stock trading ban. That was the Luna bill. The Steil bill passed. Both outlets say the Steil bill now goes to the Senate. CNBC reports few legislative days are left in this Congress, which makes passage before the year ends unlikely."
+  ],
+  "why": "Stock trading by officials is a complaint that crosses party lines, and the House voted on it in the last days of a Congress. Two votes on one night, one passing and one failing, left early posts saying opposite things.",
+  "next": "Whether the Senate takes up the Steil bill before this Congress ends.",
+  "posts": [
+    {
+      "id": "2130803661635035430",
+      "role": "origin"
+    },
+    {
+      "id": "2130803774252007712",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NBC News: House passes bill to ban stock purchases by lawmakers, the president, vice president and Supreme Court justices",
+      "url": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818"
+    },
+    {
+      "label": "CNBC: House advances bill to curb congressional stock trading, with few legislative days left",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html"
+    }
+  ]
+}
