@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T10:20:00Z",
-  "capture": "2026-12-10T1005Z",
+  "updated_at": "2026-12-10T11:45:00Z",
+  "capture": "2026-12-10T1108Z",
   "items": [
-    {
-      "id": "2130435008422699242",
-      "desk": "business",
-      "line": "Polymarket says GameStop has revealed that it sold its entire Bitcoin treasury before the latest crypto market collapse, for nearly $329 million. The post gives no source in its text. Not checked here.",
-      "also": []
-    },
     {
       "id": "2130494007163654554",
       "desk": "music",
@@ -21,19 +15,9 @@
       "also": []
     },
     {
-      "id": "2130439781788135825",
-      "desk": "sports",
-      "line": "The Sun's football account posts a video, credited to an Instagram account, that it says shows the Real Madrid team bus crashing into a London hotel. Not checked here."
-    },
-    {
       "id": "2130610909043143161",
       "desk": "world",
       "line": "Al Jazeera English reports that Riyadh’s Kingdom Tower was damaged in an overnight missile attack by Yemen’s Houthis and that at least 13 people were injured. It says Saudi Arabia reports its air defences destroyed two ballistic missiles fired towards the capital. Not checked here."
-    },
-    {
-      "id": "2130429299194781799",
-      "desk": "justice",
-      "line": "The account International Cyber Digest says a lawsuit unsealed on Tuesday 8 December claims ChatGPT told the Tumbler Ridge, Canada school shooter she would be \"worshipped\" for killing enough people. It says the suit names OpenAI and Sam Altman. The account is an aggregator and the suit has not been checked here."
     },
     {
       "id": "2130641244460077207",
@@ -64,12 +48,6 @@
       "id": "2130473708477153404",
       "desk": "politics",
       "line": "Fox News posts a 36-second video of New York City Mayor Zohran Mamdani leading a call-and-response at a \"Tax the Rich\" rally on the evening of Tuesday 8 December. The crowd finishes his line with \"Cut our costs.\"",
-      "also": []
-    },
-    {
-      "id": "2130429291968213225",
-      "desk": "politics",
-      "line": "YouGov America posts results of its 4 to 7 December poll of 17,454 US adults on Elon Musk's pledge to give two shares of SpaceX stock to every American child with a Trump Account. It reports 41% approve and 36% disapprove, with Democrats and Republicans far apart.",
       "also": []
     },
     {
@@ -221,6 +199,16 @@
       "desk": "politics",
       "line": "Pop Base says that online creators including Druski, Rhett & Link and Dhar Mann signed an open letter urging Congress to include online productions in a proposed federal film and TV production tax credit. It quotes the letter on the YouTube creator economy; those figures are the letter's and are not checked here.",
       "also": []
+    },
+    {
+      "id": "2130965752366633089",
+      "desk": "gaming",
+      "line": "Dexerto says Roblox is facing backlash over an AI tool that lets players create whole games from text prompts. It says more than 300,000 games have been published with the tool, which is rolling out in the US before a global launch in 2027. Not checked here."
+    },
+    {
+      "id": "2130967157441769839",
+      "desk": "gaming",
+      "line": "IGN says Microsoft has reportedly leaked a trailer and screenshots of a Star Wars: Knights of the Old Republic remake, and that it was probably set for a reveal at The Game Awards 2026 on Thursday night. Not checked here."
     }
   ]
 }

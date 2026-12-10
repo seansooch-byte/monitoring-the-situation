@@ -1,0 +1,30 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-09-real-madrid-beat-arsenal-4-2-champions-league",
+  "title": "Real Madrid beat Arsenal 4-2 at the Emirates, scoring four in the first half",
+  "dek": "Arsenal's unbeaten run in the Champions League ended on Wednesday night. Posts and reports give different lengths for the run.",
+  "desks": [
+    "sports"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-09T21:56:50Z",
+  "updated_at": "2026-12-10T11:40:00Z",
+  "what": [
+    "On Wednesday 9 December Real Madrid won 4-2 at Arsenal's Emirates Stadium in the Champions League, according to Yahoo Sports. Kylian Mbappé scored twice, and Yan Diomande and Jude Bellingham once each. Martin Odegaard and Viktor Gyökeres scored for Arsenal. Yahoo reports Real Madrid scored four goals in the first half, the first time Arsenal had conceded that many in a first half at home in 63 years.",
+    "Yahoo reports the defeat ended Arsenal's 20-match unbeaten run in the Champions League and was their sixth match without a win in all competitions. The fan account theMadridZone posted that Madrid had ended a \"22-game unbeaten streak at the Emirates.\" I could not match that figure to a report. The two counts may measure different runs.",
+    "I did not confirm the minutes of the goals: the sources I saw differ on them."
+  ],
+  "why": "Two of Europe's biggest clubs met and the match was decided early. Fan accounts posted the result within minutes of the final whistle.",
+  "posts": [
+    {
+      "id": "2130783757653426263",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Yahoo Sports: Arsenal 2-4 Real Madrid, defensive nightmare extends Gunners' winless run",
+      "url": "https://sports.yahoo.com/soccer/articles/arsenal-2-4-real-madrid-224500456.html"
+    }
+  ]
+}

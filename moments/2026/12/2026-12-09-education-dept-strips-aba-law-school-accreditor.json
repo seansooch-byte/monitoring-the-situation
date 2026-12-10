@@ -1,0 +1,40 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-09-education-dept-strips-aba-law-school-accreditor",
+  "title": "Education Department ends the American Bar Association's role as law school accreditor",
+  "dek": "An ABA-accredited degree is required to sit for the bar exam in most states. The department says the ABA failed to follow federal rules, and the ABA says it will appeal.",
+  "desks": [
+    "politics"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-10T01:00:07Z",
+  "updated_at": "2026-12-10T11:40:00Z",
+  "what": [
+    "On Wednesday 9 December the U.S. Department of Education ended the American Bar Association's 74-year role as the federally recognized accreditor of law schools, effective immediately, according to NBC News and CNBC. Both quote Under Secretary Nicholas Kent, who cited \"documented, longstanding failures to comply with federal laws and Department regulations.\" CNBC reports Kent said the ABA was too slow to repeal a diversity rule after the Supreme Court's 2023 decision on race-conscious admissions. NBC reports the ABA repealed that rule in September.",
+    "Carla Pratt, chair of the ABA's accreditation council, said the decision had \"no legal basis\" and that the council would appeal to Education Secretary Linda McMahon. CNBC reports that President Trump signed an executive order in April 2025 telling McMahon to assess whether to end the ABA's status, and that the order called its diversity requirements unlawful.",
+    "Law schools lose their dedicated federal accreditor. Both outlets report that a handful of independent schools that depend only on the ABA have 18 months to find another approved accreditor. CNBC reports an ABA-accredited degree is required to sit for the bar exam in most states, and that five Republican-led states, including Texas and Florida, have already reduced their reliance on ABA standards. NBC quotes Berkeley Law dean Erwin Chemerinsky warning of \"chaos in terms of bar admissions and standards for law schools.\"",
+    "I could not confirm from a primary document what the appeal does to the decision's effect."
+  ],
+  "why": "CNBC calls it an escalation in a running fight between the administration and the ABA, which includes Justice Department limits on the ABA's part in judicial vetting. The news broke late in the evening and large news accounts carried it first.",
+  "next": "Whether the ABA's appeal to the Education Secretary changes anything, and which accreditor the independent law schools turn to.",
+  "posts": [
+    {
+      "id": "2130829880774324681",
+      "role": "origin"
+    },
+    {
+      "id": "2130876364995912064",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NBC News: Trump administration revokes American Bar Association's role accrediting law schools",
+      "url": "https://www.nbcnews.com/politics/trump-administration/education-department-american-bar-association-law-school-accreditor-rcna613837"
+    },
+    {
+      "label": "CNBC: Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
+      "url": "https://www.cnbc.com/2026/12/10/trump-american-bar-association-accrediting-law-schools.html"
+    }
+  ]
+}

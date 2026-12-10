@@ -1,0 +1,31 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-09-study-180000-hiv-deaths-usaid-cuts",
+  "title": "A study estimates 180,000 extra HIV deaths in 50 countries after US aid cuts",
+  "dek": "The figure is a model estimate. A separate part of the work counts real deaths in Zambia. The paper has not been through peer review.",
+  "desks": [
+    "medicine"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-09T15:44:46Z",
+  "updated_at": "2026-12-10T11:40:00Z",
+  "what": [
+    "Researchers released work on what happened to HIV care after the U.S. aid freeze of January 2025, NPR reported on 8 and 9 December. Brooke Nichols of Boston University and the Impact Counter model estimate about 180,000 additional deaths in more than 50 countries in the first year, according to the NPR report as carried by OPB. Nichols is quoted saying her estimates \"would be on the low side.\"",
+    "OPB reports a second part uses real data from Zambia. Deaths among people on USAID-supported HIV treatment rose 26% in a year, with 625 documented deaths by April 2026, and HIV tests fell by 173,000 in the first three months. It says the work compared provinces served by the CDC with those served by USAID. It reports the paper is led by Dean Karlan, a former USAID chief economist, and is published through the National Bureau of Economic Research before peer review.",
+    "OPB reports the State Department responded that the study is unpublished and pointed to continued U.S. global health aid. On Wednesday 9 December Hillary Clinton posted that the study estimates 180,000 people died \"because of Trump and Musk's cuts.\" The 180,000 comes from a model, not a count. I did not open the paper itself."
+  ],
+  "why": "NPR calls it the first study to use real death data and not projections, and it landed in a long dispute over the effects of dismantling USAID.",
+  "next": "Peer review of the paper, and whether other datasets match the Zambia result.",
+  "posts": [
+    {
+      "id": "2130690125164405026",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "OPB (NPR): It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "url": "https://www.opb.org/article/2026/12/08/hiv-deaths-rose-by-26percent-in-zambia-after-usaid-cuts/"
+    }
+  ]
+}
