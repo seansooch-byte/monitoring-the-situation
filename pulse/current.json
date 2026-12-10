@@ -1,24 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T08:24:00Z",
-  "capture": "2026-12-10T0808Z",
+  "updated_at": "2026-12-10T09:15:00Z",
+  "capture": "2026-12-10T0907Z",
   "items": [
-    {
-      "id": "2130401180509507805",
-      "desk": "music",
-      "line": "Pop Crave quotes the singer Bad Bunny speaking to TIME about the White House using his song \"La MuDANZA\" in a TikTok celebrating ICE. He says the US government has been turned into a comedy show. I did not check the quote against TIME.",
-      "also": []
-    },
     {
       "id": "2130435008422699242",
       "desk": "business",
       "line": "Polymarket says GameStop has revealed that it sold its entire Bitcoin treasury before the latest crypto market collapse, for nearly $329 million. The post gives no source in its text. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2130410365003465100",
-      "desk": "politics",
-      "line": "Burgess Everett, a reporter, posts a line from Senator Amy Klobuchar's farewell speech in which she recalls her first Senate Democratic lunch and a mix-up over salad dressing.",
       "also": []
     },
     {
@@ -41,11 +29,6 @@
       "id": "2130415726422802618",
       "desk": "science",
       "line": "NASA says the first images from its Roman telescope are now available as phone backgrounds, and links to the download."
-    },
-    {
-      "id": "2130399609948098676",
-      "desk": "gaming",
-      "line": "Dexerto reports that Rockstar says it deliberately left \"6-7\" and other memes out of GTA 6, and names Rob Nelson as saying the team wanted to avoid short-lived trends. Not checked here."
     },
     {
       "id": "2130439781788135825",
@@ -241,6 +224,12 @@
       "id": "2130916077756457356",
       "desk": "business",
       "line": "SpaceX says it builds the world's largest supercomputers and is sharing its commitments to every community where it builds supercomputer campuses. The details are in a linked page, which I did not open.",
+      "also": []
+    },
+    {
+      "id": "2130780431729717529",
+      "desk": "politics",
+      "line": "Pop Base says that online creators including Druski, Rhett & Link and Dhar Mann signed an open letter urging Congress to include online productions in a proposed federal film and TV production tax credit. It quotes the letter on the YouTube creator economy; those figures are the letter's and are not checked here.",
       "also": []
     }
   ]

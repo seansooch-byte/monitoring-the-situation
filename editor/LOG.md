@@ -11545,3 +11545,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained three ids and lost one; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T09:20Z
+- Captures read: 0907Z. Last read: 0907Z.
+- X's check: 0907Z 17 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 40 items listed, 33 shown (1 new, 3 dropped; the build holds 6 off the front page under the one-place rule: discussingfilm, skynews, nba, variety, foxnews, reuters). Added: Pop Base on the creators' open letter on a film and TV tax credit (politics). Dropped as past 36 hours: Pop Crave on Bad Bunny, Dexerto on GTA 6 memes, Burgess Everett on Klobuchar.
+- Added: none. Updated: none (pulse pass).
+- Left out: Andrew Tate CNN post (same story as the Sky News item on the pulse); Fabrizio Romano's three new posts (his Eriksen item holds the account's place); IGN, billboard and DiscussingFilm posts (too small); Fauci joke and NoContextHumans game clip (no media description, point unclear); IShowSpeed robot (small). For the next story pass: Tate new counts (CPS); Israel artillery on the Syrian border and the Eisenkot confidence vote.
+- Requests: none filed or removed; watch list gained one id and lost three; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
