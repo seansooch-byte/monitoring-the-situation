@@ -11605,3 +11605,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained seven ids; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Two scratch files (editor/.pulse-edit.tmp.mjs, editor/.watch-edit.tmp.mjs) could not be deleted here and are left uncommitted.
+
+## 2026-12-10T15:25Z
+- Captures read: 1508Z. Last read: 1508Z.
+- X's check: 1508Z 76 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1401Z mismatch (2130950660921143733, JYPETWICE) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 44 items listed, 39 shown (1 new, 2 dropped; the build holds 5 off the front page under the one-place rule). Added: PollTracker2024 on the House vote that killed the Trump impeachment resolution (politics), with Rep. Pettersen's quote post in also. Dropped: IGN on the Microsoft trailer leak and theMadridZone on Real Madrid (smallest). None past 36 hours; the aespa/RIIZE post is the oldest at about 33 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: Conner Brown on a KYC bill for open-weights models (small account, claim unchecked; for the next story pass); CBS on the House stock-ban bill (small); the moviesonTuesday quote (private individual, not attached).
+- Requests: none filed or removed; watch list gained two ids; plan rebuilt for 16Z.
+- Shipped: yes, commit c0fb04f8, live audit clean (477 files match).
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
