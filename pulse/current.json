@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T14:35:00Z",
-  "capture": "2026-12-10T1401Z",
+  "updated_at": "2026-12-10T15:18:00Z",
+  "capture": "2026-12-10T1508Z",
   "items": [
     {
       "id": "2130741504897601859",
@@ -77,12 +77,6 @@
       "id": "2130706207174455341",
       "desk": "sports",
       "line": "The NBA account posts that Jalen Brunson of the New York Knicks is TIME magazine's 2026 Athlete of the Year.",
-      "also": []
-    },
-    {
-      "id": "2130783757653426263",
-      "desk": "sports",
-      "line": "The account theMadridZone says Real Madrid have ended Arsenal's 22-game unbeaten streak at the Emirates. The post gives no score or competition.",
       "also": []
     },
     {
@@ -175,11 +169,6 @@
       "line": "Dexerto says Roblox is facing backlash over an AI tool that lets players create whole games from text prompts. It says more than 300,000 games have been published with the tool, which is rolling out in the US before a global launch in 2027. Not checked here."
     },
     {
-      "id": "2130967157441769839",
-      "desk": "gaming",
-      "line": "IGN says Microsoft has reportedly leaked a trailer and screenshots of a Star Wars: Knights of the Old Republic remake, and that it was probably set for a reveal at The Game Awards 2026 on Thursday night. Not checked here."
-    },
-    {
       "id": "2130946559743267157",
       "desk": "tech",
       "line": "The streamer IShowSpeed posts, through a fan-style news account, that a robot in China copied his movements from a motion-capture suit and did the same backflip. The post shows a photo; I could not see the robot move, and the claim is not checked here."
@@ -266,6 +255,14 @@
       "desk": "disaster",
       "line": "Reuters reports that a storm killed at least 12 people in Paraguay and knocked out power across the country. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2130794031386882380",
+      "desk": "politics",
+      "line": "The aggregator PollTracker2024 says the US House killed a resolution that would have impeached President Trump, 242-149-44. Rep. Brittany Pettersen says in a quoting post that she voted to advance impeachment over the war in Iran. Not checked here.",
+      "also": [
+        "2130794922110329149"
+      ]
     }
   ]
 }
