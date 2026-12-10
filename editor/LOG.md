@@ -11675,3 +11675,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-10-01 (Knesset reactions), r-2026-12-10-02 (Michigan and college sports reactions); watch list gained 8 ids; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T22:25Z
+- Captures read: 2208Z. Last read: 2208Z.
+- X's check: 2208Z 75 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 45 items listed, 39 shown (4 new, 4 dropped; the build holds 6 off the front page under the one-place rule). Added: Shams Charania on the NBA Las Vegas expansion bid (sports), Spectator Index on the minimum wage bill (politics), Polymarket on the juvenile sentencing order (politics), Variety on Don McLean (music; held off the front page, stands on the music desk). Dropped: Riyadh tower, Tommy Robinson, State Dept Venezuela flights, touringdata BTS (aged or small). None past 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: Stoolpresidente on Dickert (opinion, covered by the live story); Acyn clips of the Senate hearing (unchecked); Ackman on the Fed (no new fact). For the next story pass: the minimum wage bill and juvenile sentencing order need primary sources; Don McLean obituary.
+- Requests: none filed or removed; watch list gained 4 ids; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

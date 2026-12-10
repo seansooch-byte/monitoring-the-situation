@@ -1,18 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T21:30:00Z",
-  "capture": "2026-12-10T2105Z",
+  "updated_at": "2026-12-10T22:18:00Z",
+  "capture": "2026-12-10T2208Z",
   "items": [
-    {
-      "id": "2130610909043143161",
-      "desk": "world",
-      "line": "Al Jazeera English reports that Riyadh’s Kingdom Tower was damaged in an overnight missile attack by Yemen’s Houthis and that at least 13 people were injured. It says Saudi Arabia reports its air defences destroyed two ballistic missiles fired towards the capital. Not checked here."
-    },
-    {
-      "id": "2130641244460077207",
-      "desk": "justice",
-      "line": "Tommy Robinson says he has been told Sky News has been granted permission to live stream his sentencing on the 16th. The post gives no month and says nothing more about the case. Not checked here."
-    },
     {
       "id": "2130624361543459045",
       "desk": "world",
@@ -80,12 +70,6 @@
       "also": []
     },
     {
-      "id": "2130786919546081347",
-      "desk": "music",
-      "line": "The account touringdata says BTS is the first artist in history to gross over $700 million in ticket sales in a single year, based on box office reports, with 15 dates in 2026 still to be reported. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2130769873542205743",
       "desk": "ai",
       "line": "OpenAI says it has published a technical report on the energy, water and greenhouse gas emissions of a typical ChatGPT or Codex query, after many questions about it. I did not read the report.",
@@ -113,11 +97,6 @@
       "id": "2130946559743267157",
       "desk": "tech",
       "line": "The streamer IShowSpeed posts, through a fan-style news account, that a robot in China copied his movements from a motion-capture suit and did the same backflip. The post shows a photo; I could not see the robot move, and the claim is not checked here."
-    },
-    {
-      "id": "2130741084393550051",
-      "desk": "world",
-      "line": "The US State Department posts Secretary of State Marco Rubio saying that flights to Venezuela are fully booked because families are going home for Christmas for the first time in 12 years. These are his claims. Not checked here."
     },
     {
       "id": "2130785187923390976",
@@ -271,6 +250,30 @@
       "id": "2131087516212281553",
       "desk": "tech",
       "line": "Politics UK says the passports of Boris Johnson, Tony Blair, Prince Harry, Meghan and the UK's national security adviser were exposed by a security flaw in Nigeria's border control system. A researcher presented the wider findings on Thursday; see the story.",
+      "also": []
+    },
+    {
+      "id": "2131021243658744249",
+      "desk": "sports",
+      "line": "Shams Charania, an NBA reporter, says with Ramona Shelburne, citing sources, that the NBA expansion committee is recommending to owners the Las Vegas franchise bid from Nancy Walton Laurie and Bill Laurie, at $13 billion for the team and a new arena, and that approval is expected soon. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131107864718823596",
+      "desk": "politics",
+      "line": "The Spectator Index, an aggregator, says Democrats have introduced a bill in the House of Representatives to raise the federal minimum wage from $7.25 to $25 an hour. The post names no sponsor and no bill number. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131099126456627605",
+      "desk": "politics",
+      "line": "Polymarket, a prediction market, posts that President Trump has signed an executive order pushing to allow life sentences for juveniles convicted of violent crimes. The post gives no text of the order. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131137865455165504",
+      "desk": "music",
+      "line": "Variety reports that Don McLean, the singer and songwriter known for \"American Pie\" and \"Vincent\", has died at 81. The post gives no cause or date of death.",
       "also": []
     }
   ]
