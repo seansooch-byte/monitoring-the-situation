@@ -11515,3 +11515,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained four ids and lost four; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T06:12Z
+- Captures read: 0603Z. Last read: 0603Z.
+- X's check: 0603Z 21 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 43 items listed, 37 shown (0 new, 1 dropped; the build holds 6 off the front page under the one-place rule: discussingfilm, skynews, nba, variety, foxnews, reuters). Dropped as past 36 hours: PopBase on Vevo shutting down. Nothing in 0603Z beat what is on the page.
+- Added: none. Updated: none (pulse pass).
+- Left out: Neuralink participant story (names a private person); flagged private individuals. For the next story pass: Nipah deaths in southern India; Colombian president and the Nariño drone attack; Nvidia CFO interim CEO pay.
+- Requests: none filed or removed; watch list lost the dropped id; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
