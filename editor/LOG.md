@@ -11685,3 +11685,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 4 ids; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T23:45Z
+- Captures read: 2302Z. Last read: 2302Z.
+- X's check: 2302Z 86 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 45 items listed, 40 shown (1 new, 1 dropped; the build holds 5 off the front page under the one-place rule). Added: On3 on Michigan hiring Dickert (sports). Dropped: Sky News on Putin and Zaporizhzhia (past 36 hours). The oldest now is the Sonic trailer (leaves about 01:58Z).
+- Added: none. Updated: none (pulse pass).
+- Left out: Rakai crash posts (aggregator claim, unchecked); ICE on the Minnesota police chief case (names a private accused person); TMZ on D4vd (involves a minor); Rufo on the Medicaid billing claim (private person accused); Schefter's second Dickert post (the account already holds Tyreek Hill); PopBase on Eisenkot (Nawfal and Disclose already carry it); MrBeast and hennethed (repeats). For the next story pass: the 17-state unemployment cyberattack claim, the minimum wage bill and juvenile sentencing order (primary sources), Rakai.
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
