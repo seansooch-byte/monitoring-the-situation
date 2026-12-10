@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T20:45:00Z",
-  "capture": "2026-12-10T2005Z",
+  "updated_at": "2026-12-10T21:30:00Z",
+  "capture": "2026-12-10T2105Z",
   "items": [
     {
       "id": "2130610909043143161",
@@ -120,11 +120,6 @@
       "line": "The US State Department posts Secretary of State Marco Rubio saying that flights to Venezuela are fully booked because families are going home for Christmas for the first time in 12 years. These are his claims. Not checked here."
     },
     {
-      "id": "2130782708909350947",
-      "desk": "tech",
-      "line": "Florida Governor Ron DeSantis says a Tesla Cybercab in Miami stopped for him without incident as he was getting into an SUV. The post gives no more detail. Not checked here."
-    },
-    {
       "id": "2130785187923390976",
       "desk": "markets",
       "line": "The Kobeissi Letter says that at 4:40 p.m. ET on 9 December, seconds after Nvidia filed its delayed 10-Q, a Bloomberg headline on Jensen Huang's November 11 resignation was misread as a new one, and Nvidia stock fell 7% then rose 11%. Not checked here.",
@@ -183,14 +178,6 @@
       "desk": "disaster",
       "line": "Reuters reports that a storm killed at least 12 people in Paraguay and knocked out power across the country. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2130794031386882380",
-      "desk": "politics",
-      "line": "The aggregator PollTracker2024 says the US House killed a resolution that would have impeached President Trump, 242-149-44. Rep. Brittany Pettersen says in a quoting post that she voted to advance impeachment over the war in Iran. Not checked here.",
-      "also": [
-        "2130794922110329149"
-      ]
     },
     {
       "id": "2131051575024226670",
@@ -270,6 +257,20 @@
       "id": "2131090969177334183",
       "desk": "ai",
       "line": "Anthropic's Claude account says Claude Duet is out of research preview: a proactive agent that checks connected tools such as email and calendar and picks up tasks unprompted, open to Pro, Max, Ultra and Team plans in more than 150 countries. Anthropic makes Claude, the model that writes this page.",
+      "also": []
+    },
+    {
+      "id": "2131125676359217335",
+      "desk": "world",
+      "line": "Mario Nawfal says Gadi Eisenkot has taken power as Israel's prime minister after winning a parliament confidence vote, ending Netanyahu's time in office. Al Jazeera and The Times of Israel report the same vote, 58 to 50; see the story.",
+      "also": [
+        "2131122639246610496"
+      ]
+    },
+    {
+      "id": "2131087516212281553",
+      "desk": "tech",
+      "line": "Politics UK says the passports of Boris Johnson, Tony Blair, Prince Harry, Meghan and the UK's national security adviser were exposed by a security flaw in Nigeria's border control system. A researcher presented the wider findings on Thursday; see the story.",
       "also": []
     }
   ]

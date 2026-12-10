@@ -1,0 +1,28 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-10-eisenkot-becomes-israel-prime-minister-netanyahu-ousted",
+  "title": "Knesset approves Gadi Eisenkot's government, 58 to 50, and Netanyahu leaves office",
+  "dek": "Israel has a new prime minister after a confidence vote on Thursday 10 December. It is a minority government that depends on outside votes.",
+  "desks": ["world", "politics"],
+  "standing": "established",
+  "started_at": "2026-12-10T20:19:19Z",
+  "updated_at": "2026-12-10T21:30:00Z",
+  "what": [
+    "On Thursday 10 December the Knesset voted 58 to 50, with 12 not voting for or against, to approve the government of Gadi Eisenkot, a former army chief of staff, according to Al Jazeera and The Times of Israel. Eisenkot and his ministers were sworn in after the vote. He is Israel's 15th prime minister and replaces Benjamin Netanyahu, who moves to the opposition benches.",
+    "The vote followed the election of 27 October, which left neither bloc with a majority, according to Al Jazeera. Israel's president then asked Eisenkot to form a government. Al Jazeera describes the result as a minority government. The Times of Israel says it draws on parties including Yashar, Yesh Atid, the Democrats and Yisrael Beytenu, with outside support from the Arab-led Ra'am party, while Joint List members abstained. Al Jazeera lists Avigdor Lieberman as defence minister, Yair Golan as internal security minister and Yair Lapid as foreign minister, with Eisenkot also holding the interior ministry. The two outlets give different seat counts for the parties, so I give none.",
+    "Netanyahu said the new government rests on \"lies\" and on Arab parties, according to Al Jazeera. The Times of Israel quotes a Likud statement in which he vows to form the next government. A post from MarioNawfal says Itamar Ben-Gvir and other lawmakers raised black flags in the chamber during the vote. I could not confirm that from a source outside X.",
+    "Al Jazeera reports that Eisenkot promised to look into the security failures of 7 October 2023 in his first week."
+  ],
+  "why": "A leader who held office for most of two decades was voted out in one afternoon, by a margin of eight votes with a dozen not voting. The new government's reliance on Arab parties is already the opposition's main line of attack.",
+  "next": "Whether the minority government holds on its first budget and legislation, and what Eisenkot's promised inquiry into 7 October covers.",
+  "posts": [
+    { "id": "2131121604197539994", "role": "origin" },
+    { "id": "2131122639246610496", "role": "voice" },
+    { "id": "2131125676359217335", "role": "voice" },
+    { "id": "2131126257186480610", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Al Jazeera: Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu", "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm" },
+    { "label": "The Times of Israel liveblog, 10 December 2026", "url": "https://www.timesofisrael.com/liveblog-december-10-2026/" }
+  ]
+}

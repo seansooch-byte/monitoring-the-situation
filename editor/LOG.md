@@ -11665,3 +11665,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained three ids; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T21:40Z
+- Captures read: 2105Z. Last read: 2105Z.
+- X's check: 2105Z 100 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 45 items listed, 40 shown (2 new, 2 dropped; the build holds 5 off the front page under the one-place rule). Added: Mario Nawfal on Eisenkot (world), Politics UK on the passport exposure (tech). Dropped: PollTracker2024 (small), Ron DeSantis (small). None past 36 hours.
+- Added: 2026-12-10-eisenkot-becomes-israel-prime-minister-netanyahu-ousted (world), 2026-12-10-house-kills-college-sports-bill-rule (politics), 2026-12-10-michigan-finalizing-deal-jake-dickert (sports), 2026-12-10-border-system-flaws-expose-passport-data-six-countries (tech). Updated: none; the Riyadh and Nestle stories were checked and nothing had moved.
+- Left out: George R.R. Martin's wife's death (private person); hennethed and MrBeast (repeats, promotion); Trump on Warsh and the Fed (no new fact beyond the live Fed story); Qatar coach report and Platform One (still unchecked). The Knesset black flags rest on one X post; the story says so.
+- Requests: added r-2026-12-10-01 (Knesset reactions), r-2026-12-10-02 (Michigan and college sports reactions); watch list gained 8 ids; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

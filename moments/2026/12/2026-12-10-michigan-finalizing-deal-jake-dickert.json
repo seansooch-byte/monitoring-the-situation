@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-10-michigan-finalizing-deal-jake-dickert",
+  "title": "Michigan is finalizing a deal to hire Wake Forest's Jake Dickert as head coach",
+  "dek": "Four days after firing Kyle Whittingham, Michigan has reportedly picked its next football coach. He will first coach Wake Forest in the playoff.",
+  "desks": ["sports"],
+  "standing": "developing",
+  "started_at": "2026-12-10T20:08:53Z",
+  "updated_at": "2026-12-10T21:30:00Z",
+  "what": [
+    "On Thursday 10 December ESPN's Pete Thamel and Adam Schefter reported that Michigan is finalizing a deal to hire Jake Dickert, Wake Forest's head coach, according to ESPN. ESPN says Dickert went 21-5 over the last two seasons and won the ACC title this year, and that Wake Forest is the No. 4 seed in the College Football Playoff.",
+    "Schefter's later post says Dickert has told his team he is finalizing a deal with Michigan but will coach Wake Forest in the playoff. It says Michigan will not introduce him until Wake Forest's season ends. Michigan has not announced a hire. Michigan fired Kyle Whittingham on Sunday 6 December after one season.",
+    "Reports I opened differ on the terms of any Wake Forest counter offer, so I give no contract figures."
+  ],
+  "why": "Michigan would have its fourth head coach in five seasons, and the hire comes while the coach's current team is still playing for a title.",
+  "next": "A formal announcement from Michigan, which ESPN says will wait until Wake Forest's season ends.",
+  "posts": [
+    { "id": "2131118977623400738", "role": "origin" },
+    { "id": "2131133189758308570", "role": "official" }
+  ],
+  "sources": [
+    { "label": "ESPN: Sources: Michigan finalizing deal to make Wake Forest's Dickert next head coach", "url": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert" }
+  ]
+}

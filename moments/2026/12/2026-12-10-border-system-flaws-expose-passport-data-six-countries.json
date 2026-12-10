@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-10-border-system-flaws-expose-passport-data-six-countries",
+  "title": "Researcher says flaws in six countries' border systems exposed travellers' passport data",
+  "dek": "A security researcher says records of world figures sat open in systems run by Nigeria and five other governments. The flaws have been fixed, according to reports.",
+  "desks": ["tech", "world"],
+  "standing": "developing",
+  "started_at": "2026-12-10T18:03:52Z",
+  "updated_at": "2026-12-10T21:30:00Z",
+  "what": [
+    "On Thursday 10 December independent researcher Eaton Zveare presented findings at the Black Hat Europe conference in London, according to BusinessDay. He says immigration, passport and border systems in Nigeria, Ethiopia, Ghana, Fiji, Sri Lanka and Zambia exposed personal records of millions of travellers.",
+    "BusinessDay reports the exposed material included passport photos, biometric data, national identity numbers and addresses, and records of prominent people. For Nigeria it lists 3.3 million passport applications and 5 million airline passenger records. These are the researcher's figures as reported.",
+    "A post from Politics UK says the passports of Boris Johnson, Tony Blair, Prince Harry, Meghan and the UK's national security adviser were exposed through Nigeria's border control system. Other reports I found name the same people. I did not confirm the individual cases myself.",
+    "BusinessDay reports that all six countries fixed the flaws after private disclosure. It says Nigeria did not publicly notify those affected and its immigration service did not answer questions."
+  ],
+  "why": "Passports and visa files hold the details that identity fraud needs, and the researcher's list includes heads of state and royals, which made it spread as a headline.",
+  "next": "Whether the six governments tell the people whose records were exposed.",
+  "posts": [
+    { "id": "2131087516212281553", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "BusinessDay: Security flaws expose millions of travellers, world leaders, royals across six countries", "url": "https://businessday.ng/technology/article/security-flaws-expose-millions-of-travellers-world-leaders-royals-across-six-countries/" }
+  ]
+}

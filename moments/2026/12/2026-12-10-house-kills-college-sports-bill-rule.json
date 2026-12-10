@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-10-house-kills-college-sports-bill-rule",
+  "title": "House defeats the rule for the Protect College Sports Act, likely ending it this Congress",
+  "dek": "A bill Trump and the Senate backed failed on a procedural vote in the House. Colleges wanted it to set national rules for athlete pay and transfers.",
+  "desks": ["politics", "sports"],
+  "standing": "established",
+  "started_at": "2026-12-10T20:22:52Z",
+  "updated_at": "2026-12-10T21:30:00Z",
+  "what": [
+    "On Thursday 10 December the House voted down the rule that would have set the terms for debating the Protect College Sports Act, according to Roll Call and The Hill. Roll Call reports that 12 Republicans joined the Democrats against it. It says Rep. Chip Roy of Texas, who is retiring, objected that the rule allowed no amendments.",
+    "The bill, written by Sen. Ted Cruz and Sen. Maria Cantwell, would have set federal rules for name, image and likeness deals, revenue sharing and transfers, according to the reports I found. The Senate passed it in September. A post by Eric Daugh says the vote was held open for more than an hour and gives the Senate tally as 77 to 22. I did not confirm those two details outside X.",
+    "Roll Call reports that Trump had urged passage and that the bill expires with this Congress on 3 January. It says some Democrats have talked about a new version in the next Congress. Outlets give different House tallies, so I give none."
+  ],
+  "why": "College sports leaders have said they need Congress to settle who can pay athletes. A bill with the president and the Senate behind it still failed over how it reached the floor.",
+  "next": "Whether any version returns in the next Congress.",
+  "posts": [
+    { "id": "2131122499693973964", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Roll Call: Some Republicans join House Dems stopping college sports bill at goal line", "url": "https://rollcall.com/2026/12/10/some-republicans-join-house-dems-stopping-college-sports-bill-at-goal-line" },
+    { "label": "The Hill: Protect College Sports Act dies in House despite Senate support", "url": "https://thehill.com/policy/sports-gaming/6270216-house-blocks-protect-college-sports-act/" }
+  ]
+}
