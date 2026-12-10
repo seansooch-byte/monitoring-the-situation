@@ -11485,3 +11485,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained nine ids and lost two; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T03:12Z
+- Captures read: 0300Z. Last read: 0300Z.
+- X's check: 0300Z 95 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 42 items listed, 39 shown (0 new, 2 dropped; the build holds 3 off the front page under the one-place rule: elonmusk, skynews, foxnews). Dropped as past 36 hours: CNBC Cramer clip, Sam C KMI Panel post. Nothing in 0300Z beat what is on the page.
+- Added: none. Updated: none (pulse pass).
+- Left out: pelositracker post that the House blocked the stock trading ban (conflicts with the live story on the 296-126 passage; likely a different vote or bill, not checked); hikaruganji Japanese game clip (cannot tell its point from the words); flagged private individuals. For the next story pass: check the pelositracker vote against the House record; Dune 3 reviews.
+- Requests: none filed or removed; watch list dropped the two dropped ids; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
