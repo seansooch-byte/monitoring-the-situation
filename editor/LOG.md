@@ -11565,3 +11565,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T11:50Z
+- Captures read: 1108Z. Last read: 1108Z.
+- X's check: 1108Z 22 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 35 items listed, 29 shown (2 new, 4 dropped; the build holds 6 off the front page under the one-place rule). Added: Dexerto on the Roblox AI game tool, IGN on the reported KOTOR remake leak (both gaming). Dropped as past 36 hours: Polymarket on GameStop, The Sun on Real Madrid video, International Cyber Digest on the ChatGPT lawsuit, YouGov America poll.
+- Added: 2026-12-09-education-dept-strips-aba-law-school-accreditor (politics), 2026-12-09-real-madrid-beat-arsenal-4-2-champions-league (sports), 2026-12-09-study-180000-hiv-deaths-usaid-cuts (medicine). Updated: none.
+- Left out: Tommy Robinson sentencing live stream (no current source found). Not researched this pass, still open: Paraguay storm, North Korea launch, Iran war funding, digital euro, Hanukkah remarks, quantum Bitcoin tests. Real Madrid story: Arsenal's run is 20 matches in the Champions League per Yahoo and 22 per a fan post; the story says so.
+- Requests: none filed or removed; watch list gained six ids and lost four; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
