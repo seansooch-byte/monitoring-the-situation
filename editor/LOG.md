@@ -11465,3 +11465,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the new id; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T01:25Z
+- Captures read: 0102Z. Last read: 0102Z.
+- X's check: 0102Z 104 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 45 items listed, 42 shown (0 new, 1 dropped; the build holds 3 off the front page under the one-place rule: elonmusk, skynews, foxnews). Ocasio-Cortez Senate post dropped as past 36 hours. Nothing new in 0102Z beat what is on the page; entertainment is already full.
+- Added: none. Updated: none (pulse pass).
+- Left out: Galatasaray manager post (cannot tell from the post what happened); Collin Rugg and ardenmoz posts (private individuals, flagged). For the next story pass: Sonic 4 trailer; Tate charges follow-up.
+- Requests: none filed or removed; watch list dropped the dropped id; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
