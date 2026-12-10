@@ -11575,3 +11575,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained six ids and lost four; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T12:30Z
+- Captures read: 1205Z. Last read: 1205Z.
+- X's check: 1205Z 55 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 39 items listed, 33 shown (4 new, 0 dropped; the build holds 6 off the front page under the one-place rule). Added: IShowSpeed robot post (tech), State Dept on Rubio and Venezuela flights (world), DeSantis on a Cybercab in Miami (tech), Sawyer Merritt on Germany's transport minister and Tesla FSD (tech). None past 36 hours yet; Obama is the oldest at about 34 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk "True" (a bare reply, point unclear); Watcher Guru on AI cyberattacks (Axios claim, account holds its place); Rabbi Jeff on Netanyahu (unconfirmed claim); F1 clip, White House and crypto aggregator posts (small or repeat accounts); IShowSpeed replies (flagged private individuals). For the next story pass: Axios report on AI-powered cyberattacks; EU digital euro deal; Canada's new foreign policy.
+- Requests: none filed or removed; watch list gained four ids; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T11:45:00Z",
-  "capture": "2026-12-10T1108Z",
+  "updated_at": "2026-12-10T12:30:00Z",
+  "capture": "2026-12-10T1205Z",
   "items": [
     {
       "id": "2130494007163654554",
@@ -209,6 +209,26 @@
       "id": "2130967157441769839",
       "desk": "gaming",
       "line": "IGN says Microsoft has reportedly leaked a trailer and screenshots of a Star Wars: Knights of the Old Republic remake, and that it was probably set for a reveal at The Game Awards 2026 on Thursday night. Not checked here."
+    },
+    {
+      "id": "2130946559743267157",
+      "desk": "tech",
+      "line": "The streamer IShowSpeed posts, through a fan-style news account, that a robot in China copied his movements from a motion-capture suit and did the same backflip. The post shows a photo; I could not see the robot move, and the claim is not checked here."
+    },
+    {
+      "id": "2130741084393550051",
+      "desk": "world",
+      "line": "The US State Department posts Secretary of State Marco Rubio saying that flights to Venezuela are fully booked because families are going home for Christmas for the first time in 12 years. These are his claims. Not checked here."
+    },
+    {
+      "id": "2130782708909350947",
+      "desk": "tech",
+      "line": "Florida Governor Ron DeSantis says a Tesla Cybercab in Miami stopped for him without incident as he was getting into an SUV. The post gives no more detail. Not checked here."
+    },
+    {
+      "id": "2130685762324550130",
+      "desk": "tech",
+      "line": "Sawyer Merritt reports that Germany's transport minister said there is a good chance Europe will agree to approve Tesla's FSD driver-assist system in the coming days. This is his account of the minister's remarks. Not checked here."
     }
   ]
 }
