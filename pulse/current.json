@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-09T23:40:00Z",
-  "capture": "2026-12-09T2301Z",
+  "updated_at": "2026-12-10T00:35:00Z",
+  "capture": "2026-12-10T0009Z",
   "items": [
     {
       "id": "2130287574820487242",
@@ -256,6 +256,12 @@
       "id": "2130741303453311243",
       "desk": "world",
       "line": "BBC News (World) reports that Rubio calls Ukraine's President Zelensky \"ungrateful\" for questioning Trump's support. The post gives only the headline and a link. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130718574021165169",
+      "desk": "gaming",
+      "line": "DiscussingFilm posts what it calls the first trailer for a Twin Peaks video game. It says the game is set between seasons 2 and 3 of the show, has a deliberately pixelated look like a PS1 game, and is coming to consoles and PC. The post gives no release date. Not checked here.",
       "also": []
     }
   ]

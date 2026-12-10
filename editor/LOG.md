@@ -11455,3 +11455,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list swapped the two dropped ids for the two new ones; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T00:40Z
+- Captures read: 0009Z. Last read: 0009Z.
+- X's check: 0009Z 57 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 43 items listed, 43 shown (1 new, 0 dropped; the build holds 3 off the front page under the one-place rule: elonmusk, skynews, foxnews). Added: the Twin Peaks game trailer (DiscussingFilm, gaming; marked not checked). Nothing is past 36 hours yet; the Ocasio-Cortez post (35.3h) and the entertainment items at 34h or more drop at the next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: Neuralink participant post (a patient named by first name; rule on identifying patients); Pentagon sailors post (aggregator, unconfirmed here); Breaking911 Tate charge (Sky News already on the pulse); Spaceballs trailer (entertainment already full). For the next story pass: Pentagon report on sailor deaths; Twin Peaks game.
+- Requests: none filed or removed; watch list gained the new id; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
