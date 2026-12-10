@@ -11645,3 +11645,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained two ids; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T19:40Z
+- Captures read: 1904Z. Last read: 1904Z.
+- X's check: 1904Z 78 confirmed, 1 missing, 0 mismatched, 1 withheld. Missing: 2131100579925529037 (DiscussingFilm, Wildwood director clip); withheld: 2131063963341185170 (TMZ, bodycam footage). Neither is on the pulse. The 1401Z mismatch (2130950660921143733, JYPETWICE) stands as the grabber's record.
+- Pulse: 45 items listed, no change (0 new, 0 dropped). None past 36 hours; no new confirmed post is larger than the smallest item, or it comes from an account that already holds a place (Fabrizio Romano on Qatar's coach).
+- Added: none. Updated: none (pulse pass).
+- Left out: shitpost_2077 image (bare link, point unclear); Netflix clip from The Body set (promotion); Kagiso Lerutla statement (allegations against a named person, not checked); Trump on the Kurds (clashreport, small). For the next story pass: the Qatar coach report.
+- Requests: none filed or removed; watch list already holds the pulse ids; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
