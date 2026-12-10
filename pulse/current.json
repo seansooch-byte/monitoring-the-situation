@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T03:10:00Z",
-  "capture": "2026-12-10T0300Z",
+  "updated_at": "2026-12-10T04:15:00Z",
+  "capture": "2026-12-10T0406Z",
   "items": [
-    {
-      "id": "2130332004432707969",
-      "desk": "entertainment",
-      "line": "The account Wizarding World Direct posts a 174-second video it calls the new trailer for HBO's Harry Potter series, and says the first two episodes premiere on 25 December on HBO and HBO Max.",
-      "also": []
-    },
     {
       "id": "2130382357756879040",
       "desk": "politics",
@@ -34,28 +28,9 @@
       "also": []
     },
     {
-      "id": "2130332001689292905",
-      "desk": "ai",
-      "line": "Elon Musk says he met Obama in 2015 to ask for a safety regulatory agency for AI, like those for other matters of public safety. He is quoting Ezra Klein, who says Obama recalls that meeting in a podcast episode due out the next day. Neither claim is checked here.",
-      "also": [
-        "2130317957096149020"
-      ]
-    },
-    {
-      "id": "2130320260343411166",
-      "desk": "markets",
-      "line": "S&P Global announces its first index launch with Kalshi, the S&P Kalshi Basketball Indices. It says they are based on Kalshi markets and track how each of the 30 pro basketball teams' projected season performance changes."
-    },
-    {
       "id": "2130347348953845824",
       "desk": "ai",
       "line": "Google DeepMind announces Nano Banana 3, which it calls its most precise image model yet, built for step-by-step editing. It says the model can isolate objects, split scenes into layers and make transparent backgrounds."
-    },
-    {
-      "id": "2130331769472008558",
-      "desk": "entertainment",
-      "line": "The Hollywood Reporter reports that Frank Miller, the comic book creator behind \"Batman: The Dark Knight Returns\", \"Sin City\" and \"300\", has died at 69. The post links the full report. Not checked here.",
-      "also": []
     },
     {
       "id": "2130435008422699242",
@@ -86,11 +61,6 @@
       "line": "Former President Barack Obama posts two images and says these are the songs he had on repeat this year, and asks people to send him their favorites."
     },
     {
-      "id": "2130330601438015791",
-      "desk": "offbeat",
-      "line": "A post in Portuguese from the account itimaliasof, with two photos. It says a man has a hamburger tattooed on his arm."
-    },
-    {
       "id": "2130346683019993586",
       "desk": "gaming",
       "line": "The official Star Wars account posts a 46-second video with the line \"Gathering to a galaxy far, far away...\" and the tag #MTGxStarWars, a Magic: The Gathering and Star Wars crossover."
@@ -100,11 +70,6 @@
       "desk": "business",
       "line": "PopBase says the music video service Vevo is shutting down after 17 years, and that artists’ videos will stay on their YouTube pages. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2130333190682227171",
-      "desk": "tech",
-      "line": "Elon Musk says the Tesla Christmas Special software release \"is a lot of fun\". The post gives no detail."
     },
     {
       "id": "2130416016320606258",
@@ -121,12 +86,6 @@
       "id": "2130415726422802618",
       "desk": "science",
       "line": "NASA says the first images from its Roman telescope are now available as phone backgrounds, and links to the download."
-    },
-    {
-      "id": "2130335111786930595",
-      "desk": "science",
-      "line": "The account X Freeze says China added 110.3 GW of solar capacity to the United States' 22.2 GW in the first nine months of 2026, and that China's own installations fell about 54% from last year. The post names no source. Not checked here.",
-      "also": []
     },
     {
       "id": "2130399609948098676",
@@ -241,6 +200,60 @@
       "id": "2130509222907461688",
       "desk": "sports",
       "line": "The NBA account posts a clip captioned \"Wemby relentless in the paint\" and says he battles for a two-hand slam and scored 24 points in the first half of the semis. The post does not say which game.",
+      "also": []
+    },
+    {
+      "id": "2130706207174455341",
+      "desk": "sports",
+      "line": "The NBA account posts that Jalen Brunson of the New York Knicks is TIME magazine's 2026 Athlete of the Year.",
+      "also": []
+    },
+    {
+      "id": "2130783757653426263",
+      "desk": "sports",
+      "line": "The account theMadridZone says Real Madrid have ended Arsenal's 22-game unbeaten streak at the Emirates. The post gives no score or competition.",
+      "also": []
+    },
+    {
+      "id": "2130690125164405026",
+      "desk": "medicine",
+      "line": "Hillary Clinton says a new study estimates that 180,000 people died across 50 countries because of Trump and Musk's cuts to US-supported HIV programs, and links the study. The estimate is the study's and has not been checked here.",
+      "also": []
+    },
+    {
+      "id": "2130845179766821277",
+      "desk": "entertainment",
+      "line": "Variety posts an 86-second clip, written up as Nathan Fielder joking that Time magazine can \"take back\" his Entertainer of the Year title as he speaks with Jennifer Lawrence at the A Year in Time Gala in New York.",
+      "also": []
+    },
+    {
+      "id": "2130786919546081347",
+      "desk": "music",
+      "line": "The account touringdata says BTS is the first artist in history to gross over $700 million in ticket sales in a single year, based on box office reports, with 15 dates in 2026 still to be reported. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130710314962317382",
+      "desk": "offbeat",
+      "line": "The account Rainmaker1973 says footage \"reportedly\" from a Ukrainian thermal drone shows a large number of mice spreading across no-man's-land, and says similar reports date to World War I. The footage has not been verified here.",
+      "also": []
+    },
+    {
+      "id": "2130857546059596093",
+      "desk": "world",
+      "line": "Reuters posts the headline of its report on Saudis adjusting to life \"in the shadow of war\", quoting the phrase \"Loss of innocence\". The post gives no other detail.",
+      "also": []
+    },
+    {
+      "id": "2130862580415549499",
+      "desk": "world",
+      "line": "Reuters posts the headline of its report that Germany's political mainstream is preparing for life with the AfD. The post gives no other detail.",
+      "also": []
+    },
+    {
+      "id": "2130837817659998552",
+      "desk": "politics",
+      "line": "Benny Johnson says Obama made clear today that Democrats will end the Senate filibuster, and argues Republicans should have done so first. The post does not say what Obama said. Not checked here.",
       "also": []
     }
   ]

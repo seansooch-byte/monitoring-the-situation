@@ -11495,3 +11495,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list dropped the two dropped ids; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T04:17Z
+- Captures read: 0406Z. Last read: 0406Z.
+- X's check: 0406Z 45 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 44 items listed, 39 shown (9 new, 7 dropped; the build holds 5 off the front page under the one-place rule: skynews, nba, foxnews, variety, reuters). Added: Brunson TIME Athlete of the Year, Real Madrid v Arsenal, Clinton on the USAID HIV study, Fielder at the Time gala, BTS touring gross, Ukraine mice footage, two Reuters headlines, Benny Johnson on the filibuster. Dropped as past 36 hours: Wizarding World trailer, two Musk posts, S&P Kalshi, THR Frank Miller, itimaliasof tattoo, X Freeze solar.
+- Added: none. Updated: none (pulse pass).
+- Left out: MAGAVoice post on the House and Al Green's impeachment attempt (unchecked, and the pelositracker House-vote question is still open); Cameron Diaz clip; Fortnite launcher post; flagged private individuals; the Feb 2026 Trump "eight wars" clip (older than 36 hours). For the next story pass: Al Green impeachment vote; Clinton's USAID HIV study (find the study); Senate funding bill failure and the Fed hike; unemployment systems hack in 17 states.
+- Requests: none filed or removed; watch list gained nine ids and lost seven; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
