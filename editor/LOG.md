@@ -11535,3 +11535,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained one id and lost three (Cheung and Nadella posts kept, cited by stories started 8 December); plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T08:26Z
+- Captures read: 0808Z. Last read: 0808Z.
+- X's check: 0808Z 31 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 42 items listed, 34 shown (3 new, 1 dropped; the build holds 7 off the front page under the one-place rule: discussingfilm, skynews, nba, popcrave, variety, foxnews, reuters). Added: Pop Crave on the streamer Marlon and Calvin Klein (internet; stands on its desk, held off the front by the Bad Bunny item), Anthropic's Alignment Science post (ai; the line says Anthropic makes Claude), SpaceX's community commitments (business). Dropped as past 36 hours: Elon Musk on "universal epic income" (2130391088187982112).
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk "Compliment sandwich" (no media description, point unclear); AohadaPeach and _DavidGX_ posts (old_content, no news); DistributedInt1 (private_individual); Cointelegraph "Who is Satoshi Nakamoto?" (no desk, point unclear). For the next story pass: Paraguay storm; North Korea ballistic missile launch; Democrats and White House on Iran war funding; EU digital euro deal; Trump Hanukkah remarks; quantum-resistant Bitcoin tests (Ledger, Aptos).
+- Requests: none filed or removed; watch list gained three ids and lost one; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
