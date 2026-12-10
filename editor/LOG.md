@@ -11655,3 +11655,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list already holds the pulse ids; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T20:50Z
+- Captures read: 2005Z. Last read: 2005Z.
+- X's check: 2005Z 82 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1904Z missing (2131100579925529037) and withheld (2131063963341185170) and the 1401Z mismatch (2130950660921143733, JYPETWICE) stand as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 45 items listed, 40 shown (2 new, 2 dropped; the build holds 5 off the front page under the one-place rule). Added: Robotaxi account on $5 Cybercab rides in Miami with Musk's quote in also (tech); Claude Duet out of research preview (ai, Anthropic disclosure in the line). Dropped: Fox News on the Fed (markets still has Kobeissi), Alibaba Qwen (smallest on ai). None past 36 hours; the oldest (AJEnglish) leaves at about 22:26Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk "Wow" (point unclear); Michigan hire of Jake Dickert (small so far); Sen. Sanders on AI and unemployment systems, Spectator Index on Platform One, the Kash Patel honorary claim (unchecked, small). For the next story pass: the Platform One lockdown, the 17-state unemployment claim, Cybercab $5 pricing.
+- Requests: none filed or removed; watch list gained three ids; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
