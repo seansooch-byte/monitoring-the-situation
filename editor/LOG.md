@@ -11585,3 +11585,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained four ids; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T13:20Z
+- Captures read: 1306Z. Last read: 1306Z.
+- X's check: 1306Z 78 confirmed, 0 missing, 0 mismatched, 0 withheld. Same four story warnings stand (older stories).
+- Pulse: 43 items listed, 38 shown (5 new, 1 dropped; the build holds 5 off the front page under the one-place rule). Added: Kobeissi Letter on the Nvidia headline (markets), Schefter on Tyreek Hill (sports), Unusual Whales on the House Chinese-car bill (politics), Jacob Wass's AOC interview (politics), TIME naming Dario Amodei Person of the Year (ai, line carries the Anthropic note). Dropped: Fox on Mamdani (36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: Spider-Man man and influencer at Minnesota memorial (private people); Malik Beasley plea digest (mixed unchecked claims; for the next story pass); D4vd lawsuit post (concerns a minor victim); MrBeast promo (advertisement); Radio Genoa subway clip (private individuals); Speaker Johnson hot mic (phone number); Burry on Nvidia lending (point unclear). Science, disaster and defense desks had nothing large enough to show.
+- Requests: none filed or removed; watch list gained four ids; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

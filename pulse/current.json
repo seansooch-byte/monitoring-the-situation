@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T12:30:00Z",
-  "capture": "2026-12-10T1205Z",
+  "updated_at": "2026-12-10T13:16:00Z",
+  "capture": "2026-12-10T1306Z",
   "items": [
     {
       "id": "2130494007163654554",
@@ -43,12 +43,6 @@
       "also": [
         "2130471182780817503"
       ]
-    },
-    {
-      "id": "2130473708477153404",
-      "desk": "politics",
-      "line": "Fox News posts a 36-second video of New York City Mayor Zohran Mamdani leading a call-and-response at a \"Tax the Rich\" rally on the evening of Tuesday 8 December. The crowd finishes his line with \"Cut our costs.\"",
-      "also": []
     },
     {
       "id": "2130589524250022239",
@@ -229,6 +223,36 @@
       "id": "2130685762324550130",
       "desk": "tech",
       "line": "Sawyer Merritt reports that Germany's transport minister said there is a good chance Europe will agree to approve Tesla's FSD driver-assist system in the coming days. This is his account of the minister's remarks. Not checked here."
+    },
+    {
+      "id": "2130785187923390976",
+      "desk": "markets",
+      "line": "The Kobeissi Letter says that at 4:40 p.m. ET on 9 December, seconds after Nvidia filed its delayed 10-Q, a Bloomberg headline on Jensen Huang's November 11 resignation was misread as a new one, and Nvidia stock fell 7% then rose 11%. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130771797377429941",
+      "desk": "sports",
+      "line": "Adam Schefter says free-agent wide receiver Tyreek Hill is suspended for the rest of the 2026 NFL season, including the playoffs, for violating the league's Personal Conduct Policy. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130775540969930971",
+      "desk": "politics",
+      "line": "Unusual Whales says the House unanimously passed a bill to ban Chinese cars from the US until at least 2042, barring the import, sale and US manufacture of China-linked vehicles. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2130731813899526554",
+      "desk": "politics",
+      "line": "Jacob Wass posts a 454-second video and says AOC talks in it about what turns her off from running for president, having a family and her purpose in life. The post does not give her answers.",
+      "also": []
+    },
+    {
+      "id": "2131006656469475441",
+      "desk": "ai",
+      "line": "TIME says Dario Amodei, CEO of Anthropic, is its 2026 Person of the Year, and that it spoke with more than 40 people for the cover story. Anthropic makes Claude, the model that writes this page.",
+      "also": []
     }
   ]
 }
