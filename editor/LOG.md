@@ -11615,3 +11615,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained two ids; plan rebuilt for 16Z.
 - Shipped: yes, commit c0fb04f8, live audit clean (477 files match).
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T16:40Z
+- Captures read: 1603Z. Last read: 1603Z.
+- X's check: 1603Z 50 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1401Z mismatch (2130950660921143733, JYPETWICE) stands as the grabber's record.
+- Pulse: 45 items listed (6 new, 5 dropped). Added: Watcher Guru on Nestlé (business, replaces its Fed post), Rupar on Patel's "special agent" line (politics), Alibaba Qwen-SVG (ai), Keighley on Game Awards day (gaming), Al Jazeera on "Alfaaz" (music), TouchlineX on the Champions League format (sports). Dropped: Watcher Guru Fed post (duplicate of Fox), Pop Crave Marlon, Rainmaker mice, Pop Base creators letter, DiscussingFilm Dune score.
+- Added: 2026-12-10-dario-amodei-times-person-of-the-year (ai), 2026-12-10-nestle-investigates-emperador-ransom-claim (business). Updated: none.
+- Left out: Kobeissi Dow "-1,000" post (I found only reports that the Dow ended Wednesday flat, nothing for Thursday); Trump "special agent" as a story, Trump on the Epstein bill, Eisenkot as Israel's PM, Trump on US troops in Europe (no reporting found; for the next story pass); Althea Harris killing posts (private individuals); Megaspeed/Nvidia smuggling and the NSA encryption thread (not researched). Web search returned mostly older material for today's items.
+- Requests: none filed or removed; watch list gained eight ids; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

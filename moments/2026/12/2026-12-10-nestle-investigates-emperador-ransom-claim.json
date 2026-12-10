@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-10-nestle-investigates-emperador-ransom-claim",
+  "title": "Nestlé says it is investigating a possible cyberattack after a hacker group's $80 million demand",
+  "dek": "A viral post says Nestlé \"confirms it has been hacked\". The company's own statement says less.",
+  "desks": ["business", "tech"],
+  "standing": "developing",
+  "started_at": "2026-12-10T15:41:03Z",
+  "updated_at": "2026-12-10T16:30Z",
+  "what": [
+    "The story began on Monday 7 December, three days before the viral post. BNN Bloomberg reported that day that a hacker group calling itself Emperador had demanded $80 million in Bitcoin or Monero from Nestlé, with a 20-day countdown and a threat to publish stolen data around 26 December.",
+    "Nestlé's statement, as quoted by BNN Bloomberg, says it is \"currently investigating indications of a cybersecurity incident\" and that it has \"not identified any impact on our operations, which continue as normal.\" Decrypt quotes the company saying the investigation is ongoing and it cannot comment now. Decrypt and BNN Bloomberg both report that Nestlé has not confirmed the ransom demand, and Decrypt adds that it has not said whether it will negotiate.",
+    "Crypto outlets report that the group claims about 51 GB of data, including employee records. Those figures are the hackers' claims as relayed by outlets, and I could not verify them. BNN Bloomberg reports that the group released file samples and that experts said the attack remains to be confirmed. Decrypt says the same group was blamed for an attack last month on the Swiss cement maker Holcim.",
+    "The Watcher Guru post on 10 December says Nestlé \"confirms it has been hacked\" and that hackers demand $80,000,000 in crypto. The sources I found show Nestlé confirming an investigation into indications of an incident, not a confirmed breach. Watcher Guru is a news aggregator."
+  ],
+  "why": "Nestlé is among the largest food companies in the world, and a ransom demand with a public deadline gives the story a clock that crypto and tech accounts keep restating.",
+  "next": "The hackers' stated deadline is around 26 December. Whether Nestlé confirms a breach or says what was taken.",
+  "posts": [
+    { "id": "2131051575024226670", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "BNN Bloomberg: Nestlé probing possible cyberattack after hackers demand US$80M", "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/" },
+    { "label": "Decrypt: Nestlé probes breach as hackers demand $80 million in Bitcoin or Monero", "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero" }
+  ]
+}
