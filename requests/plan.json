@@ -1,18 +1,18 @@
 {
  "schema": "mts.plan/1",
- "written_at": "2026-12-10T06:08:58.756Z",
- "for_run": "2026-12-10T07Z",
+ "written_at": "2026-12-10T07:09:50.319Z",
+ "for_run": "2026-12-10T08Z",
  "band": "overnight",
  "mode": "normal",
  "day": {
   "date": "2026-12-10",
-  "reads_left_before": 761,
-  "hours_left": 17,
+  "reads_left_before": 743,
+  "hours_left": 16,
   "short": false,
   "rule": "the overnight band's cap"
  },
  "allowance": 20,
- "total_reads": 18,
+ "total_reads": 20,
  "over_budget": false,
  "items": [
   {
@@ -20,7 +20,6 @@
    "sweep": "watch",
    "reads": 4,
    "ids": [
-    "2130380794904317956",
     "2130494007163654554",
     "2130410365003465100",
     "2130367291191968139",
@@ -311,8 +310,6 @@
     "2129999793066029431",
     "2130382357756879040",
     "2130401180509507805",
-    "2130385483024982441",
-    "2130383427874488543",
     "2130317957096149020",
     "2129988082686476612",
     "2129984928138047499",
@@ -364,151 +361,158 @@
     "2130739275889287343",
     "2130769873542205743",
     "2130829880774324681",
+    "2130391088187982112",
     "2130591895919485197",
     "2130648932480888916",
     "2117641425068446084",
     "2130673703562436818",
     "2130501852181516794",
+    "2103556578632728920",
     "2130754566186782811",
-    "2130499487571521538",
-    "2130773691684520348",
-    "2130526396573237358",
     "2130629001127567740",
-    "2124957645131948424",
+    "2130499487571521538",
+    "2130526396573237358",
     "2130724264861221185",
     "2130551365068058979",
-    "2130771083825746122",
     "2130602610239390156",
-    "2130790827706519887",
-    "2130680098856579396",
     "2130712893511340284",
     "2026500843407618133",
-    "2130720229563289885",
     "2130801132989714759",
-    "2130796032032223433",
     "2130743636673306956",
     "2130649577841692844",
     "2085333697734000759",
     "2130513016479223823",
     "2130676447274500285",
-    "2130800256803914170",
-    "2130749686781026790",
-    "2130606052475588714",
-    "2130686328492671480",
-    "2130503403147329605",
     "2130816338935566818",
-    "2130760980971860149",
+    "2130749686781026790",
+    "2130503403147329605",
+    "2130686328492671480",
     "2130685795413447112",
-    "2130683763785179147",
     "2130681347903758789",
+    "2130683763785179147",
     "2130592705466228760",
-    "2130492706459959461",
-    "2130796676088754191",
     "2130694762537566435",
     "2130800075546743239",
     "2130666321478357258",
     "2130657740179505286",
+    "2130770274098532372",
     "2130788172745375860",
-    "2130581264738427052",
-    "2130739565870899380",
-    "2130783308745257228",
     "2130737261247676508",
+    "2130739565870899380",
+    "2130745297294745957",
+    "2130783308745257228",
     "2130667532394831934",
     "2130666274095349889",
-    "2130770274098532372",
     "2130775583407898690",
-    "2130825535249097159",
-    "2130745297294745957",
-    "2130797728225788304"
+    "2130820480374313377",
+    "2130672701039587781",
+    "2130684514439413925",
+    "2130873892138807361",
+    "2130536309647388761",
+    "2130691664465248265",
+    "2130657865903845659",
+    "2130737475513614618",
+    "2130848588523589804",
+    "2130848726084473269",
+    "2130770125968363853",
+    "2128998203760705959",
+    "2130877415132106830",
+    "2130656742946025700",
+    "2130758984810344929",
+    "2130742515749822529"
    ],
-   "why": "all 344 from watch.json, then posts under 6 h old, then posts gaining 2 percent; 1 flat posts outside watch.json wait for their sixth run"
+   "why": "all 342 from watch.json, then posts under 6 h old, then posts gaining 2 percent, then the rest of the last 24 h (a fourth hour); 16 flat posts outside watch.json wait for their sixth run"
   },
   {
    "n": 2,
    "sweep": "desk.politics",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-10T06:03:00Z"
+   "why": "due: every 1 h, last 2026-12-10T07:04:00Z"
   },
   {
    "n": 3,
    "sweep": "desk.entertainment",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-10T06:03:00Z"
+   "why": "due: every 1 h, last 2026-12-10T07:04:00Z"
   },
   {
    "n": 4,
    "sweep": "desk.sports",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-10T06:03:00Z"
+   "why": "due: every 1 h, last 2026-12-10T07:04:00Z"
   },
   {
    "n": 5,
    "sweep": "desk.internet",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-10T06:03:00Z"
+   "why": "due: every 1 h, last 2026-12-10T07:04:00Z"
   },
   {
    "n": 6,
-   "sweep": "volume.entertainment",
+   "sweep": "volume.politics",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 7,
-   "sweep": "volume.music",
+   "sweep": "volume.defense",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 8,
-   "sweep": "volume.gaming",
+   "sweep": "volume.internet",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 9,
-   "sweep": "volume.ideas",
+   "sweep": "volume.life",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 10,
-   "sweep": "volume.sports",
-   "reads": 1,
-   "why": "counts 4 h old"
-  },
-  {
-   "n": 11,
    "sweep": "trends.us",
    "reads": 1
   },
   {
-   "n": 12,
+   "n": 11,
    "sweep": "trends.ww",
    "reads": 1
   },
   {
+   "n": 12,
+   "sweep": "sensors.news",
+   "reads": 1
+  },
+  {
    "n": 13,
-   "sweep": "sensors.culture",
+   "sweep": "sensors.money",
    "reads": 1
   },
   {
    "n": 14,
-   "sweep": "sensors.sports",
+   "sweep": "sensors.science",
    "reads": 1
   },
   {
    "n": 15,
-   "sweep": "sensors.online",
-   "reads": 1
+   "sweep": "viral.global",
+   "reads": 3
   }
  ],
  "cut": [
   "screen",
+  "desk.ideas",
+  "desk.science",
+  "desk.business",
+  "desk.disaster",
+  "desk.defense",
   "desk.offbeat",
   "desk.gaming",
   "desk.music",
@@ -519,21 +523,15 @@
   "desk.justice",
   "desk.world",
   "rising.global",
-  "context.top",
-  "viral.global"
+  "context.top"
  ],
  "left_out": {
   "rereads": {
-   "slowed": 1,
-   "over_cap": 1336,
-   "unavailable": 2
+   "slowed": 16,
+   "over_cap": 1684,
+   "unavailable": 4
   },
   "desks_not_due": [
-   "defense",
-   "disaster",
-   "business",
-   "science",
-   "ideas",
    "life"
   ],
   "requests_waiting": 0,
@@ -541,9 +539,9 @@
  },
  "inputs": {
   "captures": 72,
-  "first": "2026-12-07T0702Z",
-  "last": "2026-12-10T0603Z",
-  "watch_ids": 344,
+  "first": "2026-12-07T0800Z",
+  "last": "2026-12-10T0704Z",
+  "watch_ids": 342,
   "open_requests": 0
  }
 }

@@ -11525,3 +11525,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list lost the dropped id; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-10T07:20Z
+- Captures read: 0704Z. Last read: 0704Z.
+- X's check: 0704Z 22 confirmed, 0 missing, 0 mismatched, 0 withheld. The 2205Z mismatch (2130679113895621014, hololive_En) stands as the grabber's record. Same four story warnings stand (older stories).
+- Pulse: 39 items listed, 33 shown (1 new, 5 dropped; the build holds 6 off the front page under the one-place rule: discussingfilm, skynews, nba, variety, foxnews, reuters). Added: Elon Musk on "universal epic income" (ai; the line says Grok is made by xAI). Dropped as at or near 36 hours: Satya Nadella, Anthropic, Steven Cheung, Annelle Sheline, Shams Charania. Nothing in 0704Z beat what is on the page.
+- Added: none. Updated: none (pulse pass).
+- Left out: Hikaru Japanese game video (no media description, point unclear); Cole Palmer hotel and Galatasaray manager posts (no source); flagged private individuals; MrBeast promotion; D4vd lawsuit and Dani Daniels posts (a dead minor's family; sexual and suicide detail). For the next story pass: Kash Patel's reported Moscow trip; Vevo shutting down; Musk on Grok and Optimus.
+- Requests: none filed or removed; watch list gained one id and lost three (Cheung and Nadella posts kept, cited by stories started 8 December); plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
