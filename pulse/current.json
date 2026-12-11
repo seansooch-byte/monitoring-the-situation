@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T10:40:00Z",
-  "capture": "2026-12-11T1001Z",
+  "updated_at": "2026-12-11T11:45:00Z",
+  "capture": "2026-12-11T1107Z",
   "items": [
     {
       "id": "2130845179766821277",
@@ -296,9 +296,15 @@
       "also": []
     },
     {
+      "id": "2131243243039756779",
+      "desk": "gaming",
+      "line": "The Game Awards account announces that Grand Theft Auto VI has won Game of the Year, the final award of the night. The awards were given on the evening of 10 December, US time.",
+      "also": []
+    },
+    {
       "id": "2131321084192399526",
       "desk": "offbeat",
-      "line": "Reuters reports that Punch, the baby snow monkey whose cuddling of a stuffed orangutan drew attention around the world, has died, according to the zoo near Tokyo where he lived. Not checked here.",
+      "line": "Reuters reports that Punch, the baby snow monkey whose cuddling of a stuffed orangutan drew attention around the world, has died, according to the zoo near Tokyo where he lived. Reuters, RTE and others carry the zoo's announcement.",
       "also": []
     }
   ]

@@ -1,0 +1,31 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-10-gta-6-wins-game-of-the-year-game-awards",
+  "title": "Grand Theft Auto VI wins Game of the Year and eight awards at The Game Awards",
+  "dek": "The game won more awards than any other in the show's history, a Variety post says. The same show carried a call to boycott Xbox from the maker of Big Walk.",
+  "desks": ["gaming"],
+  "standing": "established",
+  "started_at": "2026-12-11T00:31:01Z",
+  "updated_at": "2026-12-11T11:40:00Z",
+  "what": [
+    "The Game Awards 2026 were held on the evening of Thursday 10 December, US time. Video Games Chronicle reports that Grand Theft Auto VI won Game of the Year and seven other awards, eight in all. It lists game direction, narrative, score and music, audio design and action/adventure among them. The official Game Awards account posted that it won Game of the Year.",
+    "Video Games Chronicle lists the other nominees for Game of the Year as 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem and The Legend of Zelda: Ocarina of Time. A Variety post says GTA VI is now the most decorated game in the show's history, and that with two earlier wins for most anticipated game it has ten in total. The Legend of Zelda: Ocarina of Time won Best Art Direction, a post from DiscussingFilm says.",
+    "Manni L. Perez won Best Performance for playing Lucia in the game. Yahoo Tech's headline says her acceptance speech criticised the use of AI. A post from the account JakeSucky says the same.",
+    "Separately, Video Games Chronicle reports that a developer of Big Walk, which won awards, said in an acceptance speech: \"cancel your Game Pass subscription, boycott Xbox games.\" Tom Warren, a tech journalist, posts that the speaker was Jake Strasser, co-creator of Untitled Goose Game. Variety posts that Microsoft responded. I could not find the text of Microsoft's reply outside X, so what it said is not given here.",
+    "Reports on the awards disagree on small points, such as which awards Big Walk won. This story gives only what more than one outlet or the official account states."
+  ],
+  "why": "The show draws gamers, but the GTA VI sweep and the Xbox boycott call both spread to people who do not follow the desk.",
+  "next": "Microsoft's full reply to the boycott call is not on the record here.",
+  "posts": [
+    { "id": "2131184946706350384", "role": "origin" },
+    { "id": "2131243243039756779", "role": "official" },
+    { "id": "2131241290788397550", "role": "voice" },
+    { "id": "2131203454052045241", "role": "voice" },
+    { "id": "2131215861507895690", "role": "voice" },
+    { "id": "2131266074284863536", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Video Games Chronicle: The Game Awards 2026 complete list of winners", "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/" },
+    { "label": "Yahoo Tech: Manni L Perez rips AI use in viral Game Awards acceptance speech", "url": "https://tech.yahoo.com/gaming/articles/manni-l-perez-lucia-gta-040308701.html" }
+  ]
+}

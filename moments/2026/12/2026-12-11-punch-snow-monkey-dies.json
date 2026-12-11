@@ -1,0 +1,29 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-11-punch-snow-monkey-dies",
+  "title": "Punch, the baby monkey who clung to a stuffed orangutan, dies at one year old",
+  "dek": "The Japanese macaque became one of the most shared animals online this year. The zoo and the city's mayor announced his death on Friday, Japan time.",
+  "desks": ["offbeat"],
+  "standing": "established",
+  "started_at": "2026-12-11T09:31:59Z",
+  "updated_at": "2026-12-11T11:30:00Z",
+  "what": [
+    "On Friday 11 December, Ichikawa City Zoo, near Tokyo, announced that Punch, a one-year-old Japanese macaque, had died. RTE and others report that Ichikawa's mayor, Kou Tanaka, gave the news in a video message.",
+    "A Reuters report, carried by KFGO, says the cause was balantidiasis, an intestinal infection. RTE reports the mayor said Punch grew weak and lost his appetite from Wednesday, that a fecal test showed the infection and he was given medicine, and that staff tried cardiac massage and heart stimulants at the animal hospital. Reports say the exact cause is still being looked into.",
+    "Punch was born at the zoo in summer 2025. His mother left him as a newborn, and keepers gave him a stuffed orangutan from IKEA to hold. Videos of him with the toy spread around the world during 2026. RTE reports the toy was placed beside his body and the city plans a farewell gathering. No date has been given.",
+    "The Reuters post and a post from the account Mario Nawfal both say the zoo made the announcement. Posts from PopBase and Amazing Nature repeat the news."
+  ],
+  "why": "Punch was a shared story for most of a year, so the news reached people who never visit the offbeat desk. Many of the posts are tributes.",
+  "next": "The zoo's farewell gathering has no date yet, and the cause of death is still being looked into.",
+  "posts": [
+    { "id": "2131321084192399526", "role": "origin" },
+    { "id": "2131321089129390108", "role": "voice" },
+    { "id": "2131323665820373431", "role": "voice" },
+    { "id": "2131327646176776525", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Reuters via KFGO: Punch the monkey dies, Japan's Ichikawa zoo says", "url": "https://kfgo.com/2026/12/11/punch-the-monkey-dies-japans-ichikawa-zoo-says/" },
+    { "label": "RTE: Punch the monkey of viral internet fame dies in Japan", "url": "https://www.rte.ie/news/world/2026/1211/1602564-punch-monkey-japan/" },
+    { "label": "Taipei Times: Baby monkey Punch, global Internet sensation, dies in Japan", "url": "https://www.taipeitimes.com/News/world/archives/2026/12/11/2003869301" }
+  ]
+}

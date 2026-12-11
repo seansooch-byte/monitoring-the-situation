@@ -11804,3 +11804,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T11:55Z
+- Captures read: 1107Z. Last read: 1107Z.
+- X's check: 1107Z 23 confirmed, 0 missing, 1 mismatched (2131328136209895428, Wuthering_Waves, left out), 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 51 items listed, 44 shown (1 new, 0 dropped). Added: The Game Awards account on GTA VI winning Game of the Year (gaming). Punch line updated now that Reuters, RTE and others carry the zoo's announcement.
+- Added: 2026-12-11-punch-snow-monkey-dies (offbeat), 2026-12-10-gta-6-wins-game-of-the-year-game-awards (gaming). Updated: none; I did not re-check the older live stories this pass.
+- Left out: the 60 Minutes Amodei interview (Anthropic is involved; my search found only coverage of earlier interviews, nothing on this one); Ledger Taproot flaw, OpenAI China subsidiary, crime executive order, Thai Paragon report (not researched this pass); Kim Woo-bin BigHit building post (unchecked); the street-interview clip (private_individual flag). Microsoft's reply to the Big Walk boycott call: text not found outside X, so the Game Awards story says so.
+- Requests: none filed or removed; watch list gained 7 ids; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
