@@ -11784,3 +11784,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T09:15Z
+- Captures read: 0902Z. Last read: 0902Z.
+- X's check: 0902Z 24 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 53 items listed, 44 shown (1 new, 3 dropped; the build holds 9 off the front page under the one-place rule). Added: 60 Minutes on its Amodei interview preview (ai; Anthropic is involved, the line says so). Dropped at 36 hours: OpenAI (ai), Adam Schefter (sports), Unusual Whales (politics).
+- Added: none. Updated: none (pulse pass).
+- Left out: the 0902Z posts (all small, desks stocked); TMZ and NY Post on Dwyane Wade's son (a real person charged, nothing here to check it against); hennethed press-tour post (point unclear); Eric Daugherty on the crime executive order (politics stocked, unchecked); Elon Musk "$5" (quotes a post already on the pulse, point unclear). For the next story pass: the 60 Minutes Amodei interview (Anthropic involved); the crime executive order of 10 December.
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
