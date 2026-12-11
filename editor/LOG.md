@@ -11774,3 +11774,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T08:25Z
+- Captures read: 0805Z. Last read: 0805Z.
+- X's check: 0805Z 27 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 55 items listed, 45 shown (3 new, 1 dropped; the build holds 10 off the front page under the one-place rule). Added: Reuters on Paragon spyware and a Thai opposition leader (world), the White House account on Trump at the Congressional Ball (politics), Variety on Microsoft's reply to the Big Walk boycott call (gaming, second post from that account, so it stands on the gaming page only). Dropped: Happy Punch Dana White clip (36 hours at publish).
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk's three posts ("It's awesome", Miami, DoomerBench; each quotes a post not in the record, point unclear); Robotaxi "Welcome to Vice City" (account already on the pulse); visegrad24 NYC subway post (private_individual flag); AshCrypto 401(k) crypto rule claim (unchecked, advert-like); MISAMO fan clip and NBA dunk (small, desks stocked); Osint613 on Israel's new government (conflicts with the Eisenkot item already on the pulse). For the next story pass: who is Israel's prime minister and defense minister now (Osint613 says Liberman is defense minister, Mario Nawfal says Eisenkot is prime minister); the Thai Paragon report; the 401(k) final rule.
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

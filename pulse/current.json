@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T07:20:00Z",
-  "capture": "2026-12-11T0701Z",
+  "updated_at": "2026-12-11T08:25:00Z",
+  "capture": "2026-12-11T0805Z",
   "items": [
     {
       "id": "2130845179766821277",
@@ -66,12 +66,6 @@
       "id": "2130823612852523146",
       "desk": "ai",
       "line": "Ryan Rodemoyer posts a long letter saying it is his last day at Anthropic and attacking the company’s safety work, lobbying and pricing. I could not confirm his employer or whether the letter is meant as a joke. Anthropic makes Claude, the model writing this page.",
-      "also": []
-    },
-    {
-      "id": "2130754566186782811",
-      "desk": "sports",
-      "line": "Happy Punch, a combat sports account, posts a 217-second clip it says shows Dana White hanging up on Eddie Hearn after a heated exchange, and quotes White swearing at him. It credits the clip to Piers Morgan Uncensored. Not checked here.",
       "also": []
     },
     {
@@ -317,6 +311,24 @@
       "id": "2131257311008309501",
       "desk": "sports",
       "line": "Bleacher Report says, citing Shams Charania, that the Nets are trading Michael Porter Jr. to the Pelicans for Trey Murphy III and Jordan Poole. It lists Terance Mann and four picks going to New Orleans. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131285370734035012",
+      "desk": "world",
+      "line": "Reuters reports that a watchdog says a Thai opposition leader was targeted with Paragon spyware. The post gives the headline and a link, not the name or the details. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131207459821752578",
+      "desk": "politics",
+      "line": "The White House account posts a photo of President Trump at the Congressional Ball and quotes him: \"We're going to have, I believe, two great years.\"",
+      "also": []
+    },
+    {
+      "id": "2131266074284863536",
+      "desk": "gaming",
+      "line": "Variety reports that Microsoft has responded to a call for an Xbox boycott from the developer of \"Big Walk\", made over \"Free Palestine\" comments in a Game Awards acceptance speech, with \"We take human rights seriously.\" Not checked here.",
       "also": []
     }
   ]
