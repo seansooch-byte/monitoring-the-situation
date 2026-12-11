@@ -11734,3 +11734,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T04:40Z
+- Captures read: 0402Z. Last read: 0402Z.
+- X's check: 0402Z 129 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same story warnings stand (two stories cite withheld posts).
+- Pulse: 52 items listed, 47 shown (2 new, 2 dropped; the build holds 5 off the front page under the one-place rule). Added: Tom Warren on the Xbox boycott call at The Game Awards (gaming, unchecked, other posts name the speaker's game differently), FromSoftware on Armored Core Prisoner's Vigil (gaming, non-English). Dropped: Charlie INTEL GTA VI rumour (older, unchecked), Andrew Curran Model 7 claim (no source). Oldest item is near 35 hours (disclosetv).
+- Added: none. Updated: none (pulse pass).
+- Left out: AI Seinfeld video (cannot tell what it shows); Zaire Wade posts (accused private person); Massie pesticide post (account already on the pulse with a story-linked post); Eisenkot and Netanyahu repeats; Simpsons Hit & Run on Switch 2 (gaming stocked).
+- Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

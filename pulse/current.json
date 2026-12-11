@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T03:35:00Z",
-  "capture": "2026-12-11T0305Z",
+  "updated_at": "2026-12-11T04:40:00Z",
+  "capture": "2026-12-11T0402Z",
   "items": [
-    {
-      "id": "2130754331624575098",
-      "desk": "gaming",
-      "line": "Charlie INTEL, passing on a Kotaku report, says the online mode of Grand Theft Auto VI may not launch until summer 2027 or later, and that Rockstar is reportedly not rushing it. Not checked here.",
-      "also": []
-    },
     {
       "id": "2130741303453311243",
       "desk": "world",
@@ -259,12 +253,6 @@
       "also": []
     },
     {
-      "id": "2131153958601396278",
-      "desk": "ai",
-      "line": "Andrew Curran, an AI commentator, posts a photo and says Anthropic is already on Model 7 internally. He gives no source in the text. Anthropic makes Claude, the model writing this page. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131140044715119062",
       "desk": "justice",
       "line": "Benny Johnson says Dana Williamson, a former chief of staff to Gavin Newsom, has been sentenced to two years in federal prison. He says she pleaded guilty to bank and wire fraud conspiracy, a false tax return and lying to the FBI. Not checked here.",
@@ -311,6 +299,18 @@
       "id": "2131099219310313919",
       "desk": "defense",
       "line": "Sentinel Defender, an account that follows military news, says CNN reports, citing multiple U.S. officials, that the Air Force F-16 that crashed in Omani waters near the Strait of Hormuz last Friday was not fired upon. It says U.S. Central Command called the crash an \"incorrect targeting\" event. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131215861507895690",
+      "desk": "gaming",
+      "line": "Tom Warren, a tech journalist, says Jake Strasser, co-creator of Untitled Goose Game, called for a boycott of Xbox games and Game Pass at The Game Awards, days after pulling that game from Xbox in support of the BDS boycott. Other posts call the speaker a developer of Big Walk. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131228524359077930",
+      "desk": "gaming",
+      "line": "FromSoftware's Japanese-language account announces a new action game, Armored Core Prisoner's Vigil, due in 2027. The post is in Japanese.",
       "also": []
     }
   ]
