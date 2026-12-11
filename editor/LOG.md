@@ -11724,3 +11724,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 8 ids; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T03:40Z
+- Captures read: 0305Z. Last read: 0305Z.
+- X's check: 0305Z 90 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 52 items listed, 47 shown (3 new, 4 dropped; the build holds 5 off the front page under the one-place rule). Added: A24 on The Land of Nod (entertainment), the Kingdom Hearts account on Kingdom Hearts IV (gaming), Sentinel Defender on the CNN report about the F-16 (defense, unchecked). Dropped: Geoff Keighley show-day post (stale), TouchlineX, FIA, F1 (small, sports overstocked). Nothing was past 36 hours; the oldest are near 34 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: GlobeEye Netanyahu post (MarioNawfal's Eisenkot item holds the topic); PolitlcsUK Burnham and ISIS (account already on the pulse); WatcherGuru on an Anthropic memory-file report (account already on the pulse; claim unchecked; Anthropic is involved); Brooklyn Family Court clip and ifipls (private individuals); Kazuma and Madonna posts (crude or small); NFL and Patriots Cousins clips (sports stocked). For the next story pass: the CNN F-16 report, the Anthropic memory-file claim, Kroger and Cyber Command still unconfirmed.
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

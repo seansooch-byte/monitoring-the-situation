@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T02:45:00Z",
-  "capture": "2026-12-11T0206Z",
+  "updated_at": "2026-12-11T03:35:00Z",
+  "capture": "2026-12-11T0305Z",
   "items": [
     {
       "id": "2130754331624575098",
@@ -129,18 +129,6 @@
       "also": []
     },
     {
-      "id": "2131026190374969417",
-      "desk": "gaming",
-      "line": "Geoff Keighley, who produces The Game Awards, says it is show day for the awards.",
-      "also": []
-    },
-    {
-      "id": "2130959204470931576",
-      "desk": "sports",
-      "line": "TouchlineX, a football account, says Premier League clubs believe the new Champions League format has harmed their teams most, because the extra European fixtures weigh more on English clubs. It names no source. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2130789329064649188",
       "desk": "entertainment",
       "line": "DiscussingFilm reports that ‘Dune: Part 3’ debuted with 73% on Rotten Tomatoes, which it calls the lowest score of the three films. It links its own review. Not checked here.",
@@ -162,12 +150,6 @@
       "id": "2130790508834238603",
       "desk": "business",
       "line": "Pop Base says Nvidia has announced that its “reinstated” CEO Jensen Huang will receive an annual salary of $1. The post does not say when he left or came back. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2130982388993765607",
-      "desk": "sports",
-      "line": "The FIA says Formula 1 is returning to V8 engines from 2030. The post gives no further detail.",
       "also": []
     },
     {
@@ -289,12 +271,6 @@
       "also": []
     },
     {
-      "id": "2131097112754659783",
-      "desk": "sports",
-      "line": "The official F1 account posts a 24-second video of the Abu Dhabi Grand Prix venue, with the caption \"Turning on the colour in Abu Dhabi.\"",
-      "also": []
-    },
-    {
       "id": "2131072165298774188",
       "desk": "tech",
       "line": "A Chinese-language post says a German car reviewer cried on a test drive of the Li Auto L8 Livis and asked if it is the end of Western car making. It adds that Ford ends whole-vehicle production in Cologne in 2028. Not checked here."
@@ -318,6 +294,24 @@
       "id": "2131125695791456549",
       "desk": "medicine",
       "line": "The Root posts a clip in which it says NPR host Michel Martin pressed Stephen A. Smith on his COVID-19 vaccine comments and on the responsibility of having a platform. The post does not say when the interview took place."
+    },
+    {
+      "id": "2131026273682014456",
+      "desk": "entertainment",
+      "line": "A24 posts a 58-second teaser for The Land of Nod, which it calls an arctic night terror from Skinamarink director Kyle Edward Ball, and says it is coming soon. The post gives no release date.",
+      "also": []
+    },
+    {
+      "id": "2131203385282138587",
+      "desk": "gaming",
+      "line": "The official Kingdom Hearts account posts an 86-second trailer, which it calls the latest look at Kingdom Hearts IV, and says the game is available late 2027.",
+      "also": []
+    },
+    {
+      "id": "2131099219310313919",
+      "desk": "defense",
+      "line": "Sentinel Defender, an account that follows military news, says CNN reports, citing multiple U.S. officials, that the Air Force F-16 that crashed in Omani waters near the Strait of Hormuz last Friday was not fired upon. It says U.S. Central Command called the crash an \"incorrect targeting\" event. Not checked here.",
+      "also": []
     }
   ]
 }
