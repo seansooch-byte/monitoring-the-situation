@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T16:05:00Z",
-  "capture": "2026-12-11T1559Z",
+  "updated_at": "2026-12-11T17:20:00Z",
+  "capture": "2026-12-11T1702Z",
   "items": [
     {
       "id": "2130916077756457356",
@@ -85,18 +85,6 @@
       "also": []
     },
     {
-      "id": "2131021243658744249",
-      "desk": "sports",
-      "line": "Shams Charania, an NBA reporter, says with Ramona Shelburne, citing sources, that the NBA expansion committee is recommending to owners the Las Vegas franchise bid from Nancy Walton Laurie and Bill Laurie, at $13 billion for the team and a new arena, and that approval is expected soon. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131107864718823596",
-      "desk": "politics",
-      "line": "The Spectator Index, an aggregator, says Democrats have introduced a bill in the House of Representatives to raise the federal minimum wage from $7.25 to $25 an hour. The post names no sponsor and no bill number. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131099126456627605",
       "desk": "politics",
       "line": "Polymarket, a prediction market, posts that President Trump has signed an executive order pushing to allow life sentences for juveniles convicted of violent crimes. The post gives no text of the order. Not checked here.",
@@ -112,12 +100,6 @@
       "id": "2131116693036417418",
       "desk": "sports",
       "line": "On3 reports, citing its reporters Pete Nakos and Clow, that Michigan has hired Wake Forest coach Jake Dickert as its next head coach. ESPN’s reporters describe the same deal as one Michigan is finalizing; see the story.",
-      "also": []
-    },
-    {
-      "id": "2131088951322825198",
-      "desk": "gaming",
-      "line": "HYPEX, a gaming news account, says Epic confirmed it saw an earlier post of its own, the one it quotes, and shared it internally. It says some of the feedback is being worked on and some will take longer. The quoted post is not in the record here, so what the feedback is about has not been checked.",
       "also": []
     },
     {
@@ -172,11 +154,6 @@
       "line": "An account named USLaborIG, which presents itself as the US Labor Department inspector general, posts a message to Kroger saying it is suspended from PERM processing and under criminal investigation. The post gives no detail. Not checked here."
     },
     {
-      "id": "2131066806530142535",
-      "desk": "tech",
-      "line": "Unusual Whales says, citing NBC, that US Cyber Command was recently hacked by a foreign adversary. Not checked here."
-    },
-    {
       "id": "2131125695791456549",
       "desk": "medicine",
       "line": "The Root posts a clip in which it says NPR host Michel Martin pressed Stephen A. Smith on his COVID-19 vaccine comments and on the responsibility of having a platform. The post does not say when the interview took place."
@@ -185,12 +162,6 @@
       "id": "2131026273682014456",
       "desk": "entertainment",
       "line": "A24 posts a 58-second teaser for The Land of Nod, which it calls an arctic night terror from Skinamarink director Kyle Edward Ball, and says it is coming soon. The post gives no release date.",
-      "also": []
-    },
-    {
-      "id": "2131203385282138587",
-      "desk": "gaming",
-      "line": "The official Kingdom Hearts account posts an 86-second trailer, which it calls the latest look at Kingdom Hearts IV, and says the game is available late 2027.",
       "also": []
     },
     {
@@ -218,27 +189,9 @@
       "also": []
     },
     {
-      "id": "2131209589236641978",
-      "desk": "gaming",
-      "line": "DiscussingFilm, an entertainment news account, posts a 44-second video and says it is the first trailer for a Lord of the Rings: Legolas game, developed by Crystal Dynamics. The post gives no release date. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131250555620397349",
       "desk": "markets",
       "line": "Unusual Whales, an aggregator account, says traders now see a 69% chance the Fed raises rates again in January, citing Polymarket, and that 17 of 18 Fed officials see rates at 4.63% or higher by the end of 2027. It refers to a hike on Wednesday. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131262478671818983",
-      "desk": "tech",
-      "line": "Watcher Guru, a news aggregator, says New Zealand's central bank has taken its website offline over cybersecurity vulnerabilities. The post names no source. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131257311008309501",
-      "desk": "sports",
-      "line": "Bleacher Report says, citing Shams Charania, that the Nets are trading Michael Porter Jr. to the Pelicans for Trey Murphy III and Jordan Poole. It lists Terance Mann and four picks going to New Orleans. Not checked here.",
       "also": []
     },
     {
@@ -251,12 +204,6 @@
       "id": "2131207459821752578",
       "desk": "politics",
       "line": "The White House account posts a photo of President Trump at the Congressional Ball and quotes him: \"We're going to have, I believe, two great years.\"",
-      "also": []
-    },
-    {
-      "id": "2131266074284863536",
-      "desk": "gaming",
-      "line": "Variety reports that Microsoft has responded to a call for an Xbox boycott from the developer of \"Big Walk\", made over \"Free Palestine\" comments in a Game Awards acceptance speech, with \"We take human rights seriously.\" Not checked here.",
       "also": []
     },
     {
@@ -275,6 +222,37 @@
       "id": "2131321084192399526",
       "desk": "offbeat",
       "line": "Reuters reports that Punch, the baby snow monkey whose cuddling of a stuffed orangutan drew attention around the world, has died, according to the zoo near Tokyo where he lived. Reuters, RTE and others carry the zoo's announcement.",
+      "also": []
+    },
+    {
+      "id": "2131426923209252995",
+      "desk": "politics",
+      "line": "The New York Times reports that an appeals court ruled the Pentagon’s punishment of Senator Mark Kelly over a video addressed to military personnel was unlawful. It says the panel agreed his statements were protected by the First Amendment. Not checked here."
+    },
+    {
+      "id": "2131251433874026953",
+      "desk": "sports",
+      "line": "Shams Charania, an NBA reporter, says, citing sources to ESPN, that the Nets are trading Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to the Pelicans for Trey Murphy III and Jordan Poole. Not checked here."
+    },
+    {
+      "id": "2131076174310703349",
+      "desk": "science",
+      "line": "NASA says the Geminid meteor shower can be seen on the night of 13 to 14 December, peaking around 3 a.m. local time, and that no equipment is needed."
+    },
+    {
+      "id": "2131126660481393140",
+      "desk": "markets",
+      "line": "Bill Ackman says the market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession, and quotes an earlier post. The quoted post is not in the record here. Not checked here."
+    },
+    {
+      "id": "2131019519267123374",
+      "desk": "markets",
+      "line": "The Kobeissi Letter says November CPI inflation came in at 3.7%, matching its highest level since May 2026, and that core CPI rose to 2.9%. Not checked here."
+    },
+    {
+      "id": "2130934839989952988",
+      "desk": "music",
+      "line": "The account named 米津玄師　ハチ posts in Japanese that the theme song 「春が灯り」 for the film 『劇場版 薬屋のひとりごと 亡妃の秘宝』 will be available to stream on 14 December.",
       "also": []
     }
   ]

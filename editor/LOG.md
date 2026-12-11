@@ -11854,3 +11854,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; dropped the ABA post from the watch list; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Fifth down capture in a row (store hang, #851 with Sean).
+
+## 2026-12-11T17:20Z
+- Captures read: 1702Z (store recovered, 69 posts, 42 reads). Last read: 1702Z.
+- X's check: 1702Z 69 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 43 items listed, 40 shown (3 held to one per account: kobeissiletter 1, reuters 2). 6 new (Kelly ruling, Nets trade by Shams in place of the Bleacher Report copy, Geminids, Ackman, Kobeissi CPI, Kusuriya theme song), 9 dropped (Spectator Index min wage, a duplicate of Kobeissi; HYPEX; Variety Xbox; Legolas; Kingdom Hearts; Cyber Command; NZ bank; BR trade copy; NBA expansion, same account as the trade).
+- Added: none. Updated: none (pulse pass).
+- Left out: Zaire Wade charge posts (accused person, nothing confirmed outside X); IShowSpeed brother clip (names a private person and his job); Rakai crash posts (unconfirmed injury claims); Platform One lockdown (not read in full). For the next story pass: Mark Kelly appeals ruling, Nets-Pelicans trade, CPI at 3.7%.
+- Requests: none filed; watch list rebuilt from the pulse; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Store recovered.
