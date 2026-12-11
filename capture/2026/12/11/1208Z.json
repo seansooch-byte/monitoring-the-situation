@@ -1,0 +1,346 @@
+{
+ "schema": "mts.capture/1",
+ "run": {
+  "id": "2026-12-11T1208Z",
+  "started_at": "2026-12-11T12:08:00Z",
+  "finished_at": "2026-12-11T12:25:19Z",
+  "status": "down",
+  "reason": "Day run 2026-12-11T1208Z (12Z slot, thirteenth run of X day 2026-12-11 and first day-band run; first read's minute window reset at 12:09Z, so started 12:08Z). plan.json for_run 2026-12-11T12Z (written 2026-12-11T11:16:11Z by the 11Z story pass; day band, allowance 42, 31 items / 42 reads; screen and desk.life cut; no request items) used as committed. requests/watch.json stamped updated_at 2026-12-11T11:50:00Z (422 ids), after the plan; its ids were diffed one by one against the plan's 800-id list after the pull: none were left out, so no extra watch read was needed. 14 X reads answered (watch batches 0 to 7 and desk searches politics, world, defense, justice, disaster, markets, all with write_to_file), but the tool host saved every result to the agent store (/cursor/stores/user/grok-bot/agents/0af959d5.../assets/), and on this box every shell open of that folder hung in D state or failed with Resource temporarily unavailable from 12:08Z to past 12:24Z (cp, wc, head, ls all killed after 8 to 20 s), so no X output could be copied to the work folder or parsed; the Read tool can see the files, but copying them by hand would mean retyping text and numbers, which the runbook forbids. The other 28 planned reads were not spent. X's count: 634 of 1000 left after the first 2 reads (a per-minute limit error at 12:08:43Z said so; 30 reads had been used that minute, 28 of them not by this run), so 622 left after this run's 14. Nothing was retyped; all arrays are empty.",
+  "grabber": {
+   "agent": "grokbot",
+   "model": null,
+   "method": "x MCP namespace (get_posts_by_ids, search_posts_all) with write_to_file"
+  },
+  "requests_rev": "899f4da6f240820fa79ce8d238c07d65fab0a256",
+  "reads": 14,
+  "reads_left": 622,
+  "plan": "2026-12-11T12Z"
+ },
+ "sweeps": [
+  {
+   "id": "watch",
+   "kind": "watch",
+   "desk": null,
+   "method": "get_posts_by_ids (x MCP namespace) of the re-read list of requests/plan.json (for_run 2026-12-11T12Z; 800 ids holding all 422 requests/watch.json ids, none left out), batches of 100 (8 reads), write_to_file",
+   "window_hours": null,
+   "status": "down",
+   "reason": "All 8 batches returned, but the outputs were saved to the agent store, which the shell cannot open (reads hung or failed with Resource temporarily unavailable), so nothing could be saved or parsed.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.politics",
+   "kind": "desk",
+   "desk": "politics",
+   "method": "search_posts_all `(Trump OR \"White House\" OR Congress OR Senate OR Democrats OR Republicans OR GOP OR \"Supreme Court\" OR election OR governor) lang:en is:retweet -is:reply`, newest first, 25, write_to_file",
+   "window_hours": null,
+   "status": "down",
+   "reason": "The search returned (write_to_file), but the output was saved to the agent store, which the shell cannot open (reads hung or failed with Resource temporarily unavailable), so nothing could be saved or parsed.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.world",
+   "kind": "desk",
+   "desk": "world",
+   "method": "search_posts_all `(Ukraine OR Russia OR Israel OR Gaza OR Iran OR China OR \"prime minister\" OR president OR protesters OR protest OR migrants OR refugees OR ceasefire OR NATO OR \"United Nations\") lang:en is:retweet -is:reply`, newest first, 25, write_to_file",
+   "window_hours": null,
+   "status": "down",
+   "reason": "The search returned (write_to_file), but the output was saved to the agent store, which the shell cannot open (reads hung or failed with Resource temporarily unavailable), so nothing could be saved or parsed.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.defense",
+   "kind": "desk",
+   "desk": "defense",
+   "method": "search_posts_all `(military OR Pentagon OR Army OR Navy OR \"Air Force\" OR Marines OR soldiers OR troops OR veterans OR missile OR drone OR \"fighter jet\") lang:en is:retweet -is:reply`, newest first, 25, write_to_file",
+   "window_hours": null,
+   "status": "down",
+   "reason": "The search returned (write_to_file), but the output was saved to the agent store, which the shell cannot open (reads hung or failed with Resource temporarily unavailable), so nothing could be saved or parsed.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.justice",
+   "kind": "desk",
+   "desk": "justice",
+   "method": "search_posts_all `(arrested OR police OR cops OR trial OR verdict OR sentenced OR lawsuit OR sued OR shooting OR murder OR jail OR prison) lang:en is:retweet -is:reply`, newest first, 25, write_to_file",
+   "window_hours": null,
+   "status": "down",
+   "reason": "The search returned (write_to_file), but the output was saved to the agent store, which the shell cannot open (reads hung or failed with Resource temporarily unavailable), so nothing could be saved or parsed.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.disaster",
+   "kind": "desk",
+   "desk": "disaster",
+   "method": "search_posts_all `(hurricane OR tornado OR earthquake OR wildfire OR flood OR flooding OR storm OR \"power outage\" OR crash OR explosion OR evacuation) lang:en is:retweet -is:reply`, newest first, 25, write_to_file",
+   "window_hours": null,
+   "status": "down",
+   "reason": "The search returned (write_to_file), but the output was saved to the agent store, which the shell cannot open (reads hung or failed with Resource temporarily unavailable), so nothing could be saved or parsed.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.markets",
+   "kind": "desk",
+   "desk": "markets",
+   "method": "search_posts_all `(stocks OR \"stock market\" OR Nasdaq OR \"Dow Jones\" OR \"S&P 500\" OR yields OR Treasury OR \"the Fed\" OR inflation OR \"oil prices\" OR mortgage OR \"interest rates\") lang:en is:retweet -is:reply`, newest first, 25, write_to_file",
+   "window_hours": null,
+   "status": "down",
+   "reason": "The search returned (write_to_file), but the output was saved to the agent store, which the shell cannot open (reads hung or failed with Resource temporarily unavailable), so nothing could be saved or parsed.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.business",
+   "kind": "desk",
+   "desk": "business",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.ai",
+   "kind": "desk",
+   "desk": "ai",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.tech",
+   "kind": "desk",
+   "desk": "tech",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.science",
+   "kind": "desk",
+   "desk": "science",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.medicine",
+   "kind": "desk",
+   "desk": "medicine",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.entertainment",
+   "kind": "desk",
+   "desk": "entertainment",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.music",
+   "kind": "desk",
+   "desk": "music",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.gaming",
+   "kind": "desk",
+   "desk": "gaming",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.ideas",
+   "kind": "desk",
+   "desk": "ideas",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.sports",
+   "kind": "desk",
+   "desk": "sports",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.internet",
+   "kind": "desk",
+   "desk": "internet",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.offbeat",
+   "kind": "desk",
+   "desk": "offbeat",
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "desk.life",
+   "kind": "desk",
+   "desk": "life",
+   "method": "not run: cut by plan",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "cut by plan",
+   "post_ids": []
+  },
+  {
+   "id": "trends.us",
+   "kind": "trends",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "trends.ww",
+   "kind": "trends",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.culture",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run: rotation, news/money/science this run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "rotation: news/money/science this run",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.sports",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run: rotation, news/money/science this run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "rotation: news/money/science this run",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.online",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run: rotation, news/money/science this run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "rotation: news/money/science this run",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.news",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.money",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "sensors.science",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "viral.global",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "rising.global",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "volume.desks",
+   "kind": "discovery",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  },
+  {
+   "id": "context.top",
+   "kind": "context",
+   "desk": null,
+   "method": "not run",
+   "window_hours": null,
+   "status": "skipped",
+   "reason": "Skipped: X outputs cannot be saved on this box (agent store folder unreadable from the shell since 12:08Z), so reads would be spent with nothing recorded.",
+   "post_ids": []
+  }
+ ],
+ "trends": [],
+ "posts": [],
+ "observations": [],
+ "context": [],
+ "answers": []
+}
