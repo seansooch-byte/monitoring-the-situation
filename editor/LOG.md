@@ -11705,3 +11705,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 9 ids; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T01:30Z
+- Captures read: 0101Z. Last read: 0101Z.
+- X's check: 0101Z 103 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 53 items listed, 48 shown (0 new, 0 dropped; the build holds 5 off the front page under the one-place rule). Nothing past 36 hours; the oldest is the Sonic trailer (leaves about 01:58Z). The 0101Z posts are young and small.
+- Added: none. Updated: none (pulse pass).
+- Left out: SmokeAwayyy backflips (same video as the IShowSpeed item); Game Awards winner posts (small, gaming already has items); Trump on the Fed via Kobeissi (small); Rakai posts (unchecked claim); hennethed and MrBeast (repeats).
+- Requests: none filed or removed; watch list unchanged; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
