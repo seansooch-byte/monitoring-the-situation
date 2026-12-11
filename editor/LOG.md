@@ -11754,3 +11754,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T06:20Z
+- Captures read: 0559Z. Last read: 0559Z.
+- X's check: 0559Z 27 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 54 items listed, 46 shown (3 new, 0 dropped; the build holds 8 off the front page under the one-place rule). Added: DiscussingFilm on the Lord of the Rings: Legolas game trailer (gaming), Unusual Whales on the Fed January hike odds (markets, second post from that account so it stands on the markets page only), Watcher Guru on the New Zealand central bank website (tech, unchecked). Nothing past 36 hours; the oldest (politics, 18:30Z on 9 December) ages out next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk "Bravo, Gwynne!" (the quoted post is not in the record, point unclear); PopBase and DiscussingFilm's other Game Awards posts and the Zelda award (accounts already on the pulse, gaming stocked); Variety GTA VI awards and Reuters South Korea and Anthropic-risk posts (small, desk or account stocked); cryptorover (advertisement); LtColAlvaro (old content, small). For the next story pass: the Cointelegraph "Model 7" claim and the Reuters report on Anthropic's risk assessment (Anthropic is involved), the Fed hike odds, the NZ central bank website.
+- Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
