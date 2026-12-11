@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T18:30:00Z",
-  "capture": "2026-12-11T1807Z",
+  "updated_at": "2026-12-11T19:15:00Z",
+  "capture": "2026-12-11T1859Z",
   "items": [
     {
       "id": "2130946559743267157",
@@ -267,6 +267,12 @@
       "id": "2131018568850714683",
       "desk": "internet",
       "line": "TBC posts a 175-second video it calls AI Seinfeld going to the \"Tax the Rich\" rally. The post does not say who made it or when.",
+      "also": []
+    },
+    {
+      "id": "2131196601901490608",
+      "desk": "gaming",
+      "line": "SourceVI, a GTA 6 fan account, says Manni L. Perez won Best Performance at The Game Awards for her role as Lucia in Grand Theft Auto VI, and spoke publicly for the first time since the game came out. The post carries a 125-second video. Not checked here.",
       "also": []
     }
   ]
