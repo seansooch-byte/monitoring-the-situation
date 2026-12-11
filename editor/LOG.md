@@ -11814,3 +11814,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 7 ids; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T12:35Z
+- Captures read: 1208Z (status down, 0 posts). Last read: 1208Z.
+- X's check: nothing new to check; every captured post already checked. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 43 items shown of 43 listed after 1 dropped at 36 hours: NYT on the top commander and Iran planning (defense). 0 new.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new; the 1208Z capture holds no posts.
+- Requests: none filed or removed; watch list and plan unchanged.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
