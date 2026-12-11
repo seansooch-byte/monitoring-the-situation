@@ -11844,3 +11844,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list and plan unchanged.
 - Shipped: no (site unchanged; log only).
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Fourth down capture in a row (store hang, #851 with Sean); the pulse will thin as posts age out.
+
+## 2026-12-11T16:10Z
+- Captures read: 1559Z (status down, 0 posts). Last read: 1559Z.
+- X's check: nothing new to check; every captured post already checked. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 46 items listed, 41 shown after 1 dropped at 36 hours: Pop Base on the ABA accreditor (politics). 0 new.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new; the 1559Z capture holds no posts.
+- Requests: none filed or removed; dropped the ABA post from the watch list; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Fifth down capture in a row (store hang, #851 with Sean).
