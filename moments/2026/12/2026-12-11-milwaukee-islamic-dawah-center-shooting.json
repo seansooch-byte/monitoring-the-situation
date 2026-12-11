@@ -1,0 +1,27 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-11-milwaukee-islamic-dawah-center-shooting",
+  "title": "Police respond to a shooting at the Islamic Dawah Center in Milwaukee",
+  "dek": "A shooting at a mosque around a prayer hour on Friday has drawn the FBI and ATF. The number of dead and injured is still being reported differently.",
+  "desks": ["justice"],
+  "standing": "developing",
+  "started_at": "2026-12-11T20:33:43Z",
+  "updated_at": "2026-12-11T21:40:00Z",
+  "what": [
+    "On Friday 11 December, shortly after 1:15 p.m. Central, police in Milwaukee, Wisconsin, answered a 911 call about a shooting at the Islamic Dawah Center, in the north of the city. CBS News reports a prayer service was due to start there at 1 p.m.",
+    "A spokesman for the mayor's office told the Associated Press that there appeared to be multiple victims. The New York Times posted that the authorities were investigating a shooting at a mosque with \"possible fatalities\", citing the mayor's office. CBS News reports the FBI and ATF were at the scene.",
+    "Accounts of the toll differ and were changing when this was written. Al Jazeera reports two people dead, one of them the shooter. A live blog from Fox 13 Seattle headlines two dead and one injured. CBS News, in its earlier report, said the number of victims and the shooter's status were not yet confirmed. I could not confirm a final count from police.",
+    "Officials have given no motive. CBS News reports one attendee said the timing looked deliberate. That is one person's view and has not been confirmed. This page does not name or describe the shooter."
+  ],
+  "why": "A shooting at a house of worship draws attention across every desk, and early counts and claims about the shooter spread faster than police can confirm them.",
+  "next": "Police have yet to give a confirmed count of dead and injured, say whether a suspect is in custody or dead, or say whether they are treating it as a hate crime.",
+  "posts": [
+    { "id": "2131487615912206428", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "CBS News: Shooting reported at Milwaukee Islamic center, mayor's office says", "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/" },
+    { "label": "Al Jazeera: Police responding to reported shooting at Milwaukee Islamic centre", "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre" },
+    { "label": "Fox 13 Seattle: Live updates, Milwaukee Islamic Dawah Center shooting", "url": "https://www.fox13seattle.com/live-blog/news/milwaukee-police-dec-11-2026" },
+    { "label": "Wisconsin Watch: Police respond to Milwaukee Islamic center shooting", "url": "https://wisconsinwatch.org/2026/12/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/" }
+  ]
+}

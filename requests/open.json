@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-12-11T11:50:00Z",
+  "updated_at": "2026-12-11T21:55:00Z",
   "requests": [
     {
       "id": "r-2026-12-10-01",
@@ -13,6 +13,12 @@
       "kind": "search",
       "post": null,
       "ask": "Posts from Michigan, Wake Forest or Jake Dickert about the Michigan head coach job, and from House members or the NCAA reacting to the failed 10 December rule vote on the Protect College Sports Act."
+    },
+    {
+      "id": "r-2026-12-11-01",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from Milwaukee police, the mayor, the FBI, the Islamic Dawah Center or Wisconsin officials on the 11 December mosque shooting: the count of dead and injured, whether a suspect is in custody or dead, and any statement on motive."
     }
   ]
 }

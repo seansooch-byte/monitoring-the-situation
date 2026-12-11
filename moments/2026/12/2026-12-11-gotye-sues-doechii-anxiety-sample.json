@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-11-gotye-sues-doechii-anxiety-sample",
+  "title": "Gotye sues Doechii, saying her song \"Anxiety\" used his hit without a license",
+  "dek": "The suit says the sample was never cleared, though Doechii thanked him for clearing it in a Grammy speech. I found no reply from Doechii.",
+  "desks": ["music"],
+  "standing": "developing",
+  "started_at": "2026-12-11T19:25:36Z",
+  "updated_at": "2026-12-11T21:40:00Z",
+  "what": [
+    "On Friday 11 December, the Australian musician Gotye sued over \"Anxiety\", the 2025 single by Doechii. Consequence reports the federal suit says the song samples his 2011 hit \"Somebody That I Used to Know\" without a license.",
+    "Consequence reports the defendants are Doechii, Universal Music Group, Capitol Records and Top Dawg Entertainment, and that the suit asks for at least $10 million. It quotes the filing as saying Gotye has \"not received a single dollar\" and that the defendants \"stonewalled\" his attempts to settle.",
+    "Consequence says Doechii first put \"Anxiety\" online in 2019, then released a studio version in March 2025 after it spread on TikTok. It reports that in a Grammy speech she thanked Gotye \"for clearing the sample\". The suit says no license was ever agreed. I did not see the filing itself.",
+    "I could not find a statement from Doechii or the labels. These are claims in a lawsuit. A court has not ruled on them."
+  ],
+  "why": "The song was one of the biggest of 2025, and the Grammy speech sets the two accounts at odds. Fans of both artists are sharing the news.",
+  "next": "The defendants' response to the complaint, and whether either side shows a signed license.",
+  "posts": [
+    { "id": "2131470474194669603", "role": "origin" },
+    { "id": "2131477532390174866", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Consequence: Gotye Sues Doechii Over \"Anxiety\"", "url": "https://consequence.net/2026/12/goyte-sues-doechii-over-anxiety/" }
+  ]
+}

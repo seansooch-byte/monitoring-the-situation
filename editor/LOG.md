@@ -11894,3 +11894,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list swapped the Hachi post for the OpenAI post; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T21:55Z
+- Captures read: 2107Z. Last read: 2107Z.
+- X's check: 2107Z 72 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record.
+- Pulse: 49 items listed. 6 new (Avengers: Doomsday teaser, Gotye suit with PopCrave attached, Oliveira stream, Patricia at Ohio State, Milwaukee mosque shooting, Anthropic risk claim), 3 dropped (past 36 hours: IShowSpeed robot, Animate notice, Smoke-away backflips).
+- Added: 2026-12-11-milwaukee-islamic-dawah-center-shooting (justice, developing; toll differs by source), 2026-12-11-gotye-sues-doechii-anxiety-sample (music, developing). Updated: none.
+- Left out: Mbappe boots post (sports already full); Xi accepts G20 invitation (aggregator, unconfirmed); Maryland emergency post (small); Milwaukee posts with graphic or livestream media; posts naming minors or private persons in the Jacky Liang case. For the next story pass: Anthropic risk statement (find the source), Dickert and Michigan, Nets-Pelicans trade, Kalshi Google Brain AI safety post.
+- Requests: added r-2026-12-11-01 (Milwaukee official statements). Watch list updated; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
