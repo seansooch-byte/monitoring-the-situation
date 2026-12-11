@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T06:15:00Z",
-  "capture": "2026-12-11T0559Z",
+  "updated_at": "2026-12-11T07:20:00Z",
+  "capture": "2026-12-11T0701Z",
   "items": [
-    {
-      "id": "2130741303453311243",
-      "desk": "world",
-      "line": "BBC News (World) reports that Rubio calls Ukraine's President Zelensky \"ungrateful\" for questioning Trump's support. The post gives only the headline and a link. Not checked here.",
-      "also": []
-    },
     {
       "id": "2130845179766821277",
       "desk": "entertainment",
@@ -60,12 +54,6 @@
       "id": "2130775540969930971",
       "desk": "politics",
       "line": "Unusual Whales says the House unanimously passed a bill to ban Chinese cars from the US until at least 2042, barring the import, sale and US manufacture of China-linked vehicles. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2130731813899526554",
-      "desk": "politics",
-      "line": "Jacob Wass posts a 454-second video and says AOC talks in it about what turns her off from running for president, having a family and her purpose in life. The post does not give her answers.",
       "also": []
     },
     {
@@ -323,6 +311,12 @@
       "id": "2131262478671818983",
       "desk": "tech",
       "line": "Watcher Guru, a news aggregator, says New Zealand's central bank has taken its website offline over cybersecurity vulnerabilities. The post names no source. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131257311008309501",
+      "desk": "sports",
+      "line": "Bleacher Report says, citing Shams Charania, that the Nets are trading Michael Porter Jr. to the Pelicans for Trey Murphy III and Jordan Poole. It lists Terance Mann and four picks going to New Orleans. Not checked here.",
       "also": []
     }
   ]

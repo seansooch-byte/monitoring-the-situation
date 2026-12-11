@@ -11764,3 +11764,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 3 ids; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T07:20Z
+- Captures read: 0701Z. Last read: 0701Z.
+- X's check: 0701Z 33 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 53 items listed, 45 shown (1 new, 2 dropped; the build holds 8 off the front page under the one-place rule). Added: Bleacher Report on the Nets and Pelicans trade (sports, unchecked; the ESPN post names the same two forwards but not the other players). Dropped: jacob_wass (past 36 hours) and BBC World on Rubio and Zelensky (36 hours at publish).
+- Added: none. Updated: none (pulse pass).
+- Left out: Fabrizio Romano on Laporta and Dani Alves (a real person's legal history, nothing here to check it against); Nintendo recruitment post (advertisement, non-English); Speed creator awards, Kai Cenat and other FearedBuck posts (aggregators, small); Shams trade post (account already on the pulse); the rest small. For the next story pass: the Nets and Pelicans trade terms.
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
