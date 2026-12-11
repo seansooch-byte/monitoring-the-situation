@@ -11884,3 +11884,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained the new post; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T20:20Z
+- Captures read: 2006Z. Last read: 2006Z.
+- X's check: 2006Z 99 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 46 items listed. 1 new (OpenAI on GPT-6.3 Astra, ai), 1 dropped (Hachi theme-song post, past 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: Rakai crash and Lamborghini posts, Zaire Wade charge posts, Netanyahu quote from Clash Report, Marvel "ONE WEEK" and MrBeast nations list (as before); Philadelphia delivery-driver shooting post (a minor and a private person); Brattygbaby clip (private individual). For the next story pass: Tom Brown share gift (unchecked).
+- Requests: none filed; watch list swapped the Hachi post for the OpenAI post; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

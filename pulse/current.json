@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T19:15:00Z",
-  "capture": "2026-12-11T1859Z",
+  "updated_at": "2026-12-11T20:14:00Z",
+  "capture": "2026-12-11T2006Z",
   "items": [
     {
       "id": "2130946559743267157",
@@ -226,12 +226,6 @@
       "line": "The Kobeissi Letter says November CPI inflation came in at 3.7%, matching its highest level since May 2026, and that core CPI rose to 2.9%. Not checked here."
     },
     {
-      "id": "2130934839989952988",
-      "desk": "music",
-      "line": "The account named 米津玄師　ハチ posts in Japanese that the theme song 「春が灯り」 for the film 『劇場版 薬屋のひとりごと 亡妃の秘宝』 will be available to stream on 14 December.",
-      "also": []
-    },
-    {
       "id": "2131325092625789097",
       "desk": "offbeat",
       "line": "Pop Crave, an entertainment news account, says Punch, the viral baby monkey, has died at 1. Reuters reports that the zoo near Tokyo where Punch lived announced his death.",
@@ -273,6 +267,12 @@
       "id": "2131196601901490608",
       "desk": "gaming",
       "line": "SourceVI, a GTA 6 fan account, says Manni L. Perez won Best Performance at The Game Awards for her role as Lucia in Grand Theft Auto VI, and spoke publicly for the first time since the game came out. The post carries a 125-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131466959531442389",
+      "desk": "ai",
+      "line": "OpenAI announces GPT-6.3 Astra, which it says can build things end to end that no earlier model could and sets the frontier in coding, visual design and professional work. It says the rollout is today, with 3x more usage on Plus, Pro and Business than GPT-6.2 Astra. Not checked here.",
       "also": []
     }
   ]
