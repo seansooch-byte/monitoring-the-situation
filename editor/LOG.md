@@ -11834,3 +11834,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list unchanged; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T15:10Z
+- Captures read: 1502Z (status down, 0 posts). Last read: 1502Z.
+- X's check: nothing new to check; every captured post already checked. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 47 items listed, unchanged; none is past 36 hours (the oldest, Pop Base on the revoked visas, is about 35 hours and leaves next pass). 0 new, 0 dropped. pulse/current.json not rewritten.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new; the 1502Z capture holds no posts.
+- Requests: none filed or removed; watch list and plan unchanged.
+- Shipped: no (site unchanged; log only).
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Fourth down capture in a row (store hang, #851 with Sean); the pulse will thin as posts age out.
