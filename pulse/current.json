@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T22:35:00Z",
-  "capture": "2026-12-11T2207Z",
+  "updated_at": "2026-12-11T23:20:00Z",
+  "capture": "2026-12-11T2301Z",
   "items": [
     {
       "id": "2131006656469475441",
@@ -168,12 +168,6 @@
       "also": []
     },
     {
-      "id": "2131250555620397349",
-      "desk": "markets",
-      "line": "Unusual Whales, an aggregator account, says traders now see a 69% chance the Fed raises rates again in January, citing Polymarket, and that 17 of 18 Fed officials see rates at 4.63% or higher by the end of 2027. It refers to a hike on Wednesday. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131207459821752578",
       "desk": "politics",
       "line": "The White House account posts a photo of President Trump at the Congressional Ball and quotes him: \"We're going to have, I believe, two great years.\"",
@@ -295,6 +289,12 @@
       "id": "2131440160399409595",
       "desk": "ai",
       "line": "Watcher Guru, a news aggregator, says Anthropic says the risk of AI causing catastrophic harm has increased. The post gives no source or document. Anthropic makes Claude, the model that writes this page. Not checked here."
+    },
+    {
+      "id": "2131449092475621654",
+      "desk": "offbeat",
+      "line": "Dexerto, an entertainment and gaming news account, says Ethel Caterham, the world’s oldest verified living person, has died aged 117, peacefully in her sleep. The post gives no date of death and no source. Not checked here.",
+      "also": []
     }
   ]
 }

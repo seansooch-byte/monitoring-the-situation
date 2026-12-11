@@ -11914,3 +11914,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed (r-2026-12-11-01 answered in 2207Z, left for the story pass); watch list gained two posts; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T23:20Z
+- Captures read: 2301Z. Last read: 2301Z.
+- X's check: 2301Z 126 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record.
+- Pulse: 49 items listed (build shows 45 after one-per-account holds). 1 new (Dexerto on the death of Ethel Caterham, offbeat), 1 dropped (unusual_whales Fed odds post; markets has two others). None past 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: Kobeissi Deloitte payroll breach post (third post from that account; cites Bloomberg; for the next story pass), Elon Musk "$5" (point unclear), private-individual posts (Jacky Liang case, LBC abduction CCTV, gym clip), Dario Amodei horse posts (unconfirmed). For the next story pass: Deloitte breach, Milwaukee shooting reports, Dickert and Michigan.
+- Requests: none filed; watch list gained the Caterham post; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
