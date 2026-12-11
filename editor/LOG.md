@@ -11904,3 +11904,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-11-01 (Milwaukee official statements). Watch list updated; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T22:40Z
+- Captures read: 2207Z. Last read: 2207Z.
+- X's check: 2207Z 105 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record.
+- Pulse: 49 items listed. 0 new, 0 dropped (none past 36 hours). Two lines refreshed: the Xbox boycott item (InfoXbox, in Spanish, attached) and the Milwaukee shooting item (CBS sources attached; reports differ on the toll and the suspect).
+- Added: none. Updated: none (pulse pass).
+- Left out: Rakai crash and Lamborghini posts, Zaire Wade charge posts, Netanyahu quote from Clash Report, Marvel "ONE WEEK" and MrBeast nations list (as before); Dario Amodei "consults his horse" post (unconfirmed; a parody reply is also large); Trump "fourth term" post (unconfirmed); Dak Prescott ex-fiancée post (private person); replies to the Rourke post (private individuals). For the next story pass: Milwaukee story needs the CBS and Sun-Times reports (suspect shot by a guard, one victim dead; reports conflict on the suspect), Dylan Rourke at The Game Awards, source for the Anthropic horse claim.
+- Requests: none filed or removed (r-2026-12-11-01 answered in 2207Z, left for the story pass); watch list gained two posts; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
