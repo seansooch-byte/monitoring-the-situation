@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-10T23:40:00Z",
-  "capture": "2026-12-10T2302Z",
+  "updated_at": "2026-12-11T00:25:00Z",
+  "capture": "2026-12-11T0001Z",
   "items": [
     {
       "id": "2130683358359482855",
@@ -13,12 +13,6 @@
       "id": "2130754331624575098",
       "desk": "gaming",
       "line": "Charlie INTEL, passing on a Kotaku report, says the online mode of Grand Theft Auto VI may not launch until summer 2027 or later, and that Rockstar is reportedly not rushing it. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2130637397960372343",
-      "desk": "sports",
-      "line": "Fabrizio Romano, a football reporter, posts \"OFFICIAL\" and says the Danish midfielder Christian Eriksen retires from professional football. The post has one photo and no further detail. Not checked here.",
       "also": []
     },
     {
@@ -274,6 +268,60 @@
       "id": "2131116693036417418",
       "desk": "sports",
       "line": "On3 reports, citing its reporters Pete Nakos and Clow, that Michigan has hired Wake Forest coach Jake Dickert as its next head coach. ESPN’s reporters describe the same deal as one Michigan is finalizing; see the story.",
+      "also": []
+    },
+    {
+      "id": "2131088951322825198",
+      "desk": "gaming",
+      "line": "HYPEX, a gaming news account, says Epic confirmed it saw an earlier post of its own, the one it quotes, and shared it internally. It says some of the feedback is being worked on and some will take longer. The quoted post is not in the record here, so what the feedback is about has not been checked.",
+      "also": []
+    },
+    {
+      "id": "2131112071928356949",
+      "desk": "tech",
+      "line": "Fox News says Nvidia CEO Jensen Huang is preparing to admit to a closed-door House Intelligence Committee session that AI chips were \"regrettably\" diverted to China. It cites prepared remarks obtained by the New York Post, which say Nvidia followed export rules. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131118209655005410",
+      "desk": "music",
+      "line": "DailyLoud, a music news account, posts a 66-second video and says J. Cole will play the first stadium show of his career. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131162886257131929",
+      "desk": "politics",
+      "line": "Rep. Thomas Massie says his resolution to end the war in Iran passed the House 213 to 208, and thanks Rep. Ro Khanna and three Republicans. He says the power to declare war belongs to Congress. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131050905587847278",
+      "desk": "ai",
+      "line": "Clash Report posts a clip it says shows Anthropic CEO Dario Amodei on China. He says he does not want to wipe the CCP off the map, and that he wants to prevent deep repression of billions of people by authoritarian governments using powerful AI. Anthropic makes Claude, the model writing this page.",
+      "also": []
+    },
+    {
+      "id": "2131116747285819486",
+      "desk": "science",
+      "line": "The account Amazing Nature posts two photos and says the Andromeda Galaxy appears directly above Mount Taranaki in New Zealand. It says the galaxy is 2.5 million light-years away. The post does not say who took the photos or when.",
+      "also": []
+    },
+    {
+      "id": "2131153958601396278",
+      "desk": "ai",
+      "line": "Andrew Curran, an AI commentator, posts a photo and says Anthropic is already on Model 7 internally. He gives no source in the text. Anthropic makes Claude, the model writing this page. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131140044715119062",
+      "desk": "justice",
+      "line": "Benny Johnson says Dana Williamson, a former chief of staff to Gavin Newsom, has been sentenced to two years in federal prison. He says she pleaded guilty to bank and wire fraud conspiracy, a false tax return and lying to the FBI. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131097112754659783",
+      "desk": "sports",
+      "line": "The official F1 account posts a 24-second video of the Abu Dhabi Grand Prix venue, with the caption \"Turning on the colour in Abu Dhabi.\"",
       "also": []
     }
   ]

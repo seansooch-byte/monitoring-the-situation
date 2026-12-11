@@ -11695,3 +11695,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T00:30Z
+- Captures read: 0001Z. Last read: 0001Z.
+- X's check: 0001Z 59 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 53 items listed, 48 shown (9 new, 1 dropped; the build holds 5 off the front page under the one-place rule). Added: HYPEX on Epic feedback (gaming, the largest post in the capture; the quoted post is not in the record, so the line says so), Fox News on Nvidia and Huang (tech), DailyLoud on J. Cole (music), Massie on the Iran war powers vote (politics), Clash Report on Amodei (ai, company note), Amazing Nature Andromeda photo (science), Andrew Curran on "Model 7" (ai, company note, unchecked), Benny Johnson on Dana Williamson sentence (justice), F1 Abu Dhabi (sports). Dropped: Fabrizio Romano (past 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: Zaire Wade charged (NY Post, Collin Rugg; accused person who is not a public figure); EndWokeness (insult-driven culture-war framing); Don McLean via NYT, Fox and Eric Daugh (Variety already carries it); Fox on juvenile justice (Fox already holds Nvidia); Bernie Sanders on Netanyahu (small); Kalshi and Reuters on Eisenkot (already covered). Replies to HYPEX not used (flagged private_individual). For the next story pass: Nvidia and Huang at the House Intelligence session, the House Iran war powers vote 213-208 (House clerk roll call), the Williamson sentencing (DOJ release), the "Model 7" claim.
+- Requests: none filed or removed; watch list gained 9 ids; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
