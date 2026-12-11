@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T05:12:00Z",
-  "capture": "2026-12-11T0459Z",
+  "updated_at": "2026-12-11T06:15:00Z",
+  "capture": "2026-12-11T0559Z",
   "items": [
     {
       "id": "2130741303453311243",
@@ -305,6 +305,24 @@
       "id": "2131104738418553079",
       "desk": "politics",
       "line": "The Kobeissi Letter says House Democrats have introduced legislation to raise the federal minimum wage from $7.25 to $25 an hour, and gives the arithmetic for a full-time worker. The post does not name the bill or its sponsors. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131209589236641978",
+      "desk": "gaming",
+      "line": "DiscussingFilm, an entertainment news account, posts a 44-second video and says it is the first trailer for a Lord of the Rings: Legolas game, developed by Crystal Dynamics. The post gives no release date. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131250555620397349",
+      "desk": "markets",
+      "line": "Unusual Whales, an aggregator account, says traders now see a 69% chance the Fed raises rates again in January, citing Polymarket, and that 17 of 18 Fed officials see rates at 4.63% or higher by the end of 2027. It refers to a hike on Wednesday. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131262478671818983",
+      "desk": "tech",
+      "line": "Watcher Guru, a news aggregator, says New Zealand's central bank has taken its website offline over cybersecurity vulnerabilities. The post names no source. Not checked here.",
       "also": []
     }
   ]

@@ -1,13 +1,13 @@
 {
  "schema": "mts.plan/1",
- "written_at": "2026-12-11T05:13:43.677Z",
- "for_run": "2026-12-11T06Z",
+ "written_at": "2026-12-11T06:07:45.885Z",
+ "for_run": "2026-12-11T07Z",
  "band": "overnight",
  "mode": "normal",
  "day": {
   "date": "2026-12-11",
-  "reads_left_before": 777,
-  "hours_left": 18,
+  "reads_left_before": 758,
+  "hours_left": 17,
   "short": false,
   "rule": "the overnight band's cap"
  },
@@ -425,65 +425,68 @@
     "2131099219310313919",
     "2131215861507895690",
     "2131228524359077930",
-    "2131104738418553079"
+    "2131104738418553079",
+    "2131209589236641978",
+    "2131250555620397349",
+    "2131262478671818983"
    ],
-   "why": "all 406 from watch.json, then posts under 6 h old, then posts gaining 2 percent; 1 flat posts outside watch.json wait for their sixth run"
+   "why": "all 409 from watch.json, then posts under 6 h old, then posts gaining 2 percent; 0 flat posts outside watch.json wait for their sixth run"
   },
   {
    "n": 2,
    "sweep": "desk.politics",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-11T04:59:00Z"
+   "why": "due: every 1 h, last 2026-12-11T05:59:00Z"
   },
   {
    "n": 3,
    "sweep": "desk.entertainment",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-11T04:59:00Z"
+   "why": "due: every 1 h, last 2026-12-11T05:59:00Z"
   },
   {
    "n": 4,
    "sweep": "desk.sports",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-11T04:59:00Z"
+   "why": "due: every 1 h, last 2026-12-11T05:59:00Z"
   },
   {
    "n": 5,
    "sweep": "desk.internet",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-11T04:59:00Z"
+   "why": "due: every 1 h, last 2026-12-11T05:59:00Z"
   },
   {
    "n": 6,
-   "sweep": "volume.world",
+   "sweep": "volume.entertainment",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 7,
-   "sweep": "volume.ai",
+   "sweep": "volume.music",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 8,
-   "sweep": "volume.tech",
+   "sweep": "volume.gaming",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 9,
-   "sweep": "volume.science",
+   "sweep": "volume.ideas",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 10,
-   "sweep": "volume.medicine",
+   "sweep": "volume.sports",
    "reads": 1,
    "why": "counts 4 h old"
   },
@@ -499,17 +502,17 @@
   },
   {
    "n": 13,
-   "sweep": "sensors.news",
+   "sweep": "sensors.culture",
    "reads": 1
   },
   {
    "n": 14,
-   "sweep": "sensors.money",
+   "sweep": "sensors.sports",
    "reads": 1
   },
   {
    "n": 15,
-   "sweep": "sensors.science",
+   "sweep": "sensors.online",
    "reads": 1
   }
  ],
@@ -530,8 +533,8 @@
  ],
  "left_out": {
   "rereads": {
-   "slowed": 1,
-   "over_cap": 1444,
+   "slowed": 0,
+   "over_cap": 1433,
    "unavailable": 4
   },
   "desks_not_due": [
@@ -546,10 +549,10 @@
   "requests_stale": 0
  },
  "inputs": {
-  "captures": 72,
+  "captures": 73,
   "first": "2026-12-08T0609Z",
-  "last": "2026-12-11T0459Z",
-  "watch_ids": 406,
+  "last": "2026-12-11T0559Z",
+  "watch_ids": 409,
   "open_requests": 2
  }
 }
