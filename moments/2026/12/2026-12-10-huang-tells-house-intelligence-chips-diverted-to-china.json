@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-10-huang-tells-house-intelligence-chips-diverted-to-china",
+  "title": "Nvidia's Huang says in prepared remarks that chips were diverted to China",
+  "dek": "Before a closed House Intelligence Committee session, the chief executive planned to say Nvidia chips ended up in China and to describe new controls. What was said in the room is not public.",
+  "desks": ["tech", "politics"],
+  "standing": "developing",
+  "started_at": "2026-12-10T19:41:26Z",
+  "updated_at": "2026-12-11T02:40:00Z",
+  "what": [
+    "On Thursday 10 December Fox News posted that Nvidia CEO Jensen Huang was preparing to say that AI chips were \"regrettably\" diverted to China in a closed House Intelligence Committee session. Fox said the prepared remarks were obtained by the New York Post.",
+    "Fox Business reports the statement says \"Nvidia chips have been diverted to China\" and that Nvidia is adopting what it calls an end-to-end compliance model: Nvidia keeps ownership of systems, inspects hardware, tracks GPU location with software, and requires end-user disclosures and Commerce Department licences. The statement says this would have addressed the Megaspeed concerns because a cloud provider cannot resell systems it does not own. Fox Business also reports he apologized for a personal mistake and for poor device security.",
+    "Megaspeed is a Singapore cloud company and Nvidia customer. Earlier events in this matter, including Huang's 3 December Senate testimony, are in the story from that day. In his written testimony then, he said he did not believe Megaspeed was diverting chips. These are prepared remarks. I could not find the committee's account of what was said in the session or what members concluded, and I have not seen the full statement."
+  ],
+  "why": "Export controls on AI chips are a live fight between the White House, Congress and the industry, and Huang has been questioned about this customer for weeks.",
+  "next": "Any statement from the committee or Nvidia on the session.",
+  "posts": [
+    { "id": "2131112071928356949", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Fox Business: Nvidia CEO Jensen Huang apologizes for affair, says chips diverted to China in House Intel briefing", "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huang-apologizes-affair-says-chips-diverted-china-house-intel-briefing" },
+    { "label": "Washington Examiner: Huang to discuss Nvidia's new export controls with House intelligence panel", "url": "https://www.washingtonexaminer.com/policy/technology/4830325/huang-nvidia-export-controls-house-intelligence-committee/" }
+  ]
+}

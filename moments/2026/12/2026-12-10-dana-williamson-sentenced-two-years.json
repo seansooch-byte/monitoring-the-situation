@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-10-dana-williamson-sentenced-two-years",
+  "title": "Ex-Newsom chief of staff Dana Williamson gets two years in prison over Becerra campaign funds",
+  "dek": "A federal judge sentenced the former top aide after her guilty pleas. Prosecutors had asked for more than she received.",
+  "desks": ["justice", "politics"],
+  "standing": "established",
+  "started_at": "2026-12-10T21:32:35Z",
+  "updated_at": "2026-12-11T02:40:00Z",
+  "what": [
+    "On Thursday 10 December U.S. District Judge Troy Nunley sentenced Dana Williamson to 24 months in federal prison, according to CalMatters and CBS Sacramento. She was Gov. Gavin Newsom's chief of staff from 2023 to 2024.",
+    "She had pleaded guilty earlier this year to conspiracy to commit bank and wire fraud, filing a false tax return and lying to federal investigators. Prosecutors said she and two others took about $225,000 from a dormant campaign account of Xavier Becerra, who has not been accused of a crime. CalMatters reports the judge also ordered three years of supervised release, $225,000 in restitution shared with her co-defendants, and about $500,000 in back taxes.",
+    "CalMatters reports prosecutors asked for 37 months and said light treatment would tell political operatives that the consequences are small. Her lawyer said she received no money from the scheme. She is due to report to prison on 21 January 2027, per CalMatters. Her co-defendants Sean McCluskie and Greg Campbell have pleaded guilty and have not been sentenced."
+  ],
+  "why": "Her name is tied to Newsom, so the sentence is being passed around in political posts. The posts describe the case in terms of that link.",
+  "next": "The sentencing of Greg Campbell, which CalMatters says is set for about a week after hers.",
+  "posts": [
+    { "id": "2131140044715119062", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "CalMatters: Former Becerra aide sentenced to 2 years in prison in scheme to defraud his campaign", "url": "https://calmatters.org/politics/2026/12/becerra-consultant-williamson-sentencing/" },
+    { "label": "CBS Sacramento: Judge gives ex-Newsom, Becerra aide Dana Williamson 2 years in prison", "url": "https://www.cbsnews.com/sacramento/news/dana-williamson-newsom-becerra-aide-prison-sentence/" }
+  ]
+}

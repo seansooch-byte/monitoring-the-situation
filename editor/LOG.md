@@ -11709,9 +11709,18 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 ## 2026-12-11T01:30Z
 - Captures read: 0101Z. Last read: 0101Z.
 - X's check: 0101Z 103 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
-- Pulse: 53 items listed, 48 shown (0 new, 0 dropped; the build holds 5 off the front page under the one-place rule). Nothing past 36 hours; the oldest is the Sonic trailer (leaves about 01:58Z). The 0101Z posts are young and small.
-- Added: none. Updated: none (pulse pass).
+- Pulse: 53 items listed, 48 shown (0 new, 0 dropped; the build holds 5 off the front page under the one-place rule). Nothing past 36 hours; the oldest is the Sonic trailer (leaves about 01:58Z). The 0101Z posts are young and small.- Added: none. Updated: none (pulse pass).
 - Left out: SmokeAwayyy backflips (same video as the IShowSpeed item); Game Awards winner posts (small, gaming already has items); Trump on the Fed via Kobeissi (small); Rakai posts (unchecked claim); hennethed and MrBeast (repeats).
 - Requests: none filed or removed; watch list unchanged; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T02:50Z
+- Captures read: 0206Z. Last read: 0206Z.
+- X's check: 0206Z 137 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record.
+- Pulse: 53 items (5 new, 5 dropped). Added: luchonglie on a German reviewer and the Li L8 (tech, non-English), BioShock Memento Mori (gaming), USLaborIG on Kroger (business, unchecked; the IG's 25 November post I found did not announce an investigation), Unusual Whales on Cyber Command (tech, unchecked), The Root on Stephen A. Smith (medicine). Dropped: Sky News, Sonic, Variety (Seydoux), Clinton, NBA Brunson (near 36 hours).
+- Added: 2026-12-10-house-passes-iran-war-powers-213-208 (politics), 2026-12-10-dana-williamson-sentenced-two-years (justice), 2026-12-10-huang-tells-house-intelligence-chips-diverted-to-china (tech). Updated: none.
+- Left out: the $2 trillion market drop (WatcherGuru; sources I found gave conflicting dates, not confirmed); US Cyber Command hack (one post, NBC not opened); Kroger (not confirmed); Zaire Wade (accused private person); RadioGenoa and other private-individual posts; Michelle Obama clip (characterisation); hennethed and MrBeast (repeats).
+- Requests: none filed or removed; watch list gained 8 ids; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
