@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T04:40:00Z",
-  "capture": "2026-12-11T0402Z",
+  "updated_at": "2026-12-11T05:12:00Z",
+  "capture": "2026-12-11T0459Z",
   "items": [
     {
       "id": "2130741303453311243",
       "desk": "world",
       "line": "BBC News (World) reports that Rubio calls Ukraine's President Zelensky \"ungrateful\" for questioning Trump's support. The post gives only the headline and a link. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2130718574021165169",
-      "desk": "gaming",
-      "line": "DiscussingFilm posts what it calls the first trailer for a Twin Peaks video game. It says the game is set between seasons 2 and 3 of the show, has a deliberately pixelated look like a PS1 game, and is coming to consoles and PC. The post gives no release date. Not checked here.",
       "also": []
     },
     {
@@ -90,12 +84,6 @@
       "id": "2130754566186782811",
       "desk": "sports",
       "line": "Happy Punch, a combat sports account, posts a 217-second clip it says shows Dana White hanging up on Eddie Hearn after a heated exchange, and quotes White swearing at him. It credits the clip to Piers Morgan Uncensored. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2130714642393837828",
-      "desk": "politics",
-      "line": "Disclose.tv, an aggregator, posts a 180-second video it says shows Mitch McConnell speaking on the Senate floor from a wheelchair, and calls his speech labored. The post was written on 9 December. Not checked here.",
       "also": []
     },
     {
@@ -311,6 +299,12 @@
       "id": "2131228524359077930",
       "desk": "gaming",
       "line": "FromSoftware's Japanese-language account announces a new action game, Armored Core Prisoner's Vigil, due in 2027. The post is in Japanese.",
+      "also": []
+    },
+    {
+      "id": "2131104738418553079",
+      "desk": "politics",
+      "line": "The Kobeissi Letter says House Democrats have introduced legislation to raise the federal minimum wage from $7.25 to $25 an hour, and gives the arithmetic for a full-time worker. The post does not name the bill or its sponsors. Not checked here.",
       "also": []
     }
   ]

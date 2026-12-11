@@ -11744,3 +11744,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 2 ids; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T05:15Z
+- Captures read: 0459Z. Last read: 0459Z.
+- X's check: 0459Z 98 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 51 items listed, 46 shown (1 new, 2 dropped; the build holds 5 off the front page under the one-place rule). Added: Kobeissi Letter on the $25 federal minimum wage bill (politics, unchecked; second post from that account, so it stands on the politics page only). Dropped: disclosetv and DiscussingFilm's Twin Peaks game post (both past 35 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: Injustice 3 trailer (pre-order advertisement); Thai Sikh grooming clip and other private-individual flagged posts; Game Awards crowd clip (identifies a person in the audience); 60 Minutes Amodei post (ai desk stocked, Anthropic items already on the pulse); Shams Nets trade and Schefter Michigan (accounts already on the pulse). For the next story pass: the $25 minimum wage bill needs a source (bill name, sponsors).
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
