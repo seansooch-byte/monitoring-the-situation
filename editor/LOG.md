@@ -11794,3 +11794,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T10:45Z
+- Captures read: 1001Z. Last read: 1001Z.
+- X's check: 1001Z 24 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170) and 1401Z mismatch (2130950660921143733) stand as the grabber's record. Same story warnings stand.
+- Pulse: 50 items listed, 43 shown (1 new, 4 dropped; the build holds 7 off the front page under the one-place rule). Added: Reuters on the death of Punch the snow monkey (offbeat). Dropped at 36 hours: the Anthropic alignment post (ai), Kobeissi Letter (markets), and one entertainment and one business post.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk "Tesla has superhuman vision" and rejuvenation serum posts and Timcast immortality post (each quotes a post not in the record, point unclear); WatcherGuru on OpenAI's China subsidiary (account already on the pulse, unchecked); Ledger Taproot posts (crypto accounts, unchecked claims); visegrad24 Valencia post (private_individual flag); the rest small. For the next story pass: the Ledger Taproot flaw; OpenAI's China subsidiary.
+- Requests: none filed or removed; watch list gained 1 id; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
