@@ -11824,3 +11824,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed or removed; watch list and plan unchanged.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-11T14:05Z
+- Captures read: 1301Z and 1358Z (both status down, 0 posts). Last read: 1358Z.
+- X's check: nothing new to check; every captured post already checked. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 42 items shown of 42 listed after 1 dropped at 36 hours: Variety clip (entertainment). 0 new.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new; both captures hold no posts.
+- Requests: none filed or removed; watch list unchanged; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
