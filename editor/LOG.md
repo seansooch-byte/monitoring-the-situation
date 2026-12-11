@@ -11864,3 +11864,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list rebuilt from the pulse; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Store recovered.
+
+## 2026-12-11T18:30Z
+- Captures read: 1807Z. Last read: 1807Z.
+- X's check: 1807Z 117 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record. Same four story warnings stand.
+- Pulse: 45 items listed, 44 shown (1 held to one per account: kobeissiletter 1). 6 new (Pop Crave on Punch with the Reuters report attached, Smoke-away backflips, Big Walk developer clip, Olivia Dean setlist, JJ McCarthy report, AI Seinfeld video), 3 dropped (SpaceX at 36 hours; Reuters Paraguay storm, about to age out; Reuters Thai spyware, small).
+- Added: none. Updated: none (pulse pass).
+- Left out: Rakai crash and Lamborghini posts (unconfirmed claims about a named streamer); Zaire Wade charge posts (accused person); g4170v1 affair story (private persons, unverifiable); Netanyahu quote from Clash Report (text cut off); MrBeast nations list (promotion); Jimmy Wong firing claim (unconfirmed). For the next story pass: Big Walk developer and Xbox boycott call at The Game Awards.
+- Requests: none filed; watch list rebuilt from the pulse; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
