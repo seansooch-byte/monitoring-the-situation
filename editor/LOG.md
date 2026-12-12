@@ -11984,3 +11984,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the three new post ids; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T06:30Z
+- Captures read: 0602Z. Last read: 0602Z.
+- X's check: 0602Z 22 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428), 0005Z mismatch (2131380136557895752), 0306Z withheld (2131264321753854198) and 0502Z withheld (2131580671693087049) stand as the grabber's record.
+- Pulse: 39 items listed (build shows 37 after one-per-account holds: DiscussingFilm, NYT). 1 new (Rubio on online first passport applications, politics), 2 dropped at 36 hours (Politics UK passports, Claude Duet).
+- Added: none. Updated: none (pulse pass).
+- Left out: Marvel "ONE WEEK" (promotion), Zaire Wade posts (accused person), Netanyahu nuclear quote and Bernie Sanders post (unsourced quote and opinion), Michelle Obama quote (characterisation), posts flagged private_individual. The 0602Z capture held nothing as large as the pulse. verify-posts --moments timed out on the network; no story changed. For the next story pass: Netanyahu nuclear remark, Dickert and Michigan.
+- Requests: none filed; watch list gained the Rubio post id; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
