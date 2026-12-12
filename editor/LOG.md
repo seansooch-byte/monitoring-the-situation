@@ -11924,3 +11924,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the Caterham post; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T00:20Z
+- Captures read: 0005Z. Last read: 0005Z.
+- X's check: 0005Z 99 confirmed, 0 missing, 1 mismatched (2131380136557895752, official_jo1, a fan-account post; the record and X differ in the hashtag), 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733) and 1107Z mismatch (2131328136209895428) stand as the grabber's record.
+- Pulse: 50 items listed. 1 new (Hegseth on the appeal, politics, Daugherty's post attached as context), 0 dropped (none past 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: Cristiano "What do you think?" (point unclear), Marvel "ONE WEEK" and MrBeast nations list, Rakai and Zaire Wade posts, Milwaukee manifesto post (names the accused), old_content posts from March and September, private-individual posts (as before). For the next story pass: Hegseth and the Kelly ruling (D.C. Circuit; needs the court's opinion), Milwaukee shooting, Dickert and Michigan.
+- Requests: none filed; watch list gained the Hegseth and Daugherty posts; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

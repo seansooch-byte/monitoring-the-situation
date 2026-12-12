@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-11T23:20:00Z",
-  "capture": "2026-12-11T2301Z",
+  "updated_at": "2026-12-12T00:16:00Z",
+  "capture": "2026-12-12T0005Z",
   "items": [
     {
       "id": "2131006656469475441",
@@ -295,6 +295,14 @@
       "desk": "offbeat",
       "line": "Dexerto, an entertainment and gaming news account, says Ethel Caterham, the world’s oldest verified living person, has died aged 117, peacefully in her sleep. The post gives no date of death and no source. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2131514697639956643",
+      "desk": "politics",
+      "line": "Pete Hegseth posts \"Of course we will appeal. See you at the Supreme Court. Sedition is sedition.\" The post does not name the ruling. Eric Daugherty's post says it is a 2-1 D.C. Circuit ruling blocking Hegseth from punishing Sen. Mark Kelly. Not checked here.",
+      "also": [
+        "2131535735882649624"
+      ]
     }
   ]
 }
