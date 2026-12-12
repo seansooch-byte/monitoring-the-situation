@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-11-bakole-stops-wilder-round-three-cardiff",
+  "title": "Martin Bakole knocks out Deontay Wilder in round three in Cardiff",
+  "dek": "A late-notice replacement ended the fight on the undercard of Netflix's Fury vs Joshua night. It is the biggest sports post of the evening.",
+  "desks": ["sports"],
+  "standing": "established",
+  "started_at": "2026-12-12T01:13:10Z",
+  "updated_at": "2026-12-12T02:55:00Z",
+  "what": [
+    "The fight took place at Principality Stadium in Cardiff, Wales, as the chief support to the Tyson Fury vs Anthony Joshua main event, which Netflix streamed. The Ring reports it ended early on Saturday 12 December local time, which was Friday evening 11 December in the United States.",
+    "The Ring reports Martin Bakole won by knockout at 1 minute 31 seconds of round three. It reports he knocked Wilder down twice in that round before the fight was stopped.",
+    "The Ring reports Bakole weighed 304 pounds and Wilder 221 pounds. It reports Wilder had been due to fight Jai Opetaia, which fell through, and that Bakole took the fight on short notice after about four weeks of camp. It gives Bakole's record as 22 wins, 2 losses and 1 draw, and Wilder's as 45 wins, 5 losses and 1 draw.",
+    "The Ring quotes Bakole: \"Next year will be a big year for me. Just wait and see.\" It gives no post-fight quote from Wilder. Netflix Sports posted a video of the finish within minutes. Netflix is the broadcaster and also owns the account that posted it."
+  ],
+  "why": "A heavyweight knockout of a former world champion by a much heavier late replacement is a clip that travels outside boxing, and it came on a night when a large audience was already watching on one streaming service.",
+  "next": "Neither fighter has announced what comes next in the sources I opened.",
+  "posts": [
+    { "id": "2131557944210620480", "role": "origin" },
+    { "id": "2131558560060604696", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "The Ring: Bakole blasts Wilder, scores KO in third round", "url": "https://www.ringmagazine.com/news/7zXo6ykwFmSsLPDQlO94gk" }
+  ]
+}

@@ -11944,3 +11944,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the two new posts; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T03:10Z
+- Captures read: 0220Z. Last read: 0220Z.
+- X's check: 0220Z 91 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428) and 0005Z mismatch (2131380136557895752) stand as the grabber's record.
+- Pulse: 51 items listed (build shows 47 after one-per-account holds). 3 new (Netflix Sports on Bakole-Wilder with the Netflix post attached, Starlink Mini 2 with Musk's post attached, Unusual Whales on Waller), 2 dropped (A24 and Kobeissi, near 36 hours).
+- Added: 2026-12-11-bakole-stops-wilder-round-three-cardiff (sports). Updated: 2026-12-11-milwaukee-islamic-dawah-center-shooting (counts, gunman dead, police on targeted attack; correction added).
+- Left out: WSJ Trump-Saudi demand post (my searches found only July coverage of the same demand, no December report), victim and gunman names circulating on X (not confirmed by police), Elon AGI 2028 post, OpenAI revenue post (needs the WSJ article), private-individual posts. Only one thin research round this pass: Michigan/Dickert, Cuba, Zelenskyy sanctions, Hegseth/Kelly and Deloitte were not rechecked. For the next story pass: those, plus the Trump-Saudi claim.
+- Requests: none filed; watch list gained five posts; plan rebuilt for 03Z. r-2026-12-10-01, -02 and r-2026-12-11-01 left open (no answer found in captures).
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,27 +1,54 @@
 {
   "schema": "mts.moment/1",
   "id": "2026-12-11-milwaukee-islamic-dawah-center-shooting",
-  "title": "Police respond to a shooting at the Islamic Dawah Center in Milwaukee",
-  "dek": "A shooting at a mosque around a prayer hour on Friday has drawn the FBI and ATF. The number of dead and injured is still being reported differently.",
-  "desks": ["justice"],
+  "title": "One worshipper and the 19-year-old gunman are dead after a shooting at a Milwaukee mosque",
+  "dek": "Police call Friday's shooting at the Islamic Dawah Center a targeted attack on the Muslim community. The FBI is assisting. An armed bystander shot the gunman.",
+  "desks": [
+    "justice"
+  ],
   "standing": "developing",
   "started_at": "2026-12-11T20:33:43Z",
-  "updated_at": "2026-12-11T21:40:00Z",
+  "updated_at": "2026-12-12T02:50:00Z",
   "what": [
-    "On Friday 11 December, shortly after 1:15 p.m. Central, police in Milwaukee, Wisconsin, answered a 911 call about a shooting at the Islamic Dawah Center, in the north of the city. CBS News reports a prayer service was due to start there at 1 p.m.",
-    "A spokesman for the mayor's office told the Associated Press that there appeared to be multiple victims. The New York Times posted that the authorities were investigating a shooting at a mosque with \"possible fatalities\", citing the mayor's office. CBS News reports the FBI and ATF were at the scene.",
-    "Accounts of the toll differ and were changing when this was written. Al Jazeera reports two people dead, one of them the shooter. A live blog from Fox 13 Seattle headlines two dead and one injured. CBS News, in its earlier report, said the number of victims and the shooter's status were not yet confirmed. I could not confirm a final count from police.",
-    "Officials have given no motive. CBS News reports one attendee said the timing looked deliberate. That is one person's view and has not been confirmed. This page does not name or describe the shooter."
+    "On Friday 11 December, shortly after 1 p.m. Central, a prayer service began at the Islamic Dawah Center in the north of Milwaukee, Wisconsin. Police answered a 911 call about a shooting soon after.",
+    "Wisconsin Public Radio (WPR) reports two people are dead and one was wounded. One of the dead is a worshipper. The other is the gunman, who was 19. WPR reports an armed bystander who saw the attack shot and killed him. Police Chief Jeffrey Norman called the bystander's actions \"heroic\", WPR reports.",
+    "Chief Norman said police believe the shooting was \"a targeted attack on the Muslim community\", WPR reports. WPR reports the gunman wore body armor showing a swastika and appeared to be livestreaming. The FBI's Milwaukee field office is assisting the investigation.",
+    "WPR reports the name of the person killed had not been released when it wrote. Posts on X have named people. I could not confirm those names from police or reporting I opened, and this page does not repeat them. Earlier reports on Friday afternoon gave different counts; the figures above are from the later report."
   ],
   "why": "A shooting at a house of worship draws attention across every desk, and early counts and claims about the shooter spread faster than police can confirm them.",
-  "next": "Police have yet to give a confirmed count of dead and injured, say whether a suspect is in custody or dead, or say whether they are treating it as a hate crime.",
+  "next": "Police have yet to release the name of the person killed. Charges or findings on motive, and any federal hate crime or terrorism designation, are not yet on the record.",
   "posts": [
-    { "id": "2131487615912206428", "role": "origin" }
+    {
+      "id": "2131487615912206428",
+      "role": "origin"
+    }
   ],
   "sources": [
-    { "label": "CBS News: Shooting reported at Milwaukee Islamic center, mayor's office says", "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/" },
-    { "label": "Al Jazeera: Police responding to reported shooting at Milwaukee Islamic centre", "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre" },
-    { "label": "Fox 13 Seattle: Live updates, Milwaukee Islamic Dawah Center shooting", "url": "https://www.fox13seattle.com/live-blog/news/milwaukee-police-dec-11-2026" },
-    { "label": "Wisconsin Watch: Police respond to Milwaukee Islamic center shooting", "url": "https://wisconsinwatch.org/2026/12/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/" }
+    {
+      "label": "WPR: 2 dead in Milwaukee mosque shooting, including shooter",
+      "url": "https://www.wpr.org/news/police-respond-milwaukee-islamic-center-shooting-multiple-victims"
+    },
+    {
+      "label": "CBS News: Shooting reported at Milwaukee Islamic center, mayor's office says",
+      "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+    },
+    {
+      "label": "Al Jazeera: Police responding to reported shooting at Milwaukee Islamic centre",
+      "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+    },
+    {
+      "label": "Fox 13 Seattle: Live updates, Milwaukee Islamic Dawah Center shooting",
+      "url": "https://www.fox13seattle.com/live-blog/news/milwaukee-police-dec-11-2026"
+    },
+    {
+      "label": "Wisconsin Watch: Police respond to Milwaukee Islamic center shooting",
+      "url": "https://wisconsinwatch.org/2026/12/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/"
+    }
+  ],
+  "corrections": [
+    {
+      "at": "2026-12-12T02:50:00Z",
+      "text": "Earlier text said the count of dead and injured and the shooter's status were unconfirmed. WPR now reports two dead, including the 19-year-old gunman, and one wounded."
+    }
   ]
 }

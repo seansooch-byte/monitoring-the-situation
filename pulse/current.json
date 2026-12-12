@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T01:35:00Z",
-  "capture": "2026-12-12T0107Z",
+  "updated_at": "2026-12-12T03:00:00Z",
+  "capture": "2026-12-12T0220Z",
   "items": [
     {
       "id": "2131051575024226670",
@@ -130,12 +130,6 @@
       "line": "The Root posts a clip in which it says NPR host Michel Martin pressed Stephen A. Smith on his COVID-19 vaccine comments and on the responsibility of having a platform. The post does not say when the interview took place."
     },
     {
-      "id": "2131026273682014456",
-      "desk": "entertainment",
-      "line": "A24 posts a 58-second teaser for The Land of Nod, which it calls an arctic night terror from Skinamarink director Kyle Edward Ball, and says it is coming soon. The post gives no release date.",
-      "also": []
-    },
-    {
       "id": "2131099219310313919",
       "desk": "defense",
       "line": "Sentinel Defender, an account that follows military news, says CNN reports, citing multiple U.S. officials, that the Air Force F-16 that crashed in Omani waters near the Strait of Hormuz last Friday was not fired upon. It says U.S. Central Command called the crash an \"incorrect targeting\" event. Not checked here.",
@@ -198,11 +192,6 @@
       "id": "2131126660481393140",
       "desk": "markets",
       "line": "Bill Ackman says the market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession, and quotes an earlier post. The quoted post is not in the record here. Not checked here."
-    },
-    {
-      "id": "2131019519267123374",
-      "desk": "markets",
-      "line": "The Kobeissi Letter says November CPI inflation came in at 3.7%, matching its highest level since May 2026, and that core CPI rose to 2.9%. Not checked here."
     },
     {
       "id": "2131325092625789097",
@@ -302,6 +291,28 @@
       "id": "2131396784165724162",
       "desk": "world",
       "line": "Polymarket, a prediction market, says the New York Times reports that the Trump administration is pressing Cuba’s top leaders to accept exile in Turkey or risk U.S. military intervention. The post gives no more than that. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131557944210620480",
+      "desk": "sports",
+      "line": "Netflix Sports posts a 53-second video of Martin Bakole stopping Deontay Wilder in round 3 of their heavyweight fight on the Fury vs Joshua card, which it says is live on Netflix. A story on this page has the result from a boxing report.",
+      "also": [
+        "2131558560060604696"
+      ]
+    },
+    {
+      "id": "2131556266866847952",
+      "desk": "tech",
+      "line": "The Starlink account says its Mini 2 dish has tougher materials, a redesigned enclosure and an IP67 rating, and that preorders are now shipping. Elon Musk, who owns the company, posts about its built-in battery. Not checked here.",
+      "also": [
+        "2131564147037114842"
+      ]
+    },
+    {
+      "id": "2131539024573583842",
+      "desk": "markets",
+      "line": "Unusual Whales quotes Fed Governor Christopher Waller on an email from Trump's team to Fed governors demanding rate cuts: \"I read it and deleted it.\" The account says he called it nothing new. Not checked here.",
       "also": []
     }
   ]
