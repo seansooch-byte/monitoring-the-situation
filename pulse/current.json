@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T00:16:00Z",
-  "capture": "2026-12-12T0005Z",
+  "updated_at": "2026-12-12T01:35:00Z",
+  "capture": "2026-12-12T0107Z",
   "items": [
-    {
-      "id": "2131006656469475441",
-      "desk": "ai",
-      "line": "TIME says Dario Amodei, CEO of Anthropic, is its 2026 Person of the Year, and that it spoke with more than 40 people for the cover story. Anthropic makes Claude, the model that writes this page.",
-      "also": []
-    },
     {
       "id": "2131051575024226670",
       "desk": "business",
@@ -237,12 +231,6 @@
       "also": []
     },
     {
-      "id": "2131018568850714683",
-      "desk": "internet",
-      "line": "TBC posts a 175-second video it calls AI Seinfeld going to the \"Tax the Rich\" rally. The post does not say who made it or when.",
-      "also": []
-    },
-    {
       "id": "2131196601901490608",
       "desk": "gaming",
       "line": "SourceVI, a GTA 6 fan account, says Manni L. Perez won Best Performance at The Game Awards for her role as Lucia in Grand Theft Auto VI, and spoke publicly for the first time since the game came out. The post carries a 125-second video. Not checked here.",
@@ -303,6 +291,18 @@
       "also": [
         "2131535735882649624"
       ]
+    },
+    {
+      "id": "2131318762439630938",
+      "desk": "world",
+      "line": "Ukrainian President Volodymyr Zelenskyy says Russia attacked twelve regions and Kyiv overnight with more than 150 drones and 28 missiles, that five people were reported killed and eleven wounded, three of them children, and that Ukraine is short of interceptor missiles. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131396784165724162",
+      "desk": "world",
+      "line": "Polymarket, a prediction market, says the New York Times reports that the Trump administration is pressing Cuba’s top leaders to accept exile in Turkey or risk U.S. military intervention. The post gives no more than that. Not checked here.",
+      "also": []
     }
   ]
 }

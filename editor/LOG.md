@@ -11934,3 +11934,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the Hegseth and Daugherty posts; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T01:40Z
+- Captures read: 0107Z. Last read: 0107Z.
+- X's check: 0107Z 65 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428) and 0005Z mismatch (2131380136557895752) stand as the grabber's record.
+- Pulse: 50 items listed (build shows 45 after one-per-account holds). 2 new (Zelenskyy on the overnight Russian strikes, world; Polymarket on the NYT report about Cuba, world, a second Polymarket post on a thin desk), 2 dropped (TIME Person of the Year post and TBC AI Seinfeld, both past 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: NYPost murder-suicide post and replies (private individuals, children), Kobeissi oil post (third post from that account), Mario Nawfal on Iran (account already holds world), BBC Breaking Milwaukee (NYT item already covers it), Marvel "ONE WEEK", Zaire Wade, Rakai, MrBeast, Elon "$5" (as before). For the next story pass: Zelenskyy's EU 22nd sanctions package post, Cuba exile report (needs the NYT article), Milwaukee shooting.
+- Requests: none filed; watch list gained the two new posts; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
