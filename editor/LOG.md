@@ -11994,3 +11994,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the Rubio post id; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T07:45Z
+- Captures read: 0705Z. Last read: 0705Z.
+- X's check: 0705Z 23 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428), 0005Z mismatch (2131380136557895752), 0306Z withheld (2131264321753854198) and 0502Z withheld (2131580671693087049) stand as the grabber's record.
+- Pulse: 39 items listed (build shows 36 after one-per-account holds: DiscussingFilm, NYT, Fox News). 2 new (Fox News on the Senate funding vote, politics, held off the front page because Fox's tech post is larger, so it stands on the politics desk page; NBA on Tatum as NBA Cup MVP, sports), 2 dropped past 36 hours (Sentinel Defender F-16, Kobeissi minimum wage).
+- Added: none. Updated: none (pulse pass).
+- Left out: Starlink Mini 2 from Musk (promotion, Starlink already on the pulse), Marvel "ONE WEEK" (promotion), Zaire Wade posts (accused person), Punch the monkey (death unconfirmed here, PopBase already held), Blueface clip, Putin live-TV clip (no desk, point unclear), Kenyan petrol station clip (private_individual), Netanyahu "It was time" quote (unsourced). verify-posts --moments hung on the network again and was stopped; no story changed. For the next story pass: Senate funding vote and shutdown, Cuba, Kherson heating plant.
+- Requests: none filed; watch list gained the two new post ids and lost the two dropped; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

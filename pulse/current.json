@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T06:20:00Z",
-  "capture": "2026-12-12T0602Z",
+  "updated_at": "2026-12-12T07:40:00Z",
+  "capture": "2026-12-12T0705Z",
   "items": [
     {
       "id": "2131125676359217335",
@@ -63,12 +63,6 @@
       "line": "The Root posts a clip in which it says NPR host Michel Martin pressed Stephen A. Smith on his COVID-19 vaccine comments and on the responsibility of having a platform. The post does not say when the interview took place."
     },
     {
-      "id": "2131099219310313919",
-      "desk": "defense",
-      "line": "Sentinel Defender, an account that follows military news, says CNN reports, citing multiple U.S. officials, that the Air Force F-16 that crashed in Omani waters near the Strait of Hormuz last Friday was not fired upon. It says U.S. Central Command called the crash an \"incorrect targeting\" event. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131215861507895690",
       "desk": "gaming",
       "line": "Tom Warren, a tech journalist, says Jake Strasser, co-creator of Untitled Goose Game, called for a boycott of Xbox games and Game Pass at The Game Awards. Other posts call the speaker a Big Walk developer. InfoXbox, in Spanish, posts what it presents as Microsoft’s reply. Not checked here.",
@@ -80,12 +74,6 @@
       "id": "2131228524359077930",
       "desk": "gaming",
       "line": "FromSoftware's Japanese-language account announces a new action game, Armored Core Prisoner's Vigil, due in 2027. The post is in Japanese.",
-      "also": []
-    },
-    {
-      "id": "2131104738418553079",
-      "desk": "politics",
-      "line": "The Kobeissi Letter says House Democrats have introduced legislation to raise the federal minimum wage from $7.25 to $25 an hour, and gives the arithmetic for a full-time worker. The post does not name the bill or its sponsors. Not checked here.",
       "also": []
     },
     {
@@ -247,6 +235,18 @@
       "id": "2131378598170755296",
       "desk": "politics",
       "line": "Marco Rubio's official account says online first-time passport applications, which he promised for next year, are live today, ahead of schedule, and can be filed from a phone. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131576348623745183",
+      "desk": "politics",
+      "line": "Fox News reports that the Senate voted 82 to 14 for a bipartisan funding bill that sends it to President Trump and keeps most federal agencies open through March 19, hours before the midnight deadline. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131597114287476883",
+      "desk": "sports",
+      "line": "The NBA says Jayson Tatum is the 2026 NBA Cup MVP and that the Boston Celtics won their first NBA Cup.",
       "also": []
     }
   ]
