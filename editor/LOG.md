@@ -11954,3 +11954,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained five posts; plan rebuilt for 03Z. r-2026-12-10-01, -02 and r-2026-12-11-01 left open (no answer found in captures).
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T03:20Z
+- Captures read: 0306Z. Last read: 0306Z.
+- X's check: 0306Z 126 confirmed, 0 missing, 0 mismatched, 1 withheld (2131264321753854198). Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428) and 0005Z mismatch (2131380136557895752) stand as the grabber's record. The --moments check exits 1 on old stories' missing and withheld posts (Qeshm, Nvidia/Huang, Balkh), as the build warns.
+- Pulse: 44 items listed (build shows 41 after one-per-account holds: DiscussingFilm, Watcher Guru, NYT). 0 new, 7 dropped to come back inside 25 to 45 (White House Congressional Ball photo, Olivia Dean setlist, Matt Patricia, Ackman on the Fed, Dexerto on Ethel Caterham with no source, DailyLoud J. Cole, Polymarket juvenile sentencing order). Nothing was past 36 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: the new Trump "ultimatum to Zelenskyy" posts (long quote with no source, not checked), Gaza infant posts (one claim, no outside source), AOC on Milwaukee (the story covers it), Marvel "ONE WEEK" (promotion), flagged private-individual posts. For the next story pass: Trump and Zelenskyy quote, Gaza cold deaths, Eisenkot government.
+- Requests: none filed; watch list already held every pulse post; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
