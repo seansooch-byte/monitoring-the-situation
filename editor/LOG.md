@@ -12024,3 +12024,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the NYC mayor post id and lost three dropped ids (two stay for live stories); plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T10:10Z
+- Captures read: 1001Z. Last read: 1001Z.
+- X's check: 1001Z 29 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428), 0005Z mismatch (2131380136557895752), 0306Z withheld (2131264321753854198), 0502Z withheld (2131580671693087049) and 0908Z withheld stand as the grabber's record.
+- Pulse: 33 items listed (build shows 31 after one-per-account holds: DiscussingFilm, NYT). 1 new (BBC Breaking on the Serbia explosives plant blast, disaster; it replaces the BRICS Info post as the item, which stays in also), 1 dropped at 36 hours (USLaborIG Kroger post). The Massie post passes 36 hours next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: Marvel "ONE WEEK" (promotion), Zaire Wade posts (accused person), Punch the monkey (death unconfirmed here), Milwaukee posts naming a suspect or quoting a manifesto, Netanyahu quote (unsourced), LBC, gym, Waco father and Philadelphia posts (private_individual), Jet2 breach and Mangione sentencing wire posts (small). Medicine desk still has no item. verify-posts --moments hung on the network and was stopped; no story changed. For the next story pass: Serbia plant blast, Milwaukee mosque shooting, Senate funding vote, Caterham death, Deloitte breach.
+- Requests: none filed; watch list gained the BBC post id and lost the USLaborIG id; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

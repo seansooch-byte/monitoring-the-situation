@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T09:35:00Z",
-  "capture": "2026-12-12T0908Z",
+  "updated_at": "2026-12-12T10:07:00Z",
+  "capture": "2026-12-12T1001Z",
   "items": [
     {
       "id": "2131162886257131929",
@@ -13,11 +13,6 @@
       "id": "2131196093375664272",
       "desk": "gaming",
       "line": "The official BioShock account announces BioShock Memento Mori, which it calls the next BioShock game, with a trailer."
-    },
-    {
-      "id": "2131144996522959174",
-      "desk": "business",
-      "line": "An account named USLaborIG, which presents itself as the US Labor Department inspector general, posts a message to Kroger saying it is suspended from PERM processing and under criminal investigation. The post gives no detail. Not checked here."
     },
     {
       "id": "2131215861507895690",
@@ -175,10 +170,11 @@
       "also": []
     },
     {
-      "id": "2131606445468873183",
+      "id": "2131668185736777916",
       "desk": "disaster",
-      "line": "BRICS Info posts a video and says there was a massive explosion at an explosives factory near Belgrade, Serbia. Mario Nawfal says explosions were reported in Barič, with no official word yet on the cause or on injuries. Not checked here.",
+      "line": "BBC Breaking says a massive blast at an explosives factory in Serbia has killed people and injured 700, citing an emergency official. Earlier posts from BRICS Info and Mario Nawfal reported explosions near Belgrade. Not checked here.",
       "also": [
+        "2131606445468873183",
         "2131593525913321843"
       ]
     },
