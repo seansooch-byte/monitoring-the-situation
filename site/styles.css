@@ -109,6 +109,9 @@ time { white-space: nowrap; }
 .dl-turn a { text-decoration: none; padding: 6px 0; }
 .dl-turn a:hover { text-decoration: underline; }
 .dateline .folio { grid-column: 1 / -1; margin-top: 10px; border-top: 1px solid var(--ink); justify-content: flex-start; gap: 4px 26px; }
+.dl-periods { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 22px; padding-top: 8px; font: 700 12px/1.5 var(--label); letter-spacing: .08em; text-transform: uppercase; }
+.dl-periods a { text-decoration: none; }
+.dl-periods a:hover { text-decoration: underline; }
 .gap { grid-column: 1 / -1; margin-top: 10px; border-left: 3px solid var(--ink); background: var(--paper-2); padding: 8px 12px; font: 600 13.5px/1.5 var(--label); }
 
 /* the day in sixty seconds: five stories against the clock */
@@ -350,6 +353,13 @@ time { white-space: nowrap; }
 .st-side { display: flex; flex-wrap: wrap; gap: 6px 10px; justify-content: flex-end; align-items: baseline; }
 .st-when { font: 600 12.5px/1.5 var(--label); color: var(--ink-3); }
 .spread { margin-top: 10px; font: 600 13px/1.5 var(--label); color: var(--ink-2); max-width: 46em; }
+
+/* a week, a month, a year: when its stories moved, weekday by hour */
+.wk-grid { display: grid; grid-template-columns: 44px repeat(24, minmax(0, 1fr)); gap: 2px; align-items: stretch; }
+.wk-grid i { display: block; height: 22px; background: var(--ink); }
+.wk-grid i.off { background: var(--rule); opacity: .5; }
+.wk-day { font: 700 11.5px/22px var(--label); letter-spacing: .06em; text-transform: uppercase; }
+.wk-axis { display: flex; justify-content: space-between; margin: 4px 0 0 46px; font: 500 11px/1.4 var(--label); color: var(--ink-3); }
 
 /* back issues */
 .issues { width: 100%; border-collapse: collapse; font-size: 15px; }

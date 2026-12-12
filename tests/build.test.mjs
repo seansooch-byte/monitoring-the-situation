@@ -525,3 +525,26 @@ test('with every post confirmed by the ledger, a flagged post on the pulse still
   assert.match(r.stderr, /flagged/);
   run('tools/make-demo.mjs');
 });
+
+test('every full edition has a week, a month and a year, each the sum of its days, linked from the edition', () => {
+  run('tools/make-demo.mjs');
+  const out = run('tools/build.mjs', '--demo');
+  assert.match(out, /built periods: \d+ weeks?, \d+ months?, \d+ years?/);
+  const days = readdirSync(root + 'dist/data/edition').map((f) => JSON.parse(readFileSync(root + 'dist/data/edition/' + f, 'utf8')));
+  for (const kind of ['week', 'month', 'year']) {
+    const ids = readdirSync(root + `dist/${kind}`);
+    assert.ok(ids.length, `there is a ${kind}`);
+    for (const id of ids) {
+      const p = JSON.parse(readFileSync(root + `dist/data/period/${id}.json`, 'utf8'));
+      const mine = days.filter((e) => p.days.some((d) => d.day === e.edition.day));
+      assert.equal(p.counts.views, mine.reduce((n, e) => n + e.counts.views, 0), `${id}: its views are its days' views`);
+      for (const s of p.stories) assert.equal(s.reach, mine.reduce((n, e) => n + (e.stories.find((x) => x.id === s.id)?.reach ?? 0), 0), `${id}: ${s.id} is the sum of its days`);
+      const html = readFileSync(root + `dist/${kind}/${id}/index.html`, 'utf8');
+      assert.match(html, /The biggest stories/);
+      assert.ok(!html.includes(String.fromCharCode(0x2014)), 'no em dash on the page');
+    }
+  }
+  const first = days.map((e) => e.edition.day).sort()[0];
+  assert.match(readFileSync(root + `dist/edition/${first}/index.html`, 'utf8'), /<p class="dl-periods"><a href="\/week\/\d{4}-W\d{2}\/">/);
+  assert.match(readFileSync(root + 'dist/archive/index.html', 'utf8'), /id="weeks"/);
+});

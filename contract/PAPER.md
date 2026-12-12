@@ -68,7 +68,24 @@ and must never pass for one of the day's own.
 Sports, Life online). For each: posts created that day, views gained that day, its share of the day's
 views, posts per Eastern hour, its stories in rank order, and its three largest described posts.
 
-## The letter
+## Periods: the week, the month, the year
+
+A period is the sum of its days' editions and nothing else (`tools/lib/period.mjs`, schema `mts.period/1`). A
+story's reach on a day is the views its posts gained that day, and the days of a period partition it, so its reach
+over a week is the sum of its reach on each day: no new rule makes a number. The build writes every period that
+holds a full edition: `/week/2026-W50/`, `/month/2026-12/`, `/year/2026/`, and `/data/period/<id>.json`.
+
+- **A week runs Monday to Sunday, Eastern**, named by ISO week; a month and a year are the calendar's.
+- **Whole days only.** Today's partial edition is never in a period. A period under way is printed "so far",
+  through yesterday, and says the days still to come are not in its figures.
+- **A missing day is named.** A day of the record inside the period with no edition is listed under the
+  dateline; a day before the record began is outside it, not missing.
+- **Stories** rank by views gained across the period; each says its days in the paper, the days it led, its
+  best rank and the day it began. **Sections** give their share of the period's views and the change in
+  points from the period before. Totals grow with how many posts the record reads, so periods are compared by
+  share and rank, never by raw totals.
+- **When it moved:** the views the period's stories gained, by weekday and Eastern hour.
+
 
 The day's letter is the Newsletter's (`contract/NEWSLETTER.md`): `newsletter/<day>.json`, written by Soochiebot from
 that day's edition. The edition checks it: a story it cites must be in the edition; a post must be one X confirmed

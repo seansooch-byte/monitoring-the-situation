@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import { deskTrace, magnitude, placesPerAccount, seriesByPost, storyNumbers } from './lib/metrics.mjs';
 import { ZONE_LABEL, clockTime, dateOf, dayOf, dayBounds, dayKey, daysBetween, hourET, shortDayOf, stamp } from './lib/clock.mjs';
 import { buildEdition, indexReadings } from './lib/edition.mjs';
+import { KINDS, buildPeriod, periodOf, shiftPeriod } from './lib/period.mjs';
 import { linesBetween, pulseHistory } from './lib/pulse-history.mjs';
 import { loadRecord } from './lib/record.mjs';
 import { walk } from './lib/files.mjs';
@@ -270,6 +271,22 @@ const inEditions = new Map();
 for (const e of editions) for (const s of e.stories) {
   if (!inEditions.has(s.id)) inEditions.set(s.id, []);
   inEditions.get(s.id).push({ day: e.edition.day, label: e.edition.label, rank: s.rank, reach: s.reach, partial: e.partial });
+}
+
+// ---------- weeks, months and years: the sum of their days' editions (contract/PAPER.md, "Periods")
+//
+// Each is built from the full editions of its days, never today's partial one, so a period under way is "so far"
+// through yesterday. Built in time order so each knows the one before it, for the change in each section's share.
+const prevDay = (d) => { const [y, m, dd] = d.split('-').map(Number); return new Date(Date.UTC(y, m - 1, dd - 1)).toISOString().slice(0, 10); };
+const periods = Object.fromEntries(KINDS.map((kind) => [kind, []]));
+const periodById = new Map();
+for (const kind of KINDS) {
+  for (const id of new Set(complete.map((e) => periodOf(kind, e.edition.day)))) {
+    const before = periodById.get(shiftPeriod(id, -1)) ?? null;
+    const p = buildPeriod({ id, editions: complete, previous: before, first: FIRST_DAY, last: prevDay(TODAY) });
+    periods[kind].push(p);
+    periodById.set(id, p);
+  }
 }
 
 // ---------- words and small parts
@@ -569,7 +586,7 @@ ${body}
 </main>
 <footer class="foot">
   <div class="foot-method"><p class="lab">How this paper is made</p>${SITE.method.map((m) => `<p>${esc(m)}</p>`).join('')}<p>Soochiebot, a program set to sound like Sean Sooch, writes the Newsletter: one letter a day, from this record and nothing else, labelled where it appears.</p></div>
-  <p class="foot-links"><a href="/about/">About the paper</a><a href="/archive/">Back issues</a><a href="https://seansooch.dev/">seansooch.dev</a></p>
+  <p class="foot-links"><a href="/about/">About the paper</a><a href="/archive/">Back issues</a>${periods.year.length ? `<a href="/year/${periods.year.at(-1).period.id}/">The year ${periods.year.at(-1).period.id}</a>` : ''}<a href="https://seansooch.dev/">seansooch.dev</a></p>
 </footer>
 </div>
 </body>
@@ -608,6 +625,13 @@ function gapNotes(ed) {
   });
   return `<p class="gap" role="note">${said.join(' ')}</p>`;
 }
+// The week, month and year a day belongs to, where they have a page.
+function periodLinks(d) {
+  const names = { week: (p) => `The week of ${p.period.label}`, month: (p) => p.period.label, year: (p) => `The year ${p.period.label}` };
+  const links = KINDS.map((kind) => periodById.get(periodOf(kind, d))).filter(Boolean)
+    .map((p) => `<a href="/${p.period.kind}/${p.period.id}/">${esc(names[p.period.kind](p))}${p.period.so_far ? ', so far' : ''}</a>`);
+  return links.length ? `<p class="dl-periods">${links.join('')}</p>` : '';
+}
 function dateline(ed, { front = false } = {}) {
   const d = ed.edition.day, c = ed.counts;
   const i = editions.indexOf(ed);
@@ -623,6 +647,7 @@ function dateline(ed, { front = false } = {}) {
   <p class="dl-kind">${kind}</p>
   ${turn ? `<nav class="dl-turn" aria-label="Other days">${turn}</nav>` : ''}
   <p class="folio"><span>${plural(c.posts, 'post', 'posts')} confirmed</span><span>${plural(c.accounts, 'account', 'accounts')}</span><span>${c.desks} desks</span><span>${plural(c.stories, 'story', 'stories')}</span><span>${num(c.views)} views on the day</span>${read}</p>
+  ${periodLinks(d)}
   ${gapNotes(ed)}
 </section>`;
 }
@@ -882,6 +907,66 @@ ${DESKS.groups.map((g) => `<section class="part-1"><div class="part-h"><h2><a hr
   return page({ title: `The desks · ${SITE.name}`, description: `The ${DESK_COUNT} desks this paper watches, in ${inWords(DESKS.groups.length)} sections.`, path: '/desks/', body, current: '/desks/' });
 }
 
+// ---------- a week, a month, a year
+//
+// The period's own dateline, then its stories ranked by the views they gained across it, the days (or months)
+// that made it, the stories that ran longest, the sections' shares against the period before, when in the week
+// its stories moved, and its letters. Every number is a sum over the editions (tools/lib/period.mjs).
+const KIND_NAME = { week: 'The week', month: 'The month', year: 'The year' };
+const TOP = { week: 10, month: 20, year: 25 };
+const dayLink = (d) => `<a href="/edition/${d}/"><time datetime="${d}">${esc(dayWords(d, TODAY))}</time></a>`;
+const points = (x) => (x == null ? '' : `${x >= 0 ? '+' : '-'}${Math.abs(x * 100).toFixed(1)} pts`);
+function periodLine(s, { measure = 'reach' } = {}) {
+  const facts = [plural(s.days, 'day', 'days') + ' in the paper', s.led ? `the lead on ${plural(s.led, 'day', 'days')}` : `at best ${ordinal(s.best).toLowerCase()}`, ...s.sections.map(sectionName)];
+  const figure = measure === 'days' ? plural(s.days, 'day', 'days') : num(s.reach);
+  return `<li><a href="/story/${esc(s.id)}/"><span class="t">${esc(storyById.get(s.id)?.title ?? s.title)}</span><span class="num">${figure}</span><span class="meta">${esc(facts.join(' · '))}${measure === 'days' ? ` · ${num(s.reach)} views` : ''}</span><span class="began${s.began_day < s.first_day ? ' began-earlier' : ''}">Began <time datetime="${s.began_day}">${esc(dayWords(s.began_day, TODAY))}</time></span></a></li>`;
+}
+function periodPage(p) {
+  const { kind, id, label, start, through, so_far: soFar } = p.period;
+  const list = periods[kind], i = list.indexOf(p);
+  const prev = list[i - 1], next = list[i + 1];
+  const turn = [prev ? `<a href="/${kind}/${prev.period.id}/" rel="prev">‹ ${esc(prev.period.label)}</a>` : '', next ? `<a href="/${kind}/${next.period.id}/" rel="next">${esc(next.period.label)}${next.period.so_far ? ', so far' : ''} ›</a>` : ''].filter(Boolean).join('');
+  const c = p.counts, cov = p.coverage;
+  const span = `${esc(shortDay(start))}${start.slice(0, 4) === through.slice(0, 4) ? '' : ` ${start.slice(0, 4)}`} to ${esc(shortDay(through))} ${through.slice(0, 4)}`;
+  const what = soFar
+    ? `${KIND_NAME[kind]} so far, ${span}. It is not over: the days still to come are not in these figures.`
+    : `${KIND_NAME[kind]}, ${span}${start > p.period.from ? `, from the record's first day` : ''}. Each figure is the sum of the days' editions.`;
+  const missing = cov.missing.length ? `<p class="gap" role="note">No edition for ${cov.missing.map((d) => esc(dayWords(d, TODAY))).join(', ')}: the record did not read X enough ${cov.missing.length === 1 ? 'that day' : 'those days'} to make one, so ${cov.missing.length === 1 ? 'its' : 'their'} views are not in these figures.</p>` : '';
+  const dateline = `<section class="dateline" aria-label="${esc(KIND_NAME[kind])}">
+  <h1 class="dl-day">${esc(label)}</h1>
+  <p class="dl-kind">${what}</p>
+  ${turn ? `<nav class="dl-turn" aria-label="Other ${kind}s">${turn}</nav>` : ''}
+  <p class="folio"><span>${cov.days} of ${plural(cov.of, 'day', 'days')} read</span><span>${plural(c.stories, 'story', 'stories')}</span><span>${plural(c.posts, 'post', 'posts')} confirmed</span><span>${num(c.views)} views gained</span><span>${plural(c.posts_per_day, 'post', 'posts')} a day</span></p>
+  ${missing}
+</section>`;
+  const top = p.stories.slice(0, TOP[kind]);
+  const biggest = `<section class="part-1" aria-labelledby="pbig-h"><div class="part-h"><h2 id="pbig-h">The biggest stories</h2><p>Ranked by the views their posts gained across the ${kind}, the sum of each day's figure in the paper.</p></div>${top.length ? `<ol class="rank-list">${top.map((s) => periodLine(s)).join('')}</ol>` : empty('No researched story in this period.')}</section>`;
+  // The parts of the period: its days, or for a year its months.
+  let parts;
+  if (kind === 'year') {
+    const months = periods.month.filter((m) => m.period.id.startsWith(id)).reverse();
+    parts = `<section class="part" aria-labelledby="pparts-h"><div class="part-h"><h2 id="pparts-h">Month by month</h2><p>Newest first.</p></div><div class="table-wrap"><table class="issues"><thead><tr><th scope="col">Month</th><th scope="col">The biggest story</th><th scope="col">Days read</th><th scope="col">Views</th></tr></thead><tbody>${months.map((m) => `<tr><td class="n"><a href="/month/${m.period.id}/">${esc(m.period.label)}${m.period.so_far ? ', so far' : ''}</a></td><td class="t">${m.stories[0] ? esc(storyById.get(m.stories[0].id)?.title ?? m.stories[0].title) : 'No researched story'}</td><td class="n">${m.coverage.days}</td><td class="n">${num(m.counts.views)}</td></tr>`).join('')}</tbody></table></div></section>`;
+  } else {
+    parts = `<section class="part" aria-labelledby="pparts-h"><div class="part-h"><h2 id="pparts-h">Day by day</h2><p>Each day's lead and the views gained that day.</p></div><div class="table-wrap"><table class="issues"><thead><tr><th scope="col">Day</th><th scope="col">The lead</th><th scope="col">Stories</th><th scope="col">Views on the day</th></tr></thead><tbody>${[...p.days].reverse().map((d) => `<tr><td class="n">${dayLink(d.day)}</td><td class="t">${d.lead ? esc(storyById.get(d.lead.id)?.title ?? d.lead.title) : 'No researched story'}</td><td class="n">${d.stories}</td><td class="n">${num(d.views)}</td></tr>`).join('')}</tbody></table></div>${kind === 'month' ? weeksOf(p) : ''}</section>`;
+  }
+  const runners = p.stories.filter((s) => s.days >= 3).sort((a, b) => b.days - a.days || b.reach - a.reach).slice(0, 5);
+  const long = runners.length ? `<section class="part" aria-labelledby="plong-h"><div class="part-h"><h2 id="plong-h">The long runners</h2><p>The stories that stayed in the paper the most days.</p></div><ol class="rank-list">${runners.map((s) => periodLine(s, { measure: 'days' })).join('')}</ol></section>` : '';
+  const before = p.sections.some((s) => s.change != null);
+  const secs = `<section class="part" aria-labelledby="psec-h"><div class="part-h"><h2 id="psec-h">The six sections</h2><p>Each section's share of the views gained${before ? `, and the change from ${esc(periodById.get(p.period.previous)?.period.label ?? 'the period before')}` : ''}. Totals grow with how many posts the record reads, so compare periods by share.</p></div><div class="table-wrap"><table class="issues"><thead><tr><th scope="col">Section</th><th scope="col">Share</th>${before ? '<th scope="col">Change</th>' : ''}<th scope="col">Views</th><th scope="col">Its biggest story</th></tr></thead><tbody>${[...p.sections].sort((a, b) => b.views - a.views).map((s) => `<tr><td class="n"><a href="/section/${s.id}/">${esc(s.name)}</a></td><td class="n">${Math.round(s.share * 100)}%</td>${before ? `<td class="n">${points(s.change)}</td>` : ''}<td class="n">${num(s.views)}</td><td class="t">${s.stories[0] ? `<a href="/story/${esc(s.stories[0])}/">${esc(storyById.get(s.stories[0])?.title ?? s.stories[0])}</a>` : 'No researched story'}</td></tr>`).join('')}</tbody></table></div></section>`;
+  const peak = Math.max(1, ...p.week_hours.flat());
+  const WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+  const grid = `<section class="part" aria-labelledby="pwhen-h"><div class="part-h"><h2 id="pwhen-h">When its stories moved</h2><p>The views the ${kind}'s stories gained, by day of the week and Eastern hour. Darker is more.</p></div><div class="wk-grid" role="img" aria-label="Views gained by weekday and hour">${p.week_hours.map((row, w) => `<span class="wk-day">${WD[w]}</span>${row.map((v) => `<i${v ? ` style="opacity:${Math.max(0.06, v / peak).toFixed(2)}"` : ' class="off"'}></i>`).join('')}`).join('')}</div><p class="wk-axis" aria-hidden="true"><span>midnight</span><span>6 a.m.</span><span>noon</span><span>6 p.m.</span><span>midnight</span></p></section>`;
+  const letters = p.letters.length ? `<section class="part" aria-labelledby="plet-h"><div class="part-h"><h2 id="plet-h">The letters</h2><p>Soochiebot's Newsletter, one a day, labelled as a program's.</p></div><ol class="rank-list">${p.letters.map((l) => `<li><a href="/newsletter/${l.day}/"><span class="t">${esc(l.subject)}</span><span class="meta"><time datetime="${l.day}">${esc(dayWords(l.day, TODAY))}</time></span></a></li>`).join('')}</ol></section>` : '';
+  const lead = p.stories[0] ? storyById.get(p.stories[0].id) : null;
+  const description = `${KIND_NAME[kind]} on the record, ${label}${soFar ? ', so far' : ''}: ${lead ? `${lead.title}, and ` : ''}${plural(c.stories, 'story', 'stories')} ranked by the views they gained.`;
+  return page({ title: `${label} · ${SITE.name}`, description, path: `/${kind}/${id}/`, body: `${dateline}${biggest}${parts}${long}${secs}${grid}${letters}`, current: null });
+}
+// The weeks that touch a month, linked under its days.
+function weeksOf(m) {
+  const ids = [...new Set(m.days.map((d) => periodOf('week', d.day)))].map((w) => periodById.get(w)).filter(Boolean);
+  return ids.length ? `<p class="note">Its weeks: ${ids.map((w) => `<a href="/week/${w.period.id}/">${esc(w.period.label)}</a>`).join(', ')}.</p>` : '';
+}
+
 // Back issues: every edition, newest first, and every story that has left the current list. The stories
 // stand under the day they began, a month to a fold with the newest month open: after eight weeks one flat
 // list ran to twenty-eight thousand pixels, and a reader looking for a day had to scroll past every other.
@@ -899,7 +984,12 @@ function archivePage() {
   <summary><span class="month-name">${esc(MONTH.format(new Date(`${m}-15T12:00:00Z`)))}</span><span class="lab lab-quiet">${plural([...days.values()].reduce((n, l) => n + l.length, 0), 'story', 'stories')}</span></summary>
   ${[...days].map(([d, l]) => `<section class="month-day"><h3><a href="/edition/${d}/">${esc(longDay(d))}</a></h3><ul class="st-list">${l.sort((x, y) => (y.n.magnitude ?? 0) - (x.n.magnitude ?? 0)).map((s) => storyLine(s, { date: false })).join('')}</ul></section>`).join('\n  ')}
 </details>`).join('\n');
+  const weeks = [...periods.week].reverse();
+  const byPeriod = weeks.length ? `<section class="part-1" id="weeks" aria-labelledby="weeks-h"><div class="part-h"><h2 id="weeks-h">Weeks, months and years</h2><p>Each the sum of its days, Monday to Sunday for a week. ${[...periods.year].reverse().map((y) => `<a href="/year/${y.period.id}/">${esc(y.period.label)}</a>`).join(', ')}. Months: ${[...periods.month].reverse().map((m) => `<a href="/month/${m.period.id}/">${esc(m.period.label)}</a>`).join(', ')}.</p></div>
+<div class="table-wrap"><table class="issues"><thead><tr><th scope="col">Week</th><th scope="col">The biggest story</th><th scope="col">Days read</th><th scope="col">Views</th></tr></thead><tbody>${weeks.map((w) => `<tr><td class="n"><a href="/week/${w.period.id}/">${esc(w.period.label)}${w.period.so_far ? ', so far' : ''}</a></td><td class="t">${w.stories[0] ? esc(storyById.get(w.stories[0].id)?.title ?? w.stories[0].title) : 'No researched story'}</td><td class="n">${w.coverage.days} of ${w.coverage.of}</td><td class="n">${num(w.counts.views)}</td></tr>`).join('')}</tbody></table></div>
+</section>` : '';
   const body = `${head({ label: `${plural(issues.length, 'edition', 'editions')}`, title: 'Back issues', dek: 'Every day of the record has a front page of its own, kept as the record had it at the end of that day.' })}
+${byPeriod}
 <section class="part-1" id="issues" aria-labelledby="issues-h"><div class="part-h"><h2 id="issues-h">Editions</h2><p>Newest first. Each is the day ranked by the views its stories gained in it.</p></div>
 ${issues.length ? `<div class="table-wrap"><table class="issues"><thead><tr><th scope="col">Day</th><th scope="col">The lead</th><th scope="col">Stories</th><th scope="col">Views on the day</th></tr></thead><tbody>${issues.map((e) => `<tr><td class="n"><a href="/edition/${e.edition.day}/">${esc(dayWords(e.edition.day, TODAY))}${e.partial ? ', so far' : ''}</a></td><td class="t">${e.stories[0] ? esc(storyById.get(e.stories[0].id).title) : 'No researched story'}</td><td class="n">${e.counts.stories}</td><td class="n">${num(e.counts.views)}</td></tr>`).join('')}</tbody></table></div>` : empty('No edition yet.')}
 </section>
@@ -1057,6 +1147,7 @@ put('newsletter/index.html', newsletterPage());
 for (const ed of letters) put(`newsletter/${ed.edition.day}/index.html`, letterPage(ed));
 put('about/index.html', aboutPage());
 put('archive/index.html', archivePage());
+for (const kind of KINDS) for (const p of periods[kind]) { put(`${kind}/${p.period.id}/index.html`, periodPage(p)); put(`data/period/${p.period.id}.json`, JSON.stringify(p, null, 1) + '\n'); }
 for (const g of DESKS.groups) put(`section/${g.id}/index.html`, sectionPage(g));
 for (const d of desks) put(`desk/${d.id}/index.html`, deskPage(d));
 for (const s of stories) put(`story/${s.id}/index.html`, storyPage(s));
@@ -1078,4 +1169,5 @@ if (held.length) {
 }
 if (unshown) console.warn(`warning: ${unshown} ${unshown === 1 ? 'post' : 'posts'} not shown because X has not confirmed ${unshown === 1 ? 'it' : 'them'} (listed above); the rest of the site is built`);
 console.log(`built ${DEMO ? 'DEMO ' : ''}site: ${pulse.length} on the pulse, ${stories.length} stories (${live.length} current), ${desks.filter((d) => d.posts).length}/${desks.length} desks active, ${records.size} posts, as of ${new Date(NOW).toISOString()}`);
+console.log(`built periods: ${KINDS.map((k) => `${periods[k].length} ${k}${periods[k].length === 1 ? '' : 's'}`).join(', ')}`);
 console.log(`built paper: ${editions.length} editions, front page ${frontEd ? `${frontEd.edition.day}${frontEd.partial ? ' (so far)' : ''}, lead ${frontEd.stories[0]?.id ?? 'none'}` : 'none'}, ${letters.length} with a letter`);
