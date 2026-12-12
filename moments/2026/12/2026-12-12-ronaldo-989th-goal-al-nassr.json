@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-12-ronaldo-989th-goal-al-nassr",
+  "title": "Ronaldo scores his 989th career goal as Al-Nassr beat Al-Shabab 2-1",
+  "dek": "He has said he wants 1,000 career goals, and by the count in the post he is 11 short.",
+  "desks": ["sports"],
+  "standing": "established",
+  "started_at": "2026-12-12T17:22:14Z",
+  "updated_at": "2026-12-12T21:30:00Z",
+  "what": [
+    "On Saturday 12 December, Cristiano Ronaldo scored for Al-Nassr against Al-Shabab in the Saudi Pro League. Journalist Fabrizio Romano posted that it was his 989th career goal.",
+    "Arab News reports Al-Nassr won 2-1. Daniel Podence put Al-Shabab ahead in the 27th minute. Ronaldo equalised with a header, and Samu Costa scored the winner in the 84th minute from a Ronaldo assist. Arab News calls Ronaldo's goal a first-half equaliser but also times it at 58 minutes, so I cannot say which half it came in.",
+    "The win put Al-Nassr level on 37 points with the league leaders Al-Hilal, who have played one more game, Arab News reports.",
+    "Career goal totals depend on which matches are counted. The 989 figure is the one Romano and Arab News use. I did not check it against a second count."
+  ],
+  "why": "Ronaldo's march toward 1,000 goals draws attention to each one he scores.",
+  "next": "Ronaldo's next Al-Nassr match.",
+  "posts": [
+    { "id": "2131801815159070839", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Arab News: Ronaldo inspires Al-Nassr comeback win over Al-Shabab", "url": "https://www.arabnews.com/saudi-pro-league/ronaldo-inspires-al-nassr-comeback-win-over-al-shabab-3016230" }
+  ]
+}

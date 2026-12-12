@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-12-brian-kelly-western-michigan-five-year-deal",
+  "title": "Brian Kelly agrees to coach Western Michigan on a five-year deal",
+  "dek": "A coach with two national-level jobs behind him, fired by LSU in 2025, goes to a mid-major program in the Mid-American Conference.",
+  "desks": ["sports"],
+  "standing": "established",
+  "started_at": "2026-12-12T20:03:36Z",
+  "updated_at": "2026-12-12T21:30:00Z",
+  "what": [
+    "On Saturday 12 December, ESPN reporter Pete Thamel posted that Western Michigan had agreed to a five-year deal to make Brian Kelly its next head football coach.",
+    "ESPN's own report, by Adam Rittenberg, says Western Michigan athletic director Alex Gary confirmed the hire in a statement. ESPN says the contract runs five years. I did not find the salary.",
+    "Kelly coached Notre Dame from 2010 to 2021 and went 113-40 there, ESPN reports. He coached LSU from 2022 until LSU fired him on 26 October 2025, eight games into his fourth season. CBS News reports that LSU owed him $54 million at that point. ESPN says he worked as a CBS analyst and radio host in 2026.",
+    "He replaces Lance Taylor, who led Western Michigan to a Mid-American Conference title in 2025 and left on 1 December to coach Maryland, ESPN reports. Kelly has coached in Michigan before, at Grand Valley State and Central Michigan."
+  ],
+  "why": "Kelly is one of the best-known names in college football, and few people expected him to take a job at this level.",
+  "next": "Kelly's first staff hires and the 2027 schedule.",
+  "posts": [
+    { "id": "2131842425211822319", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "ESPN: Brian Kelly, Western Michigan agree to 5-year deal", "url": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan" },
+    { "label": "CBS News Boston: Brian Kelly fired by LSU", "url": "https://www.cbsnews.com/amp/boston/news/brian-kelly-fired-lsu-everett-assumption-ncaa-football" }
+  ]
+}

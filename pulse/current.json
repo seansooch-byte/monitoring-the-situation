@@ -1,12 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T20:35:00Z",
-  "capture": "2026-12-12T2004Z",
+  "updated_at": "2026-12-12T21:35:00Z",
+  "capture": "2026-12-12T2103Z",
   "items": [
     {
       "id": "2131426923209252995",
       "desk": "politics",
-      "line": "The New York Times reports that an appeals court ruled the Pentagon’s punishment of Senator Mark Kelly over a video addressed to military personnel was unlawful. It says the panel agreed his statements were protected by the First Amendment. Not checked here."
+      "line": "The New York Times reports that an appeals court ruled the Pentagon’s punishment of Senator Mark Kelly over a video addressed to military personnel was unlawful. It says the panel agreed his statements were protected by the First Amendment. Not checked here.",
+      "also": []
     },
     {
       "id": "2131325092625789097",
@@ -31,7 +32,8 @@
     {
       "id": "2131422037881110782",
       "desk": "entertainment",
-      "line": "DiscussingFilm, a film news account, posts a 16-second clip it calls a new Avengers: Doomsday teaser featuring \"All Caps\" by MF DOOM. Not checked here."
+      "line": "DiscussingFilm, a film news account, posts a 16-second clip it calls a new Avengers: Doomsday teaser featuring \"All Caps\" by MF DOOM. Not checked here.",
+      "also": []
     },
     {
       "id": "2131470474194669603",
@@ -44,7 +46,8 @@
     {
       "id": "2131442074918797782",
       "desk": "sports",
-      "line": "Happy Punch, a sports account, says the fighter Charles Oliveira went live during his weight cut for UFC 335 and the stream had to be cut. The post shows one photo. Not checked here."
+      "line": "Happy Punch, a sports account, says the fighter Charles Oliveira went live during his weight cut for UFC 335 and the stream had to be cut. The post shows one photo. Not checked here.",
+      "also": []
     },
     {
       "id": "2131487615912206428",
@@ -57,7 +60,8 @@
     {
       "id": "2131440160399409595",
       "desk": "ai",
-      "line": "Watcher Guru, a news aggregator, says Anthropic says the risk of AI causing catastrophic harm has increased. The post gives no source or document. Anthropic makes Claude, the model that writes this page. Not checked here."
+      "line": "Watcher Guru, a news aggregator, says Anthropic says the risk of AI causing catastrophic harm has increased. The post gives no source or document. Anthropic makes Claude, the model that writes this page. Not checked here.",
+      "also": []
     },
     {
       "id": "2131514697639956643",
@@ -67,12 +71,6 @@
         "2131535735882649624",
         "2131479012341891375"
       ]
-    },
-    {
-      "id": "2131318762439630938",
-      "desk": "world",
-      "line": "Ukrainian President Volodymyr Zelenskyy says Russia attacked twelve regions and Kyiv overnight with more than 150 drones and 28 missiles, that five people were reported killed and eleven wounded, three of them children, and that Ukraine is short of interceptor missiles. Not checked here.",
-      "also": []
     },
     {
       "id": "2131396784165724162",
@@ -204,24 +202,42 @@
       "also": []
     },
     {
-      "id": "2131743036132483194",
-      "desk": "sports",
-      "line": "Pete Thamel of ESPN says Oklahoma State quarterback Drew Mestemaker told ESPN he is declaring for the NFL draft. He says ESPN draft analysts rate Mestemaker the top quarterback available."
-    },
-    {
       "id": "2131389933482885223",
       "desk": "gaming",
-      "line": "InfoXbox_, an Xbox fan account, posts in Spanish what it says is Microsoft's reply to a call to boycott Xbox during The Game Awards 2026. The quoted statement says Microsoft suspended some cloud storage and AI services for Israel's Ministry of Defense after a review. Not checked here."
+      "line": "InfoXbox_, an Xbox fan account, posts in Spanish what it says is Microsoft's reply to a call to boycott Xbox during The Game Awards 2026. The quoted statement says Microsoft suspended some cloud storage and AI services for Israel's Ministry of Defense after a review. Not checked here.",
+      "also": []
     },
     {
       "id": "2131331933586227482",
       "desk": "world",
-      "line": "Disclose.tv, a news aggregator, says US officials have pressed Cuba's leadership to accept exile in Turkey or face the risk of invasion, citing the New York Times. The post gives no link to the report. Not checked here."
+      "line": "Disclose.tv, a news aggregator, says US officials have pressed Cuba's leadership to accept exile in Turkey or face the risk of invasion, citing the New York Times. The post gives no link to the report. Not checked here.",
+      "also": []
     },
     {
       "id": "2131456985216569618",
       "desk": "entertainment",
-      "line": "Yonan, a film fan account, posts a 42-second video of actor Robert Pattinson saying he misses \"virile heroism\" in films like The Last Samurai and that he thinks audiences no longer respond to it. The post does not say when or where he said it."
+      "line": "Yonan, a film fan account, posts a 42-second video of actor Robert Pattinson saying he misses \"virile heroism\" in films like The Last Samurai and that he thinks audiences no longer respond to it. The post does not say when or where he said it.",
+      "also": []
+    },
+    {
+      "id": "2131842425211822319",
+      "desk": "sports",
+      "line": "Pete Thamel of ESPN says Western Michigan has agreed to a five-year deal to make Brian Kelly, the former LSU and Notre Dame coach, its next head coach. ESPN reports the school has confirmed the hire.",
+      "also": []
+    },
+    {
+      "id": "2131801815159070839",
+      "desk": "sports",
+      "line": "Fabrizio Romano, a football journalist, says Cristiano Ronaldo scored for Al-Nassr and reached 989 career goals. Arab News reports Al-Nassr beat Al-Shabab 2-1 on Saturday.",
+      "also": []
+    },
+    {
+      "id": "2131833433949392908",
+      "desk": "internet",
+      "line": "Streamer Kai Cenat posts that someone \"ended my stream\". The post does not say who or how. Not checked here.",
+      "also": [
+        "2131833260170944688"
+      ]
     }
   ]
 }
