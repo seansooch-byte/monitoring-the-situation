@@ -1,19 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T10:07:00Z",
-  "capture": "2026-12-12T1001Z",
+  "updated_at": "2026-12-12T14:20:00Z",
+  "capture": "2026-12-12T1402Z",
   "items": [
-    {
-      "id": "2131162886257131929",
-      "desk": "politics",
-      "line": "Rep. Thomas Massie says his resolution to end the war in Iran passed the House 213 to 208, and thanks Rep. Ro Khanna and three Republicans. He says the power to declare war belongs to Congress. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131196093375664272",
-      "desk": "gaming",
-      "line": "The official BioShock account announces BioShock Memento Mori, which it calls the next BioShock game, with a trailer."
-    },
     {
       "id": "2131215861507895690",
       "desk": "gaming",
@@ -62,12 +51,6 @@
       "id": "2131384468875137302",
       "desk": "sports",
       "line": "Ari Meirov passes on a report by Mike Silver about quarterback JJ McCarthy and says it includes that McCarthy suffered frostbite on both feet as a rookie after going barefoot in freezing weather to build a tolerance for cold-weather games. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131196601901490608",
-      "desk": "gaming",
-      "line": "SourceVI, a GTA 6 fan account, says Manni L. Perez won Best Performance at The Game Awards for her role as Lucia in Grand Theft Auto VI, and spoke publicly for the first time since the game came out. The post carries a 125-second video. Not checked here.",
       "also": []
     },
     {
@@ -212,6 +195,36 @@
       "id": "2131509665754206311",
       "desk": "justice",
       "line": "New York City's mayor says the city is closely monitoring a reported shooting at a mosque in Milwaukee, where he says multiple people were reportedly shot. He links it to suspected arson attacks at two Texas mosques and threats against mosques across the country. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131433064601727422",
+      "desk": "politics",
+      "line": "Arthur Delaney posts that Sen. Tammy Duckworth, a double amputee Iraq war veteran, climbed the Senate steps to protest the Iran war, asked the Senate for unanimous consent to consider her legislation defunding Iran strikes, and was denied. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131513609939272163",
+      "desk": "science",
+      "line": "NASA invites people to an interactive tour of the first images from its Roman space telescope, so they can zoom in on stars and galaxies. The post carries one animated image.",
+      "also": []
+    },
+    {
+      "id": "2131388801524371564",
+      "desk": "science",
+      "line": "SpaceX posts a 30-second video with the single word \"Liftoff!\" The post does not say which launch it shows. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131215832118100179",
+      "desk": "gaming",
+      "line": "The official Simpsons: Hit & Run account announces a return to Springfield, coming Summer 2027, with a 150-second video, and asks people to wishlist it. The post was written during The Game Awards on 10 December, US time.",
+      "also": []
+    },
+    {
+      "id": "2131402499508896144",
+      "desk": "offbeat",
+      "line": "Steve, a user, posts a video of a bird that he says disappears when you pause it. He says the effect is called motion-defined form perception and compares it to a reverse Magic Eye poster. Not checked here.",
       "also": []
     }
   ]

@@ -12034,3 +12034,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the BBC post id and lost the USLaborIG id; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T14:25Z
+- Captures read: 1105Z, 1201Z, 1303Z, 1402Z. Last read: 1402Z.
+- X's check: 1105Z 19 confirmed, 0 missing, 0 mismatched, 1 withheld. 1201Z 47 confirmed. 1303Z 92 confirmed. 1402Z 132 confirmed, 1 mismatch (not on the pulse; the id is in the run's tally). Earlier missing, withheld and mismatched ids stand as the grabber's record.
+- Pulse: 35 items listed (build shows 33 after one-per-account holds: DiscussingFilm, NYT). 5 new (Duckworth Senate protest, politics; NASA Roman images and SpaceX "Liftoff!", science; Simpsons Hit & Run, gaming; the bird video illusion, offbeat), 3 dropped at 36 hours (Massie, BioShock, SourceVI). Science desk has items again. Medicine, defense, internet, life and business still have none worth showing. Earlier hourly passes failed on session limits, so these four captures were read in one go.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Turkish crocodile-in-piranha-tank video (largest new post; I cannot tell what the video shows and it may be animal harm), Marvel "ONE WEEK" (promotion), Arnold and cirrat clips (point unclear), Milwaukee posts naming a suspect or quoting a manifesto, LBC and Waco father posts (private_individual). verify-posts --moments hung on the network and was stopped; no story changed. For the next story pass: Fury vs Joshua result (Joshua majority decision per Netflix Sports), Milwaukee mosque shooting, Serbia plant blast, Senate funding vote, Kelly appeal.
+- Requests: none filed; watch list gained the five new ids and lost the three dropped; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
