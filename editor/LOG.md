@@ -12074,3 +12074,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained 3 ids; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T20:35Z
+- Captures read: 2004Z. Last read: 2004Z.
+- X's check: 2004Z 58 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing id and 1402Z mismatch, neither on the pulse).
+- Pulse: 35 items listed (build shows 33 after one-per-account holds: Kobeissi Letter, NYT). 0 new, 0 dropped; the 2004Z posts are young and none is among the largest. Medicine, defense, internet, life, business and ideas still have nothing worth showing.
+- Added: none. Updated: none (pulse pass).
+- Left out: PopBase's Gaza strike post (names a person killed and reports a change of Israeli prime minister, not checked here), Elon Musk's Grok shopping post (promotion, involves xAI), Elon Musk's Starlink Mini 2 post (same item as the Starlink post), Marvel "ONE WEEK" (promotion), Milwaukee posts naming a suspect, the Waco and LBC posts (private individuals). verify-posts --moments not run (it hung on the network on earlier passes); no story changed. For the next story pass: the Gaza strike and the Israeli government report, the Cuba exile report, the Xbox boycott response.
+- Requests: none filed; watch list unchanged, plan not rebuilt.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
