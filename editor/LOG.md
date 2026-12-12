@@ -11964,3 +11964,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already held every pulse post; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T04:25Z
+- Captures read: 0404Z. Last read: 0404Z.
+- X's check: 0404Z 80 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428), 0005Z mismatch (2131380136557895752) and 0306Z withheld (2131264321753854198) stand as the grabber's record.
+- Pulse: 41 items listed (build shows 39 after one-per-account holds: DiscussingFilm, NYT). 2 new (Boring Company on Prufrock-1 with Musk's post attached, tech; Film Updates on Chalamet and Guadagnino, entertainment), 5 dropped past 36 hours (Watcher Guru Nestlé, Rupar on Patel, How to Train Your Dragon trailer, Game of Thrones season 2, Clash Report on Amodei).
+- Added: none. Updated: none (pulse pass).
+- Left out: Jake Lang rally post at the Milwaukee mosque (promotion with an image glorifying the suspected shooter), InfoGram Cuba quote (unsourced quote), posts flagged private_individual (archer_rs clip, Krome detention, mosque guard rifle claims), Elon "True", Kherson plant (one account, no source), the Wilder arrival clip. For the next story pass: Cuba, Kherson heating plant, Milwaukee mosque rally.
+- Requests: none filed; watch list gained the new posts; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
