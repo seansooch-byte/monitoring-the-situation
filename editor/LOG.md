@@ -11974,3 +11974,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the new posts; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T05:25Z
+- Captures read: 0502Z. Last read: 0502Z.
+- X's check: 0502Z 52 confirmed, 0 missing, 0 mismatched, 1 withheld (2131580671693087049, Barstool clip). Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428), 0005Z mismatch (2131380136557895752) and 0306Z withheld (2131264321753854198) stand as the grabber's record.
+- Pulse: 40 items listed (build shows 38 after one-per-account holds: DiscussingFilm, NYT). 2 new (Tom Brown on gifting Anthropic shares, ai; BRICS Info on the Barič explosion with Mario Nawfal's post attached, disaster), 3 dropped at or past 36 hours (Tesla Robotaxi "$5", luchonglie, NASA).
+- Added: none. Updated: none (pulse pass).
+- Left out: Marvel "ONE WEEK" (promotion), Zaire Wade posts (accused person), Celtics NBA Cup and Joshua-Fury posts (sports already stocked), Milwaukee posts naming victim or suspect, flagged private-individual posts. For the next story pass: Tom Brown share gift and Trump Accounts, Barič explosion, Celtics NBA Cup.
+- Requests: none filed; watch list gained the three new post ids; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
