@@ -12014,3 +12014,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the two new post ids and lost the three dropped; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T09:40Z
+- Captures read: 0908Z. Last read: 0908Z.
+- X's check: 0908Z 24 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428), 0005Z mismatch (2131380136557895752), 0306Z withheld (2131264321753854198) and 0502Z withheld (2131580671693087049) stand as the grabber's record.
+- Pulse: 34 items listed (build shows 32 after one-per-account holds: DiscussingFilm, NYT). 1 new (NYC mayor on the reported Milwaukee mosque shooting, justice), 5 dropped at 36 hours (Mario Nawfal Eisenkot with its also, Variety McLean, Benny Johnson Williamson, The Root, 60 Minutes).
+- Added: none. Updated: none (pulse pass).
+- Left out: Marvel "ONE WEEK" (promotion), Zaire Wade posts (accused person), Punch the monkey (death unconfirmed here), Milwaukee posts naming a suspect, Netanyahu quote (unsourced), LBC and gym posts (private_individual), Arnold and cirrat clips (point unclear). The 0908Z capture held nothing as large as the pulse. verify-posts --moments not run (hung on the network in earlier passes); no story changed. Medicine desk now has no item. For the next story pass: Milwaukee mosque shooting, Senate funding vote, Caterham death, Deloitte breach.
+- Requests: none filed; watch list gained the NYC mayor post id and lost three dropped ids (two stay for live stories); plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
