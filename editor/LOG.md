@@ -12044,3 +12044,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the five new ids and lost the three dropped; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T15:41Z
+- Captures read: 1501Z. Last read: 1501Z.
+- X's check: 1501Z 100 confirmed, 0 missing, 0 mismatched, 0 withheld. The 1402Z mismatch (not on the pulse) stands as the grabber's record.
+- Pulse: 33 items listed (build shows 31 after one-per-account holds: Kobeissi Letter, NYT). 2 new (Netflix on the Joshua v Fury result, sports; Kobeissi Letter on oil under $77, markets), 4 dropped at 36 hours (Game Awards boycott post, Armored Core, Big Walk clip, Simpsons Hit & Run). Mark Kelly's own post added to the Hegseth item as context. Medicine, defense, internet, life, business and ideas still have nothing worth showing.
+- Added: none. Updated: none (pulse pass).
+- Left out: the crocodile-in-piranha-tank video (point and animal harm unclear), Marvel "ONE WEEK" (promotion), IShowSpeed KFC post (names a private person), Arnold and cirrat clips (point unclear), Milwaukee posts naming a suspect or quoting a manifesto, Slot quote (sports already full). verify-posts --moments hung on the network and was stopped; no story changed. For the next story pass: Fury vs Joshua, Milwaukee mosque shooting, Serbia plant blast, Kelly appeal, oil below $77.
+- Requests: none filed; watch list gained three ids and lost three; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

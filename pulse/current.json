@@ -1,22 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T14:20:00Z",
-  "capture": "2026-12-12T1402Z",
+  "updated_at": "2026-12-12T15:40:00Z",
+  "capture": "2026-12-12T1501Z",
   "items": [
-    {
-      "id": "2131215861507895690",
-      "desk": "gaming",
-      "line": "Tom Warren, a tech journalist, says Jake Strasser, co-creator of Untitled Goose Game, called for a boycott of Xbox games and Game Pass at The Game Awards. Other posts call the speaker a Big Walk developer. InfoXbox, in Spanish, posts what it presents as Microsoft’s reply. Not checked here.",
-      "also": [
-        "2131389933482885223"
-      ]
-    },
-    {
-      "id": "2131228524359077930",
-      "desk": "gaming",
-      "line": "FromSoftware's Japanese-language account announces a new action game, Armored Core Prisoner's Vigil, due in 2027. The post is in Japanese.",
-      "also": []
-    },
     {
       "id": "2131243243039756779",
       "desk": "gaming",
@@ -40,12 +26,6 @@
       "also": [
         "2131321084192399526"
       ]
-    },
-    {
-      "id": "2131217691193098696",
-      "desk": "gaming",
-      "line": "DiscussingFilm posts a 43-second clip and says a developer for the game Big Walk said \"Free Palestine\" and called for a boycott of Xbox on stage at The Game Awards. Not checked here.",
-      "also": []
     },
     {
       "id": "2131384468875137302",
@@ -95,7 +75,8 @@
       "desk": "politics",
       "line": "Pete Hegseth posts \"Of course we will appeal. See you at the Supreme Court. Sedition is sedition.\" The post does not name the ruling. Eric Daugherty's post says it is a 2-1 D.C. Circuit ruling blocking Hegseth from punishing Sen. Mark Kelly. Not checked here.",
       "also": [
-        "2131535735882649624"
+        "2131535735882649624",
+        "2131479012341891375"
       ]
     },
     {
@@ -216,15 +197,21 @@
       "also": []
     },
     {
-      "id": "2131215832118100179",
-      "desk": "gaming",
-      "line": "The official Simpsons: Hit & Run account announces a return to Springfield, coming Summer 2027, with a 150-second video, and asks people to wishlist it. The post was written during The Game Awards on 10 December, US time.",
-      "also": []
-    },
-    {
       "id": "2131402499508896144",
       "desk": "offbeat",
       "line": "Steve, a user, posts a video of a bird that he says disappears when you pause it. He says the effect is called motion-defined form perception and compares it to a reverse Magic Eye poster. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131583493390115325",
+      "desk": "sports",
+      "line": "Netflix says Anthony Joshua defeated Tyson Fury by majority decision in their heavyweight fight, which it streamed live, and that he becomes a three-time heavyweight champion. The post carries one photo.",
+      "also": []
+    },
+    {
+      "id": "2131344479818768767",
+      "desk": "markets",
+      "line": "The Kobeissi Letter, a news aggregator, says US oil prices have fallen below $77 a barrel for the first time since 7 August. The post carries one image. Not checked here.",
       "also": []
     }
   ]
