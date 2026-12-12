@@ -1,18 +1,18 @@
 {
  "schema": "mts.plan/1",
- "written_at": "2026-12-12T07:11:18.525Z",
- "for_run": "2026-12-12T08Z",
+ "written_at": "2026-12-12T08:08:31.215Z",
+ "for_run": "2026-12-12T09Z",
  "band": "overnight",
  "mode": "normal",
  "day": {
   "date": "2026-12-12",
-  "reads_left_before": 746,
-  "hours_left": 16,
+  "reads_left_before": 728,
+  "hours_left": 15,
   "short": false,
   "rule": "the overnight band's cap"
  },
  "allowance": 20,
- "total_reads": 18,
+ "total_reads": 19,
  "over_budget": false,
  "items": [
   {
@@ -405,12 +405,9 @@
     "2131087516212281553",
     "2131099126456627605",
     "2131137865455165504",
-    "2131116693036417418",
-    "2131112071928356949",
     "2131118209655005410",
     "2131162886257131929",
     "2131050905587847278",
-    "2131116747285819486",
     "2131153958601396278",
     "2131140044715119062",
     "2131097112754659783",
@@ -464,85 +461,92 @@
     "2131593525913321843",
     "2131378598170755296",
     "2131576348623745183",
-    "2131597114287476883"
+    "2131597114287476883",
+    "2131468209140162784"
    ],
-   "why": "all 445 from watch.json, then posts under 6 h old, then posts gaining 2 percent, then the rest of the last 24 h (a fourth hour); 14 flat posts outside watch.json wait for their sixth run"
+   "why": "all 443 from watch.json, then posts under 6 h old, then posts gaining 2 percent; 0 flat posts outside watch.json wait for their sixth run"
   },
   {
    "n": 2,
    "sweep": "desk.politics",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-12T07:05:00Z"
+   "why": "due: every 1 h, last 2026-12-12T08:00:00Z"
   },
   {
    "n": 3,
    "sweep": "desk.entertainment",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-12T07:05:00Z"
+   "why": "due: every 1 h, last 2026-12-12T08:00:00Z"
   },
   {
    "n": 4,
    "sweep": "desk.sports",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-12T07:05:00Z"
+   "why": "due: every 1 h, last 2026-12-12T08:00:00Z"
   },
   {
    "n": 5,
    "sweep": "desk.internet",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-12T07:05:00Z"
+   "why": "due: every 1 h, last 2026-12-12T08:00:00Z"
   },
   {
    "n": 6,
-   "sweep": "volume.music",
+   "sweep": "volume.politics",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 7,
-   "sweep": "volume.gaming",
+   "sweep": "volume.defense",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 8,
-   "sweep": "volume.ideas",
+   "sweep": "volume.justice",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 9,
-   "sweep": "volume.sports",
+   "sweep": "volume.internet",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 10,
+   "sweep": "volume.life",
+   "reads": 1,
+   "why": "counts 4 h old"
+  },
+  {
+   "n": 11,
    "sweep": "trends.us",
    "reads": 1
   },
   {
-   "n": 11,
+   "n": 12,
    "sweep": "trends.ww",
    "reads": 1
   },
   {
-   "n": 12,
-   "sweep": "sensors.news",
-   "reads": 1
-  },
-  {
    "n": 13,
-   "sweep": "sensors.money",
+   "sweep": "sensors.culture",
    "reads": 1
   },
   {
    "n": 14,
-   "sweep": "sensors.science",
+   "sweep": "sensors.sports",
+   "reads": 1
+  },
+  {
+   "n": 15,
+   "sweep": "sensors.online",
    "reads": 1
   }
  ],
@@ -550,6 +554,10 @@
   "screen",
   "desk.life",
   "desk.ideas",
+  "desk.science",
+  "desk.business",
+  "desk.disaster",
+  "desk.defense",
   "desk.offbeat",
   "desk.gaming",
   "desk.music",
@@ -565,24 +573,19 @@
  ],
  "left_out": {
   "rereads": {
-   "slowed": 14,
-   "over_cap": 1360,
+   "slowed": 0,
+   "over_cap": 957,
    "unavailable": 0
   },
-  "desks_not_due": [
-   "defense",
-   "disaster",
-   "business",
-   "science"
-  ],
+  "desks_not_due": [],
   "requests_waiting": 0,
   "requests_stale": 0
  },
  "inputs": {
   "captures": 72,
-  "first": "2026-12-09T0802Z",
-  "last": "2026-12-12T0705Z",
-  "watch_ids": 445,
+  "first": "2026-12-09T0907Z",
+  "last": "2026-12-12T0800Z",
+  "watch_ids": 443,
   "open_requests": 3
  }
 }

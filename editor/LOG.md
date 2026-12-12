@@ -12004,3 +12004,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained the two new post ids and lost the two dropped; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T08:15Z
+- Captures read: 0800Z. Last read: 0800Z.
+- X's check: 0800Z 18 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier 1904Z missing (2131100579925529037), withheld (2131063963341185170), 1401Z mismatch (2130950660921143733), 1107Z mismatch (2131328136209895428), 0005Z mismatch (2131380136557895752), 0306Z withheld (2131264321753854198) and 0502Z withheld (2131580671693087049) stand as the grabber's record.
+- Pulse: 38 items listed (build shows 36 after one-per-account holds: DiscussingFilm, NYT). 2 new (Dexerto on the reported death of Ethel Caterham, offbeat; Kobeissi Letter on the reported Deloitte hack, tech, marked not checked), 3 dropped at 36 hours (On3 Michigan hire, Fox News Huang, Amazing Nature Andromeda).
+- Added: none. Updated: none (pulse pass).
+- Left out: Starlink Mini 2 from Musk and Marvel "ONE WEEK" (promotion), Zaire Wade posts (accused person), Punch the monkey (death unconfirmed here), Milwaukee mosque posts naming a suspect, Netanyahu and Sanders quotes (unsourced, opinion), posts flagged private_individual. The 0800Z capture held nothing as large as the pulse. verify-posts --moments hung on the network and was stopped; no story changed. For the next story pass: Caterham death, Deloitte breach, Senate funding vote, Milwaukee mosque shooting.
+- Requests: none filed; watch list gained the two new post ids and lost the three dropped; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T07:40:00Z",
-  "capture": "2026-12-12T0705Z",
+  "updated_at": "2026-12-12T08:15:00Z",
+  "capture": "2026-12-12T0800Z",
   "items": [
     {
       "id": "2131125676359217335",
@@ -18,27 +18,9 @@
       "also": []
     },
     {
-      "id": "2131116693036417418",
-      "desk": "sports",
-      "line": "On3 reports, citing its reporters Pete Nakos and Clow, that Michigan has hired Wake Forest coach Jake Dickert as its next head coach. ESPN’s reporters describe the same deal as one Michigan is finalizing; see the story.",
-      "also": []
-    },
-    {
-      "id": "2131112071928356949",
-      "desk": "tech",
-      "line": "Fox News says Nvidia CEO Jensen Huang is preparing to admit to a closed-door House Intelligence Committee session that AI chips were \"regrettably\" diverted to China. It cites prepared remarks obtained by the New York Post, which say Nvidia followed export rules. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131162886257131929",
       "desk": "politics",
       "line": "Rep. Thomas Massie says his resolution to end the war in Iran passed the House 213 to 208, and thanks Rep. Ro Khanna and three Republicans. He says the power to declare war belongs to Congress. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131116747285819486",
-      "desk": "science",
-      "line": "The account Amazing Nature posts two photos and says the Andromeda Galaxy appears directly above Mount Taranaki in New Zealand. It says the galaxy is 2.5 million light-years away. The post does not say who took the photos or when.",
       "also": []
     },
     {
@@ -247,6 +229,18 @@
       "id": "2131597114287476883",
       "desk": "sports",
       "line": "The NBA says Jayson Tatum is the 2026 NBA Cup MVP and that the Boston Celtics won their first NBA Cup.",
+      "also": []
+    },
+    {
+      "id": "2131449092475621654",
+      "desk": "offbeat",
+      "line": "Dexerto reports that Ethel Caterham, whom it calls the world’s oldest verified living person, has died aged 117, peacefully in her sleep. The post links to a report; the death has not been checked here.",
+      "also": []
+    },
+    {
+      "id": "2131468209140162784",
+      "desk": "tech",
+      "line": "The Kobeissi Letter, a news aggregator, says Bloomberg reports that Deloitte was hacked and attackers reached payroll records and personal information of US employees. It says Deloitte states no clients or client systems were affected and that it has told law enforcement. Not checked here.",
       "also": []
     }
   ]
