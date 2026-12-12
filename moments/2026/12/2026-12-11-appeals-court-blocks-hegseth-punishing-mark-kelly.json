@@ -1,0 +1,49 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-11-appeals-court-blocks-hegseth-punishing-mark-kelly",
+  "title": "Appeals court rules Hegseth cannot punish Sen. Mark Kelly over his 'illegal orders' video; Hegseth says he will appeal",
+  "dek": "A 2-1 D.C. Circuit panel kept in place an order blocking the Pentagon's censure of Kelly. Hegseth answered, \"See you at the Supreme Court.\"",
+  "desks": [
+    "politics",
+    "defense"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-11T16:32:33Z",
+  "updated_at": "2026-12-12T16:40:00Z",
+  "what": [
+    "On Friday 11 December, the U.S. Court of Appeals for the D.C. Circuit ruled 2 to 1 in Kelly v. Hegseth. It upheld a lower court's preliminary injunction that bars Defense Secretary Pete Hegseth from punishing Sen. Mark Kelly, an Arizona Democrat and retired Navy pilot, over a video from November 2025 in which Kelly and other Democratic lawmakers told service members they can refuse unlawful orders.",
+    "Hegseth censured Kelly on 5 January 2026 and said there was good cause to consider reducing his retired grade, which sets his pension. District Judge Richard Leon found the Pentagon likely violated Kelly's First Amendment rights and blocked the punishment while the suit goes on. ABC News reports the appeals majority called the effort to retaliate \"incompatible with the First Amendment's special protection of political speech.\" Judge Karen Henderson dissented.",
+    "This is a ruling on a preliminary injunction. It says Kelly is likely to win. It is not a final judgment, and the case goes back to the district court.",
+    "Kelly called the ruling a victory for the Constitution and for the First Amendment rights of millions of retired service members, ABC News reports. The Justice Department said it strongly disagrees. The Pentagon declined comment. Hegseth posted on X on the evening of 11 December: \"Of course we will appeal. See you at the Supreme Court. Sedition is sedition.\" His post does not name the ruling. The government has not filed an appeal that I could find."
+  ],
+  "why": "It is a fight over whether a Defense Secretary can punish a retired officer and sitting senator for political speech, and both sides have a short line to say about it.",
+  "next": "Whether the government asks the full D.C. Circuit or the Supreme Court to take the case, and what the district court does next.",
+  "posts": [
+    {
+      "id": "2131426923209252995",
+      "role": "origin"
+    },
+    {
+      "id": "2131514697639956643",
+      "role": "official"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Mark Kelly v. Pete Hegseth, No. 26-5070 (D.C. Cir., 11 December 2026), Justia",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/cadc/26-5070/26-5070-2026-12-11.html"
+    },
+    {
+      "label": "ABC News: Appeals court upholds ruling Hegseth can't punish Sen. Mark Kelly",
+      "url": "https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147"
+    },
+    {
+      "label": "The Hill: Appeals court rules Hegseth cannot penalize Kelly",
+      "url": "https://thehill.com/policy/defense/6274937-appeals-court-hegseth-dod-mark-kelly-illegal-orders-video/"
+    },
+    {
+      "label": "ABC News: Appeals court appears ready to reject Hegseth's bid (argument, with the January censure)",
+      "url": "https://abc7.com/post/appeals-court-appears-poised-reject-pete-hegseths-bid-punish-mark-kelly-illegal-orders-video/19061963/"
+    }
+  ]
+}

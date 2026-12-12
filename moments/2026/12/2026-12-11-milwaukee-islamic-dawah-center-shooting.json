@@ -8,15 +8,15 @@
   ],
   "standing": "developing",
   "started_at": "2026-12-11T20:33:43Z",
-  "updated_at": "2026-12-12T02:50:00Z",
+  "updated_at": "2026-12-12T16:40:00Z",
   "what": [
     "On Friday 11 December, shortly after 1 p.m. Central, a prayer service began at the Islamic Dawah Center in the north of Milwaukee, Wisconsin. Police answered a 911 call about a shooting soon after.",
     "Wisconsin Public Radio (WPR) reports two people are dead and one was wounded. One of the dead is a worshipper. The other is the gunman, who was 19. WPR reports an armed bystander who saw the attack shot and killed him. Police Chief Jeffrey Norman called the bystander's actions \"heroic\", WPR reports.",
     "Chief Norman said police believe the shooting was \"a targeted attack on the Muslim community\", WPR reports. WPR reports the gunman wore body armor showing a swastika and appeared to be livestreaming. The FBI's Milwaukee field office is assisting the investigation.",
-    "WPR reports the name of the person killed had not been released when it wrote. Posts on X have named people. I could not confirm those names from police or reporting I opened, and this page does not repeat them. Earlier reports on Friday afternoon gave different counts; the figures above are from the later report."
+    "Later reports, including NBC News and Al Jazeera, say police have named the person who was killed and the gunman. I do not repeat either name here. NBC News gives the dead worshipper's age as 21. Posts on X named people earlier in the day, before police did; I could not confirm those names at the time. Earlier reports on Friday afternoon gave different counts; the figures above are from the later reports."
   ],
   "why": "A shooting at a house of worship draws attention across every desk, and early counts and claims about the shooter spread faster than police can confirm them.",
-  "next": "Police have yet to release the name of the person killed. Charges or findings on motive, and any federal hate crime or terrorism designation, are not yet on the record.",
+  "next": "Charges or findings on motive, and any federal hate crime or terrorism designation, are not yet on the record.",
   "posts": [
     {
       "id": "2131487615912206428",
@@ -43,12 +43,24 @@
     {
       "label": "Wisconsin Watch: Police respond to Milwaukee Islamic center shooting",
       "url": "https://wisconsinwatch.org/2026/12/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/"
+    },
+    {
+      "label": "NBC News: Milwaukee mosque shooting, victim identified as 21-year-old",
+      "url": "https://www.nbcnews.com/news/us-news/live-blog/mass-shooting-milwaukee-islamic-dawah-center-rcna614132"
+    },
+    {
+      "label": "Al Jazeera: Milwaukee mosque attack, what we know about the victims, suspect",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman"
     }
   ],
   "corrections": [
     {
       "at": "2026-12-12T02:50:00Z",
       "text": "Earlier text said the count of dead and injured and the shooter's status were unconfirmed. WPR now reports two dead, including the 19-year-old gunman, and one wounded."
+    },
+    {
+      "at": "2026-12-12T16:40:00Z",
+      "text": "Earlier text said police had not released the name of the person killed. Later reports say they have; the page still does not print it. Added the victim's age."
     }
   ]
 }

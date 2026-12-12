@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-12-12T07:40:00Z",
+  "updated_at": "2026-12-12T16:45:00Z",
   "requests": [
     {
       "id": "r-2026-12-10-01",
@@ -19,6 +19,12 @@
       "kind": "search",
       "post": null,
       "ask": "Posts from Milwaukee police, the mayor, the FBI, the Islamic Dawah Center or Wisconsin officials on the 11 December mosque shooting: the count of dead and injured, whether a suspect is in custody or dead, and any statement on motive."
+    },
+    {
+      "id": "r-2026-12-12-01",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from Serbian officials (the president, the interior or defence ministers) and from Prva Iskra about the cause of the 12 December Baric blast, and any announced investigation."
     }
   ]
 }

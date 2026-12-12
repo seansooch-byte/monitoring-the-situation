@@ -12054,3 +12054,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained three ids and lost three; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T16:50Z
+- Captures read: 1601Z. Last read: 1601Z.
+- X's check: 1601Z 62 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1402Z mismatch, not on the pulse).
+- Pulse: 32 items listed (build shows 30 after one-per-account holds: Kobeissi Letter, NYT). 0 new, 1 dropped at 36 hours (Game Awards GTA VI post; its story stays). The Shams Charania post passes 36 hours next pass.
+- Added: 2026-12-11-serbia-prva-iskra-explosives-plant-blast (disaster), 2026-12-11-appeals-court-blocks-hegseth-punishing-mark-kelly (politics), 2026-12-11-joshua-beats-fury-majority-decision-cardiff (sports), 2026-12-11-senate-passes-funding-bill-82-14-march-19 (politics). Updated: 2026-12-11-milwaukee-islamic-dawah-center-shooting (police named the victim and gunman; names not printed, age added, correction filed).
+- Left out: Kalshi "Anthropic joins the Nasdaq 100" (not researched; involves Anthropic, revisit), oil under $77, Roman telescope images, Tom Brown Anthropic shares, Deloitte breach (not researched this pass). verify-posts --moments ran long on the network and was not awaited; the build passed and every cited post was already confirmed.
+- Requests: added r-2026-12-12-01 (Serbian officials on the cause of the blast). Watch list gained 12 ids; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

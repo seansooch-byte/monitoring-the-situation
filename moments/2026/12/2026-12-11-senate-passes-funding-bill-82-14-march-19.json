@@ -1,0 +1,36 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-11-senate-passes-funding-bill-82-14-march-19",
+  "title": "Senate passes a stopgap funding bill 82 to 14 hours before the shutdown deadline",
+  "dek": "The bill keeps most of the government open through 19 March 2027 and goes to President Trump. Senators set aside a larger package that included the defense and farm bills.",
+  "desks": [
+    "politics"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-12T02:26:18Z",
+  "updated_at": "2026-12-12T16:40:00Z",
+  "what": [
+    "On the evening of Friday 11 December, the Senate voted 82 to 14 for a spending bill that funds most federal agencies through 19 March 2027, ahead of a midnight deadline, ENR and NPR report. ENR reports it also funds the legislative branch, military construction and the Department of Veterans Affairs through 30 September.",
+    "The House passed the bill on 9 December, ENR reports, so the Senate vote sent it to the White House. ENR says the president had not signed it by the morning of 12 December. Fox News says the bill allows federal workers, including air traffic controllers, to keep being paid.",
+    "ENR reports senators did not take up a broader package that Majority Leader John Thune had built, which would have added the National Defense Authorization Act and a five-year farm bill. Some Democrats said they had not seen the full text. Thune said he was disappointed and hoped to deal with defense and farm bills before the session ends.",
+    "I could not reach the full NPR article, so the account of the vote rests on ENR and the search summaries of NPR and Courthouse News."
+  ],
+  "why": "A shutdown deadline puts federal pay, air travel and agency work in play at once, and this one was settled at the last minute.",
+  "next": "Whether the president signs the bill, and whether the defense and farm bills move before the session ends.",
+  "posts": [
+    {
+      "id": "2131576348623745183",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ENR: Government Shutdown Averted as Senate Clears 'Skinny' Funding Bill 82-14",
+      "url": "https://www.enr.com/articles/64532-government-shutdown-averted-as-senate-clears-skinny-funding-bill-82-14"
+    },
+    {
+      "label": "NPR: Senate passes stopgap bill to extend government funding, averting a shutdown",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    }
+  ]
+}
