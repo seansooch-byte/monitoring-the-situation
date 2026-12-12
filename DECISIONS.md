@@ -1100,3 +1100,21 @@ would differ from what was built and audited. (b) Make the front page today so f
 day ranked by what was seen, which half a day cannot be; the box gives the hours since without pretending to
 be one. (c) Relative words only ("yesterday", "2 h ago") in place of dates. A static page is read hours after
 it is built, and "yesterday" is then wrong; a date is not.
+
+## 2026-12-12: Weeks, months and years, each the sum of its days
+
+**Context.** Sean asked for weekly, monthly and yearly breakdowns as the first of the beta's upgrades. Every day is
+an edition, ranked; nothing said what a week or a month was.
+
+**Decision.** A period is the sum of its days' full editions (`tools/lib/period.mjs`), with no rule of its own:
+a story's reach over a week is its reach on each day added up, which is exact because the days partition the week.
+Weeks run Monday to Sunday, Eastern, named by ISO week. A period under way is "so far" through yesterday and never
+takes in today's partial edition. Pages compare periods by share and rank, not by raw totals, because posts
+confirmed a day grew about six-fold from October to December: the instrument grew, and a raw total would credit
+the internet with it. No X reads, no editor passes, no change for the grabber.
+
+**Alternatives.** (a) A rule of its own for a period, measured from the first and last readings of the week:
+refused, it would disagree with the editions it sits over. (b) Sunday to Saturday weeks: a one-line change in
+`weekday` if wanted. (c) Words for the week, a review by the editor or a weekly letter: left for later, once the
+numbers are trusted.
+
