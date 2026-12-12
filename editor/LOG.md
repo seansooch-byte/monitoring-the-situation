@@ -12064,3 +12064,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-12-01 (Serbian officials on the cause of the blast). Watch list gained 12 ids; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-12T19:45Z
+- Captures read: 1709Z, 1801Z, 1900Z. Last read: 1900Z.
+- X's check: 1709Z 97 confirmed; 1801Z 143 confirmed; 1900Z 90 confirmed, 1 missing, 0 mismatched, 0 withheld. The missing id in 1900Z is the grabber's record and is not on the pulse. Earlier missing, withheld and mismatched ids stand. The 17Z and 18Z pulse passes hit the Claude session limit and refresh.sh covered them.
+- Pulse: 35 items listed (build shows 33 after one-per-account holds: Kobeissi Letter, NYT). 4 new (Pete Thamel on Mestemaker declaring for the draft, sports; InfoXbox_ on Microsoft's reply to the Xbox boycott call, gaming, Spanish; Disclose.tv on the NYT report of US pressure on Cuba, world; Pattinson clip, entertainment), 1 dropped at 36 hours (Shams Charania). Medicine, defense, internet, life, business and ideas still have nothing worth showing.
+- Added: none. Updated: none (pulse pass).
+- Left out: the crocodile-in-piranha-tank video and the Korean foot clip (point and possible harm unclear), Marvel "ONE WEEK" (promotion), Elon Musk's Grok shopping post (promotion, involves xAI), Arnold clip, Milwaukee posts naming a suspect or quoting a manifesto, the Oklahoma traffic-stop post (names a private person), the Gates and inheritance-tax threads (unconfirmed claims about real people). verify-posts --moments not run (it hung on the network on earlier passes); no story changed. For the next story pass: the Cuba exile report and the Xbox boycott response.
+- Requests: none filed; watch list gained 3 ids; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

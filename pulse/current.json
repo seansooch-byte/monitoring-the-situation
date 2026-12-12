@@ -1,17 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T16:45:00Z",
-  "capture": "2026-12-12T1601Z",
+  "updated_at": "2026-12-12T19:40:00Z",
+  "capture": "2026-12-12T1900Z",
   "items": [
     {
       "id": "2131426923209252995",
       "desk": "politics",
       "line": "The New York Times reports that an appeals court ruled the Pentagon’s punishment of Senator Mark Kelly over a video addressed to military personnel was unlawful. It says the panel agreed his statements were protected by the First Amendment. Not checked here."
-    },
-    {
-      "id": "2131251433874026953",
-      "desk": "sports",
-      "line": "Shams Charania, an NBA reporter, says, citing sources to ESPN, that the Nets are trading Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to the Pelicans for Trey Murphy III and Jordan Poole. Not checked here."
     },
     {
       "id": "2131325092625789097",
@@ -207,6 +202,26 @@
       "desk": "markets",
       "line": "The Kobeissi Letter, a news aggregator, says US oil prices have fallen below $77 a barrel for the first time since 7 August. The post carries one image. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2131743036132483194",
+      "desk": "sports",
+      "line": "Pete Thamel of ESPN says Oklahoma State quarterback Drew Mestemaker told ESPN he is declaring for the NFL draft. He says ESPN draft analysts rate Mestemaker the top quarterback available."
+    },
+    {
+      "id": "2131389933482885223",
+      "desk": "gaming",
+      "line": "InfoXbox_, an Xbox fan account, posts in Spanish what it says is Microsoft's reply to a call to boycott Xbox during The Game Awards 2026. The quoted statement says Microsoft suspended some cloud storage and AI services for Israel's Ministry of Defense after a review. Not checked here."
+    },
+    {
+      "id": "2131331933586227482",
+      "desk": "world",
+      "line": "Disclose.tv, a news aggregator, says US officials have pressed Cuba's leadership to accept exile in Turkey or face the risk of invasion, citing the New York Times. The post gives no link to the report. Not checked here."
+    },
+    {
+      "id": "2131456985216569618",
+      "desk": "entertainment",
+      "line": "Yonan, a film fan account, posts a 42-second video of actor Robert Pattinson saying he misses \"virile heroism\" in films like The Last Samurai and that he thinks audiences no longer respond to it. The post does not say when or where he said it."
     }
   ]
 }
