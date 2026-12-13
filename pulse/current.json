@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T00:17:00Z",
-  "capture": "2026-12-13T0006Z",
+  "updated_at": "2026-12-13T01:18:00Z",
+  "capture": "2026-12-13T0109Z",
   "items": [
-    {
-      "id": "2131426923209252995",
-      "desk": "politics",
-      "line": "The New York Times reports that an appeals court ruled the Pentagon’s punishment of Senator Mark Kelly over a video addressed to military personnel was unlawful. It says the panel agreed his statements were protected by the First Amendment. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131384468875137302",
-      "desk": "sports",
-      "line": "Ari Meirov passes on a report by Mike Silver about quarterback JJ McCarthy and says it includes that McCarthy suffered frostbite on both feet as a rookie after going barefoot in freezing weather to build a tolerance for cold-weather games. Not checked here.",
-      "also": []
-    },
     {
       "id": "2131466959531442389",
       "desk": "ai",
@@ -122,12 +110,6 @@
       ]
     },
     {
-      "id": "2131378598170755296",
-      "desk": "politics",
-      "line": "Marco Rubio's official account says online first-time passport applications, which he promised for next year, are live today, ahead of schedule, and can be filed from a phone. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131576348623745183",
       "desk": "politics",
       "line": "Fox News reports that the Senate voted 82 to 14 for a bipartisan funding bill that sends it to President Trump and keeps most federal agencies open through March 19, hours before the midnight deadline. Not checked here.",
@@ -167,12 +149,6 @@
       "id": "2131513609939272163",
       "desk": "science",
       "line": "NASA invites people to an interactive tour of the first images from its Roman space telescope, so they can zoom in on stars and galaxies. The post carries one animated image.",
-      "also": []
-    },
-    {
-      "id": "2131388801524371564",
-      "desk": "science",
-      "line": "SpaceX posts a 30-second video with the single word \"Liftoff!\" The post does not say which launch it shows. Not checked here.",
       "also": []
     },
     {
@@ -223,6 +199,38 @@
       "id": "2131569516744454330",
       "desk": "life",
       "line": "A post in Japanese, so not in English, with a 36-second video. The text says the poster is frying beef for a bento lunch box and asks why this much liquid comes out. The video has no description in the record.",
+      "also": []
+    },
+    {
+      "id": "2131479012341891375",
+      "desk": "politics",
+      "line": "Senator Mark Kelly says that last year he said servicemembers must refuse illegal orders, and that the President called for him to be hanged and tried to prosecute him. The New York Times reports that an appeals court ruled the Pentagon’s punishment of Kelly unlawful. Not checked here.",
+      "also": [
+        "2131426923209252995"
+      ]
+    },
+    {
+      "id": "2131794819584491979",
+      "desk": "science",
+      "line": "SpaceX posts two videos of a full-duration static fire of Super Heavy Booster 23, ahead of what it calls Flight 16. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131610495618617598",
+      "desk": "offbeat",
+      "line": "A Korean-language post with a one-minute video. The poster says they are shocked that foot calluses are removed this way, and surprised that it works. I could not see the video.",
+      "also": []
+    },
+    {
+      "id": "2131572791669575850",
+      "desk": "tech",
+      "line": "A video post says it shows the engineering behind repairing a high-pressure water leak. The post gives no place or date. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131728770260455697",
+      "desk": "music",
+      "line": "A Japanese-language post under the name Ado says it sang “Bad Apple!!” in a live-action music video, tagged for the 20th anniversary of Niconico. I did not check whether the account is the singer Ado.",
       "also": []
     }
   ]

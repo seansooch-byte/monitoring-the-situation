@@ -12104,3 +12104,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained 1 id; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T01:20Z
+- Captures read: 0109Z. Last read: 0109Z.
+- X's check: 0109Z 88 confirmed, 0 missing, 0 mismatched, 1 withheld (id not on the pulse). Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing id, 1402Z mismatch, 2205Z two withheld; none on the pulse).
+- Pulse: 35 items listed (build shows 35). 3 new (Ado's Bad Apple!! post, music; the water-leak repair video, tech; the Korean foot-callus video, offbeat), 2 same-account swaps (Mark Kelly's own post replaces the NYT post as the item, NYT attached in also; SpaceX static fire replaces the 35-hour-old Liftoff post), 2 dropped at 36 hours (Rubio, MySportsUpdate on McCarthy). Medicine, defense, business, markets, ideas and gaming have nothing large or clear enough to add.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk's Grok shopping post (promotion, involves xAI), Marvel "ONE WEEK" and Fortnite Winterfest (promotion), ArnoldClips "What a wonderful video!!" and the Anthony Joshua link-only post (point unclear), Milwaukee posts naming a suspect, Oklahoma traffic stop, Waco and Jake Lang posts (private individuals), Bill Gates and Gaza strike posts (unconfirmed claims about named people), Modi in Canada (not researched), Heisman posts (too young to be among the largest yet). Kelly's post text is cut off in the capture; the line uses only what shows. verify-posts --moments not run (it hung on the network on earlier passes); no story changed. For the next story pass: Heisman, Army-Navy, Gaza strike and Israeli government report, Cuba exile report, Xbox boycott response, Serbia blast follow-up.
+- Requests: none filed; watch list gained 4 ids; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
