@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T18:30:00Z",
-  "capture": "2026-12-13T1802Z",
+  "updated_at": "2026-12-13T19:30:00Z",
+  "capture": "2026-12-13T1904Z",
   "items": [
     {
       "id": "2131668185736777916",
@@ -221,12 +221,6 @@
       "also": []
     },
     {
-      "id": "2132138818275049816",
-      "desk": "defense",
-      "line": "Osint613 says Iran’s Revolutionary Guards claim they brought down a 12th US MQM-170 drone over Qeshm Island using electronic warfare. It is a claim by the Guards. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2132128423992569919",
       "desk": "music",
       "line": "BTS JAPAN OFFICIAL, the group’s Japanese-language account, announces added shows in Hokkaido and Tokyo on the “ARIRANG” world tour. The post is in Japanese. It lists fan club ticket lottery start dates of 7 January, 27 January and 10 February 2027.",
@@ -272,6 +266,12 @@
       "id": "2132042785129906362",
       "desk": "gaming",
       "line": "Pedro Eustache, a musician, thanks The Game Awards and others and lists the instruments he says he played there in 2026, including some he made himself.",
+      "also": []
+    },
+    {
+      "id": "2131863163398471896",
+      "desk": "gaming",
+      "line": "Gaming account veyronk2a posts a long text saying Manni L. Perez, who plays Lucia in GTA 6, said in an Instagram Live before the game came out that she is \"not a millionaire\". It also says she won Best Performance at The Game Awards on December 10. Not checked here.",
       "also": []
     }
   ]

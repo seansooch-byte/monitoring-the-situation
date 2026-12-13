@@ -12274,3 +12274,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; five ids added to the watch list; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T19:30Z
+- Captures read: 1904Z. Last read: 1904Z.
+- X's check: 1904Z 80 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing and withheld ids stand as the grabber's record (none on the pulse).
+- Pulse: 45 items (build shows 45). 1 new (veyronk2a on Manni L. Perez and GTA 6, gaming), 1 dropped (Osint613 drone claim, smallest item; defense keeps two). Quiet: markets, medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: simonateba Howe police post (names a private officer and a private woman), Elon Musk Grok shopping post (promotion of his own product, and involves xAI), copies of the Kai Cenat and Leguizamo posts (originals shown), Falz death report (unconfirmed), Chantal Danielle death post (sexual content, real person), Doechii post (unconfirmed allegation). For the next story pass: same list as 18:35Z.
+- Requests: none filed; one id added to the watch list; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
