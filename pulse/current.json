@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T13:40:00Z",
-  "capture": "2026-12-13T1305Z",
+  "updated_at": "2026-12-13T14:30:00Z",
+  "capture": "2026-12-13T1406Z",
   "items": [
     {
       "id": "2131578918113354158",
@@ -19,12 +19,6 @@
         "2131606445468873183",
         "2131593525913321843"
       ]
-    },
-    {
-      "id": "2131576348623745183",
-      "desk": "politics",
-      "line": "Fox News reports that the Senate voted 82 to 14 for a bipartisan funding bill that sends it to President Trump and keeps most federal agencies open through March 19, hours before the midnight deadline. Not checked here.",
-      "also": []
     },
     {
       "id": "2131597114287476883",
@@ -60,12 +54,6 @@
       ]
     },
     {
-      "id": "2131569516744454330",
-      "desk": "life",
-      "line": "A post in Japanese, so not in English, with a 36-second video. The text says the poster is frying beef for a bento lunch box and asks why this much liquid comes out. The video has no description in the record.",
-      "also": []
-    },
-    {
       "id": "2131794819584491979",
       "desk": "science",
       "line": "SpaceX posts two videos of a full-duration static fire of Super Heavy Booster 23, ahead of what it calls Flight 16. Not checked here.",
@@ -75,12 +63,6 @@
       "id": "2131610495618617598",
       "desk": "offbeat",
       "line": "A Korean-language post with a one-minute video. The poster says they are shocked that foot calluses are removed this way, and surprised that it works. I could not see the video.",
-      "also": []
-    },
-    {
-      "id": "2131572791669575850",
-      "desk": "tech",
-      "line": "A video post says it shows the engineering behind repairing a high-pressure water leak. The post gives no place or date. Not checked here.",
       "also": []
     },
     {
@@ -207,6 +189,30 @@
       "id": "2131781128801366017",
       "desk": "entertainment",
       "line": "Variety posts a transcript from Actors on Actors, its series with CNN. In it John Leguizamo hears from Jaafar Jackson that his family is from Bogotá, and says he is from Bogotá too. The post gives no date for the conversation.",
+      "also": []
+    },
+    {
+      "id": "2131796277687894363",
+      "desk": "world",
+      "line": "AP reports that a Palestinian baby was delivered alive in an emergency operation after his mother and her husband were killed in an Israeli strike in Gaza. AP attributes this to health officials. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131839706388365523",
+      "desk": "entertainment",
+      "line": "S0ULMATES_95 posts a 24-second video and says it shows actors \"contemplating about firing their agents in real time\". The post does not say where the video is from or who is in it. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131809728959561908",
+      "desk": "tech",
+      "line": "A developer account, haydendevs, says it really regrets using \"sign in with google\" everywhere and calls it a trap. The post gives no reason.",
+      "also": []
+    },
+    {
+      "id": "2131977420286881858",
+      "desk": "music",
+      "line": "PopBase, a pop culture account, wishes Taylor Swift a happy 37th birthday and lists her honours, including 14 Grammys and 12 albums since her debut 20 years ago. Those figures are PopBase's, not checked here.",
       "also": []
     }
   ]

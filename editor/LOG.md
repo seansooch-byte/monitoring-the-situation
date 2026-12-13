@@ -12224,3 +12224,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the two new pulse ids added to the watch list; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T14:30Z
+- Captures read: 1406Z. Last read: 1406Z.
+- X's check: 1406Z 122 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z, 0109Z and 1305Z withheld; none on the pulse). Four older stories cite posts X reports missing or withheld; they show as unavailable.
+- Pulse: 34 items listed (build shows 34). 4 new (AP on a baby delivered alive in Gaza, world; S0ULMATES_95 actors clip, entertainment; haydendevs on Google sign-in, tech; PopBase on Taylor Swift's birthday, music), 3 dropped at 36 hours (harukaze329712, Engineers_View1, Fox News on the funding bill). Quiet: markets, medicine, ideas, justice.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk's Grok shopping post (promotion, xAI), Oklahoma traffic stop posts including simonateba (private individuals), Jake Lang and Milwaukee shooting posts (private individuals), GTA VI PS2 emulator post (reads as an advertisement), Fortnite Winterfest (promotion), AnishDLS1 and nickshirleyy posts (point not clear from the words), Missouri free-throw clip (a college player mocked), Aston Martin F1 staff post (claim not checkable here). verify-posts --moments not run. For the next story pass: step 4 on older developing stories, Ben Gvir protest, Army-Navy, SSA cyberattack, cryptographers' letter to Anthropic and OpenAI (involves Anthropic).
+- Requests: none filed; the four new pulse ids added to the watch list; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
