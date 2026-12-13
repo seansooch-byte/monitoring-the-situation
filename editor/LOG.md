@@ -12284,3 +12284,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; one id added to the watch list; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T20:30Z
+- Captures read: 2005Z. Last read: 2005Z.
+- X's check: 2005Z 57 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (none on the pulse).
+- Pulse: 45 items (build shows 45). 2 new (visegrad24 on the Serbian plant blast, defense; Nick Shirley video of the President, politics), 2 dropped (BBC Breaking Serbia blast and toyxyz3 clip, both at 36 hours). Quiet: markets, medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: jimmieX07 Milwaukee suspect's parents post (unconfirmed claim about a family), Elon Musk Grok shopping post (own product, xAI), Howe police post (private people), Falz and Chantal Danielle death posts (unconfirmed, sexual content), Jake Lang posts (private_individual), Doechii post (unconfirmed allegation). verify-posts --moments had not finished when I logged and was not relied on; tests and build pass. For the next story pass: same list as 18:35Z, plus the Serbia plant blast.
+- Requests: none filed; two ids added to the watch list; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

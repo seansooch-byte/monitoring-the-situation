@@ -1,17 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T19:30:00Z",
-  "capture": "2026-12-13T1904Z",
+  "updated_at": "2026-12-13T20:25:00Z",
+  "capture": "2026-12-13T2005Z",
   "items": [
-    {
-      "id": "2131668185736777916",
-      "desk": "disaster",
-      "line": "BBC Breaking says a massive blast at an explosives factory in Serbia has killed people and injured 700, citing an emergency official. Earlier posts from BRICS Info and Mario Nawfal reported explosions near Belgrade. Not checked here.",
-      "also": [
-        "2131606445468873183",
-        "2131593525913321843"
-      ]
-    },
     {
       "id": "2131842425211822319",
       "desk": "sports",
@@ -116,12 +107,6 @@
       "id": "2131899860064281072",
       "desk": "world",
       "line": "RabbiJeffx says Itamar Ben-Gvir has openly called for civil war and the complete paralysis of the country as demonstrators move toward the Prime Minister’s residence in Israel. The post carries a photo and no quote from Ben-Gvir. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131669576094249384",
-      "desk": "ai",
-      "line": "toyxyz3 posts a 20-second video and calls it a drawing timelapse test of GPT Astra 6.3. The post does not say what that is or how the video was made. Not checked here.",
       "also": []
     },
     {
@@ -272,6 +257,18 @@
       "id": "2131863163398471896",
       "desk": "gaming",
       "line": "Gaming account veyronk2a posts a long text saying Manni L. Perez, who plays Lucia in GTA 6, said in an Instagram Live before the game came out that she is \"not a millionaire\". It also says she won Best Performance at The Game Awards on December 10. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132118330534166838",
+      "desk": "defense",
+      "line": "Visegrad 24 says the explosion at a Serbian explosives plant is a disaster for the West's military security, and that only one large-scale TNT producer is left across the Western world. The post is cut off after it begins to name a plant. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131875204435726751",
+      "desk": "politics",
+      "line": "Nick Shirley posts a 15-second video and says someone \"stopped the President in his tracks\", with a salute to the troops. The post does not say who, where or when. Not checked here.",
       "also": []
     }
   ]
