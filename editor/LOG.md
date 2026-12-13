@@ -12204,3 +12204,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-13-01 (origin of the Rubio and Jones video). None removed. Watch list gained the five posts cited by the new stories; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T12:40Z
+- Captures read: 1207Z. Last read: 1207Z.
+- X's check: 1207Z 48 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse). Four older stories cite posts X reports missing or withheld; they show as unavailable.
+- Pulse: 33 items listed. 3 new (RabbiJeffx on Ben-Gvir, world; toyxyz3 on GPT Astra 6.3, ai; DiscussingFilm Avengers: Doomsday clip, entertainment), 1 dropped at 36 hours (Unusual Whales on Waller, markets). Quiet: markets, medicine, ideas, justice.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk's Grok shopping post (promotion, xAI), Oklahoma traffic stop post and Jake Lang posts (private individuals), Gunther Eagleman on Hegseth and the Army locker room (copy of an item already shown), a second Netflix Sports post (same account), replies to the Ben-Gvir post (flagged private individuals), PopBase on Gaza and Eisenkot (claim not checkable here). verify-posts --moments not run. For the next story pass: step 4 on older developing stories, Ben Gvir protest, Army-Navy, SSA cyberattack, AI agent breach of a finance firm (posts of 1207Z), cryptographers' letter to Anthropic and OpenAI (involves Anthropic).
+- Requests: none filed; the three new pulse ids added to the watch list; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

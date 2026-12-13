@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T11:45:00Z",
-  "capture": "2026-12-13T1102Z",
+  "updated_at": "2026-12-13T12:35:00Z",
+  "capture": "2026-12-13T1207Z",
   "items": [
     {
       "id": "2131557944210620480",
@@ -18,12 +18,6 @@
       "also": [
         "2131564147037114842"
       ]
-    },
-    {
-      "id": "2131539024573583842",
-      "desk": "markets",
-      "line": "Unusual Whales quotes Fed Governor Christopher Waller on an email from Trump's team to Fed governors demanding rate cuts: \"I read it and deleted it.\" The account says he called it nothing new. Not checked here.",
-      "also": []
     },
     {
       "id": "2131578918113354158",
@@ -199,6 +193,24 @@
       "id": "2131963034440532074",
       "desk": "politics",
       "line": "The New York Times posts a breaking-news line saying Republicans in Louisiana won the last two House seats, avoiding what it calls would have been the biggest upsets of the midterms. The post gives no further detail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131899860064281072",
+      "desk": "world",
+      "line": "RabbiJeffx says Itamar Ben-Gvir has openly called for civil war and the complete paralysis of the country as demonstrators move toward the Prime Minister’s residence in Israel. The post carries a photo and no quote from Ben-Gvir. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131669576094249384",
+      "desk": "ai",
+      "line": "toyxyz3 posts a 20-second video and calls it a drawing timelapse test of GPT Astra 6.3. The post does not say what that is or how the video was made. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131801408353575014",
+      "desk": "entertainment",
+      "line": "DiscussingFilm, a film news account, posts a video it says shows Captain America against Cyclops in Avengers: Doomsday. The post gives no date and no source for the video. Not checked here.",
       "also": []
     }
   ]
