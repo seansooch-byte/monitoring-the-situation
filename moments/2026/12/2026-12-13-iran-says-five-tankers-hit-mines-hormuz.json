@@ -1,0 +1,38 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-13-iran-says-five-tankers-hit-mines-hormuz",
+  "title": "Iran's Guards say five tankers hit naval mines in the Strait of Hormuz",
+  "dek": "The claim comes from Iran's Revolutionary Guards. Reuters says it could not verify it, and I found no US confirmation.",
+  "desks": [
+    "world",
+    "defense"
+  ],
+  "standing": "disputed",
+  "started_at": "2026-12-13T15:45:07Z",
+  "updated_at": "2026-12-13T16:45:00Z",
+  "what": [
+    "On Sunday 13 December Iran's Revolutionary Guards navy said in two statements that five tankers had hit naval mines and caught fire in the Strait of Hormuz since the early hours of the day. Reuters reports they said three were hit first, one in the eastern strait and two north of Ghannam Island, off Oman's Musandam Peninsula, and two more later, one north of Qeshm Island and one in the eastern strait.",
+    "The Guards said the incidents happened even though US military aircraft were escorting some of the ships. They said the tankers were using routes Tehran has not authorised, and that vessels ignoring their instructions would face action. They also said the US had lost another MQ-9 drone overnight.",
+    "Reuters wrote that it could not independently verify the reports or the drone claim. I found no US statement on the incidents and no independent report naming the ships or confirming fires.",
+    "Separately, the account Osint613 posted that the Guards claim to have downed a 12th US MQM-170 drone over Qeshm Island by electronic warfare. That is a claim by the Guards relayed by a post. I did not confirm it."
+  ],
+  "why": "Hormuz carries a large share of the world's oil, so any claim of mined tankers is read for what it says about shipping and about the US and Iran.",
+  "common": "Established: the Guards made these statements, and Reuters carried them. Not established: that any tanker hit a mine, that ships burned, or that any drone was lost. Those rest only on Iran's statements.",
+  "next": "Whether the US military, the ships' owners or a maritime security agency confirm or deny the incidents.",
+  "posts": [
+    {
+      "id": "2132139764543291605",
+      "role": "origin"
+    },
+    {
+      "id": "2132138818275049816",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters via Investing.com: Iran says five tankers hit naval mines in Strait of Hormuz",
+      "url": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
+    }
+  ]
+}

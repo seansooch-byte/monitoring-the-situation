@@ -12244,3 +12244,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the four new pulse ids added to the watch list; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T16:50Z
+- Captures read: 1600Z. Last read: 1600Z.
+- X's check: 1600Z 59 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z, 0109Z and 1305Z withheld; none on the pulse). Four older stories cite posts X reports missing or withheld; they show as unavailable.
+- Pulse: 42 items (build shows 42). 8 new (Polymarket on the GPT-5.6 robot simulation, Acyn on Vance, Reuters on Hormuz mines, BTS Japan dates, Gurman on Apple 2027, FilmUpdates on Pughsday, Rupar on Cassidy, Osint613 on an IRGC drone claim), 2 dropped (NBA Cup MVP at 36 hours; Pop Base creators' letter at 90 hours). Quiet: medicine, ideas, justice, life.
+- Added: 2026-12-12-gpt-5-6-simulated-robot-shoots-protester (ai; involves Anthropic and OpenAI, sentence added), 2026-12-13-iran-says-five-tankers-hit-mines-hormuz (world, defense; disputed). Updated: none; step 4 on older developing stories not done this pass.
+- Left out: Milwaukee suspect's parents post (private individuals), replies to Polymarket (flagged private individuals), Hegseth and Army-Navy posts (not researched), Tesla Cybercab Miami post (promotion), a Manchester City AI relegation post (not credible as news), copies of Saban, Wishful Thinking and Romano posts already shown. For the next story pass: step 4 on older developing stories, Ben Gvir and the Tel Aviv rally, Army-Navy, SSA cyberattack, cryptographers' letter to Anthropic and OpenAI, Kyiv car bomb owner, Gaia DR4 claim.
+- Requests: none filed; nine ids added to the watch list; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
