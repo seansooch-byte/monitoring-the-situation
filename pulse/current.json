@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T02:40:00Z",
-  "capture": "2026-12-13T0202Z",
+  "updated_at": "2026-12-13T03:40:00Z",
+  "capture": "2026-12-13T0308Z",
   "items": [
     {
       "id": "2131466959531442389",
@@ -53,12 +53,6 @@
       ]
     },
     {
-      "id": "2131396784165724162",
-      "desk": "world",
-      "line": "Polymarket, a prediction market, says the New York Times reports that the Trump administration is pressing Cuba’s top leaders to accept exile in Turkey or risk U.S. military intervention. The post gives no more than that. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131557944210620480",
       "desk": "sports",
       "line": "Netflix Sports posts a 53-second video of Martin Bakole stopping Deontay Wilder in round 3 of their heavyweight fight on the Fury vs Joshua card, which it says is live on Netflix. A story on this page has the result from a boxing report.",
@@ -92,12 +86,6 @@
       "id": "2131452031218995490",
       "desk": "entertainment",
       "line": "Film Updates, an aggregator, says Timothée Chalamet will reunite with director Luca Guadagnino for a film called Five Decembers, about a detective investigating a homicide linked to the Japanese fleet heading for Pearl Harbor. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131402783832056235",
-      "desk": "ai",
-      "line": "Tom Brown says he and his wife are giving their personal Anthropic shares to nearly 20 million US children born from 2022 to 2026, through their Trump Accounts. Anthropic makes Claude, the model that writes this page. Not checked here.",
       "also": []
     },
     {
@@ -152,12 +140,6 @@
       "also": []
     },
     {
-      "id": "2131402499508896144",
-      "desk": "offbeat",
-      "line": "Steve, a user, posts a video of a bird that he says disappears when you pause it. He says the effect is called motion-defined form perception and compares it to a reverse Magic Eye poster. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131583493390115325",
       "desk": "sports",
       "line": "Netflix says Anthony Joshua defeated Tyson Fury by majority decision in their heavyweight fight, which it streamed live, and that he becomes a three-time heavyweight champion. The post carries one photo.",
@@ -184,9 +166,10 @@
     {
       "id": "2131833433949392908",
       "desk": "internet",
-      "line": "Streamer Kai Cenat posts that someone \"ended my stream\". The post does not say who or how. Not checked here.",
+      "line": "Streamer Kai Cenat posts \"YOOOO HE ENDED MY STREAM BRUH\" and does not say who. Two posts attached say the actor Robert Downey Jr. appeared on the stream and pressed keys until it crashed. Not checked here.",
       "also": [
-        "2131833260170944688"
+        "2131833260170944688",
+        "2131834096716554278"
       ]
     },
     {
@@ -234,6 +217,36 @@
       "also": [
         "2131744122188746823"
       ]
+    },
+    {
+      "id": "2131742939936346216",
+      "desk": "offbeat",
+      "line": "Rescueanimal2 posts a 78-second video and says their parrot laid an egg up high \"and then…\". The text stops there and does not say what happens.",
+      "also": []
+    },
+    {
+      "id": "2131621836290953558",
+      "desk": "gaming",
+      "line": "GTAVI_Countdown, a fan account, posts a 15-second video with a tip it says saves $5 in GTA 6: drive slowly to the toll booth, exit the car with the engine running, get back in past the booth. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131756453908062563",
+      "desk": "world",
+      "line": "Bret_Sears posts a 45-second video he says shows India’s Prime Minister Modi ending a speech in Canada with a call and response: \"Mother India\", \"VICTORY\". The post does not say when or where. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131781372071366849",
+      "desk": "business",
+      "line": "Unusual Whales says Fortune reports that San Francisco is running out of private chefs because AI millionaires pay up to $300,000 a year for one, and quotes a recruiter of 30 years. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131847887470334138",
+      "desk": "defense",
+      "line": "WarMonitor3, a war news account, says the Wall Street Journal reports that Britain is jamming Russian satellites, launching cyber attacks into Russia and sending military missions into Eastern Europe. Not checked here.",
+      "also": []
     }
   ]
 }
