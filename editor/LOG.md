@@ -12144,3 +12144,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained 6 ids; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T05:40Z
+- Captures read: 0502Z. Last read: 0502Z.
+- X's check: 0502Z 87 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse).
+- Pulse: 38 items listed (build shows 37 after the one-per-account hold: unusual_whales business stands on its desk page). 2 new (Turkish crocodile-and-piranha video, offbeat, with the English repost in also; Doctor Doom clip, entertainment), 5 dropped (Watcher Guru on Anthropic, Duckworth, Oliveira weigh-in, Film Updates, Dexerto on Caterham: 36 hours or close). xikhar's GPT-6.3 Astra post attached to the OpenAI item in also. Quiet: medicine, markets, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk's Grok shopping post (promotion, xAI), Eric Trump on oil (a reply with cut-off text that insinuates manipulation), Gates and inheritance-tax threads (claims about named people), Milwaukee suspect and Jake Lang posts (private-individual risk), shawty2woahh4u and sahib posts (private_individual), Kelsey stream photo (point not clear, possible private person), PopBase Gaza strike (unconfirmed). verify-posts --moments not run. For the next story pass: Army-Navy, Ben Gvir protest, SSA cyberattack, Serbia blast update, oil price drop.
+- Requests: none filed; watch list gained 4 ids; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

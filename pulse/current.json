@@ -1,13 +1,15 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T04:20:00Z",
-  "capture": "2026-12-13T0401Z",
+  "updated_at": "2026-12-13T05:40:00Z",
+  "capture": "2026-12-13T0502Z",
   "items": [
     {
       "id": "2131466959531442389",
       "desk": "ai",
       "line": "OpenAI announces GPT-6.3 Astra, which it says can build things end to end that no earlier model could and sets the frontier in coding, visual design and professional work. It says the rollout is today, with 3x more usage on Plus, Pro and Business than GPT-6.2 Astra.",
-      "also": []
+      "also": [
+        "2131710174582960467"
+      ]
     },
     {
       "id": "2131470474194669603",
@@ -18,24 +20,12 @@
       ]
     },
     {
-      "id": "2131442074918797782",
-      "desk": "sports",
-      "line": "Happy Punch, a sports account, says the fighter Charles Oliveira went live during his weight cut for UFC 335 and the stream had to be cut. The post shows one photo. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131487615912206428",
       "desk": "justice",
       "line": "The New York Times posts that authorities in Milwaukee are investigating a shooting at a mosque with \"possible fatalities\", the mayor’s office said. CBS News, citing sources, says the suspected gunman was shot by a security guard; reports differ on the toll and on whether he is alive. See the story on this page.",
       "also": [
         "2131511402074718231"
       ]
-    },
-    {
-      "id": "2131440160399409595",
-      "desk": "ai",
-      "line": "Watcher Guru, a news aggregator, says Anthropic says the risk of AI causing catastrophic harm has increased. The post gives no source or document. Anthropic makes Claude, the model that writes this page. Not checked here.",
-      "also": []
     },
     {
       "id": "2131514697639956643",
@@ -77,12 +67,6 @@
       ]
     },
     {
-      "id": "2131452031218995490",
-      "desk": "entertainment",
-      "line": "Film Updates, an aggregator, says Timothée Chalamet will reunite with director Luca Guadagnino for a film called Five Decembers, about a detective investigating a homicide linked to the Japanese fleet heading for Pearl Harbor. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131668185736777916",
       "desk": "disaster",
       "line": "BBC Breaking says a massive blast at an explosives factory in Serbia has killed people and injured 700, citing an emergency official. Earlier posts from BRICS Info and Mario Nawfal reported explosions near Belgrade. Not checked here.",
@@ -104,12 +88,6 @@
       "also": []
     },
     {
-      "id": "2131449092475621654",
-      "desk": "offbeat",
-      "line": "Dexerto reports that Ethel Caterham, whom it calls the world’s oldest verified living person, has died aged 117, peacefully in her sleep. The post links to a report; the death has not been checked here.",
-      "also": []
-    },
-    {
       "id": "2131468209140162784",
       "desk": "tech",
       "line": "The Kobeissi Letter, a news aggregator, says Bloomberg reports that Deloitte was hacked and attackers reached payroll records and personal information of US employees. It says Deloitte states no clients or client systems were affected and that it has told law enforcement. Not checked here.",
@@ -119,12 +97,6 @@
       "id": "2131509665754206311",
       "desk": "justice",
       "line": "New York City's mayor says the city is closely monitoring a reported shooting at a mosque in Milwaukee, where he says multiple people were reportedly shot. He links it to suspected arson attacks at two Texas mosques and threats against mosques across the country. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131433064601727422",
-      "desk": "politics",
-      "line": "Arthur Delaney posts that Sen. Tammy Duckworth, a double amputee Iraq war veteran, climbed the Senate steps to protest the Iran war, asked the Senate for unanimous consent to consider her legislation defunding Iran strikes, and was denied. Not checked here.",
       "also": []
     },
     {
@@ -267,6 +239,20 @@
       "id": "2131851104803594342",
       "desk": "gaming",
       "line": "GenshinUniverse, a fan account for Genshin Impact, posts an image it labels \"7.4 Liyue buffs\" and credits to another account called Kazusa. It reads as a leak. Not checked here."
+    },
+    {
+      "id": "2131626614001959205",
+      "desk": "offbeat",
+      "line": "A post in Turkish, so not in English, with a 2 minute 20 second video. The text says a man, curious what would happen, threw a crocodile into his aquarium full of piranhas and filmed it. An English-language repost says the video is by a writer named Ian. Neither post says where or when it was filmed.",
+      "also": [
+        "2131715688775774583"
+      ]
+    },
+    {
+      "id": "2131465919239278867",
+      "desk": "entertainment",
+      "line": "DoomsDayUpdatee, a film fan account, posts a 12-second clip it says is from \"Avengers: Doomsday\", showing Doctor Doom stretching Reed’s face. The post does not say where the clip comes from.",
+      "also": []
     }
   ]
 }
