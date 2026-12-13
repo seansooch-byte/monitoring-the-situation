@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T14:30:00Z",
-  "capture": "2026-12-13T1406Z",
+  "updated_at": "2026-12-13T15:25:00Z",
+  "capture": "2026-12-13T1501Z",
   "items": [
-    {
-      "id": "2131578918113354158",
-      "desk": "tech",
-      "line": "The Boring Company says its tunnelling machine Prufrock-1 has broken through in Las Vegas, finishing its eighth tunnel, and that the tunnel will add two stations to the Vegas Loop when it opens, including one at UNLV. Elon Musk, who founded the company, quoted it with a short post. Not checked here.",
-      "also": [
-        "2131583150673322473"
-      ]
-    },
     {
       "id": "2131668185736777916",
       "desk": "disaster",
@@ -24,12 +16,6 @@
       "id": "2131597114287476883",
       "desk": "sports",
       "line": "The NBA says Jayson Tatum is the 2026 NBA Cup MVP and that the Boston Celtics won their first NBA Cup.",
-      "also": []
-    },
-    {
-      "id": "2131583493390115325",
-      "desk": "sports",
-      "line": "Netflix says Anthony Joshua defeated Tyson Fury by majority decision in their heavyweight fight, which it streamed live, and that he becomes a three-time heavyweight champion. The post carries one photo.",
       "also": []
     },
     {
@@ -180,12 +166,6 @@
       "also": []
     },
     {
-      "id": "2131578026181767654",
-      "desk": "sports",
-      "line": "Netflix Sports posts an 18-second video that it says shows the referee speaking to Tyson Fury and Anthony Joshua on 12 December. The post quotes him saying the crowd is booing them and \"Let’s have a fight,\" and says the fight is live on Netflix. I could not see the video. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131781128801366017",
       "desk": "entertainment",
       "line": "Variety posts a transcript from Actors on Actors, its series with CNN. In it John Leguizamo hears from Jaafar Jackson that his family is from Bogotá, and says he is from Bogotá too. The post gives no date for the conversation.",
@@ -213,6 +193,30 @@
       "id": "2131977420286881858",
       "desk": "music",
       "line": "PopBase, a pop culture account, wishes Taylor Swift a happy 37th birthday and lists her honours, including 14 Grammys and 12 albums since her debut 20 years ago. Those figures are PopBase's, not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131782694669578615",
+      "desk": "sports",
+      "line": "RedditCFB, a college football account, posts Nick Saban speaking on GameDay on 12 December. He says academics is the problem and that if the transfer portal calendar moved to February 1, school starting in mid-January would need an academic compromise too.",
+      "also": []
+    },
+    {
+      "id": "2132100665610498341",
+      "desk": "sports",
+      "line": "Adam Schefter, a sports journalist, says, citing league sources, that Mike Tomlin remains under contract with the Steelers through at least the end of Pittsburgh’s season, and that NFL teams could not talk to him about a head coaching job until then. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131925470107357308",
+      "desk": "science",
+      "line": "The account vibecadding says a scan of ESA’s Gaia DR4 archive found two narrow light spikes in 2016 from one star, and that it may be a technological civilization. The poster says natural causes are ruled out and lists telescopes to aim at it. No astronomer confirms it in the post. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132055084939038874",
+      "desk": "disaster",
+      "line": "francisorcio posts a 19-second video and says a private helicopter crashed at Madrigal Business Park in Ayala Alabang, Muntinlupa City, on Sunday afternoon, 13 December, citing initial information from the NCR Police Office. The post says nothing on injuries. Not checked here.",
       "also": []
     }
   ]

@@ -12234,3 +12234,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the four new pulse ids added to the watch list; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T15:30Z
+- Captures read: 1501Z. Last read: 1501Z.
+- X's check: 1501Z 90 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z, 0109Z and 1305Z withheld; none on the pulse). Four older stories cite posts X reports missing or withheld; they show as unavailable.
+- Pulse: 35 items listed (build shows 35). 4 new (RedditCFB on Saban's GameDay remarks, sports; Adam Schefter on Mike Tomlin's contract, sports; vibecadding on a Gaia DR4 star, science; francisorcio on a Muntinlupa helicopter crash, disaster), 3 dropped at 36 hours (Boring Company on Prufrock-1, with its also post; Netflix on Joshua beating Fury; Netflix Sports referee clip). Quiet: markets, medicine, ideas, justice.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk's Grok shopping post (promotion, xAI), Oklahoma traffic stop posts (private individuals), Jake Lang and Milwaukee posts (private individuals), copies of items already shown (Kai Cenat and Downey posts, more Fabrizio Romano posts), the Leguizamo puppies post (animal harm, copy of a Variety item), a mother's post flagged private_individual, Japanese TV clips (private individuals), untitled clips with no desk. verify-posts --moments not run. For the next story pass: step 4 on older developing stories, Ben Gvir protest, Army-Navy, SSA cyberattack, cryptographers' letter to Anthropic and OpenAI (involves Anthropic), the Gaia DR4 claim (amateur, unchecked).
+- Requests: none filed; the four new pulse ids added to the watch list; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
