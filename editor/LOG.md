@@ -12254,3 +12254,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; nine ids added to the watch list; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T17:25Z
+- Captures read: 1709Z. Last read: 1709Z.
+- X's check: 1709Z 102 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z, 0109Z and 1305Z withheld; none on the pulse). Four older stories cite posts X reports missing or withheld; they show as unavailable.
+- Pulse: 42 items (build shows 42). 3 new (BTS_jp_official on added Japan shows, replacing the aggregator's copy of it; Rahul Gandhi on Tamil Nadu, world; gmannVOLS on Army's flag capes, sports), 3 dropped (Loogong515 piranha clip past 36 hours; GTAVI_Countdown about to pass 36 hours; btschartsxdaily, replaced by its origin). Quiet: markets, medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Milwaukee Police statement and Jake Lang posts (private individuals, unconfirmed allegation), dom_lucre crisis-actor accusation post (pile-on), Chantal Danielle obituary (sexual content), more Schefter and RapSheet NFL posts (desk already full), posts flagged private_individual. verify-posts --moments not run. For the next story pass: step 4 on older developing stories, Ben Gvir and the Tel Aviv rally, Army-Navy (the capes post), SSA cyberattack, cryptographers' letter to Anthropic and OpenAI, Kyiv car bomb owner, Gaia DR4 claim.
+- Requests: none filed; three ids added to the watch list; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
