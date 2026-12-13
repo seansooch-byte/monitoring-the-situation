@@ -12314,3 +12314,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. r-2026-12-13-02 answered (Russian side only); r-2026-12-13-03 not found.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T23:25Z
+- Captures read: 2304Z. Last read: 2304Z.
+- X's check: 2304Z 84 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). Earlier missing and withheld ids stand as the grabber's record; four older stories cite posts X reports missing or withheld.
+- Pulse: 44 items (build shows 44). 1 new (DiscussingFilm Magneto vs Doctor Doom clip, entertainment, replacing the same account's older Captain America clip), 1 dropped (xikhar GPT 6.3 Astra preview, 36 hours). Quiet: markets, medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Falz and Chantal Danielle death posts (unconfirmed, sexual content), Clavicular debate clip (private person), maxvayshia vaccine claim (unsupported medical claim), BRICSinfo China execution post (one aggregator, world desk full), Jake Lang and Milwaukee posts (private_individual), Elon Musk Grok shopping post (xAI product), Doechii cocaine post (unconfirmed allegation). verify-posts --moments had not finished when I logged and was not relied on; tests and build pass. For the next story pass: Avengers: Doomsday clips, same list as 22:15Z.
+- Requests: none filed; one id added to the watch list; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
