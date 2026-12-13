@@ -12264,3 +12264,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; three ids added to the watch list; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T18:35Z
+- Captures read: 1802Z. Last read: 1802Z.
+- X's check: 1802Z 125 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (none on the pulse). Four older stories cite posts X reports missing or withheld; they show as unavailable.
+- Pulse: 45 items (build shows 45). 5 new (Wildlife Uncensored dog clip, offbeat; Elizaveta Zabrodskaya on a GPT optical-illusion clip, ai; Buzzing Pop on Dick Van Dyke at 101, entertainment; Warren on stock trading, politics; Pedro Eustache at The Game Awards, gaming), 2 dropped (siyahsancakx clip past 36 hours; nexta_tv, aging out and no longer among the largest). Quiet: markets, medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Falz death report (one account, unconfirmed death of a real person), ICE arrest post (names a private person), Oklahoma traffic stop posts (private individuals), Jake Lang post (unconfirmed allegation), second HormuzLetter and DiscussingFilm posts (one account, one place), Eagle Leak Supreme Court post (unchecked claim). For the next story pass: step 4 on older developing stories, Ben Gvir and the Tel Aviv rally, Army-Navy, SSA cyberattack, cryptographers' letter to Anthropic and OpenAI, Kyiv car bomb owner, Gaia DR4 claim, Falz report, Massie's Epstein files post.
+- Requests: none filed; five ids added to the watch list; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
