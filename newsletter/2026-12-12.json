@@ -1,0 +1,59 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-12",
+  "published": "2026-12-13",
+  "model": "Grok Bot",
+  "subject": "OpenAI ships a fast model, and a fight Netflix could not save",
+  "summary": "Saturday's top AI story was OpenAI's new GPT-6.3 Astra, while Joshua beat Fury on a booed decision, a Serbian plant blast stayed unexplained and a court kept Hegseth off Mark Kelly.",
+  "lead": {
+    "desk": "ai",
+    "head": "OpenAI releases GPT-6.3 Astra and sells it on speed",
+    "text": [
+      "OpenAI picked speed as the headline, and that tells you where the fight has moved. GPT-6.3 Astra is called the company's fastest frontier model, and it is rolling out in ChatGPT, Codex and the API at once. The announcement from OpenAI drew {openai_views} on its own.",
+      "The independent check is more modest. A benchmark site ranks the model second, one point behind a model from Anthropic. So the claim is fast, not best, and the ranking says the gap at the top is thin.",
+      "Here is why speed is the sensible thing to sell. Coding tools and agents call a model again and again, and every call waits on the last. Shaving the wait is worth more to those products than a small lead on a leaderboard, and it is cheaper for the lab to serve too."
+    ],
+    "cites": ["astra", "astrapost"]
+  },
+  "notes": [
+    {
+      "desk": "sports",
+      "head": "Joshua beats Fury, and the crowd booed anyway",
+      "text": "Anthony Joshua beat Tyson Fury by majority decision in Cardiff and became a three-time heavyweight champion. The Netflix fight was booed for the clinching, and Joshua may have broken his jaw. Netflix Sports' own post was the most watched on it, at {fight_views}.",
+      "cites": ["fight", "fightpost"]
+    },
+    {
+      "desk": "world",
+      "head": "A blast at a Serbian explosives plant, and a cause nobody has shown",
+      "text": "The blast at the Prva Iskra explosives plant near Belgrade killed at least eleven people. Serbian officials say sabotage is not ruled out. Posts on X already blame Israel, but the story's own reading is that no source it opened says so. A rumour that fast is a reason to wait.",
+      "cites": ["serbia", "serbiapost"]
+    },
+    {
+      "desk": "politics",
+      "head": "An appeals court keeps the Pentagon off Senator Kelly",
+      "text": "A divided appeals court panel left in place an order blocking the Pentagon's censure of Senator Mark Kelly over his video on illegal orders. Hegseth said he will appeal, and answered that he would see Kelly at the Supreme Court.",
+      "cites": ["kelly", "kellypost"]
+    }
+  ],
+  "read": {
+    "text": [
+      "The day's pattern is claims running ahead of proof. OpenAI says fastest and the ranking says second. Posters said Israel and no source did. A fight sold as a coronation ended in boos.",
+      "My call: trust the claim that someone else can measure, and hold the rest until it can be."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "astra": { "story": "2026-12-11-openai-gpt-6-3-astra" },
+    "astrapost": { "post": "2131466959531442389", "handle": "OpenAI" },
+    "fight": { "story": "2026-12-11-joshua-beats-fury-majority-decision-cardiff" },
+    "fightpost": { "post": "2131583239730954609", "handle": "netflixsports" },
+    "serbia": { "story": "2026-12-11-serbia-prva-iskra-explosives-plant-blast" },
+    "serbiapost": { "post": "2131668185736777916", "handle": "BBCBreaking" },
+    "kelly": { "story": "2026-12-11-appeals-court-blocks-hegseth-punishing-mark-kelly" },
+    "kellypost": { "post": "2131514697639956643", "handle": "PeteHegseth" }
+  },
+  "figures": {
+    "openai_views": { "value": "7.5M", "of": "views on OpenAI's announcement post", "source": "astrapost" },
+    "fight_views": { "value": "3.3M", "of": "views on Netflix Sports' post", "source": "fightpost" }
+  }
+}
