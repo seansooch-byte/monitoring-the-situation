@@ -12089,8 +12089,17 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Captures read: 2103Z. Last read: 2103Z.
 - X's check: 2103Z 109 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing id, 1402Z mismatch, neither on the pulse).
 - Pulse: 34 items listed (build shows 34 after one-per-account holds: Kobeissi Letter, NYT). 3 new (Thamel on Kelly, replacing his Mestemaker post; Romano on Ronaldo; Kai Cenat stream post), 2 dropped (Zelenskyy at 36 hours; Thamel's Mestemaker post, one per account).
-- Added: 2026-12-12-brian-kelly-western-michigan-five-year-deal (sports), 2026-12-12-ronaldo-989th-goal-al-nassr (sports). Updated: none; the older live stories were not re-checked this pass.
-- Left out: Sunday Times Starmer downfall post (about a resignation that already happened, not researched further), Ryan Lee golf prospect death (a minor), Jake Lang Milwaukee posts (private_individual flag; follow-up to the Milwaukee story not researched), Robert Downey Jr. on Kai Cenat's stream (no source outside X), Maresca VAR and Army-Navy (not researched).
+- Added: 2026-12-12-brian-kelly-western-michigan-five-year-deal (sports), 2026-12-12-ronaldo-989th-goal-al-nassr (sports). Updated: none; the older live stories were not re-checked this pass.- Left out: Sunday Times Starmer downfall post (about a resignation that already happened, not researched further), Ryan Lee golf prospect death (a minor), Jake Lang Milwaukee posts (private_individual flag; follow-up to the Milwaukee story not researched), Robert Downey Jr. on Kai Cenat's stream (no source outside X), Maresca VAR and Army-Navy (not researched).
 - Requests: none filed; watch list gained 4 ids; plan rebuilt. verify-posts --moments timed out on the network; the build passed with no warning for the new stories.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T00:20Z
+- Captures read: 2205Z, 2308Z, 0006Z. Last read: 0006Z.
+- X's check: 2205Z 101 confirmed, 0 missing, 1 mismatched (2131844327207014401, MiamiHEAT, spacing in the text), 2 withheld (2108474161257746433, 2131846724519911461); 2308Z 98 confirmed, 0 missing, 0 mismatched, 0 withheld; 0006Z 52 confirmed, 0 missing, 0 mismatched, 0 withheld. None of the ids is on the pulse. The 22Z and 23Z pulse passes hit the Claude session limit and refresh.sh covered them.
+- Pulse: 34 items listed (build shows 33 after one-per-account hold: NYT). 1 new (Japanese bento beef video, life), 3 dropped at 36 hours (Punch the monkey, oil price, Cuba pressure report). Medicine, defense, business and ideas still have nothing worth showing.
+- Added: none. Updated: none (pulse pass).
+- Left out: the crocodile-in-piranha-tank video (point unclear), Elon Musk's Grok shopping post (promotion, involves xAI), Marvel "ONE WEEK" and Fortnite Winterfest (promotion), Milwaukee posts naming a suspect or quoting a manifesto, the LBC and Oklahoma traffic-stop posts (private individuals), PopBase's Gaza strike post (unchecked claim about a named person), Gates and inheritance-tax threads (unconfirmed claims about real people). verify-posts --moments not run (it hung on the network on earlier passes); no story changed. For the next story pass: the Gaza strike and Israeli government report, the Cuba exile report, the Xbox boycott response.
+- Requests: none filed; watch list gained 1 id; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.

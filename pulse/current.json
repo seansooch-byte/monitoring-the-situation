@@ -1,21 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-12T21:35:00Z",
-  "capture": "2026-12-12T2103Z",
+  "updated_at": "2026-12-13T00:17:00Z",
+  "capture": "2026-12-13T0006Z",
   "items": [
     {
       "id": "2131426923209252995",
       "desk": "politics",
       "line": "The New York Times reports that an appeals court ruled the Pentagon’s punishment of Senator Mark Kelly over a video addressed to military personnel was unlawful. It says the panel agreed his statements were protected by the First Amendment. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2131325092625789097",
-      "desk": "offbeat",
-      "line": "Pop Crave, an entertainment news account, says Punch, the viral baby monkey, has died at 1. Reuters reports that the zoo near Tokyo where Punch lived announced his death.",
-      "also": [
-        "2131321084192399526"
-      ]
     },
     {
       "id": "2131384468875137302",
@@ -196,21 +188,9 @@
       "also": []
     },
     {
-      "id": "2131344479818768767",
-      "desk": "markets",
-      "line": "The Kobeissi Letter, a news aggregator, says US oil prices have fallen below $77 a barrel for the first time since 7 August. The post carries one image. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131389933482885223",
       "desk": "gaming",
       "line": "InfoXbox_, an Xbox fan account, posts in Spanish what it says is Microsoft's reply to a call to boycott Xbox during The Game Awards 2026. The quoted statement says Microsoft suspended some cloud storage and AI services for Israel's Ministry of Defense after a review. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131331933586227482",
-      "desk": "world",
-      "line": "Disclose.tv, a news aggregator, says US officials have pressed Cuba's leadership to accept exile in Turkey or face the risk of invasion, citing the New York Times. The post gives no link to the report. Not checked here.",
       "also": []
     },
     {
@@ -238,6 +218,12 @@
       "also": [
         "2131833260170944688"
       ]
+    },
+    {
+      "id": "2131569516744454330",
+      "desk": "life",
+      "line": "A post in Japanese, so not in English, with a 36-second video. The text says the poster is frying beef for a bento lunch box and asks why this much liquid comes out. The video has no description in the record.",
+      "also": []
     }
   ]
 }
