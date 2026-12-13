@@ -1,17 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T09:20:00Z",
-  "capture": "2026-12-13T0908Z",
+  "updated_at": "2026-12-13T10:20:00Z",
+  "capture": "2026-12-13T1003Z",
   "items": [
-    {
-      "id": "2131514697639956643",
-      "desk": "politics",
-      "line": "Pete Hegseth posts \"Of course we will appeal. See you at the Supreme Court. Sedition is sedition.\" The post does not name the ruling. Eric Daugherty's post says it is a 2-1 D.C. Circuit ruling blocking Hegseth from punishing Sen. Mark Kelly. Not checked here.",
-      "also": [
-        "2131535735882649624",
-        "2131479012341891375"
-      ]
-    },
     {
       "id": "2131557944210620480",
       "desk": "sports",
@@ -61,18 +52,6 @@
       "id": "2131597114287476883",
       "desk": "sports",
       "line": "The NBA says Jayson Tatum is the 2026 NBA Cup MVP and that the Boston Celtics won their first NBA Cup.",
-      "also": []
-    },
-    {
-      "id": "2131509665754206311",
-      "desk": "justice",
-      "line": "New York City's mayor says the city is closely monitoring a reported shooting at a mosque in Milwaukee, where he says multiple people were reportedly shot. He links it to suspected arson attacks at two Texas mosques and threats against mosques across the country. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131513609939272163",
-      "desk": "science",
-      "line": "NASA invites people to an interactive tour of the first images from its Roman space telescope, so they can zoom in on stars and galaxies. The post carries one animated image.",
       "also": []
     },
     {
@@ -214,6 +193,12 @@
       "id": "2131969039517819266",
       "desk": "sports",
       "line": "UFC on Paramount+ posts a 23-second video and says Alex Pereira knocked out Pavlovich in the UFC 335 fight, which it says was live on Paramount+. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131963034440532074",
+      "desk": "politics",
+      "line": "The New York Times posts a breaking-news line saying Republicans in Louisiana won the last two House seats, avoiding what it calls would have been the biggest upsets of the midterms. The post gives no further detail. Not checked here.",
       "also": []
     }
   ]
