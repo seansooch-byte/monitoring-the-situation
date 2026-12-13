@@ -12134,3 +12134,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained 6 ids; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T04:25Z
+- Captures read: 0401Z. Last read: 0401Z.
+- X's check: 0401Z 36 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse).
+- Pulse: 41 items listed (build shows 39 after the one-per-account hold: WatcherGuru's SSA item stands on the tech desk page, unusual_whales on business). 5 new (Rubio and Alex Jones clip, politics; Army locker room post from DOWResponse, defense; Ben Gvir and the water cannon, world; SSA data cut-off, tech; Genshin 7.4 leak, gaming), 1 dropped at 36 hours (DiscussingFilm). Trump's answer on the Zelensky call attached to the NEXTA item in also. Quiet: medicine, markets, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: Fox on Trump and juvenile sentencing (a minor is charged), EricLDaugh posts (claims not checked, one account), Lang posts (private-individual risk), COVID "razor-blade" throat post (medical claim, thin source), Kaspa wallet and ETF crypto posts (small), UFC live posts (small). verify-posts --moments not run. For the next story pass: Army-Navy, Ben Gvir protest and Israel's new government, SSA cyberattack, Rubio and Jones.
+- Requests: none filed; watch list gained 6 ids; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

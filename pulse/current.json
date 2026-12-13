@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T03:40:00Z",
-  "capture": "2026-12-13T0308Z",
+  "updated_at": "2026-12-13T04:20:00Z",
+  "capture": "2026-12-13T0401Z",
   "items": [
     {
       "id": "2131466959531442389",
       "desk": "ai",
       "line": "OpenAI announces GPT-6.3 Astra, which it says can build things end to end that no earlier model could and sets the frontier in coding, visual design and professional work. It says the rollout is today, with 3x more usage on Plus, Pro and Business than GPT-6.2 Astra.",
-      "also": []
-    },
-    {
-      "id": "2131422037881110782",
-      "desk": "entertainment",
-      "line": "DiscussingFilm, a film news account, posts a 16-second clip it calls a new Avengers: Doomsday teaser featuring \"All Caps\" by MF DOOM. Not checked here.",
       "also": []
     },
     {
@@ -213,9 +207,10 @@
     {
       "id": "2131654787678761120",
       "desk": "world",
-      "line": "NEXTA, a news account, says that in a phone call of about 50 minutes on 11 December, Trump repeatedly raised his voice at Zelensky, citing Axios. A researched story on the site covers what has and has not been confirmed.",
+      "line": "NEXTA, a news account, says Trump raised his voice at Zelensky in a call on 11 December, citing Axios. In an attached clip, asked on 12 December, Trump says he told Zelensky to make a deal. A researched story on the site covers what is confirmed.",
       "also": [
-        "2131744122188746823"
+        "2131744122188746823",
+        "2131932505959727402"
       ]
     },
     {
@@ -247,6 +242,31 @@
       "desk": "defense",
       "line": "WarMonitor3, a war news account, says the Wall Street Journal reports that Britain is jamming Russian satellites, launching cyber attacks into Russia and sending military missions into Eastern Europe. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2131807535367606545",
+      "desk": "politics",
+      "line": "The account thewakeninq posts a video it says shows Alex Jones shouting at Secretary of State Marco Rubio at a press event at the Capitol and putting a hand on him, with Rubio telling him not to touch him again. The post gives no date for the video. Not checked here."
+    },
+    {
+      "id": "2131906447097360878",
+      "desk": "defense",
+      "line": "DOWResponse, an account of the Department of War, posts what it says is the Defense Secretary speaking to the Army locker room after Army beat Navy 27-24 on 12 December, telling the players he sees warriors and victors."
+    },
+    {
+      "id": "2131880533802012828",
+      "desk": "world",
+      "line": "HormuzLetter, a news account, says Itamar Ben Gvir, a former minister, was hit by a water cannon during a protest in Tel Aviv on 12 December against Israel's new government, and quotes him on public order. Not checked here."
+    },
+    {
+      "id": "2131934420403892692",
+      "desk": "tech",
+      "line": "WatcherGuru, a news account, says the US Social Security Administration has cut off data access for state unemployment systems after cyberattacks, disrupting benefits. Not checked here."
+    },
+    {
+      "id": "2131851104803594342",
+      "desk": "gaming",
+      "line": "GenshinUniverse, a fan account for Genshin Impact, posts an image it labels \"7.4 Liyue buffs\" and credits to another account called Kazusa. It reads as a leak. Not checked here."
     }
   ]
 }
