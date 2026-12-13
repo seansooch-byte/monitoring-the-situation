@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T06:30:00Z",
-  "capture": "2026-12-13T0609Z",
+  "updated_at": "2026-12-13T07:25:00Z",
+  "capture": "2026-12-13T0707Z",
   "items": [
-    {
-      "id": "2131466959531442389",
-      "desk": "ai",
-      "line": "OpenAI announces GPT-6.3 Astra, which it says can build things end to end that no earlier model could and sets the frontier in coding, visual design and professional work. It says the rollout is today, with 3x more usage on Plus, Pro and Business than GPT-6.2 Astra.",
-      "also": [
-        "2131710174582960467"
-      ]
-    },
     {
       "id": "2131470474194669603",
       "desk": "music",
@@ -88,12 +80,6 @@
       "also": []
     },
     {
-      "id": "2131468209140162784",
-      "desk": "tech",
-      "line": "The Kobeissi Letter, a news aggregator, says Bloomberg reports that Deloitte was hacked and attackers reached payroll records and personal information of US employees. It says Deloitte states no clients or client systems were affected and that it has told law enforcement. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131509665754206311",
       "desk": "justice",
       "line": "New York City's mayor says the city is closely monitoring a reported shooting at a mosque in Milwaukee, where he says multiple people were reportedly shot. He links it to suspected arson attacks at two Texas mosques and threats against mosques across the country. Not checked here.",
@@ -109,12 +95,6 @@
       "id": "2131583493390115325",
       "desk": "sports",
       "line": "Netflix says Anthony Joshua defeated Tyson Fury by majority decision in their heavyweight fight, which it streamed live, and that he becomes a three-time heavyweight champion. The post carries one photo.",
-      "also": []
-    },
-    {
-      "id": "2131456985216569618",
-      "desk": "entertainment",
-      "line": "Yonan, a film fan account, posts a 42-second video of actor Robert Pattinson saying he misses \"virile heroism\" in films like The Last Samurai and that he thinks audiences no longer respond to it. The post does not say when or where he said it.",
       "also": []
     },
     {
@@ -249,9 +229,9 @@
       ]
     },
     {
-      "id": "2131465919239278867",
-      "desk": "entertainment",
-      "line": "DoomsDayUpdatee, a film fan account, posts a 12-second clip it says is from \"Avengers: Doomsday\", showing Doctor Doom stretching Reed’s face. The post does not say where the clip comes from.",
+      "id": "2131710174582960467",
+      "desk": "ai",
+      "line": "Shikhar posts a video he calls an early preview of GPT 6.3 Astra, saying it took 12 hours of work using Unreal, fal and Blender. The post does not say what the video shows. Not checked here.",
       "also": []
     }
   ]

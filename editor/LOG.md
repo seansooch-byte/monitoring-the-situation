@@ -12164,3 +12164,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already covers every pulse id and the pinned post; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T07:25Z
+- Captures read: 0707Z. Last read: 0707Z.
+- X's check: 0707Z 26 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse).
+- Pulse: 35 items listed (build shows 34 after the one-per-account hold: unusual_whales business stands on its desk page). 1 new (xikhar's GPT 6.3 Astra video post, ai, promoted from `also` now that OpenAI's own item is out), 4 dropped at 36 hours (OpenAI, KobeissiLetter, yonann, DoomsDayUpdatee). Quiet: medicine, markets, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: the 0707Z posts (all far smaller than the smallest pulse item: barstool and Bleacher Report on Lopes and Oliveira, F1 Mercedes, PopBase and PopCrave music and SNL posts, Fabrizio Romano on De Zerbi), MarioNawfal posts on the Milwaukee mosque and London (private_individual), Gunther Eagleman posts (small, one account), Elon Musk's Grok shopping and Starlink Mini 2 posts (promotion, xAI). verify-posts --moments not run. For the next story pass: Army-Navy, Ben Gvir protest, SSA cyberattack, GPT 6.3 Astra.
+- Requests: none filed; watch list already covers every pulse id and the pinned post; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
