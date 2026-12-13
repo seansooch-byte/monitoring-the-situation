@@ -1,0 +1,36 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-12-trump-zelensky-call-axios",
+  "title": "Axios reports Trump raised his voice at Zelensky in a 50-minute call on Friday",
+  "dek": "The report, from an unnamed source, describes a tense call about a holiday ceasefire. Neither government has given a full account.",
+  "desks": [
+    "world"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-12T07:38:00Z",
+  "updated_at": "2026-12-13T02:40:00Z",
+  "what": [
+    "The call took place on Friday 11 December. Axios reported on Saturday 12 December, citing a source familiar with it, that it lasted about 50 minutes, was \"not easy\" and that Trump raised his voice at times. I could not open the Axios article. This account comes from European Pravda's summary of it.",
+    "Per that summary, Zelensky said he supports a proposed holiday truce but wants it to also cover 24 to 26 December. Trump said Putin agreed to a ceasefire from 31 December to 2 January and from 6 to 8 January. Axios's source says Trump cited Elon Musk's view that Zelensky does not want to end the war, and that Zelensky said this was not true. It also says that when Zelensky raised not being invited to the G20 summit in Miami, Trump answered that it concerns economics and AI, not the war.",
+    "Putin's foreign policy aide Yuri Ushakov said the holiday truce idea came from Putin and that Trump supported it at once, according to the same summary. Also on Saturday, Zelensky posted that Ukraine and the United States are strategic partners and that the two sides must speak openly. He did not describe the call in the part of the post that shows in the capture.",
+    "The White House and Zelensky's office have not, as far as I found, confirmed the details Axios reports. They rest on one anonymous source."
+  ],
+  "why": "A leaked account of a leader-to-leader call is read as a sign of where peace talks stand, and each side's readers take it differently.",
+  "next": "Whether the White House or Zelensky's office gives its own account, and whether the holiday ceasefire dates are confirmed by both Moscow and Kyiv.",
+  "posts": [
+    {
+      "id": "2131654787678761120",
+      "role": "origin"
+    },
+    {
+      "id": "2131744122188746823",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "European Pravda: Trump-Zelenskyy call, Trump raised his voice, Axios reports",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067425/"
+    }
+  ]
+}

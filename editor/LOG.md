@@ -12114,3 +12114,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained 4 ids; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T02:45Z
+- Captures read: 0202Z. Last read: 0202Z.
+- X's check: 0202Z 121 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse).
+- Pulse: 35 items (1 new: NEXTA on the Trump-Zelensky call, with Zelensky's own post in also; 1 dropped at 36 hours: InfoXbox; the OpenAI line no longer says "not checked"). Quiet: medicine, defense, business, markets, ideas.
+- Added: 2026-12-11-openai-gpt-6-3-astra (ai), 2026-12-12-trump-zelensky-call-axios (world). Updated: none. Searches for newer facts on the Milwaukee and Serbia stories found nothing past the 16:40Z update.
+- Left out: Nick Shirley and Trump at the Army-Navy game, Heisman vote (not researched), Jacky Liang case (a minor is charged), Deloitte hack (search found only the 2017 breach; Bloomberg report not confirmed), Tom Brown's Anthropic share gift (not researched), Starlink Mini 2 and the Grok shopping post (promotion, xAI), Milwaukee suspect posts (private individual). For the next story pass: Deloitte, Army-Navy, Heisman, Gaza strike report, Cuba report.
+- Requests: none filed; watch list gained 6 ids; plan rebuilt for 03Z. verify-posts --moments timed out at 120s and was left running in the background; the build passed with no warning for the new stories.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

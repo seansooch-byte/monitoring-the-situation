@@ -1,12 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T01:18:00Z",
-  "capture": "2026-12-13T0109Z",
+  "updated_at": "2026-12-13T02:40:00Z",
+  "capture": "2026-12-13T0202Z",
   "items": [
     {
       "id": "2131466959531442389",
       "desk": "ai",
-      "line": "OpenAI announces GPT-6.3 Astra, which it says can build things end to end that no earlier model could and sets the frontier in coding, visual design and professional work. It says the rollout is today, with 3x more usage on Plus, Pro and Business than GPT-6.2 Astra. Not checked here.",
+      "line": "OpenAI announces GPT-6.3 Astra, which it says can build things end to end that no earlier model could and sets the frontier in coding, visual design and professional work. It says the rollout is today, with 3x more usage on Plus, Pro and Business than GPT-6.2 Astra.",
       "also": []
     },
     {
@@ -164,12 +164,6 @@
       "also": []
     },
     {
-      "id": "2131389933482885223",
-      "desk": "gaming",
-      "line": "InfoXbox_, an Xbox fan account, posts in Spanish what it says is Microsoft's reply to a call to boycott Xbox during The Game Awards 2026. The quoted statement says Microsoft suspended some cloud storage and AI services for Israel's Ministry of Defense after a review. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131456985216569618",
       "desk": "entertainment",
       "line": "Yonan, a film fan account, posts a 42-second video of actor Robert Pattinson saying he misses \"virile heroism\" in films like The Last Samurai and that he thinks audiences no longer respond to it. The post does not say when or where he said it.",
@@ -232,6 +226,14 @@
       "desk": "music",
       "line": "A Japanese-language post under the name Ado says it sang “Bad Apple!!” in a live-action music video, tagged for the 20th anniversary of Niconico. I did not check whether the account is the singer Ado.",
       "also": []
+    },
+    {
+      "id": "2131654787678761120",
+      "desk": "world",
+      "line": "NEXTA, a news account, says that in a phone call of about 50 minutes on 11 December, Trump repeatedly raised his voice at Zelensky, citing Axios. A researched story on the site covers what has and has not been confirmed.",
+      "also": [
+        "2131744122188746823"
+      ]
     }
   ]
 }

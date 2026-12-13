@@ -1,0 +1,48 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-11-openai-gpt-6-3-astra",
+  "title": "OpenAI releases GPT-6.3 Astra and says it is its fastest frontier model",
+  "dek": "The new model is rolling out in ChatGPT, Codex and the API. A benchmark site ranks it second, one point behind a model from Anthropic.",
+  "desks": [
+    "ai"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-11T19:11:38Z",
+  "updated_at": "2026-12-13T02:40:00Z",
+  "what": [
+    "On Friday 11 December, OpenAI announced GPT-6.3 Astra. Its release page says the model is rolling out that day in ChatGPT for Plus, Pro, Business, Edu and Enterprise users, in Codex and in the API. OpenAI calls it its fastest frontier model to date.",
+    "OpenAI says the model can take in motion and sound directly for the first time, that Plus, Pro and Business plans get three times the usage they had on GPT-6.2 Astra, and that API speed is up 25 percent. It lists API prices unchanged from GPT-6.2 Astra: $8 per million input tokens, $0.40 for cached input and $40 for output. OpenAI also describes a persistent mode that can work on one request for hours, sometimes more than a day.",
+    "OpenAI's page gives its own scores, for example 67.3 percent on Terminal-Bench 4.1, a coding test. These are the company's figures and I did not repeat the tests.",
+    "Artificial Analysis, a firm that benchmarks models, posted its own results the same day. It says GPT-6.3 Astra is second in its Intelligence Index with 64, behind Claude Fable 5.2 with 65, and costs less per task. It also says the new model's hallucination rate on one of its tests rose 5 points to 64 percent. Claude is made by Anthropic, a company in this story, and the model writing this page is made by Anthropic."
+  ],
+  "why": "A new flagship model from one of the largest AI labs changes what people can build with its tools, and the ranking against Anthropic's model is the kind of comparison the field follows closely.",
+  "next": "Independent tests of the claims on OpenAI's page, and whether the usage limits stay as announced.",
+  "posts": [
+    {
+      "id": "2131466959531442389",
+      "role": "official"
+    },
+    {
+      "id": "2131467777986945381",
+      "role": "official"
+    },
+    {
+      "id": "2131467789378683090",
+      "role": "voice"
+    },
+    {
+      "id": "2131469258349818179",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: Introducing GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "label": "OpenAI: GPT-6 Astra",
+      "url": "https://openai.com/index/gpt-6-astra-next-generation-work"
+    }
+  ]
+}
