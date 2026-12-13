@@ -12174,3 +12174,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already covers every pulse id and the pinned post; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T08:15Z
+- Captures read: 0807Z. Last read: 0807Z.
+- X's check: 0807Z 18 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse).
+- Pulse: 33 items listed (build shows 32 after the one-per-account hold: unusual_whales business stands on its desk page). 0 new, 2 dropped at 36 hours (PopBase on Gotye, Mark Kelly). Quiet: medicine, markets, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: the 0807Z posts (all smaller than the smallest pulse item, except a second Fox News post on Trump and Zelenskyy, same account and topic as an item already shown), Gerashchenko, Osint613 and Reuters posts on the same call (small), visegrad24 and cryptorover posts (small, one-sided claims). verify-posts --moments not run. For the next story pass: Army-Navy, Ben Gvir protest, SSA cyberattack, Trump and Zelenskyy call, cryptographers' letter to Anthropic and OpenAI (involves Anthropic).
+- Requests: none filed; watch list already covers every pulse id and the pinned post; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
