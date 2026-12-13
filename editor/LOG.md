@@ -12154,3 +12154,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained 4 ids; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T06:30Z
+- Captures read: 0609Z. Last read: 0609Z.
+- X's check: 0609Z 18 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse).
+- Pulse: 38 items listed, unchanged. 0 new, 0 dropped (the oldest item, Yonan's clip, is still inside 36 hours). The 0609Z posts are all far smaller than the smallest item on the pulse (Variety on SNL, Reuters, Cointelegraph, Osint613 on Cuba). Quiet: medicine, markets, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: Variety SNL posts (small), Cointelegraph and scottmelker on Trump Media bitcoin and Eric Trump's net worth (small, claims about named people), visegrad24 posts on worshippers and Burnham (small, one-sided claims), Elon Musk's Grok shopping and Starlink Mini 2 posts (promotion, xAI), Milwaukee suspect and Jake Lang posts (private-individual risk). verify-posts --moments not run. For the next story pass: Army-Navy, Ben Gvir protest, SSA cyberattack, Trump's remarks on Cuba.
+- Requests: none filed; watch list already covers every pulse id and the pinned post; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
