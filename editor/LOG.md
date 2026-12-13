@@ -12214,3 +12214,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the three new pulse ids added to the watch list; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T13:45Z
+- Captures read: 1305Z. Last read: 1305Z.
+- X's check: 1305Z 86 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z, 0109Z and 1305Z withheld). Four older stories cite posts X reports missing or withheld; they show as unavailable.
+- Pulse: 33 items listed (build shows 33). 2 new (Netflix Sports referee clip from the Fury vs Joshua card, sports; Variety on John Leguizamo and Jaafar Jackson, entertainment), 2 dropped at 36 hours (Netflix Sports on Bakole and Wilder; Starlink on the Mini 2, with Elon Musk's post in `also`). Quiet: markets, medicine, ideas, justice.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk's Grok shopping post (promotion, xAI), PoliceIncident Oklahoma traffic stop and Jake Lang posts (private individuals), copies of items already shown (KillaKreww on Kai Cenat, more Fabrizio Romano and UFC on Paramount+ posts), the Japanese TV elder clip and a life post about a mother (private individuals), the cinemaclt post on Leguizamo and puppies (copy of a Variety interview, animal harm), a Rakic death post (rumour, nothing confirming). verify-posts --moments not run. For the next story pass: step 4 on older developing stories, Ben Gvir protest, Army-Navy, SSA cyberattack, cryptographers' letter to Anthropic and OpenAI (involves Anthropic).
+- Requests: none filed; the two new pulse ids added to the watch list; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

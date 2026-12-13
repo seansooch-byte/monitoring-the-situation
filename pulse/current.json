@@ -1,24 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T12:35:00Z",
-  "capture": "2026-12-13T1207Z",
+  "updated_at": "2026-12-13T13:40:00Z",
+  "capture": "2026-12-13T1305Z",
   "items": [
-    {
-      "id": "2131557944210620480",
-      "desk": "sports",
-      "line": "Netflix Sports posts a 53-second video of Martin Bakole stopping Deontay Wilder in round 3 of their heavyweight fight on the Fury vs Joshua card, which it says is live on Netflix. A story on this page has the result from a boxing report.",
-      "also": [
-        "2131558560060604696"
-      ]
-    },
-    {
-      "id": "2131556266866847952",
-      "desk": "tech",
-      "line": "The Starlink account says its Mini 2 dish has tougher materials, a redesigned enclosure and an IP67 rating, and that preorders are now shipping. Elon Musk, who owns the company, posts about its built-in battery. Not checked here.",
-      "also": [
-        "2131564147037114842"
-      ]
-    },
     {
       "id": "2131578918113354158",
       "desk": "tech",
@@ -211,6 +195,18 @@
       "id": "2131801408353575014",
       "desk": "entertainment",
       "line": "DiscussingFilm, a film news account, posts a video it says shows Captain America against Cyclops in Avengers: Doomsday. The post gives no date and no source for the video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131578026181767654",
+      "desk": "sports",
+      "line": "Netflix Sports posts an 18-second video that it says shows the referee speaking to Tyson Fury and Anthony Joshua on 12 December. The post quotes him saying the crowd is booing them and \"Let’s have a fight,\" and says the fight is live on Netflix. I could not see the video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131781128801366017",
+      "desk": "entertainment",
+      "line": "Variety posts a transcript from Actors on Actors, its series with CNN. In it John Leguizamo hears from Jaafar Jackson that his family is from Bogotá, and says he is from Bogotá too. The post gives no date for the conversation.",
       "also": []
     }
   ]
