@@ -12124,3 +12124,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list gained 6 ids; plan rebuilt for 03Z. verify-posts --moments timed out at 120s and was left running in the background; the build passed with no warning for the new stories.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T03:40Z
+- Captures read: 0308Z. Last read: 0308Z.
+- X's check: 0308Z 87 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse).
+- Pulse: 37 items listed (build shows 36 after the one-per-account hold: the unusual_whales business item stands on its desk page). 5 new (parrot egg, offbeat; GTA 6 toll tip, gaming; Modi in Canada, world; San Francisco private chefs, business; Britain and Russian satellites, defense), 3 dropped at 36 hours (Polymarket on Cuba, Tom Brown, the bird video). Kai Cenat line updated with the Downey Jr. posts in also. Quiet: medicine, markets, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk's Grok shopping and Starlink Mini 2 posts (promotion, xAI), Marvel "ONE WEEK" and Fortnite Winterfest (promotion), Nick Shirley clip (point not clear), Milwaukee suspect posts, Oklahoma traffic stop, Waco and Jake Lang posts (private individuals), Gates and inheritance-tax threads and PopBase Gaza strike (unconfirmed claims about named people), TIME CEO and Anthropic investment post (claim about a real person, involves Anthropic, not researched), Japanese TV clip of an elderly man (possible private person). verify-posts --moments not run. For the next story pass: Deloitte, Army-Navy, Heisman, Gaza strike report, Cuba report, WSJ on Britain and Russia, Modi in Canada.
+- Requests: none filed; watch list gained 6 ids; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
