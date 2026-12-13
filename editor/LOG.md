@@ -12194,3 +12194,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already covers every pulse id and the pinned post; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T11:50Z
+- Captures read: 1003Z, 1102Z. Last read: 1102Z.
+- X's check: 1003Z 25 confirmed, 1102Z 17 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse). Three older stories cite posts X reports missing or withheld (2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy, 2026-11-27-taliban-balkh-women-names-bibi); they show as unavailable.
+- Pulse: 31 items listed (build shows 30 after the one-per-account hold). 0 new, 0 dropped; one line changed (Rubio and Alex Jones clip, now dated to 2018).
+- Added: 2026-12-12-ufc-335-lopes-ko-oliveira-pereira-ko-pavlovich (sports), 2026-12-12-jeremiah-smith-wins-heisman (sports), 2026-12-12-louisiana-runoffs-republicans-win-last-two-house-seats (politics), 2026-12-12-rubio-alex-jones-clip-is-from-2018 (politics). Updated: none. I did not re-check the sources of the older developing stories this pass (step 4 skipped; the next pass should do it, starting with Milwaukee, Serbia, the funding bill and the Mark Kelly ruling).
+- Left out: Oklahoma traffic stop post (private persons), Jake Lang and Milwaukee suspect-name posts (private individuals), Grok shopping and Starlink Mini 2 posts (promotion, xAI), Kai Cenat and Robert Downey Jr stream (no source outside X found yet), Army-Navy, Ben Gvir protest, SSA cyberattack, cryptographers' letter to Anthropic and OpenAI (not researched this pass).
+- Requests: added r-2026-12-13-01 (origin of the Rubio and Jones video). None removed. Watch list gained the five posts cited by the new stories; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

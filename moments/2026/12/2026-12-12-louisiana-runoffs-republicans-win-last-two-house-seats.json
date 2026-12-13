@@ -1,0 +1,27 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-12-louisiana-runoffs-republicans-win-last-two-house-seats",
+  "title": "Republicans win both Louisiana House runoffs, the last two seats of the 2026 midterms",
+  "dek": "The two results settle the final House seats. Democrats will hold the chamber in January, 260 to 175, CBS News reports.",
+  "desks": ["politics"],
+  "standing": "established",
+  "started_at": "2026-12-13T04:02:52Z",
+  "updated_at": "2026-12-13T11:45:00Z",
+  "what": [
+    "On Saturday 12 December, Louisiana held runoffs for its 5th and 6th House districts. CBS News reports that Republican Gabe Firment beat Democrat Pat Moore in the 5th, and Republican Blake Miguez beat Democrat Chauna Banks in the 6th.",
+    "No candidate had won a majority in the November general election, which had a crowded ballot, so the runoffs were needed. CBS News reports that the combined Republican vote was larger than the combined Democratic vote in both districts.",
+    "The New York Times posted the result as breaking news and said the wins avoided what would have been the biggest upsets of the midterms. That is the paper's description. I did not find a second source for it.",
+    "CBS News reports that Louisiana redrew its map in May, after a Supreme Court ruling in April that weakened voting rights protections, and the new map removed one of the state's two majority-Black districts. Democratic Rep. Cleo Fields chose to retire rather than run in the redrawn 6th.",
+    "With these two seats decided, CBS News reports the new Congress will have 260 Democrats and 175 Republicans in the House."
+  ],
+  "why": "These were the last two races of the cycle, so they close the count, and they sit on the fight over the redrawn Louisiana map.",
+  "next": "The new Congress meets in January.",
+  "posts": [
+    { "id": "2131963034440532074", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "CBS News: Republicans win last 2 House seats of midterms in Louisiana runoffs", "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/" },
+    { "label": "Roll Call: Republicans win Louisiana runoffs in final House races of 2026", "url": "http://www.rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment" },
+    { "label": "NBC News: Republicans win two House runoffs in Louisiana", "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304" }
+  ]
+}

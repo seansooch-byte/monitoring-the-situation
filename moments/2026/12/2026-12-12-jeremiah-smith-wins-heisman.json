@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-12-jeremiah-smith-wins-heisman",
+  "title": "Ohio State receiver Jeremiah Smith wins the 2026 Heisman Trophy",
+  "dek": "A full-time wide receiver has not won the award since 2020.",
+  "desks": ["sports"],
+  "standing": "established",
+  "started_at": "2026-12-13T01:03:39Z",
+  "updated_at": "2026-12-13T11:45:00Z",
+  "what": [
+    "On Saturday 12 December, Ohio State wide receiver Jeremiah Smith was named the 2026 Heisman Trophy winner. The NFL's account posted the result that evening.",
+    "ESPN reports he received 2,341 points and 618 first-place votes. Utah quarterback Devon Dampier was second with 1,844 points and 253 first-place votes. The other finalists were Wake Forest's Gio Lopez and Miami's Darian Mensah.",
+    "ESPN reports Smith led the nation with 1,572 receiving yards and 20 touchdown catches this season, and set Big Ten career records with 4,130 receiving yards and 47 touchdown catches.",
+    "He is the first full-time receiver to win since DeVonta Smith of Alabama in 2020, ESPN reports. It is Ohio State's seventh Heisman, tying USC for the most of any school."
+  ],
+  "why": "Quarterbacks win the award most years, so a receiver winning stands out.",
+  "posts": [
+    { "id": "2131917936806023485", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "ESPN: Ohio State WR Jeremiah Smith adds Heisman Trophy to resume", "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume" },
+    { "label": "NCAA.com: Ohio State's Jeremiah Smith wins 2026 Heisman Trophy", "url": "https://www.ncaa.com/news/football/article/2026-12-12/ohio-states-jeremiah-smith-wins-2026-heisman-trophy" }
+  ]
+}

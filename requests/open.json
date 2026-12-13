@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-12-13T05:41:00Z",
+  "updated_at": "2026-12-13T11:50:00Z",
   "requests": [
     {
       "id": "r-2026-12-10-01",
@@ -25,6 +25,12 @@
       "kind": "search",
       "post": null,
       "ask": "Posts from Serbian officials (the president, the interior or defence ministers) and from Prva Iskra about the cause of the 12 December Baric blast, and any announced investigation."
+    },
+    {
+      "id": "r-2026-12-13-01",
+      "kind": "context",
+      "post": "2131807535367606545",
+      "ask": "The origin of the Rubio and Alex Jones video: who first posted it and whether it is the September 2018 footage or newer."
     }
   ]
 }
