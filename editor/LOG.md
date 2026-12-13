@@ -12304,3 +12304,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-13-02 (G20 sidelines), r-2026-12-13-03 (Cuba reports); eight ids added to the watch list; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T22:15Z
+- Captures read: 2159Z. Last read: 2159Z.
+- X's check: 2159Z 59 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing and withheld ids stand as the grabber's record (none on the pulse).
+- Pulse: 45 items, unchanged. Nothing new was large enough for a desk with room: Moscow airports drone claim (world desk full, nothing found confirming it for 13 December), Massie on Epstein Files Act 2 and the Reuters post on a Trump-Zelensky call (both small so far).
+- Added: none. Updated: none. Searches on the Hormuz, Serbia and Zelensky call stories found nothing newer than what they say. verify-posts --moments had not finished when I logged.
+- Left out: Azure outage (Kalshi post, unconfirmed), Oxfordshire church fire (one aggregator post), Falz and Chantal Danielle death posts (as before), Rapsheet replies flagged private_individual.
+- Requests: none filed. r-2026-12-13-02 answered (Russian side only); r-2026-12-13-03 not found.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
