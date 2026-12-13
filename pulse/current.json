@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T08:13:00Z",
-  "capture": "2026-12-13T0807Z",
+  "updated_at": "2026-12-13T09:20:00Z",
+  "capture": "2026-12-13T0908Z",
   "items": [
-    {
-      "id": "2131487615912206428",
-      "desk": "justice",
-      "line": "The New York Times posts that authorities in Milwaukee are investigating a shooting at a mosque with \"possible fatalities\", the mayor’s office said. CBS News, citing sources, says the suspected gunman was shot by a security guard; reports differ on the toll and on whether he is alive. See the story on this page.",
-      "also": [
-        "2131511402074718231"
-      ]
-    },
     {
       "id": "2131514697639956643",
       "desk": "politics",
@@ -216,6 +208,12 @@
       "id": "2131710174582960467",
       "desk": "ai",
       "line": "Shikhar posts a video he calls an early preview of GPT 6.3 Astra, saying it took 12 hours of work using Unreal, fal and Blender. The post does not say what the video shows. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131969039517819266",
+      "desk": "sports",
+      "line": "UFC on Paramount+ posts a 23-second video and says Alex Pereira knocked out Pavlovich in the UFC 335 fight, which it says was live on Paramount+. Not checked here.",
       "also": []
     }
   ]

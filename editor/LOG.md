@@ -12184,3 +12184,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already covers every pulse id and the pinned post; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T09:20Z
+- Captures read: 0908Z. Last read: 0908Z.
+- X's check: 0908Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, withheld and mismatched ids stand as the grabber's record (1900Z missing, 1402Z and 2205Z mismatch, 2205Z and 0109Z withheld; none on the pulse).
+- Pulse: 33 items listed (build shows 32 after the one-per-account hold: unusual_whales business stands on its desk page). 1 new (UFC on Paramount+ on Pereira's knockout at UFC 335, sports), 1 dropped at 36 hours (New York Times on the Milwaukee mosque; the NYC mayor's post still stands there). Quiet: medicine, markets, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: Elon Musk's Grok shopping post (promotion, xAI), PoliceIncident's Oklahoma traffic stop post (names a private person and an officer), the Japanese TV elder clip and a life post about a child (private individuals), Fortnite Winterfest (promotion), Jake Lang and manifesto posts on Milwaukee (private-individual risk), copies of items already shown (KillaKreww on Kai Cenat, a second netflixsports post, other Fabrizio Romano posts). verify-posts --moments not run. For the next story pass: Army-Navy, Ben Gvir protest, SSA cyberattack, Trump and Zelenskyy call, UFC 335 results, cryptographers' letter to Anthropic and OpenAI (involves Anthropic).
+- Requests: none filed; watch list already covers every pulse id and the pinned post; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
