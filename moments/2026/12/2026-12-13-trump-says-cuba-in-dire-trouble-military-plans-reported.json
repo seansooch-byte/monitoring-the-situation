@@ -1,0 +1,40 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-13-trump-says-cuba-in-dire-trouble-military-plans-reported",
+  "title": "Trump says \"something will probably happen with Cuba\" as reports describe US plans to remove its leaders",
+  "dek": "Asked about military action, he said the US is \"not thinking about that quite yet.\" The Atlantic and the New York Times report that plans exist.",
+  "desks": [
+    "politics",
+    "world"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-13T05:16:20Z",
+  "updated_at": "2026-12-13T21:20:00Z",
+  "what": [
+    "On Saturday evening 12 December, on arrival in West Palm Beach, Trump was asked how close he was to a decision on military action in Cuba. A clip posted by Osint613 quotes him: \"Well, we're not thinking about that quite yet, but Cuba is in dire trouble... Something will probably happen with Cuba over the not too distant future.\" Yahoo News reports he also said he had identified a possible Cuban leader for a transition and would not name the person.",
+    "Before that, The Atlantic reported, citing people familiar with the planning, that military plans to remove Cuba's top leaders await approval from Trump and Secretary of State Marco Rubio, and that approval could come this month, before the new Congress takes office in January. The Kyiv Post, summarising US reporting, says options range from a special forces raid like the January 2026 capture of Venezuela's Nicolas Maduro to a wider intervention. Yahoo News, citing the New York Times, says the administration offered exile in Turkey to at least three Cuban officials, including President Miguel Diaz-Canel. Diaz-Canel has refused, and Cuban officials have warned of severe consequences for any attack.",
+    "A source told the Miami Herald that the administration has no clear plan and that there is no credible threat to justify an attack. On Sunday, Rep. Dan Crenshaw said he would support military strikes aimed at regime change, according to a clip Aaron Rupar posted. I could not open the Atlantic or Times articles. Their contents here come from the Yahoo and Kyiv Post summaries."
+  ],
+  "why": "A president who says nothing is decided and also says something will happen soon leaves readers to weigh the first half against the second. Reports of plans and offers of exile add detail that the White House has not confirmed.",
+  "next": "Whether the White House or Congress gives an account of any plan, and whether the exile offer is acknowledged.",
+  "posts": [
+    {
+      "id": "2131981523838750884",
+      "role": "origin"
+    },
+    {
+      "id": "2132146820088238153",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Yahoo News: Trump on military action in Cuba, 'We're not thinking about that quite yet'",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-military-action-cuba-not-155835794.html"
+    },
+    {
+      "label": "Kyiv Post: US reportedly planning military operations to force regime change in Cuba",
+      "url": "https://kyivpost.com/post/92818"
+    }
+  ]
+}

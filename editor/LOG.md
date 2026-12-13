@@ -12294,3 +12294,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; two ids added to the watch list; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-13T21:35Z
+- Captures read: 2100Z. Last read: 2100Z.
+- X's check: 2100Z 100 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing and withheld ids stand as the grabber's record (none on the pulse); four older stories cite posts X reports missing or withheld.
+- Pulse: 45 items (build shows 45). 2 new (NFL on the Bears-Dolphins touchdown, sports; Yaocheng on IShowSpeed in Guizhou, internet), 2 dropped (WarMonitor3 and GenshinUniverse, smallest on desks with other items). Quiet: markets, medicine, ideas, justice, life.
+- Added: 2026-12-13-lee-majors-dies-at-87 (entertainment), 2026-12-13-lavrov-arrives-miami-g20-putin-by-video (world), 2026-12-13-trump-says-cuba-in-dire-trouble-military-plans-reported (politics). Updated: none. I did not re-check older developing stories (step 4) this pass; the Hormuz, Serbia and Zelensky call stories are due.
+- Left out: Mamdani $150 million after the subway killing (minors involved, private victim), Palace-United result (could not confirm details), Voronezh plant strike (only October reports found), Loomer Qatar post (unconfirmed allegations about named people), clips of private individuals (Leo layup, life desk posts).
+- Requests: added r-2026-12-13-02 (G20 sidelines), r-2026-12-13-03 (Cuba reports); eight ids added to the watch list; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

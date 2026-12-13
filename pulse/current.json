@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-13T20:25:00Z",
-  "capture": "2026-12-13T2005Z",
+  "updated_at": "2026-12-13T21:25:00Z",
+  "capture": "2026-12-13T2100Z",
   "items": [
     {
       "id": "2131842425211822319",
@@ -55,12 +55,6 @@
       "also": []
     },
     {
-      "id": "2131847887470334138",
-      "desk": "defense",
-      "line": "WarMonitor3, a war news account, says the Wall Street Journal reports that Britain is jamming Russian satellites, launching cyber attacks into Russia and sending military missions into Eastern Europe. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2131807535367606545",
       "desk": "politics",
       "line": "The account thewakeninq posts a video it says shows Alex Jones shouting at Marco Rubio and putting a hand on him. The post gives no date. The words match a confrontation reported on 5 September 2018, when Rubio was a senator. A story here has details."
@@ -79,11 +73,6 @@
       "id": "2131934420403892692",
       "desk": "tech",
       "line": "WatcherGuru, a news account, says the US Social Security Administration has cut off data access for state unemployment systems after cyberattacks, disrupting benefits. Not checked here."
-    },
-    {
-      "id": "2131851104803594342",
-      "desk": "gaming",
-      "line": "GenshinUniverse, a fan account for Genshin Impact, posts an image it labels \"7.4 Liyue buffs\" and credits to another account called Kazusa. It reads as a leak. Not checked here."
     },
     {
       "id": "2131710174582960467",
@@ -269,6 +258,18 @@
       "id": "2131875204435726751",
       "desk": "politics",
       "line": "Nick Shirley posts a 15-second video and says someone \"stopped the President in his tracks\", with a salute to the troops. The post does not say who, where or when. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132203204377239827",
+      "desk": "sports",
+      "line": "The NFL account posts a video captioned \"BEARS TD WHAT JUST HAPPENED\" for the Bears-Dolphins game on CBS. The post does not say what happened.",
+      "also": []
+    },
+    {
+      "id": "2132018805014700319",
+      "desk": "internet",
+      "line": "Yaocheng posts a video, with a Chinese caption, that says the streamer IShowSpeed competes in flips against young stunt performers in Guiyang, Guizhou, China. The post gives no date for the video.",
       "also": []
     }
   ]

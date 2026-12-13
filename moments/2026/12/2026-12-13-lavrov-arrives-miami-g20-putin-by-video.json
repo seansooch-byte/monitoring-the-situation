@@ -1,0 +1,44 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-13-lavrov-arrives-miami-g20-putin-by-video",
+  "title": "Lavrov lands in Miami for the G20 as Putin joins by video and Ukraine is not invited",
+  "dek": "The summit opens Monday at Trump's Doral resort. Russia is a member and Ukraine is not, and Zelensky has objected.",
+  "desks": [
+    "world"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-13T19:45:48Z",
+  "updated_at": "2026-12-13T21:20:00Z",
+  "what": [
+    "Russia's foreign ministry posted a video on Sunday 13 December showing Foreign Minister Sergey Lavrov arriving in Miami. The G20 leaders' summit runs 14 and 15 December at President Trump's Doral resort near Miami.",
+    "The Kremlin said on 4 December that Lavrov would lead Russia's delegation and that Putin would not attend in person. TASS reports the delegation includes senior officials from the presidential administration, the foreign ministry and the economic bloc of government. It says Putin confirmed this to Trump in a phone call on 11 December and that Trump offered a video link. The Kyiv Independent adds that Putin's envoy Kirill Dmitriev is part of the group.",
+    "Ukraine is not a G20 member and has not been invited. The Kyiv Independent reports that on 13 December Zelensky criticised Trump for welcoming a Russian delegation while Russian drones, bombs and missiles keep hitting Ukraine, and said he was open to meeting Putin there. A post by the account EricLDaugh, a pro-Trump commentator, quotes Trump on Saturday evening saying \"Zelensky's not a MEMBER of the G20.\" At least 14 countries outside the G20, including Qatar, were invited as guests.",
+    "I could not confirm any planned meeting between Lavrov and US officials beyond what Russian officials have said."
+  ],
+  "why": "Russia is at war with Ukraine, a US partner, and a US president is hosting Russia's top diplomat while Ukraine is left out. The guest list is therefore part of the news.",
+  "next": "Whether Lavrov meets US officials on the sidelines, and whether Zelensky takes part by video.",
+  "posts": [
+    {
+      "id": "2132200334688690289",
+      "role": "origin"
+    },
+    {
+      "id": "2131930721564475536",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "TASS: Lavrov to set off for Miami for G20 summit as head of Russian delegation",
+      "url": "https://tass.com/politics/2234157"
+    },
+    {
+      "label": "Kyiv Independent: Zelensky takes aim at Trump for welcoming Russia to G20 while it attacks Ukraine",
+      "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine"
+    },
+    {
+      "label": "Turkiye Today: Russia confirms Lavrov will lead G20 delegation as Putin skips summit",
+      "url": "https://turkiyetoday.com/world/russia-confirms-lavrov-will-lead-g20-delegation-in-us-as-putin-skips-summit-3233851"
+    }
+  ]
+}
