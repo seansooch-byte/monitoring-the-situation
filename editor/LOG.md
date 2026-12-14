@@ -12434,3 +12434,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; dropped items removed from the watch list except 2132139764543291605, which a live story cites; seven new added; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T11:35Z
+- Captures read: 1107Z. Last read: 1107Z.
+- X's check: 1107Z 26 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record (including 2132353569814929533 from 1001Z).
+- Pulse: 33 items, 1 new (NBA on Michael Porter Jr.'s Pelicans debut, sports), 3 dropped (Buzzing Pop, Polymarket GPT-5.6 and HormuzLetter posts, past 36 hours). Quiet: medicine, life, business.
+- Added: none. Updated: none. Searched for movement on the Hormuz mines story and found nothing newer than the story's own sources.
+- Left out: IGN's Xbox GTA 6 ban post (I could not confirm Microsoft "admitted" an error; reporting I found is about nudity bans, not profanity achievements); Trump Iran rant clip (atrupar already holds places); Indian tourist Train Street post (private individual); Mario Nawfal G20 agenda (claim not checked). For the next story pass: Meta outage cause, Trump and Xi remarks, Putin Sarmat claim, Milwaukee Police statement, Xbox moderation and GTA 6.
+- Requests: none filed; 2 dropped ids removed from the watch list (one kept, a live story cites it), 1 added; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
