@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T04:25:00Z",
-  "capture": "2026-12-14T0401Z",
+  "updated_at": "2026-12-14T05:15:00Z",
+  "capture": "2026-12-14T0500Z",
   "items": [
     {
       "id": "2131842425211822319",
       "desk": "sports",
       "line": "Pete Thamel of ESPN says Western Michigan has agreed to a five-year deal to make Brian Kelly, the former LSU and Notre Dame coach, its next head coach. ESPN reports the school has confirmed the hire.",
-      "also": []
-    },
-    {
-      "id": "2131801815159070839",
-      "desk": "sports",
-      "line": "Fabrizio Romano, a football journalist, says Cristiano Ronaldo scored for Al-Nassr and reached 989 career goals. Arab News reports Al-Nassr beat Al-Shabab 2-1 on Saturday.",
       "also": []
     },
     {
@@ -22,14 +16,6 @@
       "also": [
         "2131833260170944688",
         "2131834096716554278"
-      ]
-    },
-    {
-      "id": "2131794819584491979",
-      "desk": "science",
-      "line": "SpaceX posts two videos of a full-duration static fire of Super Heavy Booster 23, ahead of what it calls Flight 16. Not checked here.",
-      "also": [
-        "2131816697417924914"
       ]
     },
     {
@@ -74,12 +60,6 @@
       "id": "2132183856472379431",
       "desk": "entertainment",
       "line": "DiscussingFilm, a film news account, posts a 35-second video it calls a new clip from Avengers: Doomsday, with Magneto against Doctor Doom, and quotes the line “I’m not a man, I am a mutant and I will be your end.” The post does not say where the clip comes from. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131796277687894363",
-      "desk": "world",
-      "line": "AP reports that a Palestinian baby was delivered alive in an emergency operation after his mother and her husband were killed in an Israeli strike in Gaza. AP attributes this to health officials. Not checked here.",
       "also": []
     },
     {
@@ -245,6 +225,18 @@
       "also": [
         "2132290679510290895"
       ]
+    },
+    {
+      "id": "2132196745656356975",
+      "desk": "science",
+      "line": "SpaceX posts photos and says Super Heavy has arrived at NASA’s Kennedy Space Center in Florida, \"one step closer to launching Starship from Florida\". Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132091765842972908",
+      "desk": "markets",
+      "line": "Vitalik Buterin says that if Ethereum breaks in an \"AI cybersecurity apocalypse\" his net worth falls by about 90 percent, and that he is not selling. The post gives no specific event. Not checked here.",
+      "also": []
     }
   ]
 }

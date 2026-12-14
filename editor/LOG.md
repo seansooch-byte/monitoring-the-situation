@@ -12374,3 +12374,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; both earthquake posts added to the watch list; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T05:20Z
+- Captures read: 0500Z. Last read: 0500Z.
+- X's check: 0500Z 90 confirmed, 0 missing, 1 mismatched (2132189064010854626 Bi3LSFM; not on the pulse), 1 withheld (2132165947326710087 SOYTUYAMIANGEL; not on the pulse). Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 39 items (build shows 39), 2 new (SpaceX, Super Heavy at Kennedy Space Center, science; Vitalik Buterin, markets), 3 dropped (Romano, the SpaceX static-fire post and one world post, at or past 36 hours). Quiet: medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass). verify-posts --moments not run this pass; build and tests pass.
+- Left out: Musk "ask Grok" post (xAI product); Howe police, Boston subway, Clavicular, Jake Lang, Milwaukee Police statement about a call with an activist, Falz and Chantal Danielle death posts (private persons or unconfirmed); Kelsey stream post (private person); BRICSinfo China execution post (aggregator, not checked); COVID-vaccine posts on medicine (unsupported health claims). For the next story pass: Howe police resignations, Avengers: Doomsday clips.
+- Requests: none filed; both new posts added to the watch list; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
