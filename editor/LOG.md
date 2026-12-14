@@ -12344,3 +12344,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; Musk post added to the watch list; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T03:00Z
+- Captures read: 0208Z (0007Z and 0108Z were read by earlier passes). Last read: 0208Z.
+- X's check: 0007Z 59 confirmed, 1 missing, 0 mismatched, 0 withheld; 0108Z 99 confirmed, 0 missing, 0 mismatched, 1 withheld; 0208Z 148 confirmed, 0 missing, 0 mismatched, 0 withheld. Four older stories cite posts X reports missing or withheld.
+- Pulse: 42 items (build shows 42), 1 new (KillaKreww Kai Cenat clip, internet), 1 dropped (Bret_Sears Modi video, past 36 hours). Quiet: markets, medicine, ideas, justice, life.
+- Added: 2026-12-13-bucs-beat-ravens-33-32-final-play (sports). Updated: 2026-12-11-senate-passes-funding-bill-82-14-march-19 (signed 12 December, now established, correction added), 2026-12-11-serbia-prva-iskra-explosives-plant-blast (injured count 1,772, correction added), 2026-12-13-iran-says-five-tankers-hit-mines-hormuz (October precedent of CENTCOM denials).
+- Left out: Howe, Oklahoma police resignations (News9 confirms the chief and the two remaining officers resigned after the 6 December stop, but every captured post shows or names the woman who was tased, a private person); Falz death posts (I found no report of it); the Alzheimer's image physicist post (found no report); Musk "ask Grok" post (xAI product promotion); Boston subway, Clavicular, Chantal Danielle and Covid vaccine posts (private persons or unconfirmed claim). For the next story pass: Howe if a post without the woman appears, Trump's South Africa G20 ban, the Raiders and Chargers kick plays.
+- Requests: none filed; none answered by id. Watch list gained the Kai Cenat clip and the Bucs posts, lost the Modi video. Plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

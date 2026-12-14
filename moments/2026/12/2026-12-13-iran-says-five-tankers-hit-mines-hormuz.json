@@ -9,11 +9,12 @@
   ],
   "standing": "disputed",
   "started_at": "2026-12-13T15:45:07Z",
-  "updated_at": "2026-12-13T16:45:00Z",
+  "updated_at": "2026-12-14T02:45:00Z",
   "what": [
     "On Sunday 13 December Iran's Revolutionary Guards navy said in two statements that five tankers had hit naval mines and caught fire in the Strait of Hormuz since the early hours of the day. Reuters reports they said three were hit first, one in the eastern strait and two north of Ghannam Island, off Oman's Musandam Peninsula, and two more later, one north of Qeshm Island and one in the eastern strait.",
     "The Guards said the incidents happened even though US military aircraft were escorting some of the ships. They said the tankers were using routes Tehran has not authorised, and that vessels ignoring their instructions would face action. They also said the US had lost another MQ-9 drone overnight.",
     "Reuters wrote that it could not independently verify the reports or the drone claim. I found no US statement on the incidents and no independent report naming the ships or confirming fires.",
+    "This is not the first such claim. gCaptain reported in October that the Guards had repeatedly said tankers hit mines, that US Central Command said no ships had hit mines in Hormuz, and that a joint maritime information centre said of the 17 October claims that there was \"no substantiation\". I found no US statement on this 13 December claim.",
     "Separately, the account Osint613 posted that the Guards claim to have downed a 12th US MQM-170 drone over Qeshm Island by electronic warfare. That is a claim by the Guards relayed by a post. I did not confirm it."
   ],
   "why": "Hormuz carries a large share of the world's oil, so any claim of mined tankers is read for what it says about shipping and about the US and Iran.",
@@ -33,6 +34,10 @@
     {
       "label": "Reuters via Investing.com: Iran says five tankers hit naval mines in Strait of Hormuz",
       "url": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
+    },
+    {
+      "label": "gCaptain: Iran claims more tankers hit mines in Hormuz, but evidence remains elusive (20 October)",
+      "url": "https://gcaptain.com/iran-claims-more-tankers-hit-mines-in-hormuz-but-evidence-remains-elusive/"
     }
   ]
 }

@@ -6,17 +6,18 @@
   "desks": [
     "politics"
   ],
-  "standing": "developing",
+  "standing": "established",
   "started_at": "2026-12-12T02:26:18Z",
-  "updated_at": "2026-12-12T16:40:00Z",
+  "updated_at": "2026-12-14T02:45:00Z",
   "what": [
     "On the evening of Friday 11 December, the Senate voted 82 to 14 for a spending bill that funds most federal agencies through 19 March 2027, ahead of a midnight deadline, ENR and NPR report. ENR reports it also funds the legislative branch, military construction and the Department of Veterans Affairs through 30 September.",
     "The House passed the bill on 9 December, ENR reports, so the Senate vote sent it to the White House. ENR says the president had not signed it by the morning of 12 December. Fox News says the bill allows federal workers, including air traffic controllers, to keep being paid.",
     "ENR reports senators did not take up a broader package that Majority Leader John Thune had built, which would have added the National Defense Authorization Act and a five-year farm bill. Some Democrats said they had not seen the full text. Thune said he was disappointed and hoped to deal with defense and farm bills before the session ends.",
-    "I could not reach the full NPR article, so the account of the vote rests on ENR and the search summaries of NPR and Courthouse News."
+    "I could not reach the full NPR article, so the account of the vote rests on ENR and the search summaries of NPR and Courthouse News.",
+    "CNBC reports that President Trump signed the bill on Saturday 12 December, so the shutdown deadline passed without a lapse. Most agencies are funded through 19 March 2027. The legislative branch, military construction and the Department of Veterans Affairs have full-year funding. CNBC says the bill left out the defense authorization act, a farm bill and an amendment on funding for military operations in Iran, and that Senate Democratic leaders said they would raise the Iran amendment again in January."
   ],
   "why": "A shutdown deadline puts federal pay, air travel and agency work in play at once, and this one was settled at the last minute.",
-  "next": "Whether the president signs the bill, and whether the defense and farm bills move before the session ends.",
+  "next": "Whether Congress passes the defense and farm bills before the session ends, and what happens at the 19 March 2027 deadline.",
   "posts": [
     {
       "id": "2131576348623745183",
@@ -31,6 +32,16 @@
     {
       "label": "NPR: Senate passes stopgap bill to extend government funding, averting a shutdown",
       "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    },
+    {
+      "label": "CNBC: Trump signs funding bill to avoid government shutdown",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+    }
+  ],
+  "corrections": [
+    {
+      "at": "2026-12-14T02:45:00Z",
+      "text": "The story said the president had not yet signed the bill. CNBC reports he signed it on Saturday 12 December."
     }
   ]
 }

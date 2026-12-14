@@ -1,0 +1,23 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-13-bucs-beat-ravens-33-32-final-play",
+  "title": "Buccaneers beat the Ravens 33-32 on a touchdown pass as time expired",
+  "dek": "A review upheld the catch on the last play of the game. It keeps Tampa Bay's slim playoff hopes alive.",
+  "desks": ["sports"],
+  "standing": "established",
+  "started_at": "2026-12-13T21:22:43Z",
+  "updated_at": "2026-12-14T02:45:00Z",
+  "what": [
+    "On Sunday 13 December, the Tampa Bay Buccaneers beat the Baltimore Ravens 33-32 in Week 14 of the NFL season. The NFL's account posted an 11-second clip of the ending with the words \"BUCS WINS IT AT THE BUZZER\", and Bleacher Report posted its own clip.",
+    "The AP report carried by WUSF says Baker Mayfield threw a 10-yard touchdown pass to tight end Cade Otton on the game's final play. Otton caught it in the back corner of the end zone. The catch was upheld after a replay review. WUSF reports Mayfield threw two scoring passes in the last five minutes and finished with 306 yards and four touchdowns.",
+    "The win puts Tampa Bay at 5-8, two games behind first-place Carolina in the NFC South, and Baltimore at 4-9 after eight straight losses, per the same report."
+  ],
+  "why": "A game decided on the last snap, and then by a replay, gives fans a clip to share within minutes.",
+  "next": "Tampa Bay's next game, and whether Carolina's lead in the NFC South shrinks.",
+  "posts": [
+    { "id": "2132224722121441511", "role": "origin" },
+    { "id": "2132225115849142272", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "WUSF (AP): Bucs' TD pass on final play beats Ravens 33-32 and keeps slim playoff hopes alive", "url": "https://wusf.org/sports/2026-12-13/bucs-td-pass-on-final-play-beats-ravens-33-32-and-keeps-slim-playoff-hopes-alive" }  ]
+}

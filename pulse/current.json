@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T01:40:00Z",
-  "capture": "2026-12-14T0108Z",
+  "updated_at": "2026-12-14T02:50:00Z",
+  "capture": "2026-12-14T0208Z",
   "items": [
     {
       "id": "2131842425211822319",
@@ -31,12 +31,6 @@
       "also": [
         "2131816697417924914"
       ]
-    },
-    {
-      "id": "2131756453908062563",
-      "desk": "world",
-      "line": "Bret_Sears posts a 45-second video he says shows India’s Prime Minister Modi ending a speech in Canada with a call and response: \"Mother India\", \"VICTORY\". The post does not say when or where. Not checked here.",
-      "also": []
     },
     {
       "id": "2131781372071366849",
@@ -254,6 +248,12 @@
       "id": "2132018805014700319",
       "desk": "internet",
       "line": "Yaocheng posts a video, with a Chinese caption, that says the streamer IShowSpeed competes in flips against young stunt performers in Guiyang, Guizhou, China. The post gives no date for the video.",
+      "also": []
+    },
+    {
+      "id": "2131831827073519687",
+      "desk": "internet",
+      "line": "KillaKreww posts a 24-second clip and says streamer Kai Cenat shouted at the whole Marvel cast to be quiet because the noise overwhelmed him. The post gives no date for the clip. Not checked here.",
       "also": []
     }
   ]
