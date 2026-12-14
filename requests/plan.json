@@ -1,18 +1,18 @@
 {
  "schema": "mts.plan/1",
- "written_at": "2026-12-14T06:07:32.047Z",
- "for_run": "2026-12-14T07Z",
+ "written_at": "2026-12-14T07:12:41.238Z",
+ "for_run": "2026-12-14T08Z",
  "band": "overnight",
  "mode": "normal",
  "day": {
   "date": "2026-12-14",
-  "reads_left_before": 761,
-  "hours_left": 17,
+  "reads_left_before": 741,
+  "hours_left": 16,
   "short": false,
   "rule": "the overnight band's cap"
  },
  "allowance": 20,
- "total_reads": 20,
+ "total_reads": 19,
  "over_budget": false,
  "items": [
   {
@@ -475,8 +475,6 @@
     "2131456985216569618",
     "2131842425211822319",
     "2131801815159070839",
-    "2131833433949392908",
-    "2131833260170944688",
     "2131569516744454330",
     "2131794819584491979",
     "2131610495618617598",
@@ -487,7 +485,6 @@
     "2131467777986945381",
     "2131467789378683090",
     "2131469258349818179",
-    "2131834096716554278",
     "2131742939936346216",
     "2131621836290953558",
     "2131781372071366849",
@@ -549,7 +546,6 @@
     "2132146820088238153",
     "2132183856472379431",
     "2131816697417924914",
-    "2131831827073519687",
     "2132224722121441511",
     "2132225115849142272",
     "2132318426886443493",
@@ -559,94 +555,92 @@
     "2132336557441098215",
     "2132336077952208922"
    ],
-   "why": "all 538 from watch.json, then posts under 6 h old, then posts gaining 2 percent; 0 flat posts outside watch.json wait for their sixth run"
+   "why": "all 534 from watch.json, then posts under 6 h old, then posts gaining 2 percent, then the rest of the last 24 h (a fourth hour); 15 flat posts outside watch.json wait for their sixth run"
   },
   {
    "n": 2,
    "sweep": "desk.politics",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-14T06:00:00Z"
+   "why": "due: every 1 h, last 2026-12-14T07:06:00Z"
   },
   {
    "n": 3,
    "sweep": "desk.entertainment",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-14T06:00:00Z"
+   "why": "due: every 1 h, last 2026-12-14T07:06:00Z"
   },
   {
    "n": 4,
    "sweep": "desk.sports",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-14T06:00:00Z"
+   "why": "due: every 1 h, last 2026-12-14T07:06:00Z"
   },
   {
    "n": 5,
    "sweep": "desk.internet",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-14T06:00:00Z"
+   "why": "due: every 1 h, last 2026-12-14T07:06:00Z"
   },
   {
    "n": 6,
-   "sweep": "volume.ai",
+   "sweep": "volume.music",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 7,
-   "sweep": "volume.tech",
+   "sweep": "volume.gaming",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 8,
-   "sweep": "volume.science",
+   "sweep": "volume.ideas",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 9,
-   "sweep": "volume.medicine",
+   "sweep": "volume.sports",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 10,
-   "sweep": "volume.entertainment",
-   "reads": 1,
-   "why": "counts 4 h old"
-  },
-  {
-   "n": 11,
    "sweep": "trends.us",
    "reads": 1
   },
   {
-   "n": 12,
+   "n": 11,
    "sweep": "trends.ww",
    "reads": 1
   },
   {
+   "n": 12,
+   "sweep": "sensors.news",
+   "reads": 1
+  },
+  {
    "n": 13,
-   "sweep": "sensors.culture",
+   "sweep": "sensors.money",
    "reads": 1
   },
   {
    "n": 14,
-   "sweep": "sensors.sports",
-   "reads": 1
-  },
-  {
-   "n": 15,
-   "sweep": "sensors.online",
+   "sweep": "sensors.science",
    "reads": 1
   }
  ],
  "cut": [
   "screen",
+  "desk.science",
+  "desk.business",
+  "desk.disaster",
+  "desk.defense",
   "desk.offbeat",
   "desk.gaming",
   "desk.music",
@@ -662,15 +656,11 @@
  ],
  "left_out": {
   "rereads": {
-   "slowed": 0,
-   "over_cap": 1194,
-   "unavailable": 7
+   "slowed": 15,
+   "over_cap": 1655,
+   "unavailable": 9
   },
   "desks_not_due": [
-   "defense",
-   "disaster",
-   "business",
-   "science",
    "ideas",
    "life"
   ],
@@ -679,9 +669,9 @@
  },
  "inputs": {
   "captures": 72,
-  "first": "2026-12-11T0701Z",
-  "last": "2026-12-14T0600Z",
-  "watch_ids": 538,
+  "first": "2026-12-11T0805Z",
+  "last": "2026-12-14T0706Z",
+  "watch_ids": 534,
   "open_requests": 4
  }
 }

@@ -575427,6 +575427,13 @@
   "handle": "joownzs",
   "run": "2026-12-14T0108Z"
  },
+ "2132177481721594066": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:01Z",
+  "handle": "NBA",
+  "run": "2026-12-14T0706Z"
+ },
  "2132178230966878632": {
   "result": "ok",
   "detail": null,
@@ -575482,6 +575489,13 @@
   "checked_at": "2026-12-13T19:13:11Z",
   "handle": "ESPNInsights",
   "run": "2026-12-13T1904Z"
+ },
+ "2132179787234034090": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:01Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-14T0706Z"
  },
  "2132179875553296521": {
   "result": "ok",
@@ -578640,6 +578654,13 @@
   "handle": "SawyerMerritt",
   "run": "2026-12-14T0401Z"
  },
+ "2132280765740097539": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:00Z",
+  "handle": "EricLDaugh",
+  "run": "2026-12-14T0706Z"
+ },
  "2132281474472665211": {
   "result": "ok",
   "detail": null,
@@ -578688,6 +578709,13 @@
   "checked_at": "2026-12-14T03:12:04Z",
   "handle": "PopCrave",
   "run": "2026-12-14T0303Z"
+ },
+ "2132284237709525441": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:00Z",
+  "handle": "FoxNews",
+  "run": "2026-12-14T0706Z"
  },
  "2132284469251805523": {
   "result": "ok",
@@ -579284,6 +579312,13 @@
   "handle": "elonmusk",
   "run": "2026-12-14T0600Z"
  },
+ "2132323860435571061": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:01Z",
+  "handle": "NBA",
+  "run": "2026-12-14T0706Z"
+ },
  "2132324705667272757": {
   "result": "ok",
   "detail": null,
@@ -579487,6 +579522,27 @@
   "handle": "BullTheoryio",
   "run": "2026-12-14T0600Z"
  },
+ "2132336798168977842": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:07Z",
+  "handle": "NFL",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132336800895283234": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:09Z",
+  "handle": "NFLMemes",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132337213320868019": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:09Z",
+  "handle": "NFLMemes",
+  "run": "2026-12-14T0706Z"
+ },
  "2132337299610603531": {
   "result": "ok",
   "detail": null,
@@ -579501,12 +579557,33 @@
   "handle": "NFLMemes",
   "run": "2026-12-14T0500Z"
  },
+ "2132338118074483072": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:02Z",
+  "handle": "NFL",
+  "run": "2026-12-14T0706Z"
+ },
  "2132339712429846914": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-14T06:06:51Z",
   "handle": "cryptorover",
   "run": "2026-12-14T0600Z"
+ },
+ "2132339828293271657": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:05Z",
+  "handle": "IGN",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132339832407896255": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:06Z",
+  "handle": "billboard",
+  "run": "2026-12-14T0706Z"
  },
  "2132340066844368978": {
   "result": "ok",
@@ -579515,12 +579592,166 @@
   "handle": "Cointelegraph",
   "run": "2026-12-14T0600Z"
  },
+ "2132340249129074900": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:09Z",
+  "handle": "NFLMemes",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132340276173897793": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:03Z",
+  "handle": "PopBase",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132340304762249500": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:04Z",
+  "handle": "PopCrave",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132340558870012268": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:04Z",
+  "handle": "PopCrave",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132341125344059424": {
+  "result": "withheld",
+  "detail": "X will not show this post without a login",
+  "checked_at": "2026-12-14T07:12:04Z",
+  "handle": "PopCrave",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132341498947789168": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:02Z",
+  "handle": "NBA",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132344331055104338": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:03Z",
+  "handle": "PopBase",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132344834803556713": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:11Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132345086163693928": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:03Z",
+  "handle": "PopBase",
+  "run": "2026-12-14T0706Z"
+ },
  "2132346091282759777": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-14T06:06:52Z",
   "handle": "scottmelker",
   "run": "2026-12-14T0600Z"
+ },
+ "2132346455977255220": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:08Z",
+  "handle": "SportsCenter",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132347099224445439": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:07Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132347368632623532": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:06Z",
+  "handle": "billboard",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132347463088669057": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:08Z",
+  "handle": "NFL",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132348924430315523": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:12Z",
+  "handle": "hayasaka_aryan",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132350197921423462": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:10Z",
+  "handle": "barstoolsports",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132352384009658845": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:10Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132354409812410764": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:11Z",
+  "handle": "AMAZlNGNATURE",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132354906225012912": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:12Z",
+  "handle": "NoContextHumans",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132354907122598183": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:07Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132354941750509915": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:05Z",
+  "handle": "IGN",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132355399529501028": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:06Z",
+  "handle": "billboard",
+  "run": "2026-12-14T0706Z"
+ },
+ "2132358677440901363": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-14T07:12:10Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-14T0706Z"
  },
  "231831165387018241": {
   "result": "ok",

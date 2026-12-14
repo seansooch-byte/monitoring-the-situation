@@ -12394,3 +12394,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; both outage posts added to the watch list; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T07:15Z
+- Captures read: 0706Z. Last read: 0706Z.
+- X's check: 0706Z 32 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 35 items (build shows 35), 0 new, 2 dropped (the two Kai Cenat posts, internet, about to pass 36 hours; the attached posts go with them). Quiet: medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Fox News Trump and Xi post (names a victim of a killing, who may be a private person); Eric Daugherty Stephen Miller post (politics already has its places); PopBase Meta outage post (same story as the unusual_whales item; account already on the page); Nawfal Putin Sarmat post (a claim from Putin I did not check; defense already filled); hayasaka_aryan death post (private individual flag); National Monkey Day and other anniversary posts (nothing to say). For the next story pass: Meta outage cause and length, Trump and Xi remarks on a killing, Putin Sarmat claim.
+- Requests: none filed; the two dropped items and their attached posts removed from the watch list; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
