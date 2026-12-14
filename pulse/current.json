@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T21:50:00Z",
-  "capture": "2026-12-14T2103Z",
+  "updated_at": "2026-12-14T22:40:00Z",
+  "capture": "2026-12-14T2202Z",
   "items": [
     {
       "id": "2132183856472379431",
@@ -224,6 +224,18 @@
       "id": "2132551152168263824",
       "desk": "world",
       "line": "CalltoActivism posts a 102-second video it says shows EU Commission President Ursula von der Leyen telling Putin at the G20 \"you can end it any day. Why not today?\" The post's claim that Trump \"didn't see this coming\" is not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132557293476823050",
+      "desk": "ai",
+      "line": "OpenAI announces Skydive in ChatGPT, which it describes as a way of using your computer by speaking or typing. It says it is rolling out on 14 December in the ChatGPT desktop app for macOS to Pro users outside the EEA, the UK and other places the post lists. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132490921900142769",
+      "desk": "entertainment",
+      "line": "Marvel Studios announces in a two-minute video that a new season of its animated series Your Friendly Neighborhood Spider-Man streams on Disney+ on January 13.",
       "also": []
     }
   ]

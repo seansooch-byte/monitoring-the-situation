@@ -12544,3 +12544,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 4 ids added to the watch list; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T22:42Z
+- Captures read: 2202Z. Last read: 2202Z.
+- X's check: 2202Z 146 confirmed, 0 missing, 1 mismatched (2132294507005984873, thegameawards), 1 withheld (2132593706813280548, visegrad24). Earlier missing, mismatched and withheld ids stand as the grabber's record (1804Z: 2132309999825076654, cmsinvests; 1900Z: one withheld).
+- Pulse: 39 items (build shows 39), 2 new (OpenAI Skydive in ChatGPT, ai; Marvel Spider-Man animation season date, entertainment), 0 dropped. Oldest item about 34 hours.
+- Added: none. Updated: none (pulse pass).
+- Left out: Carolus_XII_Rex video (no text or description to say what it is); divikkk1 (promotion of the poster's own site); wjdiaa and ManSymply (non-English, point unclear); Clavicular, Boston subway, Slaybaddir, NPC stylist, glumiken, anthycuute (private persons or flagged); Barmore, Chuck Clark, Buffett will, Eagles medical officer (no outside source found this pass). For the next story pass: G20 at Doral (Merz to Lavrov, trade deals with India and Vietnam), Skydive in ChatGPT, Avengers: Doomsday teasers.
+- Requests: none filed (no answers in 2202Z); 2 ids added to the watch list; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
