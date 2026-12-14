@@ -12334,3 +12334,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T01:45Z
+- Captures read: 0108Z. Last read: 0108Z.
+- X's check: 0108Z 99 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). Earlier missing and withheld ids stand as the grabber's record; four older stories cite posts X reports missing or withheld.
+- Pulse: 42 items (build shows 42), 0 new, 2 dropped (Ado "Bad Apple!!" post and Rescueanimal2 parrot video, both past 36 hours). Elon Musk's quote of the SpaceX static fire post attached in `also`. Quiet: markets, medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass). verify-posts --moments had not finished when I logged and was not relied on; tests and build pass.
+- Left out: Musk Grok shopping post (xAI product), Howe police post, Falz and Chantal Danielle death posts, Clavicular, Jake Lang and Boston posts (private persons), BRICSinfo Trump-Iran post (aggregator, small so far). For the next story pass: Howe police resignations, Avengers: Doomsday clips.
+- Requests: none filed; Musk post added to the watch list; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

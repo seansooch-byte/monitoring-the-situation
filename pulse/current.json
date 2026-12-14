@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T00:20:00Z",
-  "capture": "2026-12-14T0007Z",
+  "updated_at": "2026-12-14T01:40:00Z",
+  "capture": "2026-12-14T0108Z",
   "items": [
     {
       "id": "2131842425211822319",
@@ -28,19 +28,9 @@
       "id": "2131794819584491979",
       "desk": "science",
       "line": "SpaceX posts two videos of a full-duration static fire of Super Heavy Booster 23, ahead of what it calls Flight 16. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131728770260455697",
-      "desk": "music",
-      "line": "A Japanese-language post under the name Ado says it sang “Bad Apple!!” in a live-action music video, tagged for the 20th anniversary of Niconico. I did not check whether the account is the singer Ado.",
-      "also": []
-    },
-    {
-      "id": "2131742939936346216",
-      "desk": "offbeat",
-      "line": "Rescueanimal2 posts a 78-second video and says their parrot laid an egg up high \"and then…\". The text stops there and does not say what happens.",
-      "also": []
+      "also": [
+        "2131816697417924914"
+      ]
     },
     {
       "id": "2131756453908062563",
