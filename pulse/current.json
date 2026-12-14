@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T03:20:00Z",
-  "capture": "2026-12-14T0303Z",
+  "updated_at": "2026-12-14T04:25:00Z",
+  "capture": "2026-12-14T0401Z",
   "items": [
     {
       "id": "2131842425211822319",
@@ -31,12 +31,6 @@
       "also": [
         "2131816697417924914"
       ]
-    },
-    {
-      "id": "2131781372071366849",
-      "desk": "business",
-      "line": "Unusual Whales says Fortune reports that San Francisco is running out of private chefs because AI millionaires pay up to $300,000 a year for one, and quotes a recruiter of 30 years. Not checked here.",
-      "also": []
     },
     {
       "id": "2131807535367606545",
@@ -83,12 +77,6 @@
       "also": []
     },
     {
-      "id": "2131781128801366017",
-      "desk": "entertainment",
-      "line": "Variety posts a transcript from Actors on Actors, its series with CNN. In it John Leguizamo hears from Jaafar Jackson that his family is from Bogotá, and says he is from Bogotá too. The post gives no date for the conversation.",
-      "also": []
-    },
-    {
       "id": "2131796277687894363",
       "desk": "world",
       "line": "AP reports that a Palestinian baby was delivered alive in an emergency operation after his mother and her husband were killed in an Israeli strike in Gaza. AP attributes this to health officials. Not checked here.",
@@ -110,12 +98,6 @@
       "id": "2131977420286881858",
       "desk": "music",
       "line": "PopBase, a pop culture account, wishes Taylor Swift a happy 37th birthday and lists her honours, including 14 Grammys and 12 albums since her debut 20 years ago. Those figures are PopBase's, not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131782694669578615",
-      "desk": "sports",
-      "line": "RedditCFB, a college football account, posts Nick Saban speaking on GameDay on 12 December. He says academics is the problem and that if the transfer portal calendar moved to February 1, school starting in mid-January would need an academic compromise too.",
       "also": []
     },
     {
@@ -255,6 +237,14 @@
       "desk": "internet",
       "line": "KillaKreww posts a 24-second clip and says streamer Kai Cenat shouted at the whole Marvel cast to be quiet because the noise overwhelmed him. The post gives no date for the clip. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2132318426886443493",
+      "desk": "disaster",
+      "line": "BBC Breaking News reports that a Chinese earthquake has killed at least 39 people and that rescuers are rushing aid to survivors in sub-zero weather. Earlier, AP, citing state media, put the toll at 14 dead.",
+      "also": [
+        "2132290679510290895"
+      ]
     }
   ]
 }

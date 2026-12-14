@@ -12364,3 +12364,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already held every pulse post; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T04:25Z
+- Captures read: 0401Z. Last read: 0401Z.
+- X's check: 0401Z 59 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 40 items (build shows 40), 1 new (BBC Breaking, Chinese earthquake, disaster, with the AP report in also), 3 dropped (unusual_whales, RedditCFB and Variety posts, past 36 hours). Quiet: markets, medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass). verify-posts --moments ran past its time limit and was not relied on; build passes.
+- Left out: Musk and SawyerMerritt Grok-bots-in-Tesla posts (xAI product); Kalshi post on Anthropic (aggregator, a claim I could not check); 60 Minutes Ecuador fisherman post (names a private person); atrupar Trump stairs post (account already on the page); SpaceX launch posts (account already on the page); NBA Giannis clip (sports full). For the next story pass: China earthquake toll, Anthropic CEO remarks.
+- Requests: none filed; both earthquake posts added to the watch list; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
