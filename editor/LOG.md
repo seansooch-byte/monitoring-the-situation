@@ -12514,3 +12514,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed (no answers in 1804Z); 1 id added to the watch list; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T19:25Z
+- Captures read: 1900Z. Last read: 1900Z.
+- X's check: 1900Z all posts already checked by the hourly script (0 new missing, 0 mismatched, 0 withheld). Earlier missing, mismatched and withheld ids stand as the grabber's record (1804Z: 2132309999825076654, cmsinvests).
+- Pulse: 37 items (build shows 37), 0 new, 1 dropped (Yaocheng IShowSpeed video, about to pass 36 hours). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: wjdiaa and ManSymply non-English posts (point unclear); Clavicular, Boston subway, Slaybaddir, NPC stylist (private persons or unconfirmed); Genshin trailer (gaming desk already at three); Barmore release and Sellers return (sports already full). For the next story pass: G20 at Doral (Carney, Meloni and Starmer remarks to Putin), Walking Dead franchise expansion, Hasan Piker stream post.
+- Requests: none filed (no answers in 1900Z); plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
