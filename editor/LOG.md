@@ -12384,3 +12384,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; both new posts added to the watch list; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T06:15Z
+- Captures read: 0600Z. Last read: 0600Z.
+- X's check: 0600Z 23 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 37 items (build shows 37), 1 new (unusual_whales, Meta apps outage, tech, with Cointelegraph's Downdetector post in also), 3 dropped (thewakeninq, haydendevs and the Wildlife Uncensored dog clip, at or about to pass 36 hours). Quiet: medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk "Simulations" and "Great game" posts (xAI account, nothing to describe); WatcherGuru Amodei post (Anthropic claim, not checked); Polymarket Ivanka post (account already on the page); Lyon bar assault clip (private individual flag); Howe police, Boston subway, Clavicular, Jake Lang, Falz and Chantal Danielle death posts (private persons or unconfirmed). For the next story pass: Meta outage cause and length, Howe police resignations, Avengers: Doomsday clips.
+- Requests: none filed; both outage posts added to the watch list; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
