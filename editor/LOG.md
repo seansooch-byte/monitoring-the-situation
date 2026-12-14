@@ -12454,3 +12454,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 5 dropped ids removed from the watch list, 7 added; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T13:55Z
+- Captures read: 1307Z. Last read: 1307Z.
+- X's check: 1307Z 77 confirmed, 0 missing, 1 mismatched (id not on the pulse), 1 withheld (2132299453629374937, Carolus_XII_Rex, the largest fresh post of the day; cannot be cited). Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 35 items (build shows 34: PopBase's second post, on tech, is held off the front page), 5 new (Formula 1 on Vasseur leaving Ferrari, sports; Russian foreign ministry on Lavrov in Miami, world; Fox News on Trump and the G20 guest list, world; WatcherGuru on Amodei and China, ai; PolitlcsUK on the Met anti-corruption arrest, justice), 5 dropped (atrupar and Milwaukee Police posts near 36 hours; vibecadding Gaia post past 36 hours; RiotBase post, now unavailable on X; UFC knockout post, old and sports full). Quiet: medicine, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Howe police resignation, Boston subway, Clavicular, Falz, Chantal Danielle (private persons or unconfirmed); Musk "Well said!" (point unclear from its words); Tommy Robinson church fire post (says "this morning" in a post written the evening before; not checked; disaster desk full); unusual_whales "sex recession" (the account already holds a place); Radcliffe quote and BRICSinfo execution posts (not checked); COVID vaccine posts (unchecked medical claims); Rachel Bitecofer vet clip (a private person at a public meeting). For the next story pass: Ferrari leadership, Lavrov in Miami and the G20, Met anti-corruption arrest, Microsoft and Meta outages, Serbia explosion, Gansu earthquake toll.
+- Requests: none filed (no answers in 1307Z); 4 dropped ids removed from the watch list (the UFC post stays, a live story cites it), 5 added; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

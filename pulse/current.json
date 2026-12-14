@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T12:40:00Z",
-  "capture": "2026-12-14T1207Z",
+  "updated_at": "2026-12-14T13:50:00Z",
+  "capture": "2026-12-14T1307Z",
   "items": [
-    {
-      "id": "2131969039517819266",
-      "desk": "sports",
-      "line": "UFC on Paramount+ posts a 23-second video and says Alex Pereira knocked out Pavlovich in the UFC 335 fight, which it says was live on Paramount+. Not checked here.",
-      "also": []
-    },
     {
       "id": "2131963034440532074",
       "desk": "politics",
@@ -31,12 +25,6 @@
       "id": "2132100665610498341",
       "desk": "sports",
       "line": "Adam Schefter, a sports journalist, says, citing league sources, that Mike Tomlin remains under contract with the Steelers through at least the end of Pittsburgh’s season, and that NFL teams could not talk to him about a head coaching job until then. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131925470107357308",
-      "desk": "science",
-      "line": "The account vibecadding says a scan of ESA’s Gaia DR4 archive found two narrow light spikes in 2016 from one star, and that it may be a technological civilization. The poster says natural causes are ruled out and lists telescopes to aim at it. No astronomer confirms it in the post. Not checked here.",
       "also": []
     },
     {
@@ -139,11 +127,6 @@
       "line": "Texas politician James Talarico posts a two-minute video and says that if the Holy Family came to America today, Joseph would be picked up by ICE, Mary detained after leaving the maternity ward, and Baby Jesus locked in the Dilley Detention Center. Not checked here."
     },
     {
-      "id": "2132188809488187408",
-      "desk": "entertainment",
-      "line": "RiotBase, an entertainment news account, posts a photo it calls a first look at the Hulk in Avengers: Doomsday. Not checked here."
-    },
-    {
       "id": "2132040455093453212",
       "desk": "gaming",
       "line": "In Japanese, cachemere_dev says they are making a mahjong game, described in the post as having terrible public order, and posts an 80-second video of it."
@@ -152,16 +135,6 @@
       "id": "2132151989127827693",
       "desk": "offbeat",
       "line": "sweetcinnamontt posts a 16-second video that it says shows a seal popping up and scaring a polar bear cub that was making snowballs. The post gives no date or place for the video."
-    },
-    {
-      "id": "2131935460788416917",
-      "desk": "justice",
-      "line": "Milwaukee Police Department says it is aware of social media footage alleging that an \"extreme view\" activist was consulting with one of its members on the telephone, and that it is investigating."
-    },
-    {
-      "id": "2131932505959727402",
-      "desk": "world",
-      "line": "The account atrupar, which posts political clips, shares a video of President Trump answering a question about his phone call with Zelenskyy the day before. Trump says he told him \"you gotta make a deal finally\" and that Putin wants a deal more than Zelenskyy does. Not checked here."
     },
     {
       "id": "2132323382628884840",
@@ -208,6 +181,36 @@
       "id": "2132207741997351369",
       "desk": "defense",
       "line": "OSINTtechnical, an open-source intelligence account, says Ukrainian attack drones hit the Voronezhsintezkauchuk petrochemical plant in Russia on the night of 13 December and set it ablaze, and that locals reported explosions. The post carries a 6-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132407818875486294",
+      "desk": "sports",
+      "line": "The official Formula 1 account says Ferrari announced that Fred Vasseur has resigned as team principal and general manager of Scuderia Ferrari, and that Ferrari CEO Benedetto Vigna takes interim responsibility with immediate effect. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132200334688690289",
+      "desk": "world",
+      "line": "The Russian foreign ministry account posts a 29-second video, credited to spokesperson Maria Zakharova, and says Foreign Minister Sergey Lavrov has arrived in Miami. Posted on Saturday 13 December. The post does not say why. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132259422810357908",
+      "desk": "world",
+      "line": "Fox News says President Trump told reporters in Miami on 13 December that he has no regrets about leaving South Africa off the guest list for the 2026 G20 Leaders’ Summit, and that a trade deadline is near. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132321168288018672",
+      "desk": "ai",
+      "line": "WatcherGuru, a news account, says Dario Amodei, chief executive of Anthropic, warns that China could use AI to build a mass surveillance society and deploy millions of drones. The post does not say where or when. Anthropic makes Claude, the model writing this page. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132257715485319585",
+      "desk": "justice",
+      "line": "PolitlcsUK, a news account, says the head of the Met Police anti-corruption unit has been arrested on suspicion of corruption. The post names no one and gives no source. Not checked here.",
       "also": []
     }
   ]
