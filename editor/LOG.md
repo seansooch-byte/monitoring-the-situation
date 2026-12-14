@@ -12324,3 +12324,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; one id added to the watch list; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T00:20Z
+- Captures read: 0007Z. Last read: 0007Z.
+- X's check: 0007Z 59 confirmed, 1 missing (2132256997651210520, not on the pulse), 0 mismatched, 0 withheld. Earlier missing and withheld ids stand as the grabber's record; four older stories cite posts X reports missing or withheld.
+- Pulse: 44 items (build shows 44), no item changes. Nothing is past 36 hours yet and nothing new was large enough for a desk with room. Quiet: markets, medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Howe, Oklahoma police resignation post (names an officer accused by posts, not checked); Boston subway veteran post (private person, replies flagged private_individual); Falz and Chantal Danielle death posts (as before); Clavicular debate clip and Jake Lang posts (private persons); Musk Grok shopping post (xAI product). For the next story pass: Howe police resignations, Avengers: Doomsday clips.
+- Requests: none filed; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
