@@ -12414,3 +12414,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the four dropped items removed from the watch list, the two new ones added; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T09:30Z
+- Captures read: 0909Z. Last read: 0909Z.
+- X's check: 0909Z 42 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 33 items (build shows 33), 0 new, 0 dropped (none past 36 hours yet; the oldest are from 21:26Z on 12 December). Quiet: medicine, ideas, justice, life. The 0909Z capture held nothing new among the largest posts.
+- Added: none. Updated: none (pulse pass).
+- Left out: Fabrizio Romano Mourinho, Vinicius and Bruno Guimaraes posts (sports already has three accounts); rottedmedia gun-firing meme clip (nothing to say); Zuckerberg wealth post (aggregator, a figure not checked, small); Mario Nawfal Iran, Gulf and Cuba posts (claims not checked); Trey Burke post (a claim not checked). For the next story pass: Meta outage cause and length, Trump and Xi remarks on a killing, Putin Sarmat claim.
+- Requests: none filed; watch list unchanged; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
