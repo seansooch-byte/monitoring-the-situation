@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T17:35:00Z",
-  "capture": "2026-12-14T1700Z",
+  "updated_at": "2026-12-14T18:40:00Z",
+  "capture": "2026-12-14T1804Z",
   "items": [
     {
       "id": "2132183856472379431",
@@ -223,6 +223,12 @@
       "id": "2132164072653090884",
       "desk": "life",
       "line": "The Appliance Guy, an account with a blue check, says fabric softener leaves a waxy film on clothes and on the two metal moisture sensor bars inside a dryer door, so the dryer shuts off early on damp loads. He says wiping the bars with rubbing alcohol fixes it. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132521088513110020",
+      "desk": "entertainment",
+      "line": "Warner Bros. posts a trailer for The Lord of the Rings: The Hunt for Gollum and gives the release as theaters on December 17, 2027.",
       "also": []
     }
   ]

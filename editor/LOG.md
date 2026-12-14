@@ -12504,3 +12504,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: removed r-2026-12-14-01 (answered in 1700Z: Microsoft posts only, no agency reply on the IIS hack); none added. Plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T18:40Z
+- Captures read: 1804Z. Last read: 1804Z.
+- X's check: 1804Z 136 confirmed, 0 missing, 1 mismatched (2132309999825076654, cmsinvests, tech; not on the pulse), 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 38 items (build shows 38), 1 new (Warner Bros. trailer for The Hunt for Gollum, entertainment), 0 dropped (oldest item about 35 hours). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: NPC stylist clip (a private person's video); Don Lemon and Jacky Liang posts (a killing, accusations about named people); NYC Mayor paywall post and OpenAI "Dive in." teaser (point unclear); G20 family photo (world already has three items). For the next story pass: G20 at Doral, Gemini agent launch, Acerbi retirement.
+- Requests: none filed (no answers in 1804Z); 1 id added to the watch list; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
