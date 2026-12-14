@@ -12354,3 +12354,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; none answered by id. Watch list gained the Kai Cenat clip and the Bucs posts, lost the Modi video. Plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T03:20Z
+- Captures read: 0303Z. Last read: 0303Z.
+- X's check: 0303Z 84 confirmed, 0 missing, 2 mismatched (1721310378741973253 megafenix64, 2132309623298228225 Wuthering_Waves; neither on the pulse; the printed detail shows the same text, so the record and X differ only in form), 0 withheld. Earlier missing and withheld ids stand as the grabber's record.
+- Pulse: 42 items (build shows 42), 0 new, 0 dropped. Nothing new was large enough, from an account not already on the page, and safe to show. Quiet: markets, medicine, ideas, justice, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk "ask Grok" post (xAI product); Howe police post, Boston subway, Clavicular, Jake Lang, the mother's video post, Falz and Chantal Danielle death posts (private persons or unconfirmed); Snoop Dogg video (no media description). For the next story pass: Howe police resignations, Avengers: Doomsday clips.
+- Requests: none filed; watch list already held every pulse post; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
