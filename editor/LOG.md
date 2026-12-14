@@ -12524,3 +12524,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed (no answers in 1900Z); plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T20:25Z
+- Captures read: 2005Z. Last read: 2005Z.
+- X's check: 2005Z 71 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record (1804Z: 2132309999825076654, cmsinvests).
+- Pulse: 37 items (build shows 37), 1 new (Claude home screen widgets beta, ai), 1 dropped (stolphie question on AI and 5G, replaced). Oldest item about 35 hours. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: OpenAI Skydive (ai desk already at three); Barmore release, Acerbi retirement, Sellers return (sports full); Trump on quiet leaders at the G20 (world at three); atrupar post on Trump (insult, no point beyond it); libsoftiktok Jacky Liang plea (private individual). For the next story pass: G20 at Doral, Skydive in ChatGPT, Walking Dead franchise expansion.
+- Requests: none filed (no answers in 2005Z); watch list gained the widget post; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
