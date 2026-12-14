@@ -12424,3 +12424,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list unchanged; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T10:15Z
+- Captures read: 1001Z. Last read: 1001Z.
+- X's check: 1001Z 49 confirmed, 0 missing, 1 mismatched (2132353569814929533, sssjeffpu, text differs by a stray character; not on the pulse), 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 35 items (build shows 35), 7 new (Talarico on ICE and the Holy Family, politics; RiotBase Hulk first look, entertainment; cachemere_dev mahjong game, gaming, in Japanese; sweetcinnamontt seal and polar bear cub, offbeat; Milwaukee Police statement, justice; atrupar clip of Trump on the Zelenskyy call, world; Musk simulations post, ideas), 5 dropped (two politics posts and a gaming post written before 22:15Z on 12 December, about to pass 36 hours; a politics item and a world item no longer among the largest). Quiet: ai, medicine, life, business.
+- Added: none. Updated: none (pulse pass).
+- Left out: Howe police resignation post and Boston subway post (named private persons); Clavicular posts, Falz and Chantal Danielle death posts (private persons or unconfirmed); LaurenzSide post (point unclear from its words); Kim Kardashian and North West post (a minor); XFreeze and virgilthebig posts (group generalisations); COVID vaccine posts (unchecked medical claims); Kalshi AI breach post (no detail, not checked); LeBron hole-in-one and UFC Lopes posts (sports full, same account); BRICSinfo China execution and National Horse Day (aggregator, nothing to say). For the next story pass: Meta outage cause and length, Trump and Xi remarks on a killing, Putin Sarmat claim, Milwaukee Police statement on the activist footage.
+- Requests: none filed; dropped items removed from the watch list except 2132139764543291605, which a live story cites; seven new added; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
