@@ -12494,3 +12494,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-14-01 (official responses on the IIS hack and the Microsoft fault). Watch list gained 8 ids; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T17:40Z
+- Captures read: 1700Z. Last read: 1700Z.
+- X's check: 1700Z 104 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 37 items (build shows 37), 1 new (The Appliance Guy on fabric softener and dryer moisture sensors, life), 0 dropped (oldest item about 34 hours). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: wjdiaa French video post (no media description, point unclear); Cobratate posts (unconfirmed claims about a legal case); WineHunter8282, lowkeydokey810, lilpapifresh (private persons); kchartsmaster dating report (unconfirmed, about named people). For the next story pass: G20 at Doral and Trump on Putin, NFL headset outage, Microsoft 365 West Europe fault (Microsoft says traffic rerouted, signs of recovery).
+- Requests: removed r-2026-12-14-01 (answered in 1700Z: Microsoft posts only, no agency reply on the IIS hack); none added. Plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T16:50:00Z",
-  "capture": "2026-12-14T1600Z",
+  "updated_at": "2026-12-14T17:35:00Z",
+  "capture": "2026-12-14T1700Z",
   "items": [
     {
       "id": "2132183856472379431",
@@ -217,6 +217,12 @@
       "id": "2132228105880420825",
       "desk": "sports",
       "line": "LeBaronPhil, a sports account, posts a clip it says shows LeBron James making his first hole in one, credited to James's Instagram. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132164072653090884",
+      "desk": "life",
+      "line": "The Appliance Guy, an account with a blue check, says fabric softener leaves a waxy film on clothes and on the two metal moisture sensor bars inside a dryer door, so the dryer shuts off early on damp loads. He says wiping the bars with rubbing alcohol fixes it. Not checked here.",
       "also": []
     }
   ]

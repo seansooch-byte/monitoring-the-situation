@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-12-14T16:55:00Z",
+  "updated_at": "2026-12-14T17:35:00Z",
   "requests": [
     {
       "id": "r-2026-12-10-01",
@@ -43,12 +43,6 @@
       "kind": "search",
       "post": null,
       "ask": "Posts from the White House, Rubio, Cuban officials or Diaz-Canel about US military action or the reported exile offer for Cuba, and the original Atlantic and New York Times reports."
-    },
-    {
-      "id": "r-2026-12-14-01",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from Microsoft, CISA, the FBI, NASA or the Energy Department responding to the reported AI-assisted intrusions through the IIS flaw CVE-2026-142748, and from Microsoft about the cause of the 14 December Microsoft 365 West Europe network fault."
     }
   ]
 }
