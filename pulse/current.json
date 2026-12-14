@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T14:45:00Z",
-  "capture": "2026-12-14T1406Z",
+  "updated_at": "2026-12-14T15:40:00Z",
+  "capture": "2026-12-14T1506Z",
   "items": [
-    {
-      "id": "2131963034440532074",
-      "desk": "politics",
-      "line": "The New York Times posts a breaking-news line saying Republicans in Louisiana won the last two House seats, avoiding what it calls would have been the biggest upsets of the midterms. The post gives no further detail. Not checked here.",
-      "also": []
-    },
     {
       "id": "2132183856472379431",
       "desk": "entertainment",
@@ -94,14 +88,6 @@
       "desk": "markets",
       "line": "Vitalik Buterin says that if Ethereum breaks in an \"AI cybersecurity apocalypse\" his net worth falls by about 90 percent, and that he is not selling. The post gives no specific event. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2132336557441098215",
-      "desk": "tech",
-      "line": "Unusual Whales says Instagram, Facebook, WhatsApp, Muse and Facebook Messenger are down. Cointelegraph, citing Downdetector, says users report outages. Not checked here.",
-      "also": [
-        "2132336077952208922"
-      ]
     },
     {
       "id": "2132179331023863909",
@@ -223,6 +209,20 @@
       "id": "2132452693746864478",
       "desk": "ai",
       "line": "DeepSeek, the Chinese AI lab, announces a new version of its Flash model, V4.1-Flash-1214, live on its web, app and API. It says the model is stronger at agentic tasks and rivals open-source models several times its size, with a gap remaining to leading proprietary models. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132387427272560711",
+      "desk": "tech",
+      "line": "Motor1, a car news outlet, says Nissan has shown the new Skyline: a 3.0-liter twin-turbocharged V6, an optional 6-speed manual, rear- or all-wheel drive and a retro-inspired design. It says the car launches later in 2027 in select markets. Not checked here.",
+      "also": [
+        "2132389724233060770"
+      ]
+    },
+    {
+      "id": "2132228105880420825",
+      "desk": "sports",
+      "line": "LeBaronPhil, a sports account, posts a clip it says shows LeBron James making his first hole in one, credited to James's Instagram. Not checked here.",
       "also": []
     }
   ]
