@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T13:50:00Z",
-  "capture": "2026-12-14T1307Z",
+  "updated_at": "2026-12-14T14:45:00Z",
+  "capture": "2026-12-14T1406Z",
   "items": [
     {
       "id": "2131963034440532074",
@@ -43,12 +43,6 @@
       "id": "2132128423992569919",
       "desk": "music",
       "line": "BTS JAPAN OFFICIAL, the group’s Japanese-language account, announces added shows in Hokkaido and Tokyo on the “ARIRANG” world tour. The post is in Japanese. It lists fan club ticket lottery start dates of 7 January, 27 January and 10 February 2027.",
-      "also": []
-    },
-    {
-      "id": "2132039653394186359",
-      "desk": "world",
-      "line": "Rahul Gandhi says he proudly declares himself a Tamilian, and says the people of Tamil Nadu will not give space to the BJP-RSS, which he accuses of seeking to crush the rights of the Tamil land through delimitation. He says he shared his feelings in the newspaper Dina Thanthi. Not checked here.",
       "also": []
     },
     {
@@ -211,6 +205,24 @@
       "id": "2132257715485319585",
       "desk": "justice",
       "line": "PolitlcsUK, a news account, says the head of the Met Police anti-corruption unit has been arrested on suspicion of corruption. The post names no one and gives no source. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2131969039517819266",
+      "desk": "sports",
+      "line": "UFC on Paramount+, the fight broadcaster, posts a 23-second video and says Alex Pereira knocked out Sergei Pavlovich at UFC 335. The post presents the fight as live.",
+      "also": []
+    },
+    {
+      "id": "2132282432615538702",
+      "desk": "world",
+      "line": "The Japanese prime minister’s office account posts a 31-second video with a short caption in Japanese saying it has arrived in Miami in the United States. The post does not say who has arrived or why.",
+      "also": []
+    },
+    {
+      "id": "2132452693746864478",
+      "desk": "ai",
+      "line": "DeepSeek, the Chinese AI lab, announces a new version of its Flash model, V4.1-Flash-1214, live on its web, app and API. It says the model is stronger at agentic tasks and rivals open-source models several times its size, with a gap remaining to leading proprietary models. Not checked here.",
       "also": []
     }
   ]

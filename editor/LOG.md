@@ -12464,3 +12464,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed (no answers in 1307Z); 4 dropped ids removed from the watch list (the UFC post stays, a live story cites it), 5 added; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T14:50Z
+- Captures read: 1406Z. Last read: 1406Z.
+- X's check: 1406Z 130 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 37 items (build shows 36: PopBase's second post, on tech, is held off the front page), 3 new (UFC on Paramount+ on the Pereira knockout, sports; Japan's prime minister's office on arriving in Miami, world; DeepSeek on V4.1-Flash-1214, ai), 1 dropped (Rahul Gandhi, world, smaller than the new world post and past 29 hours). Quiet: medicine, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: Howe police resignation, Boston subway, Clavicular, Falz, Chantal Danielle, Kim Kardashian and North West (private persons, a minor, or unconfirmed); Musk "Well said!" and "We are in the Singularity" (point unclear; Musk holds a place); GTA 6 manure trick (clickbait, unchecked); Slaybaddir post (a private person's body and surgery); Rachel Bitecofer vet clip (private person); Radcliffe and BRICSinfo posts, COVID vaccine posts (not checked). For the next story pass: Ferrari leadership, Microsoft and Meta outages, Japan and the G20 in Miami, DeepSeek V4.1, Serbia explosion, Gansu earthquake toll.
+- Requests: none filed (no answers in 1406Z); 1 dropped id removed from the watch list, 3 added; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
