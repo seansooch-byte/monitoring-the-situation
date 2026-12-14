@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T20:20:00Z",
-  "capture": "2026-12-14T2005Z",
+  "updated_at": "2026-12-14T21:50:00Z",
+  "capture": "2026-12-14T2103Z",
   "items": [
     {
       "id": "2132183856472379431",
@@ -22,12 +22,6 @@
       "also": []
     },
     {
-      "id": "2132055084939038874",
-      "desk": "disaster",
-      "line": "francisorcio posts a 19-second video and says a private helicopter crashed at Madrigal Business Park in Ayala Alabang, Muntinlupa City, on Sunday afternoon, 13 December, citing initial information from the NCR Police Office. The post says nothing on injuries. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2132115854276038832",
       "desk": "entertainment",
       "line": "FilmUpdates says movie theaters are renaming “Dunesday” as “Pughsday”, because Florence Pugh stars in both “Avengers: Doomsday” and “Dune: Part Three”, which are due out together. Not checked here.",
@@ -43,12 +37,6 @@
       "id": "2132130856328393165",
       "desk": "politics",
       "line": "Senator Elizabeth Warren, a Democrat, says the president, the vice president, members of Congress and Supreme Court justices should not be able to own and trade stocks.",
-      "also": []
-    },
-    {
-      "id": "2132042785129906362",
-      "desk": "gaming",
-      "line": "Pedro Eustache, a musician, thanks The Game Awards and others and lists the instruments he says he played there in 2026, including some he made himself.",
       "also": []
     },
     {
@@ -99,11 +87,6 @@
       "id": "2132241771543581104",
       "desk": "politics",
       "line": "Texas politician James Talarico posts a two-minute video and says that if the Holy Family came to America today, Joseph would be picked up by ICE, Mary detained after leaving the maternity ward, and Baby Jesus locked in the Dilley Detention Center. Not checked here."
-    },
-    {
-      "id": "2132040455093453212",
-      "desk": "gaming",
-      "line": "In Japanese, cachemere_dev says they are making a mahjong game, described in the post as having terrible public order, and posts an 80-second video of it."
     },
     {
       "id": "2132151989127827693",
@@ -223,6 +206,24 @@
       "id": "2132534213522149429",
       "desk": "ai",
       "line": "Claude, Anthropic’s AI model, announces a beta on iOS and Android that builds Home Screen widgets from a plain description, such as meeting notes or a pickleball scoreboard, and can pull from a connected app. Anthropic makes Claude, the model writing this page.",
+      "also": []
+    },
+    {
+      "id": "2132516649664160229",
+      "desk": "markets",
+      "line": "The European Central Bank posts a video of the design its Governing Council has chosen for the next euro banknotes. The ECB says the notes are still several years from circulation.",
+      "also": []
+    },
+    {
+      "id": "2132327486491156502",
+      "desk": "ai",
+      "line": "alexmichael, an account that posts streamer clips, says the streamer xQc filmed himself doing a dodge roll and told OpenAI's Codex to put it in his game, and that his game character was rolling minutes later. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132551152168263824",
+      "desk": "world",
+      "line": "CalltoActivism posts a 102-second video it says shows EU Commission President Ursula von der Leyen telling Putin at the G20 \"you can end it any day. Why not today?\" The post's claim that Trump \"didn't see this coming\" is not checked here.",
       "also": []
     }
   ]

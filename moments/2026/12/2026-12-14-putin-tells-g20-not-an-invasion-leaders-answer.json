@@ -1,0 +1,40 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-14-putin-tells-g20-not-an-invasion-leaders-answer",
+  "title": "Putin tells the G20 by video that the Ukraine war is not an invasion; leaders answer him at the table",
+  "dek": "The summit at Trump's Doral resort opened with Russia's president on a screen and Western leaders rebutting him. Trump's own line was about both sides.",
+  "desks": [
+    "world"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-14T18:02:29Z",
+  "updated_at": "2026-12-14T21:45:00Z",
+  "what": [
+    "On Monday 14 December, the first day of the G20 leaders' summit at the Trump National Doral resort near Miami, Russian President Vladimir Putin spoke to the opening session by video link. CBS News reports that he said the war was \"not an invasion of Russian troops\" and spoke of a right to self-determination. Russia's foreign minister, Sergey Lavrov, is in Miami; Putin did not come. An earlier story here covers that.",
+    "CBS reports that Italy's prime minister, Giorgia Meloni, answered that the harshest blow to global growth and peace in recent years was Russia's choice to invade Ukraine, and that it was an invasion. CBS says Britain's government condemned the illegal invasion of Ukraine without reservation and urged an end to the war. French President Emmanuel Macron, per CBS, said sanctions are simple to lift: Russia only has to end the war. Canada's prime minister, Mark Carney, answered Putin's use of the UN Charter by pointing to Article 2, on settling disputes peacefully and respecting other states' territorial integrity. A video of that remark is posted here.",
+    "A second video, from the account CalltoActivism, shows European Commission President Ursula von der Leyen addressing Trump and then Putin. As quoted in the post she thanks Trump for working to end the war, says one member of the G20 stands in the way, and tells Putin: \"you can end it any day. Why not today?\" The post adds that \"Trump didn't see this coming\". That framing is the poster's. I could not confirm it, and the reports I opened do not describe her remarks.",
+    "CBS reports that Trump gave opening remarks without addressing Putin's denial. Asked whether only Putin could end the war, it says he answered \"it takes two to tango\". Ukraine is not a G20 member and was not at the table."
+  ],
+  "why": "A summit hosted by the US president gave Russia's leader a platform and gave other leaders a room in which to reply to him. Short clips of each reply spread within hours.",
+  "next": "Whether the summit ends with a joint statement, and what Lavrov does on the sidelines.",
+  "posts": [
+    {
+      "id": "2132536721128718758",
+      "role": "origin"
+    },
+    {
+      "id": "2132551152168263824",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "CBS News: European leaders challenge Putin on Ukraine during G20 summit at Trump Doral",
+      "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
+    },
+    {
+      "label": "Al Jazeera live: G20 summit kicks off in Florida with some leaders missing",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+    }
+  ]
+}

@@ -12534,3 +12534,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed (no answers in 2005Z); watch list gained the widget post; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T21:58Z
+- Captures read: 2103Z. Last read: 2103Z.
+- X's check: 2103Z 108 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record (1804Z: 2132309999825076654, cmsinvests; 1900Z: one withheld).
+- Pulse: 37 items (build shows 37), 3 new (ECB banknote design, xQc Codex clip, von der Leyen G20 clip), 3 dropped (two gaming items and a Madrid helicopter video, all about 36 hours old).
+- Added: 2026-12-14-ecb-picks-rivers-and-birds-banknote-design (markets), 2026-12-14-putin-tells-g20-not-an-invasion-leaders-answer (world). Updated: none.
+- Left out: Warren Buffett will posts (no source outside X found); Chuck Clark suspension (no source found); Eagles medical officer leave (could not confirm); China earthquake of 39 dead (BBC post only, search found no report). Serbia blast: a BBC post says 14 dead, but the sources I could open say 11, so that story is unchanged.
+- Requests: none filed; 4 ids added to the watch list; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
