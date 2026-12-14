@@ -12444,3 +12444,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 2 dropped ids removed from the watch list (one kept, a live story cites it), 1 added; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T12:45Z
+- Captures read: 1207Z. Last read: 1207Z.
+- X's check: 1207Z 65 confirmed, 0 missing, 1 mismatched (id not on the pulse), 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 35 items (build shows 34: PopBase's second post, on tech, is held off the front page and stands on the tech desk page), 7 new (HormuzLetter and PopBase on the Microsoft and Meta outages, tech; BBC World on the Serbia explosion, disaster; Pop Crave on Cards Against Humanity, business; stolphie, ai; AprilSpark1890 on the Army-Navy parachute jump and OSINTtechnical on the Voronezh plant strike, defense), 5 dropped (DOW Response and RabbiJeffx posts past 36 hours; markgurman, WatcherGuru and NBA no longer among the largest, desks full). Quiet: medicine, life, markets, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: Howe police resignation, Boston subway, Falz and Clavicular posts (private persons or unconfirmed); Musk "Well said!" and "We are in the Singularity" (point unclear from words; Musk already holds a place); Daniel Radcliffe quote post (not checked, looks doubtful); dummerspast39 Alzheimer's image post (many unchecked claims about labs, an aggregator); HatsOffff and 60 Minutes Ecuador posts (show or name private people); Moscow airports and Canada protest posts (unchecked or group generalisation). For the next story pass: Microsoft and Meta outages (cause, length), Serbia explosion, Gansu earthquake toll, Milwaukee Police statement, Putin Sarmat claim.
+- Requests: none filed; 5 dropped ids removed from the watch list, 7 added; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

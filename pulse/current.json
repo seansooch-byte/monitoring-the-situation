@@ -1,18 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T11:30:00Z",
-  "capture": "2026-12-14T1107Z",
+  "updated_at": "2026-12-14T12:40:00Z",
+  "capture": "2026-12-14T1207Z",
   "items": [
-    {
-      "id": "2131906447097360878",
-      "desk": "defense",
-      "line": "DOWResponse, an account of the Department of War, posts what it says is the Defense Secretary speaking to the Army locker room after Army beat Navy 27-24 on 12 December, telling the players he sees warriors and victors."
-    },
-    {
-      "id": "2131934420403892692",
-      "desk": "tech",
-      "line": "WatcherGuru, a news account, says the US Social Security Administration has cut off data access for state unemployment systems after cyberattacks, disrupting benefits. Not checked here."
-    },
     {
       "id": "2131969039517819266",
       "desk": "sports",
@@ -23,12 +13,6 @@
       "id": "2131963034440532074",
       "desk": "politics",
       "line": "The New York Times posts a breaking-news line saying Republicans in Louisiana won the last two House seats, avoiding what it calls would have been the biggest upsets of the midterms. The post gives no further detail. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131899860064281072",
-      "desk": "world",
-      "line": "RabbiJeffx says Itamar Ben-Gvir has openly called for civil war and the complete paralysis of the country as demonstrators move toward the Prime Minister’s residence in Israel. The post carries a photo and no quote from Ben-Gvir. Not checked here.",
       "also": []
     },
     {
@@ -59,12 +43,6 @@
       "id": "2132055084939038874",
       "desk": "disaster",
       "line": "francisorcio posts a 19-second video and says a private helicopter crashed at Madrigal Business Park in Ayala Alabang, Muntinlupa City, on Sunday afternoon, 13 December, citing initial information from the NCR Police Office. The post says nothing on injuries. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132129305660416451",
-      "desk": "tech",
-      "line": "Bloomberg’s Mark Gurman says in his Power On newsletter that Apple plans its biggest product year yet for 2027, the iPhone’s 20th birthday, including more new iPhones, a redesigned iPhone 20 Pro and its first smart glasses. It is his preview, not an Apple announcement.",
       "also": []
     },
     {
@@ -191,9 +169,46 @@
       "line": "Elon Musk posts a short video and says it is simulations all the way down until you reach \"the 1 bit universe\". The post quotes another post."
     },
     {
-      "id": "2132336229949784167",
-      "desk": "sports",
-      "line": "The NBA says Michael Porter Jr. scored 28 points with 7 rebounds and three three-pointers in his debut for the New Orleans Pelicans, the most points in a Pelicans debut. It says the old mark was DeMarcus Cousins’ 27 on 23 February 2017. Not checked here."
+      "id": "2132355949805322375",
+      "desk": "tech",
+      "line": "The Hormuz Letter, a news account, says Microsoft has been hit by a major outage across nearly all regions, citing a Microsoft statement. It says hundreds of databases, virtual machines and cloud services are affected and more than 250 flights in Asia were cancelled. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132340276173897793",
+      "desk": "tech",
+      "line": "PopBase, a pop culture account, says Instagram, Facebook and WhatsApp are having widespread outages for users worldwide. The post carries two screenshots. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132207994490237162",
+      "desk": "disaster",
+      "line": "BBC News (World) reports that the death toll from the explosion in Serbia has risen to 14 and that thousands of people are still displaced. The post gives no further detail.",
+      "also": []
+    },
+    {
+      "id": "2132156875299029283",
+      "desk": "business",
+      "line": "Pop Crave, a pop culture account, says Cards Against Humanity is launching an expansion pack called ‘F*** ICE’ and that all profits go to the Immigrant Defenders Law Center, a nonprofit offering free legal services to immigrants facing deportation. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132156623087091772",
+      "desk": "ai",
+      "line": "The account stolphie asks why there is no “satanic fearmongering” about AI like there was about 5G towers. It is a question, not a report.",
+      "also": []
+    },
+    {
+      "id": "2132166819775467852",
+      "desk": "defense",
+      "line": "AprilSpark1890 posts a video of the U.S. Army Parachute Team jumping into MetLife Stadium for the 2026 Army-Navy game, and says Army won 27-24. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132207741997351369",
+      "desk": "defense",
+      "line": "OSINTtechnical, an open-source intelligence account, says Ukrainian attack drones hit the Voronezhsintezkauchuk petrochemical plant in Russia on the night of 13 December and set it ablaze, and that locals reported explosions. The post carries a 6-second video. Not checked here.",
+      "also": []
     }
   ]
 }
