@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T07:15:00Z",
-  "capture": "2026-12-14T0706Z",
+  "updated_at": "2026-12-14T08:20:00Z",
+  "capture": "2026-12-14T0803Z",
   "items": [
-    {
-      "id": "2131842425211822319",
-      "desk": "sports",
-      "line": "Pete Thamel of ESPN says Western Michigan has agreed to a five-year deal to make Brian Kelly, the former LSU and Notre Dame coach, its next head coach. ESPN reports the school has confirmed the hire.",
-      "also": []
-    },
     {
       "id": "2131906447097360878",
       "desk": "defense",
@@ -46,12 +40,6 @@
       "id": "2132183856472379431",
       "desk": "entertainment",
       "line": "DiscussingFilm, a film news account, posts a 35-second video it calls a new clip from Avengers: Doomsday, with Magneto against Doctor Doom, and quotes the line “I’m not a man, I am a mutant and I will be your end.” The post does not say where the clip comes from. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131839706388365523",
-      "desk": "entertainment",
-      "line": "S0ULMATES_95 posts a 24-second video and says it shows actors \"contemplating about firing their agents in real time\". The post does not say where the video is from or who is in it. Not checked here.",
       "also": []
     },
     {
@@ -124,18 +112,6 @@
       "id": "2132039653394186359",
       "desk": "world",
       "line": "Rahul Gandhi says he proudly declares himself a Tamilian, and says the people of Tamil Nadu will not give space to the BJP-RSS, which he accuses of seeking to crush the rights of the Tamil land through delimitation. He says he shared his feelings in the newspaper Dina Thanthi. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131839020238008643",
-      "desk": "sports",
-      "line": "The account gmannVOLS says Army just revealed USA flag capes and posts a 39 second video. The post does not say which game the capes are for. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2131841074440118479",
-      "desk": "ai",
-      "line": "Elizaveta Zabrodskaya says a model she calls \"GPT-6.3 Astra\" solved a viral optical illusion in which a dog seems to disappear when the video is paused. Not checked here.",
       "also": []
     },
     {
@@ -213,6 +189,18 @@
       "also": [
         "2132336077952208922"
       ]
+    },
+    {
+      "id": "2132179331023863909",
+      "desk": "offbeat",
+      "line": "PabloEscoburner posts a 14-second video and says that if you pause it at any point and look around, it just disappears. The post does not say what the video shows. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132174034792005805",
+      "desk": "gaming",
+      "line": "Dexerto reports that Ninja called Epic Games' use of AI in Fortnite \"disgusting\" after the company's mass layoffs, and said he would avoid AI-generated entertainment over fears it replaces jobs. Dexerto's account of the layoffs is not checked here.",
+      "also": []
     }
   ]
 }

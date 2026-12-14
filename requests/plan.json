@@ -1,18 +1,18 @@
 {
  "schema": "mts.plan/1",
- "written_at": "2026-12-14T07:12:41.238Z",
- "for_run": "2026-12-14T08Z",
+ "written_at": "2026-12-14T08:09:47.824Z",
+ "for_run": "2026-12-14T09Z",
  "band": "overnight",
  "mode": "normal",
  "day": {
   "date": "2026-12-14",
-  "reads_left_before": 741,
-  "hours_left": 16,
+  "reads_left_before": 722,
+  "hours_left": 15,
   "short": false,
   "rule": "the overnight band's cap"
  },
  "allowance": 20,
- "total_reads": 19,
+ "total_reads": 20,
  "over_budget": false,
  "items": [
   {
@@ -473,7 +473,6 @@
     "2131743036132483194",
     "2131331933586227482",
     "2131456985216569618",
-    "2131842425211822319",
     "2131801815159070839",
     "2131569516744454330",
     "2131794819584491979",
@@ -509,7 +508,6 @@
     "2131578026181767654",
     "2131781128801366017",
     "2131796277687894363",
-    "2131839706388365523",
     "2131809728959561908",
     "2131977420286881858",
     "2131782694669578615",
@@ -527,9 +525,7 @@
     "2132028015039127644",
     "2132128423992569919",
     "2132039653394186359",
-    "2131839020238008643",
     "2131815242493727067",
-    "2131841074440118479",
     "2131876628133261801",
     "2132130856328393165",
     "2132042785129906362",
@@ -553,90 +549,100 @@
     "2132196745656356975",
     "2132091765842972908",
     "2132336557441098215",
-    "2132336077952208922"
+    "2132336077952208922",
+    "2132179331023863909",
+    "2132174034792005805"
    ],
-   "why": "all 534 from watch.json, then posts under 6 h old, then posts gaining 2 percent, then the rest of the last 24 h (a fourth hour); 15 flat posts outside watch.json wait for their sixth run"
+   "why": "all 532 from watch.json, then posts under 6 h old, then posts gaining 2 percent; 0 flat posts outside watch.json wait for their sixth run"
   },
   {
    "n": 2,
    "sweep": "desk.politics",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-14T07:06:00Z"
+   "why": "due: every 1 h, last 2026-12-14T08:03:00Z"
   },
   {
    "n": 3,
    "sweep": "desk.entertainment",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-14T07:06:00Z"
+   "why": "due: every 1 h, last 2026-12-14T08:03:00Z"
   },
   {
    "n": 4,
    "sweep": "desk.sports",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-14T07:06:00Z"
+   "why": "due: every 1 h, last 2026-12-14T08:03:00Z"
   },
   {
    "n": 5,
    "sweep": "desk.internet",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-14T07:06:00Z"
+   "why": "due: every 1 h, last 2026-12-14T08:03:00Z"
   },
   {
    "n": 6,
-   "sweep": "volume.music",
+   "sweep": "volume.politics",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 7,
-   "sweep": "volume.gaming",
+   "sweep": "volume.defense",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 8,
-   "sweep": "volume.ideas",
+   "sweep": "volume.justice",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 9,
-   "sweep": "volume.sports",
+   "sweep": "volume.internet",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 10,
+   "sweep": "volume.life",
+   "reads": 1,
+   "why": "counts 4 h old"
+  },
+  {
+   "n": 11,
    "sweep": "trends.us",
    "reads": 1
   },
   {
-   "n": 11,
+   "n": 12,
    "sweep": "trends.ww",
    "reads": 1
   },
   {
-   "n": 12,
-   "sweep": "sensors.news",
-   "reads": 1
-  },
-  {
    "n": 13,
-   "sweep": "sensors.money",
+   "sweep": "sensors.culture",
    "reads": 1
   },
   {
    "n": 14,
-   "sweep": "sensors.science",
+   "sweep": "sensors.sports",
+   "reads": 1
+  },
+  {
+   "n": 15,
+   "sweep": "sensors.online",
    "reads": 1
   }
  ],
  "cut": [
   "screen",
+  "desk.life",
+  "desk.ideas",
   "desk.science",
   "desk.business",
   "desk.disaster",
@@ -656,22 +662,19 @@
  ],
  "left_out": {
   "rereads": {
-   "slowed": 15,
-   "over_cap": 1655,
-   "unavailable": 9
+   "slowed": 0,
+   "over_cap": 1127,
+   "unavailable": 7
   },
-  "desks_not_due": [
-   "ideas",
-   "life"
-  ],
+  "desks_not_due": [],
   "requests_waiting": 0,
   "requests_stale": 3
  },
  "inputs": {
   "captures": 72,
-  "first": "2026-12-11T0805Z",
-  "last": "2026-12-14T0706Z",
-  "watch_ids": 534,
+  "first": "2026-12-11T0902Z",
+  "last": "2026-12-14T0803Z",
+  "watch_ids": 532,
   "open_requests": 4
  }
 }

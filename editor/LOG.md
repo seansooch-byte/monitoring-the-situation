@@ -12404,3 +12404,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the two dropped items and their attached posts removed from the watch list; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T08:20Z
+- Captures read: 0803Z. Last read: 0803Z.
+- X's check: 0803Z 35 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 33 items (build shows 33), 2 new (PabloEscoburner disappearing-video clip, offbeat; Dexerto on Ninja and Epic's AI, gaming), 4 dropped (Thamel, S0ULMATES_95, gmannVOLS, Elizaveta_ai, all past 36 hours). Quiet: medicine, ideas, justice, life. The 0803Z capture held nothing new among the largest posts.
+- Added: none. Updated: none (pulse pass). verify-posts --moments not run this pass; build and tests pass.
+- Left out: Musk "Singularity" and "Magnificent Magnitude" posts (xAI account, nothing to describe); Amodei gene-editing and no-dangerous-models posts (Anthropic claims, not checked); Howe police, Boston subway, Clavicular, Jake Lang, Falz and Chantal Danielle death posts (private persons or unconfirmed); BRICSinfo China execution post (aggregator, not checked); LeBron hole-in-one and other sports posts (sports already has three accounts); thedankoe post (a bare link, no way to say what it is). For the next story pass: Meta outage cause and length, Trump and Xi remarks on a killing, Putin Sarmat claim.
+- Requests: none filed; the four dropped items removed from the watch list, the two new ones added; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
