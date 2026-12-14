@@ -12554,3 +12554,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed (no answers in 2202Z); 2 ids added to the watch list; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T23:21Z
+- Captures read: 2303Z. Last read: 2303Z.
+- X's check: 2303Z 93 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record (1804Z: 2132309999825076654, cmsinvests; 2202Z: 2132294507005984873, thegameawards; withheld 1900Z and 2202Z, 2132593706813280548 visegrad24).
+- Pulse: 39 items, 0 new, 0 dropped. Nothing in 2303Z is as large as the smallest item kept. Oldest item about 35 hours, due to drop next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: Jacky Liang court video (private person); Doechii and Gotye lawsuit report (claim about named people, no outside source found); Islamic compound post (point is a pile-on); Sheinbaum at Doral and Sauce Gardner (world and sports already at three).
+- Requests: none filed; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: the board is full for the day (writes return 2026-12-15T00:00Z). The starting message had no instructions beyond the contract.
