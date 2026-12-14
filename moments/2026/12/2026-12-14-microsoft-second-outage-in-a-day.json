@@ -1,0 +1,44 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-14-microsoft-second-outage-in-a-day",
+  "title": "Microsoft has a second outage in under 24 hours, after an Azure storage failure on Sunday",
+  "dek": "Posts describe a worldwide failure. Microsoft's own notes, as reported, name storage faults on Sunday and a West Europe network fault on Monday.",
+  "desks": [
+    "tech"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-14T06:04:10Z",
+  "updated_at": "2026-12-14T16:45:00Z",
+  "what": [
+    "The first failure began on Sunday 13 December, before the posts below. Reporting says Azure Storage began failing in several regions at about 12:20 p.m. Eastern, hitting Outlook, OneDrive, SharePoint Online and other services in the US, Europe and Britain. One report says Microsoft marked it mitigated at about 11:30 p.m. Eastern, and quotes Microsoft saying it found signs of memory corruption in a storage host agent. That report says no cyber attack caused it. TRT World reports that the Indian airline IndiGo cancelled 287 flights because of the Azure outage.",
+    "At 6:04 a.m. UTC on Monday the account HormuzLetter posted that Microsoft was hit across nearly all regions worldwide, and that more than 250 flights in Asia were cancelled, citing a Microsoft statement. I could not open that statement. The account's wording is wider than the reports I found, which describe multiple regions, not all of them.",
+    "On Monday 14 December, just after 10 a.m. Eastern, Microsoft posted on its 365 status account that it was investigating a network-level fault stopping some users reaching Microsoft 365 services. It named West Europe as the region, and Teams, SharePoint Online, OneDrive for Business and the admin center as affected. The Polymarket account posted about it at 15:45 UTC. Microsoft said it was reviewing diagnostics and failover options and had not named a cause when the reports I read were written.",
+    "A separate outage hit Instagram, Facebook and WhatsApp late Sunday into Monday, according to one report, and PopBase posted about it at 05:01 UTC. I have not found a stated cause or any link to Microsoft's faults."
+  ],
+  "why": "Offices, airlines and apps depend on a few cloud providers, so a fault at one is felt at once by many people. Two faults in a day make that visible.",
+  "next": "Microsoft's final incident report for the Monday network fault, and whether it names a cause.",
+  "posts": [
+    {
+      "id": "2132355949805322375",
+      "role": "origin"
+    },
+    {
+      "id": "2132502318499385854",
+      "role": "voice"
+    },
+    {
+      "id": "2132340276173897793",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Conservative Daily News: Outlook, OneDrive or SharePoint still not working? Microsoft says its outage is fixed",
+      "url": "https://conservativedailynews.com/2026/12/outlook-onedrive-or-sharepoint-still-not-working-microsoft-says-its-outage-is-fixed/"
+    },
+    {
+      "label": "TRT World: Microsoft hit by another outage within 24 hours",
+      "url": "https://www.trtworld.com/article/2ca774d1dffe"
+    }
+  ]
+}

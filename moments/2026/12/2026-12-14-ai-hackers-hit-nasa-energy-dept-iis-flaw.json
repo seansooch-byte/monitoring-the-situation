@@ -1,0 +1,44 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-14-ai-hackers-hit-nasa-energy-dept-iis-flaw",
+  "title": "Reuters: hackers using AI tools broke into NASA, the Energy Department and about 80 other US agencies",
+  "dek": "The attacks used a Microsoft web server flaw that was patched on 8 December. A security firm says it counted 81 government servers.",
+  "desks": [
+    "tech"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-14T14:07:25Z",
+  "updated_at": "2026-12-14T16:45:00Z",
+  "what": [
+    "On Monday 14 December Reuters reported that hackers using AI tools had hit NASA, the Energy Department, the Patent Office and nearly 80 other federal, state and local government bodies. It says they exploited a flaw in Microsoft's Internet Information Services web server software that had been disclosed recently. Other named victims include the National Park Service, Oak Ridge National Laboratory and the Nevada National Security Site.",
+    "Reuters says the data it reviewed came from exposed hacker logs tracked by the security firms SocRadar, Hudson Rock and Infrawatch, and that two hackers were involved. For NASA, it says the data indicated stolen credentials and mailbox files. The Patent Office told Reuters it found the intrusion on Thursday and that the impact was very limited. The Energy Department said it was assessing the flaw. NASA did not comment on the specific reports. SocRadar's chief executive told Reuters that AI lets attackers work up to 100 times faster.",
+    "Infrawatch published its own report on Friday 11 December. It says a Chinese-speaking attacker most likely used an AI hacking framework called ARTEX, and that the flaw, tracked as CVE-2026-142748, was patched by Microsoft on 8 December. It counts 81 compromised government servers, 31 of them with full system control, with the first exploit attempt about 23 hours after the patch. The Infrawatch report does not name NASA, the Energy Department or the Patent Office. It says its attribution rests on exposed logs and is not proof of who the attacker is.",
+    "Posts on X say about 80 agencies. The Infrawatch count is 81 servers, and a server is not the same as an agency. I could not find a response from Microsoft, CISA or the FBI."
+  ],
+  "why": "Government systems of this kind are expected to be hard targets, and the reports say the break-ins came within a day of a patch. That speed, and the role of AI tools in it, is what people are passing around.",
+  "next": "Whether Microsoft, CISA or the agencies give their own account of how many systems were affected.",
+  "posts": [
+    {
+      "id": "2132477565201969521",
+      "role": "origin"
+    },
+    {
+      "id": "2132493888611144142",
+      "role": "voice"
+    },
+    {
+      "id": "2132502528684073383",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters via Yahoo: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "url": "https://www.yahoo.com/news/us/articles/exclusive-us-space-energy-patent-110625895.html"
+    },
+    {
+      "label": "Infrawatch: ARTEX NemesIIS campaign compromised 81 U.S. government servers",
+      "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    }
+  ]
+}

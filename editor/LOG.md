@@ -12484,3 +12484,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed (no answers in 1506Z); NYT post kept on the watch list (a live story cites it); 2 ids added, 1 dropped; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-14T17:00Z
+- Captures read: 1600Z. Last read: 1600Z.
+- X's check: 1600Z 59 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record.
+- Pulse: 35 items (build shows 36 on the page), 1 new (Massie on the second Epstein Files Transparency Act, politics), 2 dropped (PopBase Taylor Swift birthday and UFC Pereira knockout, both at about 36 hours). Quiet: medicine, life.
+- Added: 2026-12-14-vasseur-resigns-ferrari-team-principal (sports), 2026-12-14-ai-hackers-hit-nasa-energy-dept-iis-flaw (tech), 2026-12-14-microsoft-second-outage-in-a-day (tech). Updated: none.
+- Left out: Met anti-corruption arrest as a story (search found arrests dated 24 November, which does not match a post written 14 December; unresolved, the pulse line stays "not checked"); Clavicular, Boston subway, Falz, Slaybaddir, Kardashian (private persons, a minor, or unconfirmed); SpaceX shares in Trump Accounts (one post, no source found this pass); G20 at Doral (live Lavrov story covers it, no new research); Nissan Skyline (not researched).
+- Requests: added r-2026-12-14-01 (official responses on the IIS hack and the Microsoft fault). Watch list gained 8 ids; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
