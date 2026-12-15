@@ -12614,3 +12614,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 1 id added to the watch list (SpaceX post); plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T05:40Z
+- Captures read: 0501Z. Last read: 0501Z.
+- X's check: 0501Z 90 confirmed, 0 missing, 2 mismatched (2132686709574058453, 2132686983772393475, both @NFL), 0 withheld. Earlier ids stand as the grabber's record.
+- Pulse: 32 items (build shows 31: a second WatcherGuru item is held off the front page), 0 new, 2 dropped (Cards Against Humanity and The Appliance Guy posts, both past 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: two non-English video posts of 13 to 17 million views (ManSymply, wjdiaa; the point cannot be worked out from the words); divikkk1 country vote site (a promotion); KillaKreww Clavicular clip (a debater who may be a private person); PatMcAfeeShow and AdamSchefter pre-game posts (sports already at three accounts); DiscussingFilm Gollum trailer repost (copy of the Warner Bros. post already shown); NYCMayor paywall post and Jacky Liang court posts (as before). For the next story pass: Buffett will, Avengers: Doomsday premiere.
+- Requests: none filed; watch list already covers every pulse id, plan unchanged.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
