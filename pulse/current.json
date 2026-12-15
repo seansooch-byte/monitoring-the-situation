@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T05:36:00Z",
-  "capture": "2026-12-15T0501Z",
+  "updated_at": "2026-12-15T06:25:00Z",
+  "capture": "2026-12-15T0609Z",
   "items": [
     {
       "id": "2132183856472379431",
@@ -22,18 +22,6 @@
       "also": [
         "2132290679510290895"
       ]
-    },
-    {
-      "id": "2132179331023863909",
-      "desk": "offbeat",
-      "line": "PabloEscoburner posts a 14-second video and says that if you pause it at any point and look around, it just disappears. The post does not say what the video shows. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132174034792005805",
-      "desk": "gaming",
-      "line": "Dexerto reports that Ninja called Epic Games' use of AI in Fortnite \"disgusting\" after the company's mass layoffs, and said he would avoid AI-generated entertainment over fears it replaces jobs. Dexerto's account of the layoffs is not checked here.",
-      "also": []
     },
     {
       "id": "2132241771543581104",
@@ -61,12 +49,6 @@
       "id": "2132207994490237162",
       "desk": "disaster",
       "line": "BBC News (World) reports that the death toll from the explosion in Serbia has risen to 14 and that thousands of people are still displaced. The post gives no further detail.",
-      "also": []
-    },
-    {
-      "id": "2132166819775467852",
-      "desk": "defense",
-      "line": "AprilSpark1890 posts a video of the U.S. Army Parachute Team jumping into MetLife Stadium for the 2026 Army-Navy game, and says Army won 27-24. Not checked here.",
       "also": []
     },
     {
@@ -195,6 +177,18 @@
       "id": "2132551060375933140",
       "desk": "science",
       "line": "SpaceX says it is one month since the first Starship catch and that Flight 16 is targeting launch as early as Sunday, December 20, pending regulatory approval. The post carries an 80-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132593996010500488",
+      "desk": "gaming",
+      "line": "VideoArtGame, a game-clip account, posts a video and asks people to stop throwing characters off the tops of buildings in GTA VI. The post does not say whether the footage is from the released game or a trailer. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132450502872859073",
+      "desk": "ideas",
+      "line": "IterIntellectus says that after a week in Dubai he found a city with safety, beauty and technological progress, contrasts it with big cities he grew up near, and suggests rethinking democracy. This is his opinion and his account of one trip.",
       "also": []
     }
   ]

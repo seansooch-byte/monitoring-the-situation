@@ -12624,3 +12624,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already covers every pulse id, plan unchanged.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T06:30Z
+- Captures read: 0609Z. Last read: 0609Z.
+- X's check: 0609Z 25 confirmed, 0 missing, 0 mismatched, 0 withheld. verify --moments warned on four old story posts (3 withheld, 1 missing at X), as before.
+- Pulse: 31 items (build shows 30: a second WatcherGuru item is held off the front page), 2 new (VideoArtGame GTA VI clip, gaming; IterIntellectus Dubai post, ideas), 3 dropped (Dexerto/Ninja, AprilSpark1890 Army parachute team and PabloEscoburner video, all at or near 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: PatMcAfeeShow and AdamSchefter pre-game posts (sports already at three accounts); ManSymply, wjdiaa, divikkk1, NYCMayor and Jacky Liang court posts (as before); Mericamemed smoke detector clip and mspbra Portuguese flight clip (point, or who is in the video, cannot be told from the words); Doechii and Gotye post (claim unchecked); GowanIsland vaccine post (a health claim from one player). For the next story pass: Buffett will, Avengers: Doomsday premiere.
+- Requests: none filed; 2 ids added to the watch list; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
