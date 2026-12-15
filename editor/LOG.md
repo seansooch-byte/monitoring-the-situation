@@ -12674,3 +12674,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 6 ids added to the watch list; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T11:40Z
+- Captures read: 1101Z. Last read: 1101Z.
+- X's check: 1101Z 25 confirmed, 0 missing, 1 mismatched, 0 withheld. Earlier mismatches stand as the grabber's record. verify --moments not run (it timed out in earlier passes); the build warned on the same three old story posts (2 withheld, 1 missing at X).
+- Pulse: 31 items (build shows 29: a second elonmusk and a second WatcherGuru item are held off the front page), 0 new, 0 dropped (the oldest, kantei, is at 34 hours and goes next pass). The 1101Z capture holds nothing near the pulse's size.
+- Added: 2026-12-14-buffett-will-released-employees-charity (business). Updated: none. The live developing stories (Iran tankers, Cuba, Lavrov and Putin at the G20, Microsoft outage, AI hackers) were not re-checked against their sources this pass; I only ran a broad G20 search, which returned nothing newer than they hold.
+- Left out: Avengers: Doomsday premiere (nothing confirmed outside X yet); JFK aircraft incident (single unconfirmed post); Iran order on U.S. warships (aggregator claim); Carolus_XII_Rex "trash streamers" video (point unclear); Grok Bot app-building post (would need the xAI note, not near the pulse's top). Patrick Stewart tribute still needs a source outside X.
+- Requests: none filed; watch list already covers the pulse and the Buffett post; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.

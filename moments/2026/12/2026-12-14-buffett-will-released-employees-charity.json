@@ -1,0 +1,36 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-14-buffett-will-released-employees-charity",
+  "title": "Warren Buffett's will is made public: $100 million to his wife, $100,000 or more to HQ staff",
+  "dek": "The will of one of the world's best-known investors shows who gets what. The bulk of his Berkshire Hathaway stock still goes to charity.",
+  "desks": [
+    "business"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-14T19:58:01Z",
+  "updated_at": "2026-12-15T11:30:00Z",
+  "what": [
+    "On Monday 14 December news reports said the will of Warren Buffett had been filed in court in Omaha, Nebraska and made public. The account unusual_whales posted a summary that evening and credited the Associated Press.",
+    "CBS News and ABC News, both carrying the AP report, give these figures. Buffett's wife receives $100 million and the family home. His three children receive $20 million each. His longtime assistant receives $3 million and his longtime chief financial officer $2 million. Every employee at Berkshire Hathaway's Omaha headquarters with at least six months of service receives at least $100,000. The reports also describe a $20 million fund for 28 people to cover medical and emergency costs, and a $25 million gift to a foundation.",
+    "The reports say the will does not change Buffett's earlier plan. His three children are to give his Berkshire shares, worth nearly $160 billion by CBS's figure, to charity by the end of 2034. The children are named as executors.",
+    "I did not read the will itself. Everything here rests on the two news reports."
+  ],
+  "why": "Wills of very rich people are rarely public in full. This one answers a long-running question about how a fortune built on one company would be split, and the answer is small gifts to family and staff and the rest to charity.",
+  "next": "The charity deadline in the will is the end of 2034.",
+  "posts": [
+    {
+      "id": "2132565796782223475",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "CBS News (AP): Warren Buffett's will leaves $100,000 to every Berkshire HQ employee of at least 6 months",
+      "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/"
+    },
+    {
+      "label": "ABC News (AP): Warren Buffett's will sets aside money for all longtime employees",
+      "url": "https://abcnews.com/Business/wireStory/billionaire-warren-buffetts-sets-aside-money-longtime-employees-138909265"
+    }
+  ]
+}
