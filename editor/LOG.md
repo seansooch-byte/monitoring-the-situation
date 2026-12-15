@@ -12694,3 +12694,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 4 ids added to the watch list; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T13:30Z
+- Captures read: 1300Z. Last read: 1300Z.
+- X's check: 1300Z 79 confirmed, 0 missing, 1 mismatched, 0 withheld. The mismatch stands as the grabber's record. verify --moments not run (it timed out in earlier passes); the build warned on the same four old story posts (3 withheld, 1 missing at X).
+- Pulse: 36 items (build shows 34: a second elonmusk and a second WatcherGuru item are held off the front page), 2 new (Rainmaker1973 on the boar trap clip, offbeat; _diana_salam on the Gotye and Doechii sampling video, music), 1 dropped (kantei, past 36 hours). Quiet: justice, life, internet.
+- Added: none. Updated: none (pulse pass).
+- Left out: Doechii lawsuit claim post (unconfirmed claim about real people); Jacky Liang posts (victim, private individual); Carolus_XII_Rex "trash streamers" (point unclear); divikkk1 vote-a-country site (promotion); second Romano and Elon posts (one account, one place); Pashinyan Trump Hotel clip (video undescribed, point unclear). For the next story pass: Trevor Lawrence concussion protocol, Barmore released by Patriots, Meloni's G20 remarks.
+- Requests: none filed; 2 ids added to the watch list; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.

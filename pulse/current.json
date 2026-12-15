@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T12:20Z",
-  "capture": "2026-12-15T1204Z",
+  "updated_at": "2026-12-15T13:30Z",
+  "capture": "2026-12-15T1300Z",
   "items": [
     {
       "id": "2132318426886443493",
@@ -39,12 +39,6 @@
       "id": "2132321168288018672",
       "desk": "ai",
       "line": "WatcherGuru, a news account, says Dario Amodei, chief executive of Anthropic, warns that China could use AI to build a mass surveillance society and deploy millions of drones. The post does not say where or when. Anthropic makes Claude, the model writing this page. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132282432615538702",
-      "desk": "world",
-      "line": "The Japanese prime minister’s office account posts a 31-second video with a short caption in Japanese saying it has arrived in Miami in the United States. The post does not say who has arrived or why.",
       "also": []
     },
     {
@@ -217,6 +211,18 @@
       "id": "2132809193384214907",
       "desk": "sports",
       "line": "Fabrizio Romano, a football transfer reporter, quotes Atletico Madrid coach Diego Simeone on his renewal: the only thing people care about is that the team wins, plays well and has good footballers.",
+      "also": []
+    },
+    {
+      "id": "2132543649942790385",
+      "desk": "offbeat",
+      "line": "Massimo, an account that collects viral clips, says a man spent five days waiting for a herd of wild boars to get used to a trap, then shut the gate and caught dozens at once. The post gives no date or place for the video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132642217709969777",
+      "desk": "music",
+      "line": "A user says a video breaks down how Gotye sampled for \"Somebody That I Used to Know\" compared with how Doechii sampled for \"Anxiety\". The post gives no more detail about the video. Not checked here.",
       "also": []
     }
   ]
