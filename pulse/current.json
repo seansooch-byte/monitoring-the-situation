@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T14:30Z",
-  "capture": "2026-12-15T1407Z",
+  "updated_at": "2026-12-15T15:30Z",
+  "capture": "2026-12-15T1508Z",
   "items": [
     {
       "id": "2132318426886443493",
@@ -224,6 +224,11 @@
       "desk": "music",
       "line": "A user says a video breaks down how Gotye sampled for \"Somebody That I Used to Know\" compared with how Doechii sampled for \"Anxiety\". The post gives no more detail about the video. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2132662429020807378",
+      "desk": "politics",
+      "line": "TheBlaze, a news outlet, posts a 49-second video in which it says former President George W. Bush pays tribute to Nancy Pelosi, saying she was guided by her patriotism, her faith and her compassion for others. The post does not say where or when he spoke."
     }
   ]
 }

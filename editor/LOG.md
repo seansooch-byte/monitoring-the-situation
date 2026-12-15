@@ -12714,3 +12714,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already covers the pulse; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T15:30Z
+- Captures read: 1508Z. Last read: 1508Z.
+- X's check: 1508Z 100 confirmed, 0 missing, 0 mismatched, 0 withheld. verify --moments not run (it timed out in earlier passes); the build warned on the same four old story posts (3 withheld, 1 missing at X).
+- Pulse: 37 items (build shows 35: a second elonmusk and a second WatcherGuru item are held off the front page), 1 new (TheBlaze on George W. Bush's tribute to Nancy Pelosi, politics), 0 dropped (the BBC Breaking earthquake post reaches 36 hours at 15:35Z and goes next pass). Quiet: justice, life, internet.
+- Added: none. Updated: none (pulse pass).
+- Left out: Caleb Hammer coffee launch and the coffee joke replies (advertisement; internet stays quiet); Jacky Liang posts (victim, private individual); WORLDSTAR streamer clip (private individual); ManSymply and wjdiaa (non-English, point unclear); divikkk1 (promotion); Peyton Manning, Schefter, NYCMayor and Lakers-Charter posts (sports already at three accounts or point unclear).
+- Requests: none filed; 1 id added to the watch list; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
