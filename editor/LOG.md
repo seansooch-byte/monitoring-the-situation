@@ -12764,3 +12764,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list and plan not changed.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T21:58Z
+- Captures read: 2101Z. Last read: 2101Z.
+- X's check: 2101Z 110 confirmed, 0 missing, 0 mismatched, 0 withheld. The build warned on the same five old story posts (4 withheld, 1 missing at X).
+- Pulse: 46 items, 3 new (Variety on HBO's Harry Potter, entertainment; Call of Duty community manager on 2-boxing, gaming; PopBase on the Montana ruling, politics), 1 dropped (F1 post on Vasseur, 36 hours).
+- Added: 2026-12-15-montana-judge-strikes-down-bathroom-law-hb-121 (politics). Updated: none.
+- Left out: Michael Weiss on Darren Beattie (claims about a private person's family, unconfirmed outside X); Italian influencer robbery (crime victim, RT already holds a place); a Harry Potter story (could not open Variety's article); Trump G20 health posts (not researched). For the next story pass: Castellanos eligibility appeal (my search found nothing), Burnham and the BBC licence fee, the Pretti case charge claim.
+- Requests: added r-2026-12-15-01 (reactions to the Montana ruling); 3 ids added to the watch list; plan rebuilt for 22Z.
+- Shipped: yes, commit 9a85a4d4, live audit clean (log entry added after the push, in the next commit).
+- For the main editor: the starting message had no instructions beyond the contract. Search is weak on same-day events.
