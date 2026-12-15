@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T08:20:00Z",
-  "capture": "2026-12-15T0807Z",
+  "updated_at": "2026-12-15T09:20Z",
+  "capture": "2026-12-15T0904Z",
   "items": [
     {
       "id": "2132318426886443493",
@@ -180,6 +180,18 @@
       "also": [
         "2132738139722600643"
       ]
+    },
+    {
+      "id": "2132674575570006498",
+      "desk": "politics",
+      "line": "Acyn posts a remark by Navarro calling Trump Doral \"a tacky, musty mid-level convention hotel\" and saying it would not appear on any list of places to stay in South Florida. The post carries an image, which I could not see.",
+      "also": []
+    },
+    {
+      "id": "2132694609277186466",
+      "desk": "sports",
+      "line": "The NFL posts an 8-second video of Travis Hunter under a caption playing on \"Duval\". The post does not say what the clip shows.",
+      "also": []
     }
   ]
 }

@@ -12654,3 +12654,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 3 ids added to the watch list; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T09:22Z
+- Captures read: 0904Z. Last read: 0904Z.
+- X's check: 0904Z 18 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches stand as the grabber's record. The build warned on the same four old story posts (3 withheld, 1 missing at X).
+- Pulse: 31 items (build shows 30: a second WatcherGuru item is held off the front page), 2 new (Acyn on Navarro and Trump Doral, politics; NFL Travis Hunter clip, sports), 0 dropped (none past 36 hours yet).
+- Added: none. Updated: none (pulse pass).
+- Left out: MarioNawfal Iran warships post (aggregator relaying an unchecked claim); MarioNawfal JFK post (Osint613 already covers it); TouchlineX Gerrard quote (unchecked); IGN, Billboard and pig posts too small. Earlier leaves stand. For the next story pass: Buffett will, Avengers: Doomsday premiere, JFK aircraft incident, Iran order on U.S. warships.
+- Requests: none filed; 2 ids added to the watch list; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
