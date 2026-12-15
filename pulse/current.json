@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T11:35Z",
-  "capture": "2026-12-15T1101Z",
+  "updated_at": "2026-12-15T12:20Z",
+  "capture": "2026-12-15T1204Z",
   "items": [
     {
       "id": "2132318426886443493",
@@ -14,7 +14,8 @@
     {
       "id": "2132323382628884840",
       "desk": "ideas",
-      "line": "Elon Musk posts a short video and says it is simulations all the way down until you reach \"the 1 bit universe\". The post quotes another post."
+      "line": "Elon Musk posts a short video and says it is simulations all the way down until you reach \"the 1 bit universe\". The post quotes another post.",
+      "also": []
     },
     {
       "id": "2132355949805322375",
@@ -192,6 +193,30 @@
       "id": "2132650888749789609",
       "desk": "gaming",
       "line": "charlieINTEL says an Epic Games executive claims Grand Theft Auto VI could have been made with AI, and that none of its features would be out of reach of AI. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132725352401387785",
+      "desk": "world",
+      "line": "RT, a news account, posts a 20-second video and says a playful moment between Erdogan, Melania and Trump at the G20 has gone viral. The post gives no description of what the video shows. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132578319338012806",
+      "desk": "politics",
+      "line": "Eric Daugherty, a political commentator, says President Trump has signed a deal with Vietnam that eliminates tariffs on nearly all US exports and includes the purchase of more than 20 Boeing 777 planes. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132524512545534062",
+      "desk": "world",
+      "line": "Fox News says Israeli police hit Itamar Ben-Gvir with a water cannon as thousands protested in Tel Aviv on Sunday, and says this came days after Netanyahu lost power. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132809193384214907",
+      "desk": "sports",
+      "line": "Fabrizio Romano, a football transfer reporter, quotes Atletico Madrid coach Diego Simeone on his renewal: the only thing people care about is that the team wins, plays well and has good footballers.",
       "also": []
     }
   ]

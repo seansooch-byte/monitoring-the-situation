@@ -12684,3 +12684,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already covers the pulse and the Buffett post; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T12:20Z
+- Captures read: 1204Z. Last read: 1204Z.
+- X's check: 1204Z all already checked by the hourly script (the earlier 1101Z mismatch stands as the grabber's record). verify --moments not run (it timed out in earlier passes); the build warned on the same four old story posts (3 withheld, 1 missing at X).
+- Pulse: 35 items (build shows 33: a second elonmusk and a second WatcherGuru item are held off the front page), 4 new (RT on the G20 Erdogan, Melania and Trump clip, world; Daugherty on the Vietnam trade deal, politics; Fox News on the Ben-Gvir water cannon, world; Romano on Simeone's renewal, sports), 0 dropped (the oldest, kantei, is at 35 hours and goes next pass). Quiet: justice, music, life, offbeat, medicine, business.
+- Added: none. Updated: none (pulse pass).
+- Left out: WatcherGuru fabricated-data papers post (account already holds a place); CBS MBTA suspect post (accused private person); Rescueanimal2 dog post (family); Tesla FSD EU approval (small, tech full; needs a source outside X); three old merch-sale posts (ads). For the next story pass: Vietnam tariff deal, Tesla FSD approval in the EU, fabricated data in papers, Ben-Gvir protest.
+- Requests: none filed; 4 ids added to the watch list; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
