@@ -12734,3 +12734,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 9 ids added to the watch list; plan rebuilt.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T17:20Z
+- Captures read: 1705Z. Last read: 1705Z.
+- X's check: 1705Z 99 confirmed, 0 missing, 1 mismatched (2132782907072897213, nctwishofficial: hashtag text differs from X's; the grabber's record, not on the pulse), 0 withheld. verify --moments not run (it timed out in earlier passes); the build warned on the same four old story posts (3 withheld, 1 missing at X).
+- Pulse: 39 items (build shows 37 after the account-per-place rule), 0 new, 1 dropped (PopBase Instagram outage post, past 36 hours). Nothing new in 1705Z was near the pulse's size. Quiet: life, internet.
+- Added: none. Updated: none (pulse pass).
+- Left out: the same set as the 1530Z pass (Jacky Liang posts and WORLDSTAR clip, private individual; Caleb Hammer coffee, divikkk1, advertisement or promotion; ManSymply, wjdiaa, non-English and unclear); new this pass: nctwishofficial (mismatch), RT_com reflection clip and Nibiru1000 (private individual), TheCinesthetic scene post (point unclear).
+- Requests: none filed; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
