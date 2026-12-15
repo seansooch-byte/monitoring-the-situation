@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T17:20Z",
-  "capture": "2026-12-15T1705Z",
+  "updated_at": "2026-12-15T18:30:00Z",
+  "capture": "2026-12-15T1808Z",
   "items": [
-    {
-      "id": "2132355949805322375",
-      "desk": "tech",
-      "line": "The Hormuz Letter, a news account, says Microsoft has been hit by a major outage across nearly all regions, citing a Microsoft statement. It says hundreds of databases, virtual machines and cloud services are affected and more than 250 flights in Asia were cancelled. Not checked here.",
-      "also": []
-    },
     {
       "id": "2132407818875486294",
       "desk": "sports",
@@ -238,6 +232,32 @@
       "id": "2132832641619468433",
       "desk": "offbeat",
       "line": "Sciencegirl, an account that posts science and nature clips, shares a 2-minute video of a barge being unloaded and calls it a risky job. The post does not say where or when it was filmed.",
+      "also": []
+    },
+    {
+      "id": "2132542989494882397",
+      "desk": "world",
+      "line": "Boris Johnson, a former UK prime minister, says he is alarmed that Andy Burnham told G20 leaders on Sunday that \"Britain does not seek the strategic defeat of Russia\". Johnson calls it a U-turn on Ukraine and says Burnham needs to clear it up. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132784551839637855",
+      "desk": "tech",
+      "line": "Tesla Europe, Middle East & Africa, the carmaker's regional account, says EU countries have voted to approve Assisted Driving across the continent. Not checked here.",
+      "also": [
+        "2132871227039416589"
+      ]
+    },
+    {
+      "id": "2132850382762316052",
+      "desk": "entertainment",
+      "line": "Actor Ian McKellen jokes that he is reported not to have understood the Avengers film, says he is on stage in \"Lear\" at the Yard Theatre tonight, and so cannot attend the London cast screening.",
+      "also": []
+    },
+    {
+      "id": "2132635823585554634",
+      "desk": "justice",
+      "line": "Not Guilty TV, a news account, says the Spanish outlet El Grano TV reports that a surge of cocaine has pushed wholesale prices in Spain down by about two thirds. Not checked here.",
       "also": []
     }
   ]

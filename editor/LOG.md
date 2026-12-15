@@ -12744,3 +12744,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T18:30Z
+- Captures read: 1808Z. Last read: 1808Z.
+- X's check: 1808Z 134 confirmed, 0 missing, 0 mismatched, 0 withheld. verify --moments not run (it timed out in earlier passes); the build warned on the same four old story posts (3 withheld, 1 missing at X).
+- Pulse: 42 items, 4 new (Boris Johnson on Burnham's G20 remarks, world; Tesla Europe on the EU assisted driving vote, tech, with Musk's thanks attached; Ian McKellen on the Avengers screening, entertainment; Not Guilty TV on Spanish cocaine prices, justice), 1 dropped (Hormuz Letter Microsoft outage, past 36 hours). Quiet: life, internet.
+- Added: none. Updated: none (pulse pass).
+- Left out: TMZ Love Island argument, duninoru marriage post, Jaxson Dart's girlfriend, hijab bride clip, LBC grooming victim (private individuals); Lil Tjay post (private individual); Polymarket El Salvador (Polymarket already holds a place); Musk FSD thanks (Musk already holds a place; attached as context); Seagate SSD (tech at three accounts); FrenchRapUS (non-English, unclear), link-only Musk image.
+- Requests: none filed; 5 ids added to the watch list; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
