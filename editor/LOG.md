@@ -12704,3 +12704,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 2 ids added to the watch list; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T14:30Z
+- Captures read: 1407Z. Last read: 1407Z.
+- X's check: 1407Z already checked by the hourly script (all confirmed; the 1300Z mismatch stands as the grabber's record). verify --moments not run (it timed out in earlier passes); the build warned on the same four old story posts (3 withheld, 1 missing at X).
+- Pulse: 36 items (build shows 34: a second elonmusk and a second WatcherGuru item are held off the front page), 0 new, 0 dropped. The oldest item, the BBC Breaking earthquake post, reaches 36 hours at 15:35Z and goes next pass. The 1407Z capture holds nothing new near the pulse's size. Quiet: justice, life, internet.
+- Added: none. Updated: none (pulse pass).
+- Left out: Mericamemed smoke detector clip (video undescribed, point unclear); NYCMayor paywall post (point unclear); Schefter pre-game clip (sports already at three accounts); Grok Bot post (ai desk full, would need the xAI note); WORLDSTAR and Jacky Liang posts (private individual); divikkk1 (promotion); ManSymply and wjdiaa (non-English, point unclear).
+- Requests: none filed; watch list already covers the pulse; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
