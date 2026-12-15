@@ -1,22 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T15:30Z",
-  "capture": "2026-12-15T1508Z",
+  "updated_at": "2026-12-15T16:45Z",
+  "capture": "2026-12-15T1605Z",
   "items": [
-    {
-      "id": "2132318426886443493",
-      "desk": "disaster",
-      "line": "BBC Breaking News reports that a Chinese earthquake has killed at least 39 people and that rescuers are rushing aid to survivors in sub-zero weather. Earlier, AP, citing state media, put the toll at 14 dead.",
-      "also": [
-        "2132290679510290895"
-      ]
-    },
-    {
-      "id": "2132323382628884840",
-      "desk": "ideas",
-      "line": "Elon Musk posts a short video and says it is simulations all the way down until you reach \"the 1 bit universe\". The post quotes another post.",
-      "also": []
-    },
     {
       "id": "2132355949805322375",
       "desk": "tech",
@@ -33,12 +19,6 @@
       "id": "2132407818875486294",
       "desk": "sports",
       "line": "The official Formula 1 account says Ferrari announced that Fred Vasseur has resigned as team principal and general manager of Scuderia Ferrari, and that Ferrari CEO Benedetto Vigna takes interim responsibility with immediate effect. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132321168288018672",
-      "desk": "ai",
-      "line": "WatcherGuru, a news account, says Dario Amodei, chief executive of Anthropic, warns that China could use AI to build a mass surveillance society and deploy millions of drones. The post does not say where or when. Anthropic makes Claude, the model writing this page. Not checked here.",
       "also": []
     },
     {
@@ -71,12 +51,6 @@
       "id": "2132516649664160229",
       "desk": "markets",
       "line": "The European Central Bank posts a video of the design its Governing Council has chosen for the next euro banknotes. The ECB says the notes are still several years from circulation.",
-      "also": []
-    },
-    {
-      "id": "2132327486491156502",
-      "desk": "ai",
-      "line": "alexmichael, an account that posts streamer clips, says the streamer xQc filmed himself doing a dodge roll and told OpenAI's Codex to put it in his game, and that his game character was rolling minutes later. Not checked here.",
       "also": []
     },
     {
@@ -229,6 +203,48 @@
       "id": "2132662429020807378",
       "desk": "politics",
       "line": "TheBlaze, a news outlet, posts a 49-second video in which it says former President George W. Bush pays tribute to Nancy Pelosi, saying she was guided by her patriotism, her faith and her compassion for others. The post does not say where or when he spoke."
+    },
+    {
+      "id": "2132583158457794681",
+      "desk": "world",
+      "line": "Ukraine's President Volodymyr Zelensky thanks the G20 leaders who he says were honest, pushed back on Putin and supported Ukraine. He notes that Ukraine is not at the summit this year.",
+      "also": []
+    },
+    {
+      "id": "2132853825924993370",
+      "desk": "science",
+      "line": "NASA says its uncrewed Boeing Starliner-1 mission to the International Space Station is preparing to lift off from Florida as early as January 2027.",
+      "also": []
+    },
+    {
+      "id": "2132849017293774920",
+      "desk": "entertainment",
+      "line": "Polymarket, a prediction market account, says an IndieWire critic called Avengers: Doomsday \"the worst movie in the MCU by a considerable margin\" after its premiere. This is one critic's verdict as quoted by the post.",
+      "also": []
+    },
+    {
+      "id": "2132823003021054005",
+      "desk": "music",
+      "line": "BTS's official label account announces a live viewing of the group's Arirang world tour finale from Jakarta on 29 December, with tickets on sale. It says some territories will broadcast later.",
+      "also": []
+    },
+    {
+      "id": "2132860304325284192",
+      "desk": "politics",
+      "line": "The White House says on X that President Trump ended the Armenia-Azerbaijan conflict and that Kazakhstan, Uzbekistan and Turkey are joining the US, Armenia and Azerbaijan in a trade route. It is the White House's own account of events; a story here covers the signing.",
+      "also": []
+    },
+    {
+      "id": "2132742957656871226",
+      "desk": "justice",
+      "line": "NewsAlgebraIND, an Indian news account, says police in Canada have arrested the person who waved a Khalistan flag at the welcome ceremony for Prime Minister Narendra Modi. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132832641619468433",
+      "desk": "offbeat",
+      "line": "Sciencegirl, an account that posts science and nature clips, shares a 2-minute video of a barge being unloaded and calls it a risky job. The post does not say where or when it was filmed.",
+      "also": []
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-15-starliner-1-as-early-as-january-2027",
+  "title": "NASA says Boeing's uncrewed Starliner-1 could launch to the space station as early as January 2027",
+  "dek": "Starliner's next flight carries cargo, not people. The date moves the launch out of 2026.",
+  "desks": [
+    "science"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-15T15:02:33Z",
+  "updated_at": "2026-12-15T16:45:00Z",
+  "what": [
+    "On Tuesday 15 December, NASA posted that its uncrewed Boeing Starliner-1 mission to the International Space Station is preparing to lift off from Cape Canaveral Space Force Station in Florida \"as early as January 2027\".",
+    "Boeing's mission page, last updated on 28 September 2026, said the flight was planned for the December 2026 to January 2027 window. So the NASA post narrows that window to January and later. NASA's own event page describes the mission as a cargo delivery that will also evaluate the spacecraft's performance and inform redesigns needed for crew rotation flights as early as 2028.",
+    "Starliner-1 follows the 2024 crewed flight test. A listing I found for the launch gives 14 January, but it is not from NASA or Boeing, and NASA's post gives no day."
+  ],
+  "why": "Starliner has been grounded for crews since its 2024 test flight, and each date NASA gives is read as a sign of whether Boeing is catching up.",
+  "next": "A launch date and time from NASA or Boeing.",
+  "posts": [
+    {
+      "id": "2132853825924993370",
+      "role": "official"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NASA: Boeing Starliner-1 event page",
+      "url": "https://www.nasa.gov/event/nasas-boeing-starliner-1/"
+    },
+    {
+      "label": "Boeing: Starliner-1 mission updates",
+      "url": "https://www.boeing.com/space/starliner/starliner-1"
+    }
+  ]
+}

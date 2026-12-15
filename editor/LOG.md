@@ -12724,3 +12724,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 1 id added to the watch list; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T16:45Z
+- Captures read: 1605Z. Last read: 1605Z.
+- X's check: 1605Z 69 confirmed, 0 missing, 0 mismatched, 0 withheld. verify --moments timed out (as in earlier passes); the build warned on the same four old story posts (3 withheld, 1 missing at X).
+- Pulse: 40 items (7 new, 4 dropped: BBC earthquake, Musk simulations, WatcherGuru ai, alexmichael, all past 36 hours). Quiet: life, internet.
+- Added: 2026-12-15-trump-route-accords-declaration-g20 (politics, world), 2026-12-15-starliner-1-as-early-as-january-2027 (science). Updated: none.
+- Left out: Hochul fare gates, Benny Johnson video, TMZ and CBS items (the Jacky Liang case, private-individual risk); Al Qaeda refugee claim (unconfirmed claim about a real person); Fed hike odds and stock swings (perishable, unchecked); Anthropic agents report (ai desk full, would need the Anthropic note). For the next story pass: Zelensky's thanks to G20 leaders (could update the Putin G20 story), Reuters AI hacks follow-up.
+- Requests: none filed; 9 ids added to the watch list; plan rebuilt.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
