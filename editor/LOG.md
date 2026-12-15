@@ -12634,3 +12634,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 2 ids added to the watch list; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T07:20Z
+- Captures read: 0705Z. Last read: 0705Z.
+- X's check: 0705Z 30 confirmed, 0 missing, 1 mismatched, 0 withheld. Earlier ids stand as the grabber's record. verify --moments timed out here; the build warned on the same four old story posts (3 withheld, 1 missing at X), as before.
+- Pulse: 30 items (build shows 29: a second WatcherGuru item is held off the front page), 0 new, 1 dropped (DiscussingFilm Gollum clip, past 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new; the 0705Z capture holds no post near the size of the pulse. Earlier leaves stand (PatMcAfeeShow and AdamSchefter pre-game posts, ManSymply, wjdiaa, divikkk1, NYCMayor, Jacky Liang court posts, Doechii and Gotye, GowanIsland vaccine). For the next story pass: Buffett will, Avengers: Doomsday premiere.
+- Requests: none filed; watch list already covers every pulse id, plan unchanged.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
