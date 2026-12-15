@@ -12594,3 +12594,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 2 ids added to the watch list (Buffett post, AP Ten Commandments post); plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T03:20Z
+- Captures read: 0301Z. Last read: 0301Z.
+- X's check: 0301Z 73 confirmed, 0 missing, 3 mismatched (2132657517398495325, 2132660935311646998, 2132665897336832161, all @NFL), 0 withheld. Earlier ids stand as the grabber's record (0209Z mismatch 2132309624929857882, GoodSmile_US).
+- Pulse: 36 items (build shows 35: a second WatcherGuru item is held off the front page), 0 new, 2 dropped (BTS_jp_official and ewarren, both past 36 hours). Music now has no item.
+- Added: none. Updated: none (pulse pass).
+- Left out: NYCMayor paywall post (quotes a post I could not read, point unclear); Doechii and Gotye video (posted by a 186-follower account, claim unchecked); Tlaib "Racism" post (quoted post not in view); NFL MNF clips (three mismatched at X); Jacky Liang court posts (private persons). For the next story pass: Avengers: Doomsday premiere, Oregon State title.
+- Requests: none filed; watch list and plan unchanged.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
