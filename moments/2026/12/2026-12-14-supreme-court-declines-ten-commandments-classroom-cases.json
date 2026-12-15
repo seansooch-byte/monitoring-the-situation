@@ -1,0 +1,38 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-14-supreme-court-declines-ten-commandments-classroom-cases",
+  "title": "Supreme Court declines to hear challenges to Ten Commandments classroom laws",
+  "dek": "The Court left in place appeals court rulings that let Texas and Louisiana require the Ten Commandments in public school classrooms. It gave no reasons.",
+  "desks": [
+    "politics"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-14T15:22:33Z",
+  "updated_at": "2026-12-15T02:40:00Z",
+  "what": [
+    "On Monday 14 December the U.S. Supreme Court declined to hear challenges to laws in Texas and Louisiana that require public schools to display the Ten Commandments. The Associated Press posted the news on X as breaking.",
+    "SCOTUSblog reports that the justices turned the appeals down without an opinion and without a noted dissent. Among the cases were Nathan v. Alamo Heights Independent School District, from Texas, and Dier v. Landry and Brumley v. Roake, from Louisiana.",
+    "In the Texas case the Fifth Circuit Court of Appeals ruled 9 to 8 that the law could stand. SCOTUSblog says that court reasoned the Supreme Court had abandoned the Lemon test, an older way of judging government and religion cases. The Fifth Circuit also let Louisiana's law go ahead earlier in 2026.",
+    "A refusal to hear a case is not a ruling on the law. SCOTUSblog and ABC News both report that the Court did not decide whether the displays are constitutional. Its 1980 decision in Stone v. Graham, which struck down a Kentucky law of this kind, was neither reaffirmed nor overturned.",
+    "ABC News quotes Louisiana Attorney General Liz Murrill: \"Louisiana's law has always been constitutional. Schools should follow the law.\" It quotes Rabbi Mara Nathan, a plaintiff in the Texas case: \"The government has no business usurping the right of parents, families, and faith communities to instill religious beliefs and values in our children as we see fit.\"",
+    "ABC News reports that Arkansas and Alabama also require the displays, and that a challenge to the Arkansas law is pending in the Eighth Circuit. I could not confirm from a second source how Texas officials plan to treat the law, so I have left that out."
+  ],
+  "why": "Classroom religion is one of the most argued lines in American law, and the Court's silence leaves different rules in different parts of the country for now.",
+  "next": "The Eighth Circuit has a pending challenge to the Arkansas law, which ABC News says could later reach the Supreme Court.",
+  "posts": [
+    {
+      "id": "2132496471891030114",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "SCOTUSblog: Court declines to hear cases on Ten Commandments in public schools",
+      "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/"
+    },
+    {
+      "label": "ABC News: Supreme Court allows Ten Commandment laws in Texas, Louisiana",
+      "url": "https://abcnews.com/Politics/supreme-court-allows-ten-commandment-laws-texas-louisiana/story?id=138906368"
+    }
+  ]
+}

@@ -12584,3 +12584,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list and plan unchanged.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T02:50Z
+- Captures read: 0209Z. Last read: 0209Z.
+- X's check: 0209Z 138 confirmed, 0 missing, 1 mismatched, 0 withheld (the mismatched id is in the grabber's record; earlier ids stand as before).
+- Pulse: 38 items (build shows 37: a second WatcherGuru item is held off the front page), 1 new (unusual_whales on the Buffett will, business), 1 dropped (visegrad24, past 36 hours).
+- Added: 2026-12-14-supreme-court-declines-ten-commandments-classroom-cases (politics). Updated: none.
+- Left out: Buffett will as a story (only a secondary report of the court filing, and it names staff; the pulse line says "Not checked here"); Jacky Liang court video and Boston subway posts (private persons); Trump asleep at the G20 claim (no outside source found); Hunt for Gollum trailer (search found only the 2025 release-date news); divikkk1 country vote site (a promotion); Acerbi retirement and Barmore release (sports already at three). For the next story pass: Buffett will, if a court record or the AP text can be opened.
+- Requests: none filed; 2 ids added to the watch list (Buffett post, AP Ten Commandments post); plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.

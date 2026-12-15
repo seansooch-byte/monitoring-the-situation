@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T01:30:00Z",
-  "capture": "2026-12-15T0108Z",
+  "updated_at": "2026-12-15T02:45:00Z",
+  "capture": "2026-12-15T0209Z",
   "items": [
     {
       "id": "2132183856472379431",
@@ -25,12 +25,6 @@
       "id": "2132130856328393165",
       "desk": "politics",
       "line": "Senator Elizabeth Warren, a Democrat, says the president, the vice president, members of Congress and Supreme Court justices should not be able to own and trade stocks.",
-      "also": []
-    },
-    {
-      "id": "2132118330534166838",
-      "desk": "defense",
-      "line": "Visegrad 24 says the explosion at a Serbian explosives plant is a disaster for the West's military security, and that only one large-scale TNT producer is left across the Western world. The post is cut off after it begins to name a plant. Not checked here.",
       "also": []
     },
     {
@@ -230,6 +224,12 @@
       "id": "2132582850536821184",
       "desk": "markets",
       "line": "The Kobeissi Letter, a markets newsletter account, says the S&P 500 fell 1.2% after reports that Nvidia's chief executive \"could not attend\" the White House G20 dinner, and that US stocks lost $800 billion of value that day. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132565796782223475",
+      "desk": "business",
+      "line": "unusual_whales, a markets news account, says Warren Buffett’s will has been released and cites the AP. It lists $100 million to his wife, $20 million to each of his three children, and smaller sums to staff, and says his Berkshire stock still goes to charity. Not checked here.",
       "also": []
     }
   ]
