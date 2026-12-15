@@ -12644,3 +12644,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already covers every pulse id, plan unchanged.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T08:25Z
+- Captures read: 0807Z. Last read: 0807Z.
+- X's check: 0807Z 27 confirmed, 0 missing, 1 mismatched, 0 withheld. Earlier ids stand as the grabber's record. verify --moments timed out here (as at 0720Z); the build warned on the same four old story posts.
+- Pulse: 29 items (build shows 28: a second WatcherGuru item is held off the front page), 3 new (RapidResponse47 F-22 flyover, defense; Reuters WHO semaglutide, medicine; Osint613 JFK possible collision, disaster), 4 dropped (NFL Bears clip, mfa_russia, Osinttechnical, BBCWorld, all at 36 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: Osint613 Trump/Anthropic quote post (garbled figure, unchecked, would need the Anthropic note); WBC24News measles death (one unconfirmed health claim); Reuters Paris student and Oklahoma stun gun posts (private individuals, graphic); crypto and Avengers posts too small against the pulse. Earlier leaves stand. For the next story pass: Buffett will, Avengers: Doomsday premiere, JFK aircraft incident.
+- Requests: none filed; 3 ids added to the watch list; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.

@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T07:15:00Z",
-  "capture": "2026-12-15T0705Z",
+  "updated_at": "2026-12-15T08:20:00Z",
+  "capture": "2026-12-15T0807Z",
   "items": [
-    {
-      "id": "2132203204377239827",
-      "desk": "sports",
-      "line": "The NFL account posts a video captioned \"BEARS TD WHAT JUST HAPPENED\" for the Bears-Dolphins game on CBS. The post does not say what happened.",
-      "also": []
-    },
     {
       "id": "2132318426886443493",
       "desk": "disaster",
@@ -40,27 +34,9 @@
       "also": []
     },
     {
-      "id": "2132207994490237162",
-      "desk": "disaster",
-      "line": "BBC News (World) reports that the death toll from the explosion in Serbia has risen to 14 and that thousands of people are still displaced. The post gives no further detail.",
-      "also": []
-    },
-    {
-      "id": "2132207741997351369",
-      "desk": "defense",
-      "line": "OSINTtechnical, an open-source intelligence account, says Ukrainian attack drones hit the Voronezhsintezkauchuk petrochemical plant in Russia on the night of 13 December and set it ablaze, and that locals reported explosions. The post carries a 6-second video. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2132407818875486294",
       "desk": "sports",
       "line": "The official Formula 1 account says Ferrari announced that Fred Vasseur has resigned as team principal and general manager of Scuderia Ferrari, and that Ferrari CEO Benedetto Vigna takes interim responsibility with immediate effect. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132200334688690289",
-      "desk": "world",
-      "line": "The Russian foreign ministry account posts a 29-second video, credited to spokesperson Maria Zakharova, and says Foreign Minister Sergey Lavrov has arrived in Miami. Posted on Saturday 13 December. The post does not say why. Not checked here.",
       "also": []
     },
     {
@@ -184,6 +160,26 @@
       "desk": "ideas",
       "line": "IterIntellectus says that after a week in Dubai he found a city with safety, beauty and technological progress, contrasts it with big cities he grew up near, and suggests rethinking democracy. This is his opinion and his account of one trip.",
       "also": []
+    },
+    {
+      "id": "2132505526273704373",
+      "desk": "defense",
+      "line": "RapidResponse47 posts a 40-second video and says F-22s performed a flyover at the G20. The post gives no more detail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132737458575958368",
+      "desk": "medicine",
+      "line": "Reuters reports that the World Health Organization has prequalified Novo Nordisk's injectable semaglutide for type 2 diabetes.",
+      "also": []
+    },
+    {
+      "id": "2132722985916404167",
+      "desk": "disaster",
+      "line": "Osint613 says air traffic control audio indicates a possible collision between two aircraft at New York's JFK Airport and that details remain unclear. A later post from the account says emergency officials are at the scene. Not checked here.",
+      "also": [
+        "2132738139722600643"
+      ]
     }
   ]
 }
