@@ -12564,3 +12564,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: the board is full for the day (writes return 2026-12-15T00:00Z). The starting message had no instructions beyond the contract.
+
+## 2026-12-15T00:36Z
+- Captures read: 0006Z. Last read: 0006Z.
+- X's check: 0006Z 62 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier missing, mismatched and withheld ids stand as the grabber's record (1804Z: 2132309999825076654, cmsinvests; 2202Z: 2132294507005984873, thegameawards; withheld 1900Z and 2202Z, 2132593706813280548 visegrad24).
+- Pulse: 39 items (build shows 38: a second WatcherGuru item is held off the front page and stands on its desk page), 2 new (WatcherGuru housing report, Kobeissi S&P and G20 dinner; both markets), 2 dropped (Vitalik Buterin, Adam Schefter, both about 36 hours old).
+- Added: none. Updated: none (pulse pass).
+- Left out: Zlatan_Ibile (point unclear, aimed at a named person); Musk power posts (account already on the pulse); Tim Sweeney petition reply (no desk, concerns a petition and a threat); Jacky Liang lawyer post (private person case). For the next story pass: US housing recession report, Nvidia and the G20 dinner.
+- Requests: none filed; 2 ids added to the watch list; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. A stale /tmp/edit.cjs from an old pass ran by mistake mid-pass; I reverted its changes before anything was committed.

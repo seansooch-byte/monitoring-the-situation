@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-14T23:21:00Z",
-  "capture": "2026-12-14T2303Z",
+  "updated_at": "2026-12-15T00:35:00Z",
+  "capture": "2026-12-15T0006Z",
   "items": [
     {
       "id": "2132183856472379431",
@@ -13,12 +13,6 @@
       "id": "2132143713958662280",
       "desk": "politics",
       "line": "Rep. Thomas Massie says 519 of 523 members of Congress voted for a second Epstein Files Transparency Act and that Trump has not yet signed it. The figures and the claim about Trump are Massie's. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132100665610498341",
-      "desk": "sports",
-      "line": "Adam Schefter, a sports journalist, says, citing league sources, that Mike Tomlin remains under contract with the Steelers through at least the end of Pittsburgh’s season, and that NFL teams could not talk to him about a head coaching job until then. Not checked here.",
       "also": []
     },
     {
@@ -63,12 +57,6 @@
       "id": "2132196745656356975",
       "desk": "science",
       "line": "SpaceX posts photos and says Super Heavy has arrived at NASA’s Kennedy Space Center in Florida, \"one step closer to launching Starship from Florida\". Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132091765842972908",
-      "desk": "markets",
-      "line": "Vitalik Buterin says that if Ethereum breaks in an \"AI cybersecurity apocalypse\" his net worth falls by about 90 percent, and that he is not selling. The post gives no specific event. Not checked here.",
       "also": []
     },
     {
@@ -236,6 +224,18 @@
       "id": "2132490921900142769",
       "desk": "entertainment",
       "line": "Marvel Studios announces in a two-minute video that a new season of its animated series Your Friendly Neighborhood Spider-Man streams on Disney+ on January 13.",
+      "also": []
+    },
+    {
+      "id": "2132547185631740350",
+      "desk": "markets",
+      "line": "Watcher Guru, a finance news account, says Bloomberg reports that the US housing market has entered a recession. The post links no report, and the Bloomberg story has not been checked here.",
+      "also": []
+    },
+    {
+      "id": "2132582850536821184",
+      "desk": "markets",
+      "line": "The Kobeissi Letter, a markets newsletter account, says the S&P 500 fell 1.2% after reports that Nvidia's chief executive \"could not attend\" the White House G20 dinner, and that US stocks lost $800 billion of value that day. Not checked here.",
       "also": []
     }
   ]
