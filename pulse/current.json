@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T21:55:00Z",
-  "capture": "2026-12-15T2101Z",
+  "updated_at": "2026-12-15T22:40:00Z",
+  "capture": "2026-12-15T2208Z",
   "items": [
     {
       "id": "2132452693746864478",
@@ -144,18 +144,6 @@
       "also": []
     },
     {
-      "id": "2132578319338012806",
-      "desk": "politics",
-      "line": "Eric Daugherty, a political commentator, says President Trump has signed a deal with Vietnam that eliminates tariffs on nearly all US exports and includes the purchase of more than 20 Boeing 777 planes. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132524512545534062",
-      "desk": "world",
-      "line": "Fox News says Israeli police hit Itamar Ben-Gvir with a water cannon as thousands protested in Tel Aviv on Sunday, and says this came days after Netanyahu lost power. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2132809193384214907",
       "desk": "sports",
       "line": "Fabrizio Romano, a football transfer reporter, quotes Atletico Madrid coach Diego Simeone on his renewal: the only thing people care about is that the team wins, plays well and has good footballers.",
@@ -200,12 +188,6 @@
       "id": "2132823003021054005",
       "desk": "music",
       "line": "BTS's official label account announces a live viewing of the group's Arirang world tour finale from Jakarta on 29 December, with tickets on sale. It says some territories will broadcast later.",
-      "also": []
-    },
-    {
-      "id": "2132860304325284192",
-      "desk": "politics",
-      "line": "The White House says on X that President Trump ended the Armenia-Azerbaijan conflict and that Kazakhstan, Uzbekistan and Turkey are joining the US, Armenia and Azerbaijan in a trade route. It is the White House's own account of events; a story here covers the signing.",
       "also": []
     },
     {
@@ -280,6 +262,18 @@
       "id": "2132919532906058234",
       "desk": "politics",
       "line": "PopBase, a pop culture news account, says Montana's Supreme Court ruled the state's anti-transgender bathroom law violates the state constitution. Reporting describes a district court ruling, not the Supreme Court; see the story.",
+      "also": []
+    },
+    {
+      "id": "2132920082787397857",
+      "desk": "sports",
+      "line": "Yahoo Sports reports that Texas Tech quarterback Thomas Castellanos is ineligible for Saturday’s College Football Playoff game against Miami after a Kentucky court ruling. It says the ruling overturns an earlier order that granted eligibility to more than a dozen college athletes. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132890918508179711",
+      "desk": "world",
+      "line": "Aaron Rupar, who posts political clips, shares a CNN interview in which Steve Witkoff is asked whether he agrees with Putin that Russia did not invade Ukraine. Rupar says Witkoff and Jared Kushner refuse to say it did. In the clip Witkoff answers “These each have views” and turns to Kushner.",
       "also": []
     }
   ]

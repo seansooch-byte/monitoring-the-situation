@@ -12774,3 +12774,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-15-01 (reactions to the Montana ruling); 3 ids added to the watch list; plan rebuilt for 22Z.
 - Shipped: yes, commit 9a85a4d4, live audit clean (log entry added after the push, in the next commit).
 - For the main editor: the starting message had no instructions beyond the contract. Search is weak on same-day events.
+
+## 2026-12-15T22:42Z
+- Captures read: 2208Z. Last read: 2208Z.
+- X's check: 2208Z 135 confirmed, 0 missing, 0 mismatched, 0 withheld. The build warned on the same four old story posts (3 withheld, 1 missing at X). verify --moments not run.
+- Pulse: 45 items, 2 new (Yahoo Sports on Castellanos being ruled ineligible, sports; Aaron Rupar's clip of Witkoff on CNN, world), 3 dropped (EricLDaugh G20 lunch post, FoxNews, WhiteHouse: smallest, politics and world already full).
+- Added: none. Updated: none (pulse pass).
+- Left out: thijs GPT-6.3 Astra demo (ai full, claim unchecked), Mac mini Houston posts (tech covered), NYT Shapiro voucher (politics full), Castellanos reaction posts, school-concert clip (minor), Anthropic and Jack Clark posts (ai full, would need the Anthropic note). For the next story pass: Castellanos eligibility ruling, Shapiro voucher opt-in, Pretti case murder charge, Nasdaq and Dow negative for 2026.
+- Requests: none filed; 2 ids added to the watch list; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. The board cannot write until 2026-12-16T00:00Z (daily row limit).
