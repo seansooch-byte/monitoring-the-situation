@@ -1,0 +1,37 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-15-montana-judge-strikes-down-bathroom-law-hb-121",
+  "title": "Montana judge strikes down state law restricting bathrooms by sex, state says it will appeal",
+  "dek": "A state trial court ruled the 2025 law unconstitutional. A widely shared post called it a Supreme Court ruling, which it was not.",
+  "desks": [
+    "politics"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-15T19:23:39Z",
+  "updated_at": "2026-12-15T21:50:00Z",
+  "what": [
+    "A Montana state court has struck down House Bill 121, a 2025 law that required public buildings, schools and other facilities to set aside restrooms, changing rooms and sleeping quarters by sex. The ACLU dates the ruling Monday 14 December. The Flathead Beacon reported it on Tuesday 15 December.",
+    "The ruling came from the Fourth Judicial District Court in Missoula. The Flathead Beacon names the judge as Leslie Halligan. It reports that she found the law discriminated without enough justification, intruded on privacy, set unclear rules for intersex people and had an enforcement mechanism that was unconstitutionally vague. It also quotes her as finding \"no evidence that transgender women, as a class, pose a heightened risk\" in women's facilities.",
+    "The case is Perkins v. State of Montana. The plaintiffs include Missoula County, the ACLU of Montana, the national ACLU and Legal Voice, who represent transgender and intersex Montanans. A judge had already blocked the law with a preliminary injunction in May 2025, so the ruling makes that block permanent.",
+    "The post that spread most on X said \"Montana's Supreme Court\" made the ruling. The sources above describe a district court, which is a trial court. The Montana Supreme Court has not ruled on this law in the reporting I found.",
+    "The Flathead Beacon reports that the office of Attorney General Austin Knudsen said the court \"failed Montana's women and girls\" and that the state plans to appeal. It says Governor Greg Gianforte was disappointed and is reviewing his options. The ACLU says the state will have the chance to appeal."
+  ],
+  "why": "Bathroom rules for transgender people are one of the most fought-over state laws in the country, and a ruling resting on a state constitution is hard to take to federal court.",
+  "next": "An appeal to the Montana Supreme Court, which the Flathead Beacon says the attorney general plans.",
+  "posts": [
+    {
+      "id": "2132919532906058234",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Flathead Beacon: Judge Rules 'Bathroom Bill' Law Unconstitutional",
+      "url": "https://flatheadbeacon.com/2026/12/15/judge-rules-bathroom-bill-law-unconstitutional/"
+    },
+    {
+      "label": "ACLU: Montana Court Strikes Down Anti-Transgender Bathroom Ban",
+      "url": "https://www.aclu.org/press-releases/montana-court-strikes-down-anti-transgender-bathroom-ban"
+    }
+  ]
+}

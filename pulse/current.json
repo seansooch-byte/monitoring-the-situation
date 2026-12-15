@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T20:16:00Z",
-  "capture": "2026-12-15T2005Z",
+  "updated_at": "2026-12-15T21:55:00Z",
+  "capture": "2026-12-15T2101Z",
   "items": [
-    {
-      "id": "2132407818875486294",
-      "desk": "sports",
-      "line": "The official Formula 1 account says Ferrari announced that Fred Vasseur has resigned as team principal and general manager of Scuderia Ferrari, and that Ferrari CEO Benedetto Vigna takes interim responsibility with immediate effect. Not checked here.",
-      "also": []
-    },
     {
       "id": "2132452693746864478",
       "desk": "ai",
@@ -268,6 +262,24 @@
       "id": "2132786149668343861",
       "desk": "business",
       "line": "BuzzingPop, an entertainment news account, says Kourtney Kardashian’s supplement brand Lemme has been acquired by The Quality Group in a $1 billion deal, and cites WWD. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132874323505418333",
+      "desk": "entertainment",
+      "line": "Variety says HBO's Harry Potter series, unlike the films, refers to real-world figures. It lists David Bowie, Dolly Parton and Prince as secret wizards and witches, a Nirvana tour poster outside the Leaky Cauldron, and Uncle Vernon reading the Daily Mail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132872387330977863",
+      "desk": "gaming",
+      "line": "The Call of Duty community-manager account says the game has made a targeted change to disrupt \"2-boxing\" and the use of \"anchor\" accounts, which it says can give players an unfair advantage. It confirms earlier reports. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132919532906058234",
+      "desk": "politics",
+      "line": "PopBase, a pop culture news account, says Montana's Supreme Court ruled the state's anti-transgender bathroom law violates the state constitution. Reporting describes a district court ruling, not the Supreme Court; see the story.",
       "also": []
     }
   ]

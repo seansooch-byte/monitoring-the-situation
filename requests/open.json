@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-12-15T16:45:00Z",
+  "updated_at": "2026-12-15T21:56:00Z",
   "requests": [
     {
       "id": "r-2026-12-10-01",
@@ -43,6 +43,12 @@
       "kind": "search",
       "post": null,
       "ask": "Posts from the White House, Rubio, Cuban officials or Diaz-Canel about US military action or the reported exile offer for Cuba, and the original Atlantic and New York Times reports."
+    },
+    {
+      "id": "r-2026-12-15-01",
+      "kind": "context",
+      "post": "2132919532906058234",
+      "ask": "Reactions to the Montana HB 121 ruling from Attorney General Knudsen, Governor Gianforte, the ACLU of Montana or Legal Voice."
     }
   ]
 }
