@@ -12664,3 +12664,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 2 ids added to the watch list; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T10:27Z
+- Captures read: 1005Z. Last read: 1005Z.
+- X's check: 1005Z 30 confirmed, 0 missing, 0 mismatched, 0 withheld. verify --moments not run this pass (it timed out in earlier passes); the build warned on the same old story posts.
+- Pulse: 31 items (build shows 29: a second elonmusk and a second WatcherGuru item are held off the front page), 5 new (ESPN Metcalf and Hunter postgame, sports; Nvidia name guide, tech; Musk on China and solar, science; Marvel tribute, entertainment; charlieINTEL on GTA VI, gaming), 1 swapped (Acyn's larger Trump clip for his Navarro post, politics), 5 dropped (Talarico, FoxNews, PolitlcsUK, LeBaronPhil at 36 hours; NFL Hunter clip replaced by the larger ESPN post).
+- Added: none. Updated: none (pulse pass).
+- Left out: PatMcAfee and Schefter pre-game posts (point unclear); atrupar "icing on the WHAT?" (video has no description); EricSpracklen and MasinElije justice posts (private individuals); Akademiks escort claim (unconfirmed claim about a person); Musk's other tech and internet posts (one account, one place). For the next story pass: Patrick Stewart tribute (confirm outside X; the pulse line says not checked), Buffett will, Avengers: Doomsday premiere, JFK aircraft incident, Iran order on U.S. warships.
+- Requests: none filed; 6 ids added to the watch list; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
