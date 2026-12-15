@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T03:12:00Z",
-  "capture": "2026-12-15T0301Z",
+  "updated_at": "2026-12-15T04:16:00Z",
+  "capture": "2026-12-15T0404Z",
   "items": [
     {
       "id": "2132183856472379431",
       "desk": "entertainment",
       "line": "DiscussingFilm, a film news account, posts a 35-second video it calls a new clip from Avengers: Doomsday, with Magneto against Doctor Doom, and quotes the line “I’m not a man, I am a mutant and I will be your end.” The post does not say where the clip comes from. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132143713958662280",
-      "desk": "politics",
-      "line": "Rep. Thomas Massie says 519 of 523 members of Congress voted for a second Epstein Files Transparency Act and that Trump has not yet signed it. The figures and the claim about Trump are Massie's. Not checked here.",
       "also": []
     },
     {
@@ -30,12 +24,6 @@
       ]
     },
     {
-      "id": "2132196745656356975",
-      "desk": "science",
-      "line": "SpaceX posts photos and says Super Heavy has arrived at NASA’s Kennedy Space Center in Florida, \"one step closer to launching Starship from Florida\". Not checked here.",
-      "also": []
-    },
-    {
       "id": "2132179331023863909",
       "desk": "offbeat",
       "line": "PabloEscoburner posts a 14-second video and says that if you pause it at any point and look around, it just disappears. The post does not say what the video shows. Not checked here.",
@@ -51,11 +39,6 @@
       "id": "2132241771543581104",
       "desk": "politics",
       "line": "Texas politician James Talarico posts a two-minute video and says that if the Holy Family came to America today, Joseph would be picked up by ICE, Mary detained after leaving the maternity ward, and Baby Jesus locked in the Dilley Detention Center. Not checked here."
-    },
-    {
-      "id": "2132151989127827693",
-      "desk": "offbeat",
-      "line": "sweetcinnamontt posts a 16-second video that it says shows a seal popping up and scaring a polar bear cub that was making snowballs. The post gives no date or place for the video."
     },
     {
       "id": "2132323382628884840",
@@ -218,6 +201,12 @@
       "id": "2132565796782223475",
       "desk": "business",
       "line": "unusual_whales, a markets news account, says Warren Buffett’s will has been released and cites the AP. It lists $100 million to his wife, $20 million to each of his three children, and smaller sums to staff, and says his Berkshire stock still goes to charity. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132551060375933140",
+      "desk": "science",
+      "line": "SpaceX says it is one month since the first Starship catch and that Flight 16 is targeting launch as early as Sunday, December 20, pending regulatory approval. The post carries an 80-second video. Not checked here.",
       "also": []
     }
   ]

@@ -12604,3 +12604,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list and plan unchanged.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T04:30Z
+- Captures read: 0404Z. Last read: 0404Z.
+- X's check: 0404Z 57 confirmed, 0 missing, 2 mismatched (2132658425385611379, 2132683205614715273, both @NFL), 0 withheld. Earlier ids stand as the grabber's record.
+- Pulse: 34 items (build shows 33: a second WatcherGuru item is held off the front page), 1 new (SpaceX Starship Flight 16 post, science, replacing SpaceX's older Super Heavy post), 3 dropped (Massie Epstein post and sweetcinnamontt, both at 36 hours; SpaceX Super Heavy post, replaced).
+- Added: none. Updated: none (pulse pass).
+- Left out: NewsWire_US Pritzker 2028 post (an aggregator relaying Puck News, nothing outside X to check it); atrupar Trump G20 clip (caption is a judgement); Jacky Liang court posts (private persons); Doechii and Gotye post (claim unchecked). For the next story pass: Pritzker, if Puck's report can be opened.
+- Requests: none filed; 1 id added to the watch list (SpaceX post); plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
