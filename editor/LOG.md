@@ -12574,3 +12574,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 2 ids added to the watch list; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. A stale /tmp/edit.cjs from an old pass ran by mistake mid-pass; I reverted its changes before anything was committed.
+
+## 2026-12-15T01:36Z
+- Captures read: 0108Z. Last read: 0108Z.
+- X's check: 0108Z 96 confirmed, 0 missing, 0 mismatched, 1 withheld (2132399633460818208, Lyhourky9). Earlier missing, mismatched and withheld ids stand as the grabber's record (1804Z: 2132309999825076654, cmsinvests; 2202Z: 2132294507005984873, thegameawards; withheld 1900Z and 2202Z, 2132593706813280548 visegrad24).
+- Pulse: 38 items (build shows 37: a second WatcherGuru item is held off the front page), 0 new, 1 dropped (FilmUpdates, about 36 hours old). Nothing new in 0108Z is large enough for a desk with room.
+- Added: none. Updated: none (pulse pass).
+- Left out: Buffett will (unusual_whales; no outside source found for the AP report); Lord of the Rings trailer (DiscussingFilm already holds its place; the Warner Bros post is on); Trump G20 quip and Kai Cenat Avengers clip (world and entertainment already at three or more). For the next story pass: Buffett will, if AP confirms.
+- Requests: none filed; watch list and plan unchanged.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
