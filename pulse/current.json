@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T18:30:00Z",
-  "capture": "2026-12-15T1808Z",
+  "updated_at": "2026-12-15T20:16:00Z",
+  "capture": "2026-12-15T2005Z",
   "items": [
     {
       "id": "2132407818875486294",
@@ -14,14 +14,6 @@
       "desk": "ai",
       "line": "DeepSeek, the Chinese AI lab, announces a new version of its Flash model, V4.1-Flash-1214, live on its web, app and API. It says the model is stronger at agentic tasks and rivals open-source models several times its size, with a gap remaining to leading proprietary models. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2132387427272560711",
-      "desk": "tech",
-      "line": "Motor1, a car news outlet, says Nissan has shown the new Skyline: a 3.0-liter twin-turbocharged V6, an optional 6-speed manual, rear- or all-wheel drive and a retro-inspired design. It says the car launches later in 2027 in select markets. Not checked here.",
-      "also": [
-        "2132389724233060770"
-      ]
     },
     {
       "id": "2132521088513110020",
@@ -258,6 +250,24 @@
       "id": "2132635823585554634",
       "desk": "justice",
       "line": "Not Guilty TV, a news account, says the Spanish outlet El Grano TV reports that a surge of cocaine has pushed wholesale prices in Spain down by about two thirds. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132668213863522789",
+      "desk": "sports",
+      "line": "Awful Announcing, a sports media site, posts a video of Indiana head coach Curt Cignetti criticizing the College Football Playoff selection and seeding process and ESPN’s influence over it, in an appearance on Big Ten Network.",
+      "also": []
+    },
+    {
+      "id": "2132659093106282735",
+      "desk": "world",
+      "line": "RobLogic says Japan has chosen 嵐 (storm) as its kanji of the year, and posts a video of the character being painted live at Kyoto’s Kiyomizu-dera. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2132786149668343861",
+      "desk": "business",
+      "line": "BuzzingPop, an entertainment news account, says Kourtney Kardashian’s supplement brand Lemme has been acquired by The Quality Group in a $1 billion deal, and cites WWD. Not checked here.",
       "also": []
     }
   ]

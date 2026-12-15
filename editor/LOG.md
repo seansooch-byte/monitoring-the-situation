@@ -12754,3 +12754,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 5 ids added to the watch list; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract.
+
+## 2026-12-15T20:16Z
+- Captures read: 1905Z, 2005Z. Last read: 2005Z.
+- X's check: 1905Z 100 confirmed, 1 missing (id not named in the verify summary), 0 mismatched; 2005Z 62 confirmed, 0 missing, 0 mismatched, 1 withheld. The build warned on the same four old story posts (3 withheld, 1 missing at X). verify --moments not run (it timed out in earlier passes).
+- Pulse: 44 items, 3 new (Awful Announcing on Cignetti and the CFP, sports; RobLogic on Japan's kanji of the year, world; BuzzingPop on the Lemme sale, business), 1 dropped (Motor1 Nissan Skyline post, past 36 hours, with its attached reply). Quiet: internet, life.
+- Added: none. Updated: none (pulse pass).
+- Left out: BowesChay drone clip (graphic), rawsalerts Nobel data claim (unconfirmed claim about a real person), pewpiece comic pre-order (advertisement), On3 Castellanos and Brian Kelly Bronco posts (sports already full), Anthropic and Jack Clark posts (ai desk full, would need the Anthropic note), Pretti and Jacky Liang posts (private individual risk). For the next story pass: Castellanos eligibility appeal, Route Accords signing.
+- Requests: none filed; watch list and plan not changed.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract.
