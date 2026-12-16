@@ -600739,6 +600739,13 @@
   "handle": "DiscussingFilm",
   "run": "2026-12-15T1705Z"
  },
+ "2132876221876760698": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:44Z",
+  "handle": "EricLDaugh",
+  "run": "2026-12-16T1105Z"
+ },
  "2132876231322333273": {
   "result": "ok",
   "detail": null,
@@ -601586,6 +601593,13 @@
   "handle": "PopBase",
   "run": "2026-12-16T0301Z"
  },
+ "2132898734442778765": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:45Z",
+  "handle": "F1",
+  "run": "2026-12-16T1105Z"
+ },
  "2132898744165392806": {
   "result": "ok",
   "detail": null,
@@ -601634,6 +601648,13 @@
   "checked_at": "2026-12-15T20:14:34Z",
   "handle": "kimmonismus",
   "run": "2026-12-15T2005Z"
+ },
+ "2132900378845069429": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:45Z",
+  "handle": "CraigMurrayOrg",
+  "run": "2026-12-16T1105Z"
  },
  "2132900383249113586": {
   "result": "ok",
@@ -606059,6 +606080,13 @@
   "handle": "kimmonismus",
   "run": "2026-12-16T0803Z"
  },
+ "2133106603922731428": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:50Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-16T1105Z"
+ },
  "2133109877803503677": {
   "result": "ok",
   "detail": null,
@@ -606171,6 +606199,27 @@
   "handle": "PopBase",
   "run": "2026-12-16T0907Z"
  },
+ "2133123716808872068": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:51Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133123949386924523": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:47Z",
+  "handle": "PopCrave",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133125047556391387": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:48Z",
+  "handle": "IGN",
+  "run": "2026-12-16T1105Z"
+ },
  "2133125053831168096": {
   "result": "ok",
   "detail": null,
@@ -606227,6 +606276,20 @@
   "handle": "Variety",
   "run": "2026-12-16T1000Z"
  },
+ "2133129756661182811": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:51Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133129930850390256": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:46Z",
+  "handle": "PopCrave",
+  "run": "2026-12-16T1105Z"
+ },
  "2133130045279420552": {
   "result": "ok",
   "detail": null,
@@ -606240,6 +606303,13 @@
   "checked_at": "2026-12-16T10:05:11Z",
   "handle": "elonmusk",
   "run": "2026-12-16T1000Z"
+ },
+ "2133132277836288135": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:46Z",
+  "handle": "PopBase",
+  "run": "2026-12-16T1105Z"
  },
  "2133132285516079159": {
   "result": "ok",
@@ -606261,6 +606331,13 @@
   "checked_at": "2026-12-16T10:05:06Z",
   "handle": "visegrad24",
   "run": "2026-12-16T1000Z"
+ },
+ "2133132566471332330": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:49Z",
+  "handle": "billboard",
+  "run": "2026-12-16T1105Z"
  },
  "2133132674713670054": {
   "result": "ok",
@@ -606311,12 +606388,110 @@
   "handle": "kimmonismus",
   "run": "2026-12-16T1000Z"
  },
+ "2133137024332747177": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:47Z",
+  "handle": "PopBase",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133138816051405060": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:53Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-16T1105Z"
+ },
  "2133139671651864708": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-16T10:05:12Z",
   "handle": "elonmusk",
   "run": "2026-12-16T1000Z"
+ },
+ "2133140006050963777": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:51Z",
+  "handle": "AMAZlNGNATURE",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133140083624595824": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:53Z",
+  "handle": "NoContextHumans",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133140085675876656": {
+  "result": "mismatch",
+  "detail": "text: the record begins \"newregionpreviewi|newfederation:sierrabuffalo,comingsoon!discovertheen\", X begins \"newregionpreviewi|newfederation:sierrabuffalo,comingsoon!discovertheen\"",
+  "checked_at": "2026-12-16T11:09:46Z",
+  "handle": "Wuthering_Waves",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133140122493153418": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:50Z",
+  "handle": "billboard",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133140124632277439": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:48Z",
+  "handle": "IGN",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133140309206786243": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:52Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133143890785956142": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:48Z",
+  "handle": "Dexerto",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133145107805221175": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:52Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133147672995385389": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:50Z",
+  "handle": "billboard",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133150644131545307": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:53Z",
+  "handle": "interesting_aIl",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133151656757870793": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:49Z",
+  "handle": "IGN",
+  "run": "2026-12-16T1105Z"
+ },
+ "2133155193793691899": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-16T11:09:47Z",
+  "handle": "Wuthering_Waves",
+  "run": "2026-12-16T1105Z"
  },
  "231831165387018241": {
   "result": "ok",
