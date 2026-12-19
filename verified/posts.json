@@ -125075,6 +125075,13 @@
   "handle": "M1k3y63",
   "run": "2026-10-30T1106Z"
  },
+ "2116106897484833020": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:24Z",
+  "handle": "Tifovsky",
+  "run": "2026-12-19T2003Z"
+ },
  "2116107855095054823": {
   "result": "mismatch",
   "detail": "text: the record begins \"[episode]bts'iheartradiomusicfestival2026'sketch(#bts#방탄소년단#iheartfest\", X begins \"[episode]bts'iheartradiomusicfestival2026'sketch(#방탄소년단#iheartfestival\"",
@@ -165688,6 +165695,13 @@
   "checked_at": "2026-11-03T18:06:17Z",
   "handle": "alliecatkay",
   "run": "2026-11-03T0201Z"
+ },
+ "2117424418280644639": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:25Z",
+  "handle": "SarahBlog3",
+  "run": "2026-12-19T2003Z"
  },
  "2117424893914730965": {
   "result": "ok",
@@ -469650,6 +469664,13 @@
   "handle": "TCUFootball",
   "run": "2026-12-05T0500Z"
  },
+ "2128907289977311699": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:25Z",
+  "handle": "STHussain07",
+  "run": "2026-12-19T2003Z"
+ },
  "2128907889808945452": {
   "result": "ok",
   "detail": null,
@@ -624196,6 +624217,13 @@
   "handle": "IGN",
   "run": "2026-12-19T0303Z"
  },
+ "2134099176833114592": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:14Z",
+  "handle": "NBA",
+  "run": "2026-12-19T2003Z"
+ },
  "2134099191492460958": {
   "result": "ok",
   "detail": null,
@@ -624566,6 +624594,13 @@
   "checked_at": "2026-12-19T03:08:29Z",
   "handle": "IGN",
   "run": "2026-12-19T0303Z"
+ },
+ "2134108260664033659": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:13Z",
+  "handle": "charlieINTEL",
+  "run": "2026-12-19T2003Z"
  },
  "2134108361910333765": {
   "result": "ok",
@@ -626141,6 +626176,13 @@
   "checked_at": "2026-12-19T08:10:37Z",
   "handle": "Reuters",
   "run": "2026-12-19T0807Z"
+ },
+ "2134187158269284398": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:09Z",
+  "handle": "General_Somto",
+  "run": "2026-12-19T2003Z"
  },
  "2134188723621269743": {
   "result": "ok",
@@ -627983,6 +628025,13 @@
   "handle": "eddieruxtable",
   "run": "2026-12-19T1606Z"
  },
+ "2134306571178139792": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:11Z",
+  "handle": "TimSweeneyEpic",
+  "run": "2026-12-19T2003Z"
+ },
  "2134306643517038603": {
   "result": "ok",
   "detail": null,
@@ -628515,6 +628564,13 @@
   "handle": "BleacherReport",
   "run": "2026-12-19T1703Z"
  },
+ "2134328806534004909": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:11Z",
+  "handle": "atrupar",
+  "run": "2026-12-19T2003Z"
+ },
  "2134329612348133632": {
   "result": "ok",
   "detail": null,
@@ -628606,6 +628662,13 @@
   "handle": "kirawontmiss",
   "run": "2026-12-19T1808Z"
  },
+ "2134335418174747014": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:09Z",
+  "handle": "EricLDaugh",
+  "run": "2026-12-19T2003Z"
+ },
  "2134339678769959105": {
   "result": "ok",
   "detail": null,
@@ -628619,6 +628682,13 @@
   "checked_at": "2026-12-19T18:15:09Z",
   "handle": "Gerashchenko_en",
   "run": "2026-12-19T1808Z"
+ },
+ "2134340375552704968": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:25Z",
+  "handle": "nytimes",
+  "run": "2026-12-19T2003Z"
  },
  "2134340553764372834": {
   "result": "ok",
@@ -628697,6 +628767,41 @@
   "handle": "visegrad24",
   "run": "2026-12-19T1808Z"
  },
+ "2134343755746484571": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:23Z",
+  "handle": "Kalshi",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134343973955055854": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:27Z",
+  "handle": "stateof_tate",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134344007367237756": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:10Z",
+  "handle": "DailyLoud",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134344052871176285": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:27Z",
+  "handle": "Agent_Hodgo",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134344492882792598": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:29Z",
+  "handle": "StefanBrakus93",
+  "run": "2026-12-19T2003Z"
+ },
  "2134344593755734021": {
   "result": "ok",
   "detail": null,
@@ -628711,6 +628816,48 @@
   "handle": "PlayStation",
   "run": "2026-12-19T1908Z"
  },
+ "2134344967988691170": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:26Z",
+  "handle": "chris_rellez",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134344980575461517": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:28Z",
+  "handle": "GordonGChang",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134345110532055452": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:26Z",
+  "handle": "bobWaltzer",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134345136058372429": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:28Z",
+  "handle": "komandantcg",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134345230342131978": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:29Z",
+  "handle": "enver_robelli",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134345242065461357": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:28Z",
+  "handle": "bborovic3",
+  "run": "2026-12-19T2003Z"
+ },
  "2134345262789460283": {
   "result": "ok",
   "detail": null,
@@ -628718,12 +628865,33 @@
   "handle": "EricLDaugh",
   "run": "2026-12-19T1808Z"
  },
+ "2134345262797852940": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:26Z",
+  "handle": "masterbgrd",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134345282183954730": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:14Z",
+  "handle": "InsiderWire",
+  "run": "2026-12-19T2003Z"
+ },
  "2134346183531258248": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-19T18:15:10Z",
   "handle": "EricLDaugh",
   "run": "2026-12-19T1808Z"
+ },
+ "2134346605033898332": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:10Z",
+  "handle": "sentdefender",
+  "run": "2026-12-19T2003Z"
  },
  "2134346720016495076": {
   "result": "ok",
@@ -628788,6 +628956,13 @@
   "handle": "AdamSchefter",
   "run": "2026-12-19T1908Z"
  },
+ "2134350512333987988": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:23Z",
+  "handle": "NASAAdmin",
+  "run": "2026-12-19T2003Z"
+ },
  "2134350519120670775": {
   "result": "ok",
   "detail": null,
@@ -628801,6 +628976,13 @@
   "checked_at": "2026-12-19T19:14:04Z",
   "handle": "Polymarket",
   "run": "2026-12-19T1908Z"
+ },
+ "2134350715266994600": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:24Z",
+  "handle": "sciencegirl",
+  "run": "2026-12-19T2003Z"
  },
  "2134350924084822242": {
   "result": "ok",
@@ -628879,6 +629061,13 @@
   "handle": "MarioNawfal",
   "run": "2026-12-19T1908Z"
  },
+ "2134353297033031693": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:11Z",
+  "handle": "RabbiJeffx",
+  "run": "2026-12-19T2003Z"
+ },
  "2134354250813649058": {
   "result": "ok",
   "detail": null,
@@ -628921,12 +629110,33 @@
   "handle": "barstoolsports",
   "run": "2026-12-19T1908Z"
  },
+ "2134355586946937248": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:13Z",
+  "handle": "AboutMusicYT",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134355708661432785": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:20Z",
+  "handle": "Cointelegraph",
+  "run": "2026-12-19T2003Z"
+ },
  "2134355899548377530": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-19T19:13:55Z",
   "handle": "billboard",
   "run": "2026-12-19T1908Z"
+ },
+ "2134356961072398530": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:21Z",
+  "handle": "BullTheoryio",
+  "run": "2026-12-19T2003Z"
  },
  "2134359031418638790": {
   "result": "ok",
@@ -628949,12 +629159,187 @@
   "handle": "superTV247",
   "run": "2026-12-19T1908Z"
  },
+ "2134361344212443166": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:18Z",
+  "handle": "unusual_whales",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134362841813536943": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:12Z",
+  "handle": "AboutMusicYT",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134363142125752658": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:19Z",
+  "handle": "cryptorover",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134363261952802891": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:22Z",
+  "handle": "Variety",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134363388558102919": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:10Z",
+  "handle": "unusual_whales",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134363928826159404": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:12Z",
+  "handle": "SpaceX",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134364267675816364": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:21Z",
+  "handle": "scottmelker",
+  "run": "2026-12-19T2003Z"
+ },
  "2134365373277606181": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-19T19:13:46Z",
   "handle": "ShamsCharania",
   "run": "2026-12-19T1908Z"
+ },
+ "2134366118974505053": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:22Z",
+  "handle": "TheStalwart",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134367375713804493": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:17Z",
+  "handle": "DiscussingFilm",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134369495603105811": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:14Z",
+  "handle": "premierleague",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134369683457421428": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:19Z",
+  "handle": "AshCrypto",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134369976245264416": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:15Z",
+  "handle": "AMAZlNGNATURE",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134370166490472920": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:23Z",
+  "handle": "BullTheoryio",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134370249923338277": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:20Z",
+  "handle": "cryptorover",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134370885003874767": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:20Z",
+  "handle": "Cointelegraph",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134373245025677630": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:22Z",
+  "handle": "scottmelker",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134374349943513579": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:15Z",
+  "handle": "atrupar",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134374480780603438": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:16Z",
+  "handle": "Reuters",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134374668438007849": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:16Z",
+  "handle": "atrupar",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134374817835163790": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:16Z",
+  "handle": "Acyn",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134374824575189053": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:18Z",
+  "handle": "DiscussingFilm",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134375183083344248": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:17Z",
+  "handle": "EricLDaugh",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134375513330438514": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:17Z",
+  "handle": "EricLDaugh",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134376713513521460": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:19Z",
+  "handle": "unusual_whales",
+  "run": "2026-12-19T2003Z"
+ },
+ "2134378276663497021": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-19T20:08:13Z",
+  "handle": "AdamSchefter",
+  "run": "2026-12-19T2003Z"
  },
  "231831165387018241": {
   "result": "ok",
