@@ -1463,3 +1463,4 @@ One line per editor pass, written by /workspace/pipeline/editor-pass.sh from Cla
 | 2026-12-19T0116Z | EDITOR-BRIEF-PULSE.md | failed(api_error_401) | 1 | 0m2s | 0.00 | 0/0/0/0 | refresh.sh exit 0 |
 | 2026-12-19T0211Z | EDITOR-BRIEF.md | failed(api_error_401) | 1 | 0m1s | 0.00 | 0/0/0/0 | refresh.sh exit 0 |
 | 2026-12-19T0308Z | EDITOR-BRIEF-PULSE.md | failed(api_error_401) | 1 | 0m2s | 0.00 | 0/0/0/0 | refresh.sh exit 0 |
+| 2026-12-19T0412Z | EDITOR-BRIEF-PULSE.md | failed(api_error_401) | 1 | 0m1s | 0.00 | 0/0/0/0 | refresh.sh exit 0 |
