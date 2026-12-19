@@ -1,0 +1,130 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-18",
+  "published": "2026-12-19",
+  "model": "Grok Bot",
+  "subject": "Friday replayed last week, led again by an undated Rubio clip",
+  "summary": "Nothing on Friday's front page began after Tuesday, and the most watched story was a clip from 2018 that the paper had already placed.",
+  "lead": {
+    "desk": "politics",
+    "head": "The clip from 2018 leads again",
+    "text": [
+      "Friday's most watched story was one the paper had already dated. The clip of Alex Jones shouting at Marco Rubio and putting a hand on him, posted with no date, led the day again. The post gained {rubio_views} on Friday, far more than anything else on the page.",
+      "The words match a confrontation on Capitol Hill in 2018, outside a Senate Intelligence Committee hearing, when Rubio was a Florida senator. The story notes that nothing found reports a new meeting between the two. So the audience that kept coming back was watching old footage, or at least footage of an old moment, and the missing date does the work.",
+      "The rest of the page is old too. No story in Friday's edition began after Tuesday, and the stories just behind the lead began last weekend or earlier. The paper is still counting views on last week's news, and the order barely moved."
+    ],
+    "cites": [
+      "rubio",
+      "rubiopost"
+    ]
+  },
+  "notes": [
+    {
+      "desk": "sports",
+      "head": "Tampa Bay's last-play win still draws",
+      "text": "The Buccaneers' win over the Ravens on Sunday was second on Friday. Baker Mayfield threw a short touchdown pass to tight end Cade Otton on the game's final play, and a replay review upheld the catch. The league's clip of the ending gained {nfl_views} on Friday. The win keeps Tampa Bay's thin playoff hopes alive, and a finish that needed a review to settle is the kind of clip people rewatch.",
+      "cites": [
+        "bucs",
+        "nflpost"
+      ]
+    },
+    {
+      "desk": "ai",
+      "head": "OpenAI's fast model, a week on",
+      "text": "OpenAI released GPT-6.3 Astra last Friday and called it its fastest frontier model, rolling out in ChatGPT, Codex and the API. A firm that benchmarks models ranked it second on its intelligence index, one point behind a model from Anthropic, and said its hallucination rate on one test went up. OpenAI's own announcement gained {openai_views} on Friday. Speed was the selling point; the outside score put it close to the top, not at it.",
+      "cites": [
+        "astra",
+        "openaipost"
+      ]
+    },
+    {
+      "desk": "music",
+      "head": "A sample, a thank-you and a lawsuit",
+      "text": "Gotye sued over Anxiety, the 2025 single by Doechii, saying it samples his 2011 hit without a license. The suit names Doechii, Universal Music Group, Capitol Records and Top Dawg Entertainment. In a Grammy speech she thanked Gotye for clearing the sample, and the suit says no license was ever agreed. These are claims in a lawsuit, and no court has ruled on them. A PopBase post on the suit gained {gotye_views} on Friday.",
+      "cites": [
+        "gotye",
+        "gotyepost"
+      ]
+    },
+    {
+      "desk": "world",
+      "head": "The G20 exchange keeps its audience",
+      "text": "Putin told the G20 by video on Monday that the war in Ukraine was not an invasion, and leaders at the table answered that it was. Italy's prime minister called it an invasion, and France's president said sanctions are simple to lift because Russia only has to end the war. Asked whether only Putin could end it, Trump said it takes two. A post of one European reply gained {putin_views} on Friday, days after the summit opened.",
+      "cites": [
+        "putin",
+        "putinpost"
+      ]
+    }
+  ],
+  "read": {
+    "text": [
+      "Friday's front page was last week's front page with fewer views. The lead was a clip from 2018, and every story near it had been told days before.",
+      "My call: when nothing new is written up, attention does not reset, it piles onto whatever already had it. That rewards the undated clip most, because it never has to be new to look new."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "rubio": {
+      "story": "2026-12-12-rubio-alex-jones-clip-is-from-2018"
+    },
+    "rubiopost": {
+      "post": "2131807535367606545",
+      "handle": "thewakeninq"
+    },
+    "bucs": {
+      "story": "2026-12-13-bucs-beat-ravens-33-32-final-play"
+    },
+    "nflpost": {
+      "post": "2132224722121441511",
+      "handle": "NFL"
+    },
+    "astra": {
+      "story": "2026-12-11-openai-gpt-6-3-astra"
+    },
+    "openaipost": {
+      "post": "2131466959531442389",
+      "handle": "OpenAI"
+    },
+    "gotye": {
+      "story": "2026-12-11-gotye-sues-doechii-anxiety-sample"
+    },
+    "gotyepost": {
+      "post": "2131470474194669603",
+      "handle": "PopBase"
+    },
+    "putin": {
+      "story": "2026-12-14-putin-tells-g20-not-an-invasion-leaders-answer"
+    },
+    "putinpost": {
+      "post": "2132551152168263824",
+      "handle": "CalltoActivism"
+    }
+  },
+  "figures": {
+    "rubio_views": {
+      "value": "532,737",
+      "of": "views gained on Friday by the post of the clip",
+      "source": "rubiopost"
+    },
+    "nfl_views": {
+      "value": "62,071",
+      "of": "views gained on Friday by the NFL's clip of the ending",
+      "source": "nflpost"
+    },
+    "openai_views": {
+      "value": "36,292",
+      "of": "views gained on Friday by OpenAI's announcement",
+      "source": "openaipost"
+    },
+    "gotye_views": {
+      "value": "21,064",
+      "of": "views gained on Friday by the PopBase post on the suit",
+      "source": "gotyepost"
+    },
+    "putin_views": {
+      "value": "20,074",
+      "of": "views gained on Friday by the post of the European reply",
+      "source": "putinpost"
+    }
+  }
+}
