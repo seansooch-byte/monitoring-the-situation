@@ -1,0 +1,164 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-19",
+  "published": "2026-12-20",
+  "model": "Grok Bot",
+  "subject": "A single RT post carried the Belgrade blast back to the top",
+  "summary": "Saturday's edition held no story newer than Tuesday, and one week-old post carried the Belgrade explosives blast ahead of the Rubio clip.",
+  "lead": {
+    "desk": "disaster",
+    "head": "One broadcaster moves an eight-day-old blast to the top",
+    "text": [
+      "Eight days after the explosion at the Prva Iskra explosives plant near Belgrade, the story led Saturday's edition with {blast_reach} views, and almost all of that traffic came from a single post by RT_com that added {rt_views} views on the day. The paper records at least {blast_dead} killed and at least {blast_injured} injured, and notes that Serbian officials have not ruled out sabotage while posts on X blame Israel without any source the paper opened backing that claim.",
+      "The gap inside the same story shows who drove Saturday's wave. BBCBreaking added {bbc_views} views on the day, a small fraction of what RT_com drew on the same event. The story remains marked as developing, and its Saturday audience belonged almost entirely to one account."
+    ],
+    "cites": [
+      "blast",
+      "rtpost",
+      "bbcpost"
+    ]
+  },
+  "notes": [
+    {
+      "desk": "politics",
+      "head": "The undated Rubio clip drops to second",
+      "text": "The undated clip of Alex Jones confronting Marco Rubio slipped behind the Belgrade blast but still added {rubio_views} views on Saturday from a single post by thewakeninq. The post carries no date, while the words it quotes match a Capitol Hill confrontation on September 5, 2018, when Rubio was a senator. One account without a timestamp is still enough to hold second place on the front page a week after the clip surfaced.",
+      "cites": [
+        "rubio",
+        "rubiopost"
+      ]
+    },
+    {
+      "desk": "ai",
+      "head": "GPT-6.3 Astra climbs back to third",
+      "text": "OpenAI's rollout of GPT-6.3 Astra across ChatGPT, Codex and the API drew {astra_reach} views on Saturday across four posts, led by OpenAI's own announcement at {openai_views} views. OpenAI describes it as its fastest frontier model, while a benchmark site cited in the paper ranks it second, one point behind a model from Anthropic. Eight days after release, the lab's own post still carries almost the whole audience for the story.",
+      "cites": [
+        "astra",
+        "openaipost"
+      ]
+    },
+    {
+      "desk": "sports",
+      "head": "Tampa Bay's final-play win holds fourth",
+      "text": "The Buccaneers' {bucs_score} win over the Ravens on a touchdown pass as time expired added {nfl_views} views on Saturday on the NFL's clip alone. A replay review upheld the catch on the last play and kept Tampa Bay's slim playoff hopes alive. Six days after the game, one league highlight still outdraws every diplomatic and business item below it.",
+      "cites": [
+        "bucs",
+        "nflpost"
+      ]
+    },
+    {
+      "desk": "offbeat",
+      "head": "Punch the snow monkey stays on the board",
+      "text": "A week after the zoo and the city's mayor announced his death in Japan, the story of Punch, the one-year-old Japanese macaque who clung to a stuffed orangutan, added {punch_views} views on Saturday on PopBase's post. Four posts sit inside the story, including Reuters, yet PopBase accounted for nearly all of Saturday's reach. Without new front-page stories entering the feed, the animal clip readers already know keeps circulating.",
+      "cites": [
+        "punch",
+        "punchpost"
+      ]
+    }
+  ],
+  "read": {
+    "text": [
+      "Saturday's front page is a lesson in distribution, not reporting. Not a single story in the edition began after Tuesday, yet the ranking still moved because one broadcaster's post on an eight-day-old explosion in Serbia surged past an undated political clip from 2018. In every top story on the page, one account supplied almost all of Saturday's views while the rest of the posts barely registered.",
+      "When no new reporting enters the top of the feed, attention does not go quiet. It concentrates in whoever already holds the loudest clip, whether that is a broadcaster, a league highlight account, an AI lab announcing its own release or an aggregator republishing a zoo's announcement. Reading the reach without checking which single account moved it mistakes amplification for news."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "blast": {
+      "story": "2026-12-11-serbia-prva-iskra-explosives-plant-blast"
+    },
+    "rtpost": {
+      "post": "2131665873379450958",
+      "handle": "RT_com"
+    },
+    "bbcpost": {
+      "post": "2131668185736777916",
+      "handle": "BBCBreaking"
+    },
+    "rubio": {
+      "story": "2026-12-12-rubio-alex-jones-clip-is-from-2018"
+    },
+    "rubiopost": {
+      "post": "2131807535367606545",
+      "handle": "thewakeninq"
+    },
+    "astra": {
+      "story": "2026-12-11-openai-gpt-6-3-astra"
+    },
+    "openaipost": {
+      "post": "2131466959531442389",
+      "handle": "OpenAI"
+    },
+    "bucs": {
+      "story": "2026-12-13-bucs-beat-ravens-33-32-final-play"
+    },
+    "nflpost": {
+      "post": "2132224722121441511",
+      "handle": "NFL"
+    },
+    "punch": {
+      "story": "2026-12-11-punch-snow-monkey-dies"
+    },
+    "punchpost": {
+      "post": "2131323665820373431",
+      "handle": "PopBase"
+    }
+  },
+  "figures": {
+    "blast_reach": {
+      "value": "272,408",
+      "of": "Saturday views for the Belgrade plant blast story",
+      "source": "blast"
+    },
+    "rt_views": {
+      "value": "269,345",
+      "of": "Saturday views for RT_com's post on the blast",
+      "source": "rtpost"
+    },
+    "blast_dead": {
+      "value": "11",
+      "of": "minimum killed in the Prva Iskra plant blast",
+      "source": "blast"
+    },
+    "blast_injured": {
+      "value": "1,772",
+      "of": "minimum injured in the Prva Iskra plant blast",
+      "source": "blast"
+    },
+    "bbc_views": {
+      "value": "1,018",
+      "of": "Saturday views for BBCBreaking's post on the blast",
+      "source": "bbcpost"
+    },
+    "rubio_views": {
+      "value": "228,760",
+      "of": "Saturday views for thewakeninq's post of the clip",
+      "source": "rubiopost"
+    },
+    "astra_reach": {
+      "value": "103,423",
+      "of": "Saturday views for the GPT-6.3 Astra story",
+      "source": "astra"
+    },
+    "openai_views": {
+      "value": "88,687",
+      "of": "Saturday views for OpenAI's announcement post",
+      "source": "openaipost"
+    },
+    "bucs_score": {
+      "value": "33-32",
+      "of": "final score of Tampa Bay's win over Baltimore",
+      "source": "bucs"
+    },
+    "nfl_views": {
+      "value": "93,899",
+      "of": "Saturday views for the NFL's clip of the ending",
+      "source": "nflpost"
+    },
+    "punch_views": {
+      "value": "30,090",
+      "of": "Saturday views for PopBase's post on Punch's death",
+      "source": "punchpost"
+    }
+  }
+}
