@@ -563954,6 +563954,13 @@
   "handle": "Anniebanananie1",
   "run": "2026-12-12T1601Z"
  },
+ "2131749405250511141": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:18Z",
+  "handle": "ruintus",
+  "run": "2026-12-20T1007Z"
+ },
  "2131749543771275735": {
   "result": "ok",
   "detail": null,
@@ -635508,6 +635515,13 @@
   "handle": "FabrizioRomano",
   "run": "2026-12-20T0906Z"
  },
+ "2134555217756672073": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:23Z",
+  "handle": "Cointelegraph",
+  "run": "2026-12-20T1007Z"
+ },
  "2134555322064818650": {
   "result": "ok",
   "detail": null,
@@ -635550,12 +635564,26 @@
   "handle": "Cointelegraph",
   "run": "2026-12-20T0805Z"
  },
+ "2134558826669957589": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:25Z",
+  "handle": "kimmonismus",
+  "run": "2026-12-20T1007Z"
+ },
  "2134559427814420892": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-20T09:09:24Z",
   "handle": "NoContextHumans",
   "run": "2026-12-20T0906Z"
+ },
+ "2134559431153115466": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:23Z",
+  "handle": "cryptorover",
+  "run": "2026-12-20T1007Z"
  },
  "2134559432688484760": {
   "result": "ok",
@@ -635578,12 +635606,145 @@
   "handle": "FabrizioRomano",
   "run": "2026-12-20T0906Z"
  },
+ "2134560274220716327": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:18Z",
+  "handle": "SkyNews",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134561963556343872": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:19Z",
+  "handle": "Reuters",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134565111222129060": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:20Z",
+  "handle": "visegrad24",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134566979696820667": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:20Z",
+  "handle": "SkyNews",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134567158982095220": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:22Z",
+  "handle": "Cointelegraph",
+  "run": "2026-12-20T1007Z"
+ },
  "2134568056483389808": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-20T09:09:16Z",
   "handle": "PopBase",
   "run": "2026-12-20T0906Z"
+ },
+ "2134569158998192259": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:21Z",
+  "handle": "Gerashchenko_en",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134570367025107161": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:25Z",
+  "handle": "jukan05",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134570791991746712": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:18Z",
+  "handle": "Reuters",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134572032046064075": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:19Z",
+  "handle": "Reuters",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134573040344412641": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:24Z",
+  "handle": "BullTheoryio",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134574542685122948": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:24Z",
+  "handle": "cryptorover",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134577152402055231": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:20Z",
+  "handle": "visegrad24",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134577387622805547": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:26Z",
+  "handle": "kimmonismus",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134578315302228350": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:21Z",
+  "handle": "Gerashchenko_en",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134579309646135625": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:23Z",
+  "handle": "cryptorover",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134580182392688968": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:22Z",
+  "handle": "AshCrypto",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134580701584666884": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:21Z",
+  "handle": "visegrad24",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134582275891171611": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:24Z",
+  "handle": "Cointelegraph",
+  "run": "2026-12-20T1007Z"
+ },
+ "2134584678032032189": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T10:10:26Z",
+  "handle": "sciencegirl",
+  "run": "2026-12-20T1007Z"
  },
  "231831165387018241": {
   "result": "ok",
