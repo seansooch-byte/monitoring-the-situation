@@ -630034,6 +630034,13 @@
   "handle": "Zziranghee",
   "run": "2026-12-19T1808Z"
  },
+ "2134310286962180347": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:21Z",
+  "handle": "FoxNews",
+  "run": "2026-12-20T1109Z"
+ },
  "2134310302762020966": {
   "result": "ok",
   "detail": null,
@@ -633737,6 +633744,13 @@
   "handle": "elonmusk",
   "run": "2026-12-20T0004Z"
  },
+ "2134431061082096035": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:27Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-20T1109Z"
+ },
  "2134431093335982235": {
   "result": "ok",
   "detail": null,
@@ -635389,6 +635403,13 @@
   "handle": "FabrizioRomano",
   "run": "2026-12-20T0708Z"
  },
+ "2134534831438500096": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:26Z",
+  "handle": "barstoolsports",
+  "run": "2026-12-20T1109Z"
+ },
  "2134536780586033605": {
   "result": "ok",
   "detail": null,
@@ -635627,6 +635648,13 @@
   "handle": "visegrad24",
   "run": "2026-12-20T1007Z"
  },
+ "2134566221697687638": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:25Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-20T1109Z"
+ },
  "2134566979696820667": {
   "result": "ok",
   "detail": null,
@@ -635683,12 +635711,47 @@
   "handle": "BullTheoryio",
   "run": "2026-12-20T1007Z"
  },
+ "2134574531305980168": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:28Z",
+  "handle": "NoContextHumans",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134574542269850005": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:23Z",
+  "handle": "IGN",
+  "run": "2026-12-20T1109Z"
+ },
  "2134574542685122948": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-20T10:10:24Z",
   "handle": "cryptorover",
   "run": "2026-12-20T1007Z"
+ },
+ "2134574549760979249": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:26Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134575113999663236": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:24Z",
+  "handle": "billboard",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134577043060985935": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:27Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-20T1109Z"
  },
  "2134577152402055231": {
   "result": "ok",
@@ -635703,6 +635766,13 @@
   "checked_at": "2026-12-20T10:10:26Z",
   "handle": "kimmonismus",
   "run": "2026-12-20T1007Z"
+ },
+ "2134578302266286389": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:28Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-20T1109Z"
  },
  "2134578315302228350": {
   "result": "ok",
@@ -635739,12 +635809,96 @@
   "handle": "Cointelegraph",
   "run": "2026-12-20T1007Z"
  },
+ "2134582924540256452": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:24Z",
+  "handle": "billboard",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134583334713831549": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:26Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-20T1109Z"
+ },
  "2134584678032032189": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-20T10:10:26Z",
   "handle": "sciencegirl",
   "run": "2026-12-20T1007Z"
+ },
+ "2134589635145703906": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:28Z",
+  "handle": "NoContextHumans",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134589635279946028": {
+  "result": "mismatch",
+  "detail": "text: the record begins \"resonatorreview|guidingstarlance—aemeathonceanexostridersynchronistofr\", X begins \"resonatorreview|guidingstarlance—aemeathonceanexostridersynchronistofr\"",
+  "checked_at": "2026-12-20T11:11:22Z",
+  "handle": "Wuthering_Waves",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134589642414436602": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:24Z",
+  "handle": "IGN",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134589660735111566": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:25Z",
+  "handle": "billboard",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134590037270405172": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:23Z",
+  "handle": "Dexerto",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134590633172255110": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:22Z",
+  "handle": "F1",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134592204177809859": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:29Z",
+  "handle": "interesting_aIl",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134599382985241070": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:25Z",
+  "handle": "PopCrave",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134601814896959773": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:22Z",
+  "handle": "DiscussingFilm",
+  "run": "2026-12-20T1109Z"
+ },
+ "2134602725589655919": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T11:11:21Z",
+  "handle": "DiscussingFilm",
+  "run": "2026-12-20T1109Z"
  },
  "231831165387018241": {
   "result": "ok",
