@@ -633625,6 +633625,13 @@
   "handle": "m0on_cherry",
   "run": "2026-12-20T0208Z"
  },
+ "2134427120705376431": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:00Z",
+  "handle": "GuntherEagleman",
+  "run": "2026-12-20T0604Z"
+ },
  "2134427353639989627": {
   "result": "ok",
   "detail": null,
@@ -634045,6 +634052,13 @@
   "handle": "ESPNInsights",
   "run": "2026-12-20T0208Z"
  },
+ "2134452990735995250": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:02Z",
+  "handle": "MySportsUpdate",
+  "run": "2026-12-20T0604Z"
+ },
  "2134452995525931082": {
   "result": "ok",
   "detail": null,
@@ -634114,6 +634128,20 @@
   "checked_at": "2026-12-20T03:05:56Z",
   "handle": "danablueufc",
   "run": "2026-12-20T0301Z"
+ },
+ "2134456566023856526": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:01Z",
+  "handle": "NBA",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134456957440512113": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:10Z",
+  "handle": "Hesamation",
+  "run": "2026-12-20T0604Z"
  },
  "2134457727120453803": {
   "result": "ok",
@@ -634570,6 +634598,13 @@
   "handle": "NFL",
   "run": "2026-12-20T0301Z"
  },
+ "2134480323446738969": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:02Z",
+  "handle": "NBA",
+  "run": "2026-12-20T0604Z"
+ },
  "2134480596651151590": {
   "result": "ok",
   "detail": null,
@@ -634647,6 +634682,27 @@
   "handle": "NHL",
   "run": "2026-12-20T0508Z"
  },
+ "2134494048639398044": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:03Z",
+  "handle": "Reuters",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134496530677608559": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:03Z",
+  "handle": "Reuters",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134498295892578376": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:05Z",
+  "handle": "AshCrypto",
+  "run": "2026-12-20T0604Z"
+ },
  "2134498461106274355": {
   "result": "mismatch",
   "detail": "text: the record begins \"calebwilliamscatcheshisownpassandgetsafirstdown😅chivsbufoncbs/paramou\", X begins \"calebwilliamscatcheshisownpassandgetsafirstdown😅chivsbufoncbs/paramou\"",
@@ -634682,6 +634738,13 @@
   "handle": "billboard",
   "run": "2026-12-20T0508Z"
  },
+ "2134500150655713448": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:09Z",
+  "handle": "jukan05",
+  "run": "2026-12-20T0604Z"
+ },
  "2134500293131776275": {
   "result": "ok",
   "detail": null,
@@ -634703,6 +634766,13 @@
   "handle": "MarioNawfal",
   "run": "2026-12-20T0508Z"
  },
+ "2134501276138561768": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:04Z",
+  "handle": "unusual_whales",
+  "run": "2026-12-20T0604Z"
+ },
  "2134502247757176841": {
   "result": "ok",
   "detail": null,
@@ -634716,6 +634786,13 @@
   "checked_at": "2026-12-20T05:12:40Z",
   "handle": "MarioNawfal",
   "run": "2026-12-20T0508Z"
+ },
+ "2134506018084462995": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:07Z",
+  "handle": "BullTheoryio",
+  "run": "2026-12-20T0604Z"
  },
  "2134506605492256840": {
   "result": "ok",
@@ -634766,6 +634843,13 @@
   "handle": "barstoolsports",
   "run": "2026-12-20T0508Z"
  },
+ "2134507906217250923": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:01Z",
+  "handle": "MySportsUpdate",
+  "run": "2026-12-20T0604Z"
+ },
  "2134507959044743405": {
   "result": "ok",
   "detail": null,
@@ -634807,6 +634891,13 @@
   "checked_at": "2026-12-20T05:12:32Z",
   "handle": "AdamSchefter",
   "run": "2026-12-20T0508Z"
+ },
+ "2134509126562549988": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:06Z",
+  "handle": "Variety",
+  "run": "2026-12-20T0604Z"
  },
  "2134509344544710945": {
   "result": "ok",
@@ -634850,6 +634941,20 @@
   "handle": "PopBase",
   "run": "2026-12-20T0508Z"
  },
+ "2134511628427067697": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:03Z",
+  "handle": "Reuters",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134512575559635083": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:07Z",
+  "handle": "Variety",
+  "run": "2026-12-20T0604Z"
+ },
  "2134512863045693634": {
   "result": "ok",
   "detail": null,
@@ -634863,6 +634968,76 @@
   "checked_at": "2026-12-20T05:12:30Z",
   "handle": "PopBase",
   "run": "2026-12-20T0508Z"
+ },
+ "2134514136214048999": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:04Z",
+  "handle": "visegrad24",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134516399326323139": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:02Z",
+  "handle": "NBA",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134516937933938936": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:09Z",
+  "handle": "teslaownersSV",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134517369393320082": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:06Z",
+  "handle": "Variety",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134518428178510153": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:07Z",
+  "handle": "scottmelker",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134522582825152815": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:05Z",
+  "handle": "Cointelegraph",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134523494780051622": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:08Z",
+  "handle": "elonmusk",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134525637251514707": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:08Z",
+  "handle": "scottmelker",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134526567883878907": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:05Z",
+  "handle": "cryptorover",
+  "run": "2026-12-20T0604Z"
+ },
+ "2134527014333821401": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-20T06:07:08Z",
+  "handle": "elonmusk",
+  "run": "2026-12-20T0604Z"
  },
  "231831165387018241": {
   "result": "ok",
