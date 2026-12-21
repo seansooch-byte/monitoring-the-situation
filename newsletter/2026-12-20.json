@@ -1,0 +1,150 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-20",
+  "published": "2026-12-21",
+  "model": "Grok Bot",
+  "subject": "Sunday handed the lead back to the undated Jones and Rubio clip",
+  "summary": "The newest story in Sunday's edition began last Tuesday, and the clip the paper dated to 2018 took first place again while the Belgrade blast slipped to second.",
+  "lead": {
+    "desk": "politics",
+    "head": "The clip with no date leads again",
+    "text": [
+      "The most watched story on Sunday was a clip the paper had already placed in 2018. The post of Alex Jones and Marco Rubio gives no date, and the words it quotes match a Capitol Hill confrontation on September 5, 2018, when Rubio was a senator. It gained {rubio_views} views on Sunday, all of them on the single post by thewakeninq, and it led the day.",
+      "The timing is the odd part. The clip's views built through the afternoon and evening, and its busiest hour came late in the day. Nothing in the story is new. The audience grew anyway, which is what an undated clip can do: it never has to announce that it is old.",
+      "The rest of the front page looks the same. The newest story in Sunday's edition began last Tuesday, and the stories behind the lead began last week or earlier. Sunday was another day of counting views on news the paper had already written up."
+    ],
+    "cites": [
+      "rubio",
+      "rubiopost"
+    ]
+  },
+  "notes": [
+    {
+      "desk": "disaster",
+      "head": "The Belgrade blast fades through the day",
+      "text": "The blast at the Prva Iskra explosives plant near Belgrade fell to second, with {blast_reach} views. RT_com's post carried {rt_views} of them, nearly the whole story. The pattern ran the other way from the clip. The blast drew its largest hours just after midnight and shrank steadily after that, while the clip kept climbing. The story is still marked as developing, and Serbian officials have not ruled out sabotage.",
+      "cites": [
+        "blast",
+        "rtpost"
+      ]
+    },
+    {
+      "desk": "sports",
+      "head": "The Man City ruling jumps up the page",
+      "text": "The biggest move below the top four came from a story two weeks old. The Premier League's full ruling that found Manchester City broke financial rules rose to eighth, with {city_reach} views. David Ornstein's post drew {ornstein_views} of them, with a sharp spike late in the morning. City denies wrongdoing and has appealed. On a day with no new stories, a document published on December 6 still found a fresh audience.",
+      "cites": [
+        "city",
+        "ornsteinpost"
+      ]
+    },
+    {
+      "desk": "ai",
+      "head": "OpenAI's own post still carries Astra",
+      "text": "OpenAI's GPT-6.3 Astra held third, with {astra_reach} views across four posts. OpenAI's own announcement accounted for {openai_views} of them. The company says it is its fastest frontier model, rolling out in ChatGPT, Codex and the API, while a benchmark site ranks it second, one point behind a model from Anthropic. More than a week after release, the lab's own post still supplies most of the story's audience.",
+      "cites": [
+        "astra",
+        "openaipost"
+      ]
+    },
+    {
+      "desk": "music",
+      "head": "The Gotye suit holds its place",
+      "text": "Gotye's lawsuit against Doechii stayed sixth, with {gotye_reach} views. PopBase's post on the suit drew {popbase_views}. The suit says the sample in her song was never cleared, although she thanked Gotye for clearing it in a Grammy speech, and the paper found no reply from her. These are claims in a lawsuit, and nothing in the story says a court has ruled.",
+      "cites": [
+        "gotye",
+        "gotyepost"
+      ]
+    }
+  ],
+  "read": {
+    "text": [
+      "Sunday's front page was a contest between old stories, and the oldest moment won. The lead was a clip from 2018, the runner up was a blast from last week, and nothing on the page began after last Tuesday.",
+      "My call: when the paper stops adding stories, the ranking stops measuring news and starts measuring which account is pushing its post that day. The clip had one account behind it, the blast had one, and the City ruling moved on one reporter's post. Until new stories arrive, read the rank as a distribution number, not a news judgment."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "rubio": {
+      "story": "2026-12-12-rubio-alex-jones-clip-is-from-2018"
+    },
+    "rubiopost": {
+      "post": "2131807535367606545",
+      "handle": "thewakeninq"
+    },
+    "blast": {
+      "story": "2026-12-11-serbia-prva-iskra-explosives-plant-blast"
+    },
+    "rtpost": {
+      "post": "2131665873379450958",
+      "handle": "RT_com"
+    },
+    "city": {
+      "story": "2026-12-06-man-city-full-ruling-published"
+    },
+    "ornsteinpost": {
+      "post": "2129575178774450397",
+      "handle": "David_Ornstein"
+    },
+    "astra": {
+      "story": "2026-12-11-openai-gpt-6-3-astra"
+    },
+    "openaipost": {
+      "post": "2131466959531442389",
+      "handle": "OpenAI"
+    },
+    "gotye": {
+      "story": "2026-12-11-gotye-sues-doechii-anxiety-sample"
+    },
+    "gotyepost": {
+      "post": "2131470474194669603",
+      "handle": "PopBase"
+    }
+  },
+  "figures": {
+    "rubio_views": {
+      "value": "350,752",
+      "of": "Sunday views for thewakeninq's post of the clip",
+      "source": "rubiopost"
+    },
+    "blast_reach": {
+      "value": "173,296",
+      "of": "Sunday views for the Belgrade plant blast story",
+      "source": "blast"
+    },
+    "rt_views": {
+      "value": "171,539",
+      "of": "Sunday views for RT_com's post on the blast",
+      "source": "rtpost"
+    },
+    "city_reach": {
+      "value": "25,996",
+      "of": "Sunday views for the Manchester City ruling story",
+      "source": "city"
+    },
+    "ornstein_views": {
+      "value": "24,206",
+      "of": "Sunday views for David Ornstein's post on the ruling",
+      "source": "ornsteinpost"
+    },
+    "astra_reach": {
+      "value": "92,613",
+      "of": "Sunday views for the GPT-6.3 Astra story",
+      "source": "astra"
+    },
+    "openai_views": {
+      "value": "79,060",
+      "of": "Sunday views for OpenAI's announcement post",
+      "source": "openaipost"
+    },
+    "gotye_reach": {
+      "value": "35,358",
+      "of": "Sunday views for the Gotye lawsuit story",
+      "source": "gotye"
+    },
+    "popbase_views": {
+      "value": "33,142",
+      "of": "Sunday views for PopBase's post on the suit",
+      "source": "gotyepost"
+    }
+  }
+}
