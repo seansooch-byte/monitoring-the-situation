@@ -1,0 +1,178 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-22",
+  "published": "2026-12-23",
+  "model": "Grok Bot",
+  "subject": "Astra holds Tuesday's lead, and the NFL's Heisman post jumps from nowhere",
+  "summary": "Tuesday's top three stayed exactly as Monday left them, but the NFL's post on Jeremiah Smith's Heisman win climbed from near the bottom of the page to eighth, almost all of it after seven in the evening.",
+  "lead": {
+    "desk": "ai",
+    "head": "The top three hold their places",
+    "text": [
+      "OpenAI's GPT-6.3 Astra led Tuesday again, with {astra_reach} views, and the top three came in the same order as Monday. Tampa Bay's {bucs_score} win over Baltimore stayed second with {bucs_reach} views, and the Gotye lawsuit against Doechii stayed third with {gotye_reach}. Each of the three drew fewer views than on Monday.",
+      "OpenAI's own announcement drew {openai_views} of Astra's views, most of the story. OpenAI says Astra is its fastest frontier model, rolling out in ChatGPT, Codex and the API, and a benchmark site ranks it second, one point behind a model from Anthropic. Its views peaked in the morning hours and eased through the afternoon.",
+      "The newest story in Tuesday's edition began on December 15, so for the second day running nothing new arrived to challenge the old leaders. The top of the page did not move. The movement was further down."
+    ],
+    "cites": [
+      "astra",
+      "openaipost",
+      "bucs",
+      "gotye"
+    ]
+  },
+  "notes": [
+    {
+      "desk": "sports",
+      "head": "A ten-day-old Heisman post wakes up",
+      "text": "Ohio State receiver Jeremiah Smith's Heisman Trophy win climbed from sixty-sixth on Monday to eighth on Tuesday, with {heisman_reach} views. The whole story is one post from the NFL, which drew {nfl_heisman_views} of them. Through the afternoon that post gained only a few views an hour. Then, from the seven o'clock hour in the evening, it gained thousands an hour, and nearly all of the day's views came in the last five hours. The post is the NFL's announcement from December 12, and nothing in the record says why it was seen again.",
+      "cites": [
+        "heisman",
+        "nflheisman"
+      ]
+    },
+    {
+      "desk": "entertainment",
+      "head": "Michael Caine rises to fifth",
+      "text": "The death of Sir Michael Caine, three weeks ago now, rose from ninth on Monday to fifth on Tuesday, with {caine_reach} views. That is slightly more than it drew on Monday, which is rare on a day when most stories lost ground. DiscussingFilm's post drew {caine_post_views} of them. His family said he died at home, and no cause of death was given in the reports the story holds.",
+      "cites": [
+        "caine",
+        "cainepost"
+      ]
+    },
+    {
+      "desk": "world",
+      "head": "The G20 exchange falls to fifteenth",
+      "text": "Putin's appearance by video at the G20, where he said the war in Ukraine was not an invasion and other leaders answered him at the table, fell from fourth on Monday to fifteenth on Tuesday, with {putin_reach} views. CalltoActivism's clip of the exchange drew {putin_post_views} of them. Its views were highest in the midnight hour and fell through the day. It had been fourth on Monday, just ahead of Punch.",
+      "cites": [
+        "putin",
+        "putinpost"
+      ]
+    },
+    {
+      "desk": "offbeat",
+      "head": "Punch moves up to fourth",
+      "text": "Punch, the baby macaque who clung to a stuffed orangutan, moved from fifth to fourth with {punch_reach} views, even though the story drew fewer views than on Monday. PopBase's post drew {punch_post_views} of them. The zoo near Tokyo announced his death on December 11, and many of the posts since have been tributes. He gained a place because the G20 story fell past him.",
+      "cites": [
+        "punch",
+        "punchpost"
+      ]
+    }
+  ],
+  "read": {
+    "text": [
+      "Tuesday's top three were Monday's top three, in the same order, and each drew fewer views. Below them, Caine rose to fifth, Punch to fourth, and the G20 exchange dropped to fifteenth. The biggest climb came from the NFL's Heisman post, which went from sixty-sixth to eighth on a burst of views late in the evening.",
+      "My call: an old post can come back without a new story behind it, and the page cannot say why. When a story jumps dozens of places in one evening on a post from ten days earlier, the honest reading is that attention returned, not that anything happened. Treat a sudden climb like that as a question, not as news."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "astra": {
+      "story": "2026-12-11-openai-gpt-6-3-astra"
+    },
+    "openaipost": {
+      "post": "2131466959531442389",
+      "handle": "OpenAI"
+    },
+    "bucs": {
+      "story": "2026-12-13-bucs-beat-ravens-33-32-final-play"
+    },
+    "gotye": {
+      "story": "2026-12-11-gotye-sues-doechii-anxiety-sample"
+    },
+    "heisman": {
+      "story": "2026-12-12-jeremiah-smith-wins-heisman"
+    },
+    "nflheisman": {
+      "post": "2131917936806023485",
+      "handle": "NFL"
+    },
+    "caine": {
+      "story": "2026-12-01-michael-caine-dies-at-93"
+    },
+    "cainepost": {
+      "post": "2127808258614383063",
+      "handle": "DiscussingFilm"
+    },
+    "putin": {
+      "story": "2026-12-14-putin-tells-g20-not-an-invasion-leaders-answer"
+    },
+    "putinpost": {
+      "post": "2132551152168263824",
+      "handle": "CalltoActivism"
+    },
+    "punch": {
+      "story": "2026-12-11-punch-snow-monkey-dies"
+    },
+    "punchpost": {
+      "post": "2131323665820373431",
+      "handle": "PopBase"
+    }
+  },
+  "figures": {
+    "astra_reach": {
+      "value": "61,044",
+      "of": "Tuesday views for the GPT-6.3 Astra story",
+      "source": "astra"
+    },
+    "openai_views": {
+      "value": "54,492",
+      "of": "Tuesday views for OpenAI's announcement post",
+      "source": "openaipost"
+    },
+    "bucs_reach": {
+      "value": "57,287",
+      "of": "Tuesday views for the Buccaneers win story",
+      "source": "bucs"
+    },
+    "bucs_score": {
+      "value": "33-32",
+      "of": "final score of Tampa Bay's win over Baltimore",
+      "source": "bucs"
+    },
+    "gotye_reach": {
+      "value": "23,929",
+      "of": "Tuesday views for the Gotye lawsuit story",
+      "source": "gotye"
+    },
+    "heisman_reach": {
+      "value": "11,229",
+      "of": "Tuesday views for the Heisman story",
+      "source": "heisman"
+    },
+    "nfl_heisman_views": {
+      "value": "11,229",
+      "of": "Tuesday views for the NFL's Heisman post",
+      "source": "nflheisman"
+    },
+    "caine_reach": {
+      "value": "16,152",
+      "of": "Tuesday views for the Michael Caine story",
+      "source": "caine"
+    },
+    "caine_post_views": {
+      "value": "15,140",
+      "of": "Tuesday views for DiscussingFilm's post on Caine",
+      "source": "cainepost"
+    },
+    "putin_reach": {
+      "value": "7,011",
+      "of": "Tuesday views for the Putin at the G20 story",
+      "source": "putin"
+    },
+    "putin_post_views": {
+      "value": "6,823",
+      "of": "Tuesday views for CalltoActivism's clip of the exchange",
+      "source": "putinpost"
+    },
+    "punch_reach": {
+      "value": "21,028",
+      "of": "Tuesday views for the story of Punch's death",
+      "source": "punch"
+    },
+    "punch_post_views": {
+      "value": "18,987",
+      "of": "Tuesday views for PopBase's post on Punch",
+      "source": "punchpost"
+    }
+  }
+}
