@@ -672937,12 +672937,110 @@
   "handle": "kimmonismus",
   "run": "2026-12-23T1001Z"
  },
+ "2135673014595236089": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:27Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135673016164217250": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:28Z",
+  "handle": "interesting_aIl",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135673084031959066": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:26Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-23T1106Z"
+ },
  "2135673789673570402": {
   "result": "ok",
   "detail": null,
   "checked_at": "2026-12-23T10:03:36Z",
   "handle": "AshCrypto",
   "run": "2026-12-23T1001Z"
+ },
+ "2135675531387654487": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:27Z",
+  "handle": "MarioNawfal",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135676794233569303": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:27Z",
+  "handle": "NoContextHumans",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135676803280728144": {
+  "result": "mismatch",
+  "detail": "text: the record begins \"post-lamentanthropocene:enemies—cetoalargetacetdiscordresemblingaglauc\", X begins \"post-lamentanthropocene:enemies—cetoalargetacetdiscordresemblingaglauc\"",
+  "checked_at": "2026-12-23T11:08:23Z",
+  "handle": "Wuthering_Waves",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135676832858935785": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:24Z",
+  "handle": "IGN",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135676841209786879": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:25Z",
+  "handle": "billboard",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135678332645659028": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:24Z",
+  "handle": "IGN",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135680565114228998": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:25Z",
+  "handle": "Dexerto",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135684341481054500": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:23Z",
+  "handle": "PopBase",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135684376339845440": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:26Z",
+  "handle": "billboard",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135684591276982717": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:26Z",
+  "handle": "FabrizioRomano",
+  "run": "2026-12-23T1106Z"
+ },
+ "2135684595836227918": {
+  "result": "ok",
+  "detail": null,
+  "checked_at": "2026-12-23T11:08:24Z",
+  "handle": "IGN",
+  "run": "2026-12-23T1106Z"
  },
  "231831165387018241": {
   "result": "ok",
