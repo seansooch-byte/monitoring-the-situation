@@ -1,13 +1,13 @@
 {
  "schema": "mts.plan/1",
- "written_at": "2026-12-23T08:11:02.077Z",
- "for_run": "2026-12-23T09Z",
+ "written_at": "2026-12-23T09:11:59.722Z",
+ "for_run": "2026-12-23T10Z",
  "band": "overnight",
  "mode": "normal",
  "day": {
   "date": "2026-12-23",
-  "reads_left_before": 711,
-  "hours_left": 15,
+  "reads_left_before": 691,
+  "hours_left": 14,
   "short": false,
   "rule": "the overnight band's cap"
  },
@@ -625,56 +625,56 @@
    "sweep": "desk.politics",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-23T08:07:00Z"
+   "why": "due: every 1 h, last 2026-12-23T09:08:00Z"
   },
   {
    "n": 3,
    "sweep": "desk.entertainment",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-23T08:07:00Z"
+   "why": "due: every 1 h, last 2026-12-23T09:08:00Z"
   },
   {
    "n": 4,
    "sweep": "desk.sports",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-23T08:07:00Z"
+   "why": "due: every 1 h, last 2026-12-23T09:08:00Z"
   },
   {
    "n": 5,
    "sweep": "desk.internet",
    "reads": 1,
    "every": 1,
-   "why": "due: every 1 h, last 2026-12-23T08:07:00Z"
+   "why": "due: every 1 h, last 2026-12-23T09:08:00Z"
   },
   {
    "n": 6,
-   "sweep": "volume.world",
+   "sweep": "volume.disaster",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 7,
-   "sweep": "volume.defense",
+   "sweep": "volume.markets",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 8,
-   "sweep": "volume.justice",
+   "sweep": "volume.business",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 9,
-   "sweep": "volume.internet",
+   "sweep": "volume.ai",
    "reads": 1,
    "why": "counts 4 h old"
   },
   {
    "n": 10,
-   "sweep": "volume.life",
+   "sweep": "volume.offbeat",
    "reads": 1,
    "why": "counts 4 h old"
   },
@@ -690,17 +690,17 @@
   },
   {
    "n": 13,
-   "sweep": "sensors.culture",
+   "sweep": "sensors.news",
    "reads": 1
   },
   {
    "n": 14,
-   "sweep": "sensors.sports",
+   "sweep": "sensors.money",
    "reads": 1
   },
   {
    "n": 15,
-   "sweep": "sensors.online",
+   "sweep": "sensors.science",
    "reads": 1
   }
  ],
@@ -728,8 +728,8 @@
  "left_out": {
   "rereads": {
    "slowed": 0,
-   "over_cap": 972,
-   "unavailable": 5
+   "over_cap": 921,
+   "unavailable": 3
   },
   "desks_not_due": [],
   "requests_waiting": 0,
@@ -737,8 +737,8 @@
  },
  "inputs": {
   "captures": 72,
-  "first": "2026-12-20T0906Z",
-  "last": "2026-12-23T0807Z",
+  "first": "2026-12-20T1007Z",
+  "last": "2026-12-23T0908Z",
   "watch_ids": 597,
   "open_requests": 0
  }
