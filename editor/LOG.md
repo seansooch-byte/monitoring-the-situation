@@ -12874,3 +12874,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 3 ids added and 2 removed on the watch list; plan rebuilt for 23Z. Open requests left as they are.
 - Shipped: see report.
 - For the main editor: nothing new. Board #2004 acknowledged: the check ran in full.
+
+## 2026-12-24T23:20Z
+- Captures read: 2303Z (the only one after 2200Z). Last read: 2303Z. No new answers.
+- Not read: none.
+- X's check: 2303Z 70 confirmed, 0 missing, 0 mismatched, 1 withheld (not used). `--moments` run in full: only the withheld or missing posts of four old stories, listed by the build.
+- Pulse: 42 items (3 new: Jake Paul knockout clip, Polymarket YouGov poll post, the reindeer video; 0 dropped, none past 36 hours). The build holds off three posts from accounts already shown, so 39 show.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Jamaican baby accent video (a young child); the ChaseHDalton Upwork post (a private person); Fabrizio Romano #PassTheBowl (a charity appeal); old NFL and tolutosin posts (old content); Bridgerton, Zelda and Knuckles posts (smaller than what is shown on entertainment).
+- Requests: none filed; 3 ids added to the watch list; plan rebuilt for 00Z. Open requests left as they are.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.

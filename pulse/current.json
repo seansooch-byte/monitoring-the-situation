@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-24T22:30:00Z",
-  "capture": "2026-12-24T2200Z",
+  "updated_at": "2026-12-24T23:15:00Z",
+  "capture": "2026-12-24T2303Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -239,6 +239,24 @@
       "id": "2135893530501685493",
       "desk": "ai",
       "line": "OpenAI Developers says ChatGPT and Codex now make better sound, including effects, ambience, music and speech in stereo, and posts a video of it. This is the company describing its own product. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136232070296850474",
+      "desk": "sports",
+      "line": "Boxing account IFN says Cédric Doumbé knocked out Jake Paul in round 6, with an 8-second clip it credits to DAZN Boxing. Other accounts in the capture say the same. The result was not checked against a fight report here.",
+      "also": []
+    },
+    {
+      "id": "2136141541014163679",
+      "desk": "politics",
+      "line": "Prediction-market account Polymarket says a YouGov poll found 34% of Americans disapprove of Elon Musk gifting SpaceX stock to 9.2 million children through Trump Accounts. The poll was not checked here.",
+      "also": []
+    },
+    {
+      "id": "2135909901427958051",
+      "desk": "offbeat",
+      "line": "A Portuguese-language post says its author is liking every Christmas tweet just to see this cute reindeer. It carries a 6-second video with no description.",
       "also": []
     }
   ]
