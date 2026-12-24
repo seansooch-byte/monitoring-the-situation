@@ -1,0 +1,45 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-24-christmas-truce-russia-ukraine-violation-claims",
+  "title": "Russia and Ukraine accuse each other of breaking the Christmas truce within hours",
+  "dek": "A 48-hour pause, asked for by President Trump, began late on Wednesday. By Thursday Russia was saying Ukraine had broken it, and Ukraine had promised to answer any breach.",
+  "desks": [
+    "world"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-24T09:55:57Z",
+  "updated_at": "2026-12-24T11:30:00Z",
+  "what": [
+    "Russia announced on 14 December, after a request from President Trump, a pause in attacks for Catholic and Protestant Christmas, 24 to 26 December. Al Jazeera reports the Russian Defence Ministry said there would be no attacks on Ukrainian territory with artillery, missiles, long-range precision weapons or drones, but only if Ukraine did the same. It is the first of three planned 48-hour pauses, with others for New Year and for Orthodox Christmas in January.",
+    "The truce took effect late on Wednesday 23 December. Before it began, Russia fired a large barrage of missiles and drones at Ukraine. Reports differ on the toll: the Associated Press says 17 people were killed, and France 24 says at least 12.",
+    "On Thursday 24 December Russia's Defence Ministry accused Ukraine of breaking the truce by continuing to attack Russian positions, according to the Associated Press. A post by the news account Mario Nawfal says Russia counts 346 Ukrainian violations and that Russian troops are \"strictly observing\" the truce. I did not find the 346 figure in a Russian or other source I opened, so it rests on that post. Ukraine's side of the count is not in the record I found.",
+    "Kremlin spokesman Dmitry Peskov said Russia would respond \"massively\" and at once to any Ukrainian breach. President Volodymyr Zelensky said Ukraine would \"respond in kind\" to any Russian violation. He also said Ukraine had proposed that the pause run unbroken through the two weeks to Orthodox Christmas, RTE reports.",
+    "Earlier holiday truces in this war, such as the Orthodox Easter pauses, ended with each side claiming hundreds or thousands of violations at the front. Neither side's count was independently verified."
+  ],
+  "why": "A pause in a nearly five-year war is large news, and each side's claim that the other broke it is the first thing to check. The post carrying Russia's count spread within hours of the truce.",
+  "next": "Statements from Ukraine's General Staff and from the Russian Defence Ministry on the count, and whether the second truce, for New Year, goes ahead as announced.",
+  "posts": [
+    {
+      "id": "2136038157334286467",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Al Jazeera, 14 December: Russia agrees additional holiday pause in hostilities against Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    },
+    {
+      "label": "France 24: Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+    },
+    {
+      "label": "RTE: Zelensky in call to extend Christmas truce for two weeks",
+      "url": "https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia/"
+    },
+    {
+      "label": "Associated Press, on KOIN: A US-brokered Christmas truce begins between Russia and Ukraine (from a search summary; the page did not open for me)",
+      "url": "https://www.koin.com/news/international/ap-a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"
+    }
+  ]
+}

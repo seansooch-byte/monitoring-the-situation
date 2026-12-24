@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-24T10:13:00Z",
-  "capture": "2026-12-24T1007Z",
+  "updated_at": "2026-12-24T11:35:00Z",
+  "capture": "2026-12-24T1105Z",
   "items": [
     {
       "id": "2135778704848462330",
@@ -213,6 +213,24 @@
       "id": "2135732215027802299",
       "desk": "justice",
       "line": "Al Carns says his home was burgled and his military medals and SBS-marked watches were stolen, and asks anyone offered them to call police.",
+      "also": []
+    },
+    {
+      "id": "2136038157334286467",
+      "desk": "world",
+      "line": "News account Mario Nawfal says Russia claims Ukraine has broken the 48-hour Christmas ceasefire 346 times, and that Russian troops are \"strictly observing\" it. The post cites Reuters, Metro and Clash Report. The count is Russia's claim and is not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136048192622060005",
+      "desk": "entertainment",
+      "line": "Fan-news account PopBase says Emily in Paris has ended after six seasons. Netflix announced in May that season 6 would be the last, and the final season was set to premiere on 24 December.",
+      "also": []
+    },
+    {
+      "id": "2136038607236235318",
+      "desk": "disaster",
+      "line": "News account Mario Nawfal reports, citing Malay Mail and TV3, a large factory fire in Kepong, north Kuala Lumpur, with thick black smoke visible from the city centre. It says at least nine fire engines were sent and that there was no word on injuries or cause. Not checked here.",
       "also": []
     }
   ]

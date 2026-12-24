@@ -12808,3 +12808,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list rebuilt to the pulse, the last 48 hours of stories and the pinned post (51 ids); plan rebuilt for 11Z.
 - Shipped: see the board report.
 - For the main editor: board answer #1966 applied (clone was clean; 2130493887953125581 builds). The plan says 552 ids over cap although watch.json holds 51 ids; worth a look.
+
+## 2026-12-24T11:40Z
+- Captures read: 1105Z (the only one after 1007Z). Last read: 1105Z.
+- Not read: none.
+- X's check: 1105Z 22 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs of the day clean except the 0406Z mismatch noted at 10:25Z. Four older stories cite posts X withholds or cannot find (2116569280900706479, 2117537320392130634, 2119523308580511928, 2126742389884665895); the build shows them as unavailable.
+- Pulse: 38 items on 16 desks (3 new: Russia's ceasefire-violation claim, Emily in Paris, Kuala Lumpur factory fire; 0 dropped). The build holds off the PopBase and Mario Nawfal items (one account, one place) and one post past 36 hours.
+- Added: 2026-12-24-christmas-truce-russia-ukraine-violation-claims (world), 2026-12-24-emily-in-paris-final-season-netflix (entertainment). Updated: none.
+- Left out: Jisoo album announcement (music, small); Lagos APC rally post (one outlet, nothing outside X opened); the Melania "Epstein visa" post (insinuation about a real person, unconfirmed); the J6 FBI post (unconfirmed claim). The Kuala Lumpur fire is on the pulse only: no source outside X confirmed it yet.
+- Requests: none filed; 3 ids added to the watch list; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. The truce story rests in part on a search summary of an AP page that returned 403; the 346 violations figure is unconfirmed.
