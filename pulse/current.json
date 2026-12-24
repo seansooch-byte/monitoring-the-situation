@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-24T21:35:00Z",
-  "capture": "2026-12-24T2101Z",
+  "updated_at": "2026-12-24T22:30:00Z",
+  "capture": "2026-12-24T2200Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -70,12 +70,6 @@
       "also": []
     },
     {
-      "id": "2135695257803325527",
-      "desk": "business",
-      "line": "Reporter Denitsa Tsekova says Kalshi touted hundreds of small businesses as using its platform to hedge risk, and that after reporters called around, its list shrank from 325 entries to 27.",
-      "also": []
-    },
-    {
       "id": "2135767403476734381",
       "desk": "world",
       "line": "SpaceX posts a statement on its support for Ukraine and on what it calls misinformation about Starlink and Starshield there. Elon Musk quotes it with \"Truth is the first casualty in war.\" SpaceX owns xAI, which makes Grok, the model that gathers this page's posts.",
@@ -141,12 +135,6 @@
       "id": "2135851398940286983",
       "desk": "medicine",
       "line": "Neuralink says the first participant in its LINK pivotal study, which involves people with ALS, has received its implant.",
-      "also": []
-    },
-    {
-      "id": "2135679339656020451",
-      "desk": "medicine",
-      "line": "Reuters reports that Kenya has declared its Ebola outbreak over after a 42-day countdown.",
       "also": []
     },
     {
@@ -234,6 +222,24 @@
       "also": [
         "2136148401259426267"
       ]
+    },
+    {
+      "id": "2136175152350286205",
+      "desk": "tech",
+      "line": "Tesla says a coming update, FSD v15.2, will let a driver tap anywhere in its Reality View and have the car park in that spot, pull over at the curb or leave a garage. The post carries a 32-second video and says the feature is \"rolling out shortly\". Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136025127049478343",
+      "desk": "defense",
+      "line": "GeromanAT, an account that posts on the war in Ukraine, shares a video it says shows a Russian soldier shooting down a Hornet drone with a \"Yolka\" interceptor. The post gives no place or date for the footage. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2135893530501685493",
+      "desk": "ai",
+      "line": "OpenAI Developers says ChatGPT and Codex now make better sound, including effects, ambience, music and speech in stereo, and posts a video of it. This is the company describing its own product. Not checked here.",
+      "also": []
     }
   ]
 }

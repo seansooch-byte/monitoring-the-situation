@@ -12863,3 +12863,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated for the pulse and the two stories (plan rebuilt for 22Z). The 8 open requests are stale; left as they are.
 - Shipped: see report.
 - For the main editor: nothing new. The plan still reports 800 ids for watch.
+
+## 2026-12-24T22:30Z
+- Captures read: 2200Z (the only one after 2101Z). Last read: 2200Z. No new answers.
+- Not read: none.
+- X's check: 2200Z 129 confirmed, 0 missing, 0 mismatched, 0 withheld. `--moments` run in full (about a minute): only the withheld or missing posts of four old stories, listed by the build.
+- Pulse: 39 items (3 new: Tesla Reality View, the Yolka interceptor video, OpenAI sound generation; 2 dropped: Kenya Ebola report and the Kalshi post, at or near 36 hours). The build holds off three posts from accounts already shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: Taurus_Groove and MattHolm3 videos (point unclear); Brandon Gill photo post (accusation touching a private person); Google tips thread (promotion); N3on gift posts (a private person); the 92-year-old shove video (private people); Amex CEO post (slurs); Ethan Klein claim (unconfirmed).
+- Requests: none filed; 3 ids added and 2 removed on the watch list; plan rebuilt for 23Z. Open requests left as they are.
+- Shipped: see report.
+- For the main editor: nothing new. Board #2004 acknowledged: the check ran in full.
