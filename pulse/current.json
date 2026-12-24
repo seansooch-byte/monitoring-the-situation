@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-24T17:22:00Z",
-  "capture": "2026-12-24T1708Z",
+  "updated_at": "2026-12-24T19:40:00Z",
+  "capture": "2026-12-24T1908Z",
   "items": [
     {
       "id": "2135778704848462330",
@@ -55,12 +55,6 @@
       "id": "2135831561182364008",
       "desk": "music",
       "line": "A music account posts Travis Scott's new music video, titled with a censored profanity, and credits its star and director. It says the video is out now.",
-      "also": []
-    },
-    {
-      "id": "2135612439077220676",
-      "desk": "disaster",
-      "line": "A post says the Burj Khalifa in Dubai collapsed in an earthquake and tags Grok to ask if it is true. This page's own story finds the Burj Khalifa did not collapse and the video is AI-generated. Grok, which gathers this page's posts, is made by xAI.",
       "also": []
     },
     {
@@ -208,6 +202,14 @@
       "desk": "disaster",
       "line": "Reuters reports that the death toll from floods in Nepal has reached 4,568, with hundreds of missing people declared dead. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2136155994203840516",
+      "desk": "sports",
+      "line": "Kevin Durant says he did not like Kevin Love, JR Smith, Iman Shumpert or Richard Jefferson, and that his life’s mission was to spoil their celebrations. He is quoting a clip in which Love and Smith talk about Durant joining the Warriors.",
+      "also": [
+        "2136148401259426267"
+      ]
     }
   ]
 }

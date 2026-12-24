@@ -12830,3 +12830,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list rebuilt to the pulse, stories of the last 48 hours and the pinned post (47 ids); plan rebuilt for 18Z. The 8 open requests are over three days old and unanswered; left as they are.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. The plan still reports 800 ids for watch although watch.json holds 47.
+
+## 2026-12-24T19:40Z
+- Captures read: 1801Z, 1908Z (a fallback refresh ran at 1807Z; I read both captures for what is new). Last read: 1908Z.
+- Not read: none. No new answers in the captures.
+- X's check: 1801Z 114 confirmed, 0 missing, 0 mismatched, 0 withheld; 1908Z 82 confirmed, 0 missing, 0 mismatched, 0 withheld. The `--moments` check in step 9 was skipped (pulse pass; about 7 minutes, see board #1991).
+- Pulse: 34 items on 16 desks (1 new: Kevin Durant on Love and Smith, with the NBA Courtside clip in `also`; 1 dropped: the Burj Khalifa collapse claim, past 36 hours). The build holds off four posts from accounts already shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Brandon Gill family photo post (accusation touching a private person); the Ethan Klein cocaine claim (unconfirmed); MattHolm3 "Arrived!" and Taurus_Groove video (point unclear); hotdogbebrave health thread (private person); the Paapa Essiedu / Snape report (unconfirmed); Elon Musk's Japan population post (his account already holds a place).
+- Requests: none filed; watch list is the pulse, stories of the last 48 hours and the pinned post (48 ids); plan rebuilt for 20Z. The 8 open requests are stale and unanswered; left as they are.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. The plan still reports 800 ids for watch although watch.json holds 48.

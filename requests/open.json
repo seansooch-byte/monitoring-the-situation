@@ -1,54 +1,54 @@
 {
-  "schema": "mts.requests/1",
-  "updated_at": "2026-12-24T11:35:00Z",
-  "requests": [
-    {
-      "id": "r-2026-12-10-01",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from Netanyahu, Likud, Ben-Gvir or Eisenkot responding to the 10 December Knesset confidence vote, and video or posts from inside the Knesset showing the black flags."
-    },
-    {
-      "id": "r-2026-12-10-02",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from Michigan, Wake Forest or Jake Dickert about the Michigan head coach job, and from House members or the NCAA reacting to the failed 10 December rule vote on the Protect College Sports Act."
-    },
-    {
-      "id": "r-2026-12-11-01",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from Milwaukee police, the mayor, the FBI, the Islamic Dawah Center or Wisconsin officials on the 11 December mosque shooting: the count of dead and injured, whether a suspect is in custody or dead, and any statement on motive."
-    },
-    {
-      "id": "r-2026-12-12-01",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from Serbian officials (the president, the interior or defence ministers) and from Prva Iskra about the cause of the 12 December Baric blast, and any announced investigation."
-    },
-    {
-      "id": "r-2026-12-13-01",
-      "kind": "context",
-      "post": "2131807535367606545",
-      "ask": "The origin of the Rubio and Alex Jones video: who first posted it and whether it is the September 2018 footage or newer."
-    },
-    {
-      "id": "r-2026-12-13-02",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from the White House, the State Department or the Russian foreign ministry about meetings between Lavrov and US officials at the 14 and 15 December G20 in Doral, and from Zelensky or his office about taking part."
-    },
-    {
-      "id": "r-2026-12-13-03",
-      "kind": "search",
-      "post": null,
-      "ask": "Posts from the White House, Rubio, Cuban officials or Diaz-Canel about US military action or the reported exile offer for Cuba, and the original Atlantic and New York Times reports."
-    },
-    {
-      "id": "r-2026-12-15-01",
-      "kind": "context",
-      "post": "2132919532906058234",
-      "ask": "Reactions to the Montana HB 121 ruling from Attorney General Knudsen, Governor Gianforte, the ACLU of Montana or Legal Voice."
-    }
-  ]
+ "schema": "mts.requests/1",
+ "updated_at": "2026-12-24T19:40:00Z",
+ "requests": [
+  {
+   "id": "r-2026-12-10-01",
+   "kind": "search",
+   "post": null,
+   "ask": "Posts from Netanyahu, Likud, Ben-Gvir or Eisenkot responding to the 10 December Knesset confidence vote, and video or posts from inside the Knesset showing the black flags."
+  },
+  {
+   "id": "r-2026-12-10-02",
+   "kind": "search",
+   "post": null,
+   "ask": "Posts from Michigan, Wake Forest or Jake Dickert about the Michigan head coach job, and from House members or the NCAA reacting to the failed 10 December rule vote on the Protect College Sports Act."
+  },
+  {
+   "id": "r-2026-12-11-01",
+   "kind": "search",
+   "post": null,
+   "ask": "Posts from Milwaukee police, the mayor, the FBI, the Islamic Dawah Center or Wisconsin officials on the 11 December mosque shooting: the count of dead and injured, whether a suspect is in custody or dead, and any statement on motive."
+  },
+  {
+   "id": "r-2026-12-12-01",
+   "kind": "search",
+   "post": null,
+   "ask": "Posts from Serbian officials (the president, the interior or defence ministers) and from Prva Iskra about the cause of the 12 December Baric blast, and any announced investigation."
+  },
+  {
+   "id": "r-2026-12-13-01",
+   "kind": "context",
+   "post": "2131807535367606545",
+   "ask": "The origin of the Rubio and Alex Jones video: who first posted it and whether it is the September 2018 footage or newer."
+  },
+  {
+   "id": "r-2026-12-13-02",
+   "kind": "search",
+   "post": null,
+   "ask": "Posts from the White House, the State Department or the Russian foreign ministry about meetings between Lavrov and US officials at the 14 and 15 December G20 in Doral, and from Zelensky or his office about taking part."
+  },
+  {
+   "id": "r-2026-12-13-03",
+   "kind": "search",
+   "post": null,
+   "ask": "Posts from the White House, Rubio, Cuban officials or Diaz-Canel about US military action or the reported exile offer for Cuba, and the original Atlantic and New York Times reports."
+  },
+  {
+   "id": "r-2026-12-15-01",
+   "kind": "context",
+   "post": "2132919532906058234",
+   "ask": "Reactions to the Montana HB 121 ruling from Attorney General Knudsen, Governor Gianforte, the ACLU of Montana or Legal Voice."
+  }
+ ]
 }
