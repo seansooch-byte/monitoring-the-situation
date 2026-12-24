@@ -12819,3 +12819,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 3 ids added to the watch list; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. The truce story rests in part on a search summary of an AP page that returned 403; the 346 violations figure is unconfirmed.
+
+## 2026-12-24T17:25Z
+- Captures read: 1202Z, 1308Z, 1405Z, 1506Z, 1608Z, 1708Z (by size and by desk). Last read: 1708Z.
+- Not read: none. No new answers in the captures.
+- X's check: 1202Z 44 confirmed; 1308Z 83 confirmed, 1 mismatched; 1405Z 123 confirmed, 1 mismatched, 1 withheld; 1506Z 88; 1608Z 52; 1708Z 99 confirmed, 0 missing. The mismatched and withheld ids were not used. Four older stories still cite posts X withholds or cannot find; the build shows them as unavailable.
+- Pulse: 34 items (6 new, 10 dropped past 36 hours). Added: Serena Williams AI agent, Helluva Boss sneak peek, Underwood NIL auction, Burrow geodes, NASA spacewalk, Reuters on the Nepal floods. Quiet: life, offbeat, internet, medicine (largest posts were private people, unclear video, or unconfirmed claims). The build holds off four posts from accounts already shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: Taurus_Groove video (point unclear); the Brandon Gill family photo post (accusation touching a private person); the Ethan Klein cocaine claim (unconfirmed); MattHolm3 "Arrived!" video (point unclear); the Miss Bumbum post (sexual); the 92-year-old shove video (elderly private victim); N3on gift posts (private person); the baby's free-flights post (a minor).
+- Requests: none filed; watch list rebuilt to the pulse, stories of the last 48 hours and the pinned post (47 ids); plan rebuilt for 18Z. The 8 open requests are over three days old and unanswered; left as they are.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. The plan still reports 800 ids for watch although watch.json holds 47.
