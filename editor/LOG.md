@@ -12841,3 +12841,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list is the pulse, stories of the last 48 hours and the pinned post (48 ids); plan rebuilt for 20Z. The 8 open requests are stale and unanswered; left as they are.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. The plan still reports 800 ids for watch although watch.json holds 48.
+
+## 2026-12-24T20:15Z
+- Captures read: 2002Z (the only one after 1908Z). Last read: 2002Z. No new answers.
+- Not read: none.
+- X's check: 2002Z 55 confirmed, 0 missing, 0 mismatched, 2 withheld (not used). The `--moments` check was skipped (pulse pass).
+- Pulse: 35 items on 16 desks (1 new: Wonwoo's discharge claim on music; 0 dropped, none yet past 36 hours). The build holds off four posts from accounts already shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Amex CEO Daily Mail post (slurs); Elon Musk's reply to Rep. Panetta (accusation against a real person, his account already holds a place); Tina Peters' Christmas video (fundraising, nothing outside X opened); the Delta 868 taxiway, Anthropic valuation and Wozniak ban posts (unconfirmed, small); the judge and Trump library lawsuit post (partisan framing, small).
+- Requests: none filed; 1 id added to the watch list; plan rebuilt for 21Z. The 8 open requests are stale and unanswered; left as they are.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. The plan still reports 800 ids for watch.
