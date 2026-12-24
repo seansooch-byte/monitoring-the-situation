@@ -1,0 +1,48 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-17-bank-of-japan-raises-rate-to-1-5-percent",
+  "title": "The Bank of Japan raises its main interest rate to 1.5%, the highest since 1995",
+  "dek": "Japan kept interest rates near or below zero for years. This was the third increase of 2026.",
+  "desks": [
+    "markets"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-18T03:01:13Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "The Bank of Japan raised its main interest rate to around 1.5% from around 1.25% on Friday 18 December. It was still the evening of Thursday 17 December in the eastern United States. The Bank's statement says the policy board voted 7 to 2, and that the new rate applies from Monday 21 December.",
+    "The Bank says underlying inflation is broadly in line with its 2% target and could go above it. It points to companies raising wages and prices, high oil prices, a weak yen and demand linked to artificial intelligence. It says it will keep raising the rate, with the timing and pace depending on the economy and prices.",
+    "The two members who voted no were Asada Toichiro and Sato Ayano. The statement says both wanted to leave the rate where it was and look more closely at the effects of past increases.",
+    "The post says this is the highest rate in 31 years. That holds up. The Bank's own table shows its official discount rate, the key rate of that time, at 1.75% until it was cut to 1% on 14 April 1995. Al Jazeera also gives April 1995 as the last time borrowing costs were higher. The comparison is between two different rates, because today's main rate is a target for overnight loans between banks.",
+    "The Bank's earlier statements show the other two increases of the year, to around 1% on 16 June and to around 1.25% on 18 September."
+  ],
+  "why": "Al Jazeera describes decades of very low borrowing costs in Japan, which a run of increases since 2024 has been undoing. The posts about this rise led with how long ago rates were last so high.",
+  "posts": [
+    {
+      "id": "2133759460539609361",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bank of Japan: Change in the Guideline for Money Market Operations, 18 December 2026",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+      "label": "Bank of Japan: the basic discount rate since 1973",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/discount/discount.htm"
+    },
+    {
+      "label": "Bank of Japan: statement of 18 September 2026",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918a.pdf"
+    },
+    {
+      "label": "Bank of Japan: statement of 16 June 2026",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260616a.pdf"
+    },
+    {
+      "label": "Al Jazeera: Japan hikes interest rates to highest level since 1995",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+    }
+  ]
+}

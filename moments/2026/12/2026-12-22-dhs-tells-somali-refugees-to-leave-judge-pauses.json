@@ -1,0 +1,82 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-22-dhs-tells-somali-refugees-to-leave-judge-pauses",
+  "title": "Homeland Security tells Somali refugees to leave by 15 February. A judge pauses the policy behind it",
+  "dek": "The policy is aimed at people who were admitted as refugees and do not have green cards, about 4,400 by one count. A federal court has put it on hold through 8 January while it looks at a lawsuit.",
+  "desks": [
+    "politics"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-22T19:45:37Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "On Tuesday 22 December, Homeland Security Secretary Markwayne Mullin posted that his department would begin removing all Somali nationals with refugee status. He said they have until 15 February to leave on their own, with $3,000 and a free flight, or face deportation. On Wednesday 23 December, a federal judge in Boston blocked the government from carrying out the policy through 8 January, Reuters and MPR News report.",
+    "The policy began on Friday 18 December. Secretary of State Marco Rubio determined that Somalis who were admitted as refugees, and who have not become permanent residents, \"present serious adverse foreign policy consequences.\" The Associated Press reports that the State Department counts more than 150,000 Somalis admitted as refugees since 1991, and that roughly 4,400 do not have green cards. The determination covers only people without green cards. Reuters describes it as covering those admitted since 2021, so the reports do not agree on how far back it reaches. The department pointed to terrorism in Somalia and to benefits fraud. It has also said that Somalis' identities cannot be properly checked. Fox News reports that it gave no evidence that the people covered had each taken part in fraud or terrorism.",
+    "The reports say Rubio acted under the Immigration and Nationality Act. One section of that law says a person can be deported if the Secretary of State has reasonable ground to believe their presence could have serious adverse foreign policy consequences. The reports I read do not name the section he used. The Associated Press describes the step as one that lets Homeland Security begin removal proceedings. Reuters reports that refugees must apply for a green card after one year, and that migrant advocates say the government has severely delayed those applications.",
+    "Three groups sued in Boston on 22 December: African Communities Together, the International Institute of New England and Church World Service. MPR News reports that they say the plan breaks the Constitution's promises of equal protection and due process and goes beyond what immigration law allows. The order by Judge Myong Joun is a short pause, called an administrative stay. KSTP reports that it is meant to give the court time for briefing and deliberation. It does not decide whether the policy is lawful. I could not open the order itself, so this rests on news reports.",
+    "The groups said in a statement that these refugees fled persecution, followed the law and passed strict security screening. Jaylani Hussein of CAIR Minnesota told WCCO Radio before the pause that Somali refugees would use their constitutional rights, and he urged people to find lawyers. After the ruling, Reuters reports, the Homeland Security Department's general counsel, James Percival, posted that trial judges in Massachusetts \"never have the last word.\""
+  ],
+  "why": "The announcement set a date and a payment, and it named one nationality. The court's pause came a day later, so posts from 22 December about the deadline do not mention it.",
+  "worlds": [
+    {
+      "name": "The administration",
+      "sees": "A step to protect the country. Mullin's post of 19 December describes possible security threats, misuse of public programs and abuse of the immigration system, and says Rubio's finding gives the department grounds to act.",
+      "post": "2134279843315331549"
+    },
+    {
+      "name": "Refugee and church groups",
+      "sees": "Punishment by nationality. The U.S. Catholic bishops' migration chairman calls it discriminatory, and says the government faults these refugees for not settling in while it leaves their required green card applications undecided.",
+      "post": "2135458401412939916"
+    }
+  ],
+  "common": "On the record: Rubio's determination of 18 December, Mullin's deadline of 15 February and the judge's pause through 8 January. The law gives the Secretary of State a power of this kind. Whether it can be used on a whole nationality at once is what the lawsuit asks, and no court has decided that. The State Department's claims about fraud and security are about Somalis as a group, and Fox News reports that no evidence was given about the individuals covered. That the government has slowed green card decisions is what advocates say, and I did not find official figures for it.",
+  "next": "Fox News reports that both sides must file a joint report with the court by 31 December. The pause runs through 8 January unless the judge changes it.",
+  "posts": [
+    {
+      "id": "2135461779958284513",
+      "role": "origin"
+    },
+    {
+      "id": "2134279843315331549",
+      "role": "official"
+    },
+    {
+      "id": "2135458401412939916",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters, via WKZO: US Homeland Security gives Somali refugees two months to leave",
+      "url": "https://wkzo.com/2026/12/22/us-homeland-security-gives-somali-refugees-two-months-to-leave/"
+    },
+    {
+      "label": "Reuters, via The Korea Times: US judge temporarily blocks Trump effort to deport Somali refugees",
+      "url": "https://www.koreatimes.co.kr/world/20261224/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees"
+    },
+    {
+      "label": "MPR News: Trump administration plan to deport thousands of Somali refugees halted by judge",
+      "url": "https://www.mprnews.org/story/2026/12/23/trump-administration-plan-to-deport-thousands-of-somali-refugees-halted-by-judge"
+    },
+    {
+      "label": "Associated Press, via PBS News: Somali refugees without permanent residence can be deported, Rubio determines",
+      "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
+    },
+    {
+      "label": "Fox News: Federal judge blocks Somali refugee deportation policy through Jan. 8",
+      "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees"
+    },
+    {
+      "label": "KSTP: Federal judge pauses Trump administration's Somali deportation order",
+      "url": "https://kstp.com/kstp-news/top-news/federal-judge-pauses-trump-administrations-somali-deportation-order/"
+    },
+    {
+      "label": "WCCO Radio: Somali leaders respond as DHS sets Feb. 15 self-deport deadline",
+      "url": "https://www.audacy.com/wccoradio/news/local/somali-deadline-dhs-refugees-minnesota"
+    },
+    {
+      "label": "Cornell Legal Information Institute: 8 U.S.C. 1227, Deportable aliens",
+      "url": "https://www.law.cornell.edu/uscode/text/8/1227"
+    }
+  ]
+}

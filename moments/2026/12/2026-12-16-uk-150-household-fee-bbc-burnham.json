@@ -1,0 +1,53 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-16-uk-150-household-fee-bbc-burnham",
+  "title": "UK government plans a £150 yearly BBC fee for every household from 2028, whether or not it watches",
+  "dek": "Prime Minister Andy Burnham announced it and a white paper sets it out. Some homes would pay less, and Parliament still has to pass a law.",
+  "desks": [
+    "world"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-16T06:26:18Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "Prime Minister Andy Burnham told Sky News that every household in the UK will pay £150 a year towards the BBC. Sky posted the interview early on Wednesday 16 December. The government published its plan for the BBC, a white paper, the same day.",
+    "The white paper calls the charge a national media licence. It would replace the TV licence, which costs £180 now, and all households would have to pay \"regardless of the content they consume\". At present a home needs a licence to watch live television on any channel or BBC programmes on iPlayer, and the white paper says about 80% of households pay. The new fee would start at £150 when the BBC's next charter begins, expected on 1 January 2028, and then rise with inflation.",
+    "Not every home would pay the full amount. The white paper keeps the existing concessions, among them free licences for people aged 75 and over who receive Pension Credit. It also plans a basic tier of £100. Who would get that is to be settled after a consultation in the new year.",
+    "Asked how the government would make sure people pay, Burnham said there would be \"significant sanctions\" for those who do not, LBC reports. The white paper does not say what they would be. It says the rules on enforcement will be set out later. TV Licensing would go on collecting the money.",
+    "This is a plan and not yet law. The white paper says the new licence needs an act of Parliament, where AFP notes that Labour has a large majority. Conservative leader Kemi Badenoch called the charge a poll tax and said it breaks Labour's promise not to raise taxes on working people, the Press Association reports. Reform UK leader Nigel Farage called it extortion and said he would fight it. The Liberal Democrats said ministers should start again."
+  ],
+  "why": "It would charge millions of households that pay nothing for the BBC today. Two of the posts that spread most on 16 December each carried one short point from the prime minister: every household pays, and there are sanctions for those who do not.",
+  "next": "A consultation on the £100 tier in the new year, then a draft charter that Parliament can debate in 2027. The government has not given a date for the law.",
+  "posts": [
+    {
+      "id": "2133086297359306914",
+      "role": "origin"
+    },
+    {
+      "id": "2133091128648114350",
+      "role": "voice"
+    },
+    {
+      "id": "2133208316729811072",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "UK government: BBC Royal Charter Review White Paper, 16 December 2026",
+      "url": "https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper"
+    },
+    {
+      "label": "LBC: Poorer households to pay £100 for BBC, as full details of plan revealed",
+      "url": "https://www.lbc.co.uk/article/significant-sanctions-against-households-that-fail-to-pay-new-150-bbc-tax-5HjdpYp_2/"
+    },
+    {
+      "label": "Press Association, on Nation.Cymru: Burnham defends plans to replace BBC licence fee with £150 household levy",
+      "url": "https://nation.cymru/news/burnham-defends-plans-to-replace-bbc-licence-fee-with-ps150-household-levy"
+    },
+    {
+      "label": "AFP, in the Bangkok Post: UK govt plans BBC funding shakeup with universal household levy",
+      "url": "https://www.bangkokpost.com/world/3373555/uk-govt-plans-bbc-funding-shakeup-with-universal-household-levy"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-23-tesla-first-cybercab-private-delivery-austin",
+  "title": "Tesla delivers its first Cybercab to a private buyer in Austin while a federal audit stays open",
+  "dek": "The two-seat car has no steering wheel or pedals. Federal regulators are still examining how Tesla certified it.",
+  "desks": [
+    "tech",
+    "business"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-23T16:59:56Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "Tesla delivered a Cybercab to a private buyer in Austin, Texas, on Wednesday 23 December, Reuters and TechCrunch report. Elon Musk, Tesla's chief executive, called it the first delivery to an outside customer. The Cybercab is a two-seat electric car with no steering wheel or pedals. Tesla has used it in its own paid ride service since September.",
+    "TechCrunch reports that Tesla is selling the car to selected buyers for $29,990, plus $299 a month. It can be used only in areas approved for Tesla's robotaxi service, which include Austin, Dallas and Miami. Tesla says the car drove itself to the buyer's home. Electrek notes that the posts by Musk and by Tesla's head of AI did not say whether a chase car or a remote operator was involved.",
+    "A widely shared post called these the world's first deliveries, for personal use, of fully autonomous cars with no steering wheel or pedals. Reuters and TechCrunch call it Tesla's first such sale and do not call it a world first. I found no earlier delivery of such a car to a private owner, and no independent check of the claim. Another company, Tensor, plans to start deliveries of a self-driving car for private owners in early 2027, Robotics and Automation News reports. Its wheel and pedals fold away. The post speaks of customers. The reports I read confirm one delivery.",
+    "In the United States no regulator approves a car before it is sold. Carmakers certify their own cars. The National Highway Traffic Safety Administration opened an audit on 3 September into how Tesla certified the Cybercab, and later ordered Tesla to answer 21 questions under oath. One notes the agency's stated view that a car with no foot brake could not be certified to the federal brake standard, and asks how Tesla did it. Electrek reports that Tesla replied by the 30 October deadline and asked for its answers to be kept confidential. Reuters says the audit covers about 1,000 cars and is not a finding that Tesla broke the rules.",
+    "Texas requires a state authorization for driverless vehicles used commercially. The Texas Department of Motor Vehicles says individually owned vehicles for personal use do not need one."
+  ],
+  "why": "A car its owner cannot steer is a new thing to own. There was also a public bet: the YouTuber Marques Brownlee said in 2024 that he would shave his head if Tesla delivered one for $30,000 or less before 2027, Electrek reports.",
+  "next": "The outcome of the federal audit. I found no announced finding as of 24 December.",
+  "posts": [
+    {
+      "id": "2135782468422980040",
+      "role": "origin"
+    },
+    {
+      "id": "2135788330927165582",
+      "role": "voice"
+    },
+    {
+      "id": "2135930982658187638",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters, carried by the New York Post on Yahoo Finance: Tesla delivers first Cybercab to private customer",
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-delivers-first-183612522.html"
+    },
+    {
+      "label": "TechCrunch: Tesla delivers its first Cybercab to a private customer",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+    },
+    {
+      "label": "Electrek, 23 December: Tesla Cybercab delivery",
+      "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+    },
+    {
+      "label": "NHTSA: Special Order to Tesla, Audit Query 26002",
+      "url": "https://static.nhtsa.gov/odi/inv/2026/INIM-AQ26002-17090P1.pdf"
+    },
+    {
+      "label": "Electrek, 5 November: Tesla wants its sworn Cybercab answers to NHTSA kept secret",
+      "url": "https://electrek.co/2026/11/05/tesla-cybercab-nhtsa-sworn-answers-confidential/"
+    },
+    {
+      "label": "Motor1: NHTSA Opens Audit Into Tesla Cybercab",
+      "url": "https://www.motor1.com/news/807353/tesla-cybercab-under-nhtsa-probe/"
+    },
+    {
+      "label": "Texas Department of Motor Vehicles: Automated Vehicle Authorization Requirements",
+      "url": "https://www.txdmv.gov/AVprogram"
+    },
+    {
+      "label": "Robotics and Automation News: Tensor begins production of autonomous car",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/tensor-begins-production-of-nvidia-powered-autonomous-car-at-vinfast-factory/108249/"
+    }
+  ]
+}

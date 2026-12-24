@@ -1,0 +1,57 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-23-carlson-claims-hegseth-pushed-iran-energy-strikes",
+  "title": "Tucker Carlson claims Hegseth pushed to strike Iran's energy sites; Hegseth calls the post false",
+  "dek": "The account of a meeting at Mar-a-Lago is Carlson's own. No source I opened confirms it.",
+  "desks": [
+    "politics"
+  ],
+  "standing": "disputed",
+  "started_at": "2026-12-23T05:33:50Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "In a long post on X early on Wednesday 23 December, the commentator Tucker Carlson claimed that Defense Secretary Pete Hegseth is pushing for a large escalation in the war with Iran. He said Hegseth argued for strikes on Iran's civilian energy sites at a meeting the day before at Mar-a-Lago, President Donald Trump's estate in Florida, with Israel's new prime minister, Gadi Eisenkot. He said the strikes would come within ten days, before the new Congress is sworn in on 3 January.",
+    "That is Carlson's claim, and I found nothing that confirms it. He quotes one person who he says spoke to Hegseth, without a name, and gives no document about the meeting. IBTimes UK reports that no public evidence shows the administration approved or formally considered such an attack.",
+    "Hegseth answered on X a few hours later. He called the post \"completely false\" and \"a shameless smear\", and complained of people who leak what he said was fake. The Times of Israel notes that he did not directly address the talks on Iran or say whether he had argued for new strikes. An administration official, not named, told the Daily Caller News Foundation that the account was made up and that some people it describes as speaking were not in the meetings.",
+    "The meeting itself did take place. Trump met Eisenkot at Mar-a-Lago on Tuesday 22 December and said afterwards that there was no immediate plan for military action against Iran, NBC News and Al Jazeera report. The Daily Caller News Foundation, citing Axios, says Hegseth was among those who attended.",
+    "Carlson also described what other officials said in the room, which no source I opened confirms. The rest of his post makes allegations about Hegseth's family and money. Ynet reports that he gave no documents to support them. They are not repeated here, and for that reason his post is described on this page and not shown."
+  ],
+  "why": "Carlson is a well-known critic of the war and once worked with Hegseth at Fox News. His claim came within hours of Trump saying no strike was planned for now.",
+  "next": "A statement on the record from someone else who was at the meeting. I found none by 24 December.",
+  "posts": [
+    {
+      "id": "2135830449188725023",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Times of Israel: Hegseth slams Tucker Carlson over claim he wants Iran strikes",
+      "url": "https://www.timesofisrael.com/hegseth-slams-tucker-carlson-for-claiming-he-wants-iran-strikes-due-to-pro-israel-bribes/"
+    },
+    {
+      "label": "Daily Caller News Foundation: Tucker Carlson Says Pete Hegseth Wants To Strike Iran's Civilian Energy Sites",
+      "url": "https://dailycallernewsfoundation.org/2026/12/23/tucker-carlson-says-pete-hegseth-wants-to-strike-irans-civilian-energy-sites/"
+    },
+    {
+      "label": "TheWrap: Pete Hegseth Calls Tucker Carlson's Claim He's Pushing for Iran Strikes 'Fake Garbage'",
+      "url": "https://www.thewrap.com/media-platforms/politics/pete-hegseth-tucker-carlson-fake-garbage-iran-strike/"
+    },
+    {
+      "label": "IBTimes UK: Defense Chief Calls Post a 'Shameless Smear'",
+      "url": "https://www.ibtimes.co.uk/carlson-hegseth-iran-energy-strikes-allegation-1840537"
+    },
+    {
+      "label": "Ynet: Tucker Carlson claims Hegseth pushed Eisenkot to launch new strikes on Iran",
+      "url": "https://www.ynetnews.com/article/sywm6nfzme"
+    },
+    {
+      "label": "NBC News: Trump says no 'immediate plan' for military action against Iran after meeting with Israeli PM",
+      "url": "https://www.nbcnews.com/world/israel/trump-mar-a-lago-meeting-israel-new-prime-minister-eisenkot-iran-gaza-rcna615315"
+    },
+    {
+      "label": "Al Jazeera: Key takeaways from Trump-Eisenkot meeting",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+    }
+  ]
+}

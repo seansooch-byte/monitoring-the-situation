@@ -1,0 +1,44 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-18-mangione-sentenced-35-years-five-months",
+  "title": "Luigi Mangione sentenced to 35 years and five months in the killing of Brian Thompson",
+  "dek": "The federal sentence is above the guidelines and below the life term prosecutors asked for. A separate New York murder case is still to come.",
+  "desks": [
+    "justice"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-18T21:26:21Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "On Friday 18 December, a federal judge in Manhattan sentenced Luigi Mangione to 425 months in prison for stalking and killing Brian Thompson, the chief executive of UnitedHealthcare. That is 35 years and five months. NBC News reports that Judge Margaret Garnett added five years of supervised release. A statement from the U.S. attorney in Manhattan, printed by ABC7 New York, gives the same figure of 425 months.",
+    "Some posts said he was sentenced for murder. The federal charges were stalking charges. NBC News reports that Mangione, 28, pleaded guilty to interstate stalking resulting in death and to stalking through use of interstate facilities resulting in death. It reports that Garnett had dismissed a federal murder charge and a related firearms charge in late January. ABC7 New York reports that he entered the plea in August and told the court then that he shot Thompson in Manhattan on 4 December 2024.",
+    "Prosecutors asked for life in prison, and the defense asked for no more than 25 years. ABC7 New York reports that the federal guidelines recommended 24 to 30 years and did not bind the judge. ABC News reports that Garnett called the crime \"horrific\" and also \"aberrant conduct for this defendant.\" It reports that Mangione apologized in court to Thompson's family and to his own. Thompson's family said in a statement, printed by ABC7 New York, that they were deeply disappointed and that the sentence did not fully reflect how severe the crime was.",
+    "The New York state case is separate and is not finished. NBC News reports that Mangione has pleaded not guilty there to second-degree murder and weapons charges. ABC News reports that on 10 December Judge Gregory Carro refused to dismiss that case as double jeopardy and set a trial date of 9 February 2027. The defense said it would appeal."
+  ],
+  "why": "The killing set off a national argument about health insurance and about violence. The sentence fell between what the two sides had asked for. On X, some posts called it too short, and others turned the talk back to health insurers.",
+  "next": "The state trial, set for 9 February 2027, and the appeal the defense says it will file against the ruling that lets it go ahead.",
+  "posts": [
+    {
+      "id": "2134037578743459881",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NBC News: Luigi Mangione sentenced to more than 35 years in killing of UnitedHealthcare CEO",
+      "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576"
+    },
+    {
+      "label": "ABC News: Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO Brian Thompson",
+      "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
+    },
+    {
+      "label": "ABC7 New York: Mangione sentencing live updates, with the U.S. attorney's statement",
+      "url": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/"
+    },
+    {
+      "label": "ABC News: Judge will allow Luigi Mangione to face separate state murder prosecution",
+      "url": "https://abcnews.com/US/judge-decide-luigi-mangione-face-separate-state-murder/story?id=138794939"
+    }
+  ]
+}

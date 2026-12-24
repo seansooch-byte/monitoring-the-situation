@@ -1,0 +1,42 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-22-legend-of-zelda-movie-trailer",
+  "title": "Nintendo releases the first trailer for the live-action Legend of Zelda film",
+  "dek": "The film of the long-running game series opens in the United States on 30 April 2027.",
+  "desks": [
+    "entertainment"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-22T14:10:29Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "Nintendo released the first trailer for its live-action film of The Legend of Zelda on Tuesday 22 December, in an online broadcast about the film. It opens in the United States on 30 April 2027. Deadline's list of dates has some countries a day or two earlier, Japan among them on 29 April, and others in May.",
+    "Bo Bragason plays Zelda and Benjamin Evan Ainsworth plays Link. Deadline reports that Nintendo named four more of the cast that day. Uli Latukefu is Ganondorf, Dichen Lachman is Impa, Simon Helberg is Beedle, and the late Sam Neill is King Rhoam. Wes Ball directs. Nintendo and Sony are paying for the film together, and Sony is distributing it.",
+    "Some posts that day gave the film a running time of close to four hours, and they did not agree on the figure. Outlook Respawn reports that Nintendo has not announced a running time. I found no confirmation of one."
+  ],
+  "why": "The games go back to 1986, and this was the first trailer for a live-action film of them. Nintendo named the actor playing Ganondorf the same day, and pictures of the character spread on their own.",
+  "posts": [
+    {
+      "id": "2135377437403807814",
+      "role": "origin"
+    },
+    {
+      "id": "2135378078222385547",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Nintendo: The Legend of Zelda (Movie) Direct, 22 December 2026",
+      "url": "https://www.nintendo.com/us/whatsnew/the-legend-of-zelda-movie-direct-12-22-2026/"
+    },
+    {
+      "label": "Deadline: 'The Legend Of Zelda' trailer, cast and release dates",
+      "url": "https://deadline.com/2026/12/the-legend-of-zelda-nintendo-trailer-sam-neill-1237256509/"
+    },
+    {
+      "label": "Outlook Respawn: The Legend of Zelda movie trailer, cast and release date",
+      "url": "https://respawn.outlookindia.com/gaming/gaming-news/the-legend-of-zelda-movie-trailer-cast-release-date-more"
+    }
+  ]
+}

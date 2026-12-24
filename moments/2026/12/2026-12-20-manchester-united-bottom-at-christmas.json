@@ -1,0 +1,51 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-20-manchester-united-bottom-at-christmas",
+  "title": "Manchester United will spend Christmas bottom of the English top division for the first time since 1936",
+  "dek": "One of the biggest clubs in the world is 20th of 20. Most teams in that place at Christmas have gone down.",
+  "desks": [
+    "sports"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-20T18:26:46Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "Manchester United lost 3-2 at Arsenal on Sunday 20 December and are last in the Premier League. They have 11 points from 16 games. Ipswich Town and Crystal Palace have 12 each. Fulham, in the lowest safe place, have 13. That is the table as ESPN showed it on 24 December, with every team having played 16 times.",
+    "ABC News in Australia and Al Jazeera both report that United were last bottom of the top division at Christmas in 1936, and that they were relegated that season. The Premier League did not exist then. It was founded in 1992, so this is also the first time United have been bottom at Christmas in the Premier League.",
+    "Al Jazeera reports that 30 of the 34 teams that were bottom of the Premier League on Christmas Day were relegated. Ten of the last 11 were. United were last relegated in 1974.",
+    "Mauricio Pochettino took over as manager in November. United have lost five of his six league games, Al Jazeera reports. He and the captain, Bruno Fernandes, both said after the Arsenal game that the club would stay up. Arsenal, the defending champions, are first with 37 points."
+  ],
+  "why": "United have won the Premier League 13 times, more than any other club, and people who do not follow football know the name. The three lowest teams go down to the second division at the end of the season.",
+  "posts": [
+    {
+      "id": "2134717158240223721",
+      "role": "origin"
+    },
+    {
+      "id": "2134718602033172613",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ESPN: Premier League table, 2026-27",
+      "url": "https://www.espn.com/soccer/standings/_/league/eng.1"
+    },
+    {
+      "label": "ABC News (Australia): Manchester United bottom of English Premier League after 3-2 loss to Arsenal",
+      "url": "https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522"
+    },
+    {
+      "label": "Al Jazeera: Arsenal leave Man United bottom of the table for Christmas",
+      "url": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino"
+    },
+    {
+      "label": "Al Jazeera: Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
+    },
+    {
+      "label": "Wikipedia: Premier League, for its founding and its relegation rule",
+      "url": "https://en.wikipedia.org/wiki/Premier_League"
+    }
+  ]
+}

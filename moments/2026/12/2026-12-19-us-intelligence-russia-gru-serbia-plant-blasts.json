@@ -1,0 +1,78 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-19-us-intelligence-russia-gru-serbia-plant-blasts",
+  "title": "US intelligence is said to blame Russia's GRU for the Serbian explosives plant blasts; Moscow denies it",
+  "dek": "Several outlets report the assessment from officials they do not name, who call it preliminary. Serbia has not announced a cause.",
+  "desks": [
+    "world"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-19T17:29:34Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "The New York Times reported on Saturday 19 December that US intelligence believes Russia's military spy agency, the GRU, was behind the blasts at the Prva Iskra explosives plant in Baric, near Belgrade, on 12 December. RFE/RL and the Kyiv Independent say its sources are American officials and an official of an allied intelligence service, none of them named. I could not open the Times article and rely on their accounts of it.",
+    "Others have since reported the same from their own sources. Two senior US intelligence officials confirmed it to RFE/RL on 19 December and described the assessment as preliminary. An agency report carried by the Free Press Journal on 24 December cites a Western government official and a second person, who also said the findings were preliminary. That official said drones were used. The Times had reported on 22 December that armed drones were suspected, according to the Kyiv Independent, which adds that officials did not know who flew them. I found no published evidence for any of this.",
+    "Russia denies it. Kremlin spokesman Dmitry Peskov said on Tuesday 22 December that the accusations were empty and had nothing to do with reality, ABC News in Australia reports. Russia's economy minister, Maxim Reshetnikov, said on a visit to Serbia on 21 December that Russia had no motive, because Serbia had assured it that it did not export munitions to Ukraine.",
+    "Serbia has not announced a cause. Its organised crime prosecutors lead the investigation, and a team from Eurojust, the EU's agency for cooperation between prosecutors, is helping. Officials have not ruled out sabotage. RTE quotes a person close to the investigation, who spoke to Reuters without being named, as saying the Russian explanation was as plausible as any other.",
+    "The death toll has risen from 16 to 20, Serbia's acting interior minister said, as ABC News in Australia reported on 23 December. More than 1,700 people were injured."
+  ],
+  "why": "Serbia has long kept close ties with Moscow and has refused to join Western sanctions, so the claim is that Russia struck a country seen as friendly to it. The plant was also one of the few in Europe that made TNT.",
+  "worlds": [
+    {
+      "name": "People who say Russia did it",
+      "sees": "An attack on Serbia by Russia, and one of many acts of terrorism. US Representative Joe Wilson, a Republican, calls it the largest hybrid attack ever on the Serbian people and says Russia must be held to account.",
+      "post": "2134369103280271819"
+    },
+    {
+      "name": "People who doubt the reports",
+      "sees": "A charge that suits Western governments, printed without evidence. The journalist Glenn Greenwald, writing about a headline in The Telegraph that called Russian sabotage clear, asks what evidence there is, let alone proof.",
+      "post": "2135755432241373376"
+    }
+  ],
+  "common": "Established: the blasts, the date, the place, and that officials have told several news organisations that US intelligence suspects the GRU. Not established: that the GRU did it. The officials themselves call the assessment preliminary, no evidence has been published that I could find, Russia denies it and Serbia has named no cause. Posts that state Russian guilt as fact go further than the officials do. The reports are also more than one paper's claim, since separate outlets cite their own sources.",
+  "next": "A cause announced by Serbian prosecutors, or evidence published by a government.",
+  "posts": [
+    {
+      "id": "2134340375552704968",
+      "role": "origin"
+    },
+    {
+      "id": "2134369103280271819",
+      "role": "voice"
+    },
+    {
+      "id": "2135755432241373376",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "RFE/RL: US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant",
+      "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+    },
+    {
+      "label": "Kyiv Independent: US intelligence believes Russian spies behind blasts at Serbian defense plant, sources tell NYT",
+      "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
+    },
+    {
+      "label": "Kyiv Independent: Russia believed to have directed drones at Serbian defense plant, NYT reports",
+      "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/"
+    },
+    {
+      "label": "Free Press Journal (agency report): US intelligence suspects Russian sabotage in Serbia explosives factory blasts",
+      "url": "https://www.freepressjournal.in/world/us-intelligence-suspects-russian-sabotage-in-serbia-explosives-factory-blasts-that-killed-20-and-injured-over-1700"
+    },
+    {
+      "label": "ABC News (Australia): Serbia explosion death toll climbs to 20, as Russia continues to deny involvement",
+      "url": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"
+    },
+    {
+      "label": "RTE: Russia offers to help investigation into Serbia munitions blast",
+      "url": "https://www.rte.ie/news/world/2026/1221/1603635-serbia-explosion-investigation/"
+    },
+    {
+      "label": "Associated Press, on WHEC: Serbia seeks international help to investigate blasts at an explosives factory",
+      "url": "https://www.whec.com/ap-top-news/serbia-seeks-international-help-to-investigate-blasts-at-an-explosives-factory/"
+    }
+  ]
+}

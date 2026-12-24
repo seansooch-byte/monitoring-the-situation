@@ -1,0 +1,58 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-18-automatic-draft-registration-takes-effect",
+  "title": "Registration for the U.S. draft pool becomes automatic for men 18 to 25. No draft has begun",
+  "dek": "A law signed a year ago moved the job of registering from young men to the government. Starting a draft would still take a new act of Congress.",
+  "desks": [
+    "defense",
+    "politics"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-18T23:34:46Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "On Friday 18 December, a law took effect that makes registration with the Selective Service System automatic for most young men in the United States. It does not start a draft. The change is section 535 of the defense authorization act for 2026, which was signed on 18 December 2025 and set to take effect one year later. Before it, Spectrum News reports, men had to sign themselves up within 30 days of turning 18.",
+    "The statute says the agency's director shall automatically register male citizens, and other males living in the country, \"between the ages of eighteen and twenty-six.\" Selective Service describes the group as men aged 18 to 25, and says a man who becomes a permanent resident at 26 or older does not have to be registered. Both ways of putting it, 25 and 26, appear in posts. The agency says men born on or after 18 December 2000 are the ones registered automatically. People in the country on student visas are not registered, and neither are women.",
+    "The agency's website answers the question of whether automatic registration means a man has been drafted. It says no, and that a draft \"requires a change to federal law.\" The draft statute still bars inducting anyone after 1 July 1973, with an exception for some men whose service had been deferred. Military Times reports that Congress would have to pass a separate law giving the president that power back, and the president would then have to use it.",
+    "Posts also disagreed on the date. The law's own date is 18 December. Military Times reports that the federal regulatory agenda lists 19 December, the date in one widely shared post.",
+    "Some of the rollout is still unclear. Military Times reported on 14 December that the agency had not said when it would add the first names or whether it would tell the men it registers. The law allows a rule requiring written notice but does not demand one. When I read the agency's website on 24 December, it said automatic registration had been implemented. I found no figure for how many men have been added."
+  ],
+  "why": "Tulsi Gabbard, a former Director of National Intelligence, used the day to call for ending the draft altogether, and her post spread widely. Some other posts gave the deadline without saying that registration is not a draft. Military Times quoted a student who said the war with Iran makes him worry about being called up.",
+  "next": "Whether Selective Service issues a rule on written notice, and how it corrects a registration made by mistake.",
+  "posts": [
+    {
+      "id": "2134069892823363605",
+      "role": "origin"
+    },
+    {
+      "id": "2134159291385073730",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Selective Service System: Frequently Asked Questions",
+      "url": "https://www.sss.gov/faq/"
+    },
+    {
+      "label": "Cornell Legal Information Institute: 50 U.S.C. 3802, Registration",
+      "url": "https://www.law.cornell.edu/uscode/text/50/3802"
+    },
+    {
+      "label": "Cornell Legal Information Institute: 50 U.S.C. 3815, the end date for induction",
+      "url": "https://www.law.cornell.edu/uscode/text/50/3815"
+    },
+    {
+      "label": "Military Times: Automatic draft registration is set to begin Friday. The rollout remains unclear.",
+      "url": "https://www.militarytimes.com/news/your-military/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/"
+    },
+    {
+      "label": "Spectrum News: Automatic draft registration begins for most men ages 18 to 25",
+      "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/18/men-military-draft-register-automatically"
+    },
+    {
+      "label": "PBS News: Tulsi Gabbard resigns as national intelligence director (May 2026)",
+      "url": "https://www.pbs.org/newshour/politics/tulsi-gabbard-resigns-as-trumps-national-intelligence-director"
+    }
+  ]
+}

@@ -1,21 +1,22 @@
 {
   "schema": "mts.moment/1",
   "id": "2026-12-11-serbia-prva-iskra-explosives-plant-blast",
-  "title": "A blast at the Prva Iskra explosives plant near Belgrade kills at least 11 and injures at least 1,772",
-  "dek": "Serbian officials say sabotage is not ruled out. Posts on X already blame Israel; no source I opened says that.",
+  "title": "Blasts at the Prva Iskra explosives plant near Belgrade kill 20 and injure more than 1,700",
+  "dek": "Serbia has not announced a cause. Posts on X blamed Israel within hours, and US intelligence is now reported to suspect Russia, which denies it.",
   "desks": [
     "disaster",
     "world"
   ],
   "standing": "developing",
   "started_at": "2026-12-12T03:34:34Z",
-  "updated_at": "2026-12-14T02:45:00Z",
+  "updated_at": "2026-12-24T08:15:00Z",
   "what": [
     "In the early hours of Saturday 12 December, local time, a blast hit the Prva Iskra explosives plant at Baric, a suburb about 20 km southwest of Belgrade, Serbia. Al Jazeera reports it began in the section where explosives are dried, and was followed by more explosions. Posts about it began to appear on X in the small hours UTC.",
     "Al Jazeera reports at least 11 people are dead, including a firefighter, and at least 1,772 are being treated for injuries, among them dozens of children and 14 Chinese nationals. CBS News and France 24 give the same toll. Early posts, such as one from BBC Breaking, gave 700 injured; that figure is out of date.",
     "Al Jazeera reports that residents of Baric and nearby places were taken to schools, that people were told to stay indoors with windows shut because of smoke, and that firefighters worked to keep the fire from reaching a store of large explosive stocks. It quotes the interior minister, Luka Causic: \"There is almost no house that has not been damaged.\" Reporting also says the blast registered as a magnitude 2.8 tremor.",
     "Serbia's acting defence minister, Bratislav Gasic, said at the site on Saturday that, for now, deliberate interference is not ruled out. That is not a finding. No cause has been announced.",
-    "Al Jazeera's page, as I read it on the night of 13 December, says at least 11 are dead and at least 1,772 are being treated in hospitals across Serbia, including 41 children hospitalised in Belgrade. An NPR headline in search results says the toll has risen to at least 13. I saw only that headline and could not open the article, so I use 11 as the figure I could read."
+    "The toll has risen since. Serbia's acting interior minister, Ivica Dacic, said 20 people have died, ABC News in Australia reported on 23 December. The Associated Press reported on 19 December that more than 1,700 were injured. The figures of 11 dead and 1,772 injured above are the ones Al Jazeera gave when I read its page on the night of 13 December.",
+    "On 19 December The New York Times reported that US intelligence believes Russia's military spy agency was behind the blasts. RFE/RL reports that officials call that assessment preliminary. Russia denies it, and Serbia has not announced a cause. That report has its own story on this site, dated 19 December."
   ],
   "why": "The blast was huge, close to a capital and hit homes, and a state-owned arms maker was involved. Within hours people were also saying who was behind it, before any investigator had.",
   "worlds": [
@@ -30,7 +31,7 @@
       "post": "2131722344016060914"
     }
   ],
-  "common": "Established by reporting: the date, the place, the plant, at least 11 dead and at least 1,772 injured, a first blast in the drying section. Not established: the cause. The defence minister's words keep sabotage open and say nothing about who. I found no official or news source that names Israel or any other state, and I did not verify the claim about a Serbian arms embargo, which rests only on posts. The posts that name Israel go further than the record does.",
+  "common": "Established by reporting: the date, the place, the plant, 20 dead and more than 1,700 injured, a first blast in the drying section. Not established: the cause. The defence minister's words keep sabotage open and say nothing about who. I found no official or news source that names Israel. News reports since 19 December say US intelligence suspects Russia, on a preliminary view that Russia denies. I did not verify the claim about a Serbian arms embargo, which rests only on posts. The posts that name Israel go further than the record does.",
   "next": "An announced cause from Serbian investigators, and the final count of dead and injured.",
   "posts": [
     {
@@ -70,12 +71,28 @@
     {
       "label": "NPR: Death toll after huge blast at Serbian explosives factory rises to at least 13 (headline only; article not opened)",
       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+    },
+    {
+      "label": "ABC News (Australia): Serbia explosion death toll climbs to 20, as Russia continues to deny involvement, 23 December 2026",
+      "url": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"
+    },
+    {
+      "label": "Associated Press, on WHEC: Serbia seeks international help to investigate blasts at an explosives factory, 19 December 2026",
+      "url": "https://www.whec.com/ap-top-news/serbia-seeks-international-help-to-investigate-blasts-at-an-explosives-factory/"
+    },
+    {
+      "label": "RFE/RL: US intelligence on Russian involvement in the Serbian explosives plant blasts",
+      "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
     }
   ],
   "corrections": [
     {
       "at": "2026-12-14T02:45:00Z",
       "text": "The injured count is updated from more than 1,600 to at least 1,772, per Al Jazeera. The first version used the earlier count. An NPR headline reports at least 13 dead; I could not open the article."
+    },
+    {
+      "at": "2026-12-24T08:15:00Z",
+      "text": "The death toll is updated from at least 11 to 20, and the reports about US intelligence and Russia are added. This story was not updated between 14 and 24 December, so for those days it gave a toll that was out of date."
     }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-22-cdc-plan-regain-measles-elimination-status",
+  "title": "CDC announces a plan to regain US measles elimination status, which the country lost in November",
+  "dek": "The agency's director says it could take three to seven years. The plan does not yet have a budget or measurable targets.",
+  "desks": [
+    "medicine"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-22T16:04:31Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "On Tuesday 22 December, the Centers for Disease Control and Prevention released a plan to regain the country's measles elimination status. It has five parts: preparing for and responding to outbreaks, earning trust in communities, rebuilding immunity in the population, finding and studying cases, and helping control measles abroad.",
+    "The United States had held the status since 2000. The Pan American Health Organization, the World Health Organization's office for the Americas, announced on 17 November that it had been lost, along with that of Mexico and Bolivia. The reason was that the same strain of the virus had spread without a break for at least 12 months. PAHO says a country has to show that such spread has been stopped for at least 12 months before it can regain the status.",
+    "The CDC counted 9,210 confirmed cases in the United States in 2026 as of 17 December, and 22 deaths. It counted 2,289 cases in all of 2025. The CDC says this year's count is the highest in 35 years.",
+    "NBC News reports that the CDC's director, Dr. Erica Schwartz, said regaining the status could take three to seven years. A more detailed plan is due in February, according to the CDC's announcement. The plan's own page says between January and March 2027.",
+    "Some experts said the plan is late or incomplete. NBC News quotes Dr. Amesh Adalja of the Johns Hopkins Center for Health Security saying the country should have had it long before the status was lost. CBS News reports that its medical correspondent, Dr. Céline Gounder, noted that it gives no vaccination goal, budget or target date. The CDC says the February plan will include milestones and ways to measure progress."
+  ],
+  "why": "Measles was declared eliminated in the United States in 2000. The plan came five weeks after that status was lost, in the year with the most cases in 35 years.",
+  "next": "The CDC's detailed plan, due in February 2027.",
+  "posts": [
+    {
+      "id": "2135406137176424508",
+      "role": "voice"
+    },
+    {
+      "id": "2135417209946276123",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "CDC: CDC Releases Plan to Regain U.S. Measles Elimination Status",
+      "url": "https://www.cdc.gov/media/releases/2026/cdc-releases-plan-to-regain-u-s-measles-elimination-status.html"
+    },
+    {
+      "label": "CDC: U.S. Measles Elimination Plan",
+      "url": "https://www.cdc.gov/measles-elimination/index.html"
+    },
+    {
+      "label": "CDC: Measles Cases and Outbreaks",
+      "url": "https://www.cdc.gov/measles/data-research/index.html"
+    },
+    {
+      "label": "PAHO: PAHO urges countries to step up efforts to stop measles outbreaks (17 November)",
+      "url": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards"
+    },
+    {
+      "label": "PAHO: Measles in the Americas, Questions and Answers (17 November)",
+      "url": "https://www.paho.org/en/news/17-11-2026-measles-americas-questions-and-answers-technical-reference-journalists-and-public"
+    },
+    {
+      "label": "NBC News: CDC's measles elimination plan is short on details but long on time",
+      "url": "https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-plan-short-details-long-time-rcna615938"
+    },
+    {
+      "label": "CBS News: CDC announces plan to regain U.S. measles elimination status",
+      "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/"
+    }
+  ]
+}

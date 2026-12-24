@@ -1,0 +1,40 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-16-new-shrew-species-colorado-san-juan",
+  "title": "Scientists describe a new species of shrew from Colorado's San Juan Mountains",
+  "dek": "Only nine have been found. The claim that it is the first new US land mammal in more than 80 years needs one qualification.",
+  "desks": [
+    "science"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-16T18:53:14Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "A team led by Christy McCain of the University of Colorado Boulder has described a new species of shrew, Sorex miipuvuchi. The common name is the Miipʉvʉchi shrew, from the Ute word for tiny. The paper is in the Journal of Mammalogy, and the university dates it Monday 14 December. The post that spread most came on Wednesday 16 December.",
+    "The university says the animal is about 3 inches long and weighs less than a nickel. McCain first caught some in 2012 and noticed how small the skull was. She went back in 2024 and caught two more. Skull scans and genome sequencing then showed that it was a separate species.",
+    "The paper's abstract says only nine animals have been found, at two sites, after more than 125,000 trap nights, a count that adds up every trap for every night it was set. The authors say it may be a species of conservation concern. Scientific American asked a shrew specialist at the Smithsonian who did not work on the study, and he said the evidence that it is a distinct species is strong.",
+    "The post says this is the first new land mammal discovered in the United States in more than 80 years. The university's claim is narrower. It says it is the first in that time based on newly collected specimens. The last was a pocket mouse found in Texas in 1938. The university separates this from cases where genetic tests showed that one known species was really two."
+  ],
+  "why": "New mammals are rarely found in a country as well studied as the United States, and this one is small enough to have been missed by ordinary traps.",
+  "next": "McCain plans wider surveys to learn how many there are and where they live, the university says.",
+  "posts": [
+    {
+      "id": "2133274266095546784",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "University of Colorado Boulder: CU scientists discover first new land mammal from the US in 8 decades",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades"
+    },
+    {
+      "label": "Journal of Mammalogy: record and abstract of the paper, from Crossref",
+      "url": "https://api.crossref.org/works/10.1093/jmammal/gyag112"
+    },
+    {
+      "label": "Scientific American: Scientists discover first new U.S. land mammal in eight decades",
+      "url": "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-21-starship-flight-16-both-stages-caught",
+  "title": "SpaceX catches both stages of Starship on one flight, a first for an orbital rocket",
+  "dek": "The booster was caught minutes after launch on 21 December and the ship a day later. The next test is flying the same rocket again.",
+  "desks": [
+    "science"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-21T21:21:35Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "SpaceX launched the 16th flight of its Starship rocket from Starbase, Texas, at about 4:14 p.m. Eastern on Monday 21 December, SpacePolicyOnline reports. The first stage, a booster called Super Heavy, flew back about six and a half minutes later and was caught by the arms of the launch tower.",
+    "The second stage, called Ship, stayed in orbit overnight. SpacePolicyOnline reports that it released 24 Starlink satellites, then came back and was caught by the same tower arms at about 2:46 p.m. Eastern on Tuesday 22 December. That was about 22 and a half hours after liftoff.",
+    "Space.com calls it the first full recovery of an orbital rocket. SpacePolicyOnline says earlier systems, such as NASA's Space Shuttle, could reuse only some of their parts. SpaceX had caught a booster three times before, most recently in March 2025, and caught a ship for the first time in November 2026. It had not done both on one flight.",
+    "Elon Musk, who runs SpaceX, wrote on X on 22 December that both stages are in good shape and will fly again. I found no independent report on their condition. TechCrunch notes that getting both stages back is not yet full reuse. The same rocket still has to be launched again, and SpaceX has not said when that will be.",
+    "SpaceX owns xAI, which makes Grok, the model that gathers the posts for this page."
+  ],
+  "why": "Both catches were shown on live video, a day apart, and SpaceX, Musk and a NASA spokesperson's account all posted about them.",
+  "next": "Whether and when SpaceX launches either of these two stages again. Space.com reports that the next Starship flight is expected from Florida in late January 2027.",
+  "posts": [
+    {
+      "id": "2135123539711697034",
+      "role": "origin"
+    },
+    {
+      "id": "2135462114399494413",
+      "role": "official"
+    },
+    {
+      "id": "2135465970013499459",
+      "role": "voice"
+    },
+    {
+      "id": "2135493180183208111",
+      "role": "official"
+    }
+  ],
+  "sources": [
+    {
+      "label": "SpacePolicyOnline: Starship Demonstrates Full Reusability on Flight 16",
+      "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/"
+    },
+    {
+      "label": "SpacePolicyOnline: Starship Flight 16 Lifts Off, Booster Returns for a Catch",
+      "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
+    },
+    {
+      "label": "Space.com: First full recovery of an orbital rocket",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success"
+    },
+    {
+      "label": "TechCrunch: SpaceX recovered Starship and its booster together for the first time",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+    },
+    {
+      "label": "Electrek: report noting SpaceX bought xAI earlier in 2026",
+      "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+    }
+  ]
+}

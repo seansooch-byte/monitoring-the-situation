@@ -1,0 +1,49 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-21-costco-tariff-refund-price-cuts",
+  "title": "Costco cuts some prices with its tariff refunds and says most of the money will go to members",
+  "dek": "The company has recovered $489 million. It described the cuts on 10 December, and they spread on X on 21 December.",
+  "desks": [
+    "business"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-21T11:37:00Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "Costco is lowering prices on some popular goods with money the U.S. government has paid back to it for tariffs. It said so on its earnings call on Thursday 10 December. The New York Post wrote about it on Sunday 20 December, and posts about it spread on X the next day.",
+    "On the call, finance chief Gary Millerchip said Costco received $305 million in its latest quarter, made up of $289 million in refunds and $16 million in interest. That brought the total to $489 million, which he said is more than 90 percent of what the company expects. Posts on X round it to $490 million. CFO Dive reports that the quarter ended on 22 November, and that the refunds are for tariffs imposed under an emergency powers law and later struck down by the Supreme Court.",
+    "Costco's promise is to give the majority of the refunds back to members, not all of them. Millerchip said that in the last two quarters the refunds had added more to profit than the price cuts had taken away. He said he expects the opposite this quarter, as Costco puts more of the money into lower prices.",
+    "Chief executive Ron Vachris named the goods on the call. They include ribeye steaks, bath tissue, beef sticks, maple syrup, whole bean coffee, baby wipes, collagen and pre-lit Christmas trees. Costco did not say how much of the refund it will spend on price cuts. An economist at Michigan State University told USA Today that nobody outside the company can match a refund to a given price cut.",
+    "CFO Dive reports that Costco is one of several retailers facing proposed class actions from customers who want refund money paid to them directly instead of through lower prices."
+  ],
+  "why": "It concerns everyday groceries, and it touches a wider argument over who should get the tariff money back.",
+  "next": "Costco said it will give similar figures on refunds and price cuts with its next quarterly results.",
+  "posts": [
+    {
+      "id": "2134976424755048608",
+      "role": "voice"
+    },
+    {
+      "id": "2135012839077314600",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Costco first quarter fiscal 2027 earnings call, 10 December 2026, transcript by The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/costco-cost-q1-2027-earnings-call-transcript/"
+    },
+    {
+      "label": "CFO Dive: Costco recoups $489M in tariff refunds with inflows to ebb, CFO says",
+      "url": "https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/"
+    },
+    {
+      "label": "USA Today on Yahoo Finance: Costco gets $489M in tariff refunds. Here's what's cheaper",
+      "url": "https://finance.yahoo.com/economy/policy/articles/costco-gets-489m-tariff-refunds-214437828.html"
+    },
+    {
+      "label": "New York Post on Yahoo Finance, 20 December: Costco is slashing prices on these popular items",
+      "url": "https://finance.yahoo.com/economy/policy/articles/costco-slashing-prices-popular-items-155556650.html"
+    }
+  ]
+}

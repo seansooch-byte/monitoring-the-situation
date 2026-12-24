@@ -1,0 +1,50 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-22-ukraine-fp-7-ballistic-missile-strike",
+  "title": "Zelensky says Ukraine hit a Russian military target with its own FP-7 ballistic missile",
+  "dek": "Ukraine released video and called it a first full success. The target and the result rest on Ukrainian accounts, and Russia has not confirmed them.",
+  "desks": [
+    "defense",
+    "world"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-22T08:53:36Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "President Volodymyr Zelensky said on Tuesday 22 December that Ukraine had used the FP-7, a ballistic missile made in Ukraine, against a Russian military target that day. He called it \"the first 100% effective strike with our own ballistic missile\" and posted a video. He did not name the target or say where it was.",
+    "What rests on Ukraine's word alone: that the target was military, that the missile hit what it was aimed at, and that the strike was fully effective. The Associated Press says the claim could not be independently verified and that Russia did not comment at once. I found no Russian confirmation or denial by 24 December, and no count of casualties from either side.",
+    "The details that have come out since are also from Ukrainian sources. The maker, Fire Point, says the missile struck a command post and a drone unit's base in the Russian-occupied part of Kherson region, the Kyiv Independent reports. Cyber Boroshno, a Ukrainian group that works from open sources, says the site was two recreation centres between Lazurne and Prymorske where Russian troops were staying, about 50 km from the front line.",
+    "It was not the missile's first use. Zelensky announced that on 1 October, without saying what was hit. A Ukrainian officer said on 2 December that the FP-7 had been used in combat twice, Clash Report writes. Another Ukrainian open-source group, Dnipro OSINT, says the 22 December strike was at least the second on the same site.",
+    "Fire Point gives the FP-7 a range of up to 250 km and a warhead of 200 kg. The Center for Strategic and International Studies, a US research group, says those figures have not been independently verified. As of early December the missile was not yet in mass production, the Kyiv Post reports."
+  ],
+  "why": "Russia fires ballistic missiles at Ukraine's largest cities, and Ukraine has had only limited supplies of such weapons from allies. Dnipro OSINT says this was the first public video of an FP-7 hitting a target.",
+  "next": "Satellite images of the site taken after 22 December, or a statement from Russia.",
+  "posts": [
+    {
+      "id": "2135297692909687087",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Associated Press, on ABC News: Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+      "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534"
+    },
+    {
+      "label": "Kyiv Independent: Ukraine uses domestically produced ballistic missile against Russian military target, Zelensky says",
+      "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/"
+    },
+    {
+      "label": "Clash Report: Ukraine's FP-7 Ballistic Missile Strike: What Is Claimed, Shown and Missing",
+      "url": "https://clashreport.com/world/articles/ukraine-s-fp-7-ballistic-missile-strike-what-is-claimed-shown-and-missing-vi9i5i1hze"
+    },
+    {
+      "label": "Kyiv Post: Ukraine's FP-7 Missile Scores First Clean Hit on Russian Forces, Zelensky Says",
+      "url": "https://www.kyivpost.com/post/93644"
+    },
+    {
+      "label": "CSIS Missile Threat: FP-7",
+      "url": "https://missilethreat.csis.org/missile/fp-7-missile/"
+    }
+  ]
+}

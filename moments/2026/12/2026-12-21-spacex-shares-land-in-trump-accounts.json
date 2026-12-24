@@ -1,0 +1,74 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-21-spacex-shares-land-in-trump-accounts",
+  "title": "SpaceX shares from the company and Elon Musk land in 9 million children's Trump Accounts",
+  "dek": "Each claimed account got two shares. The shares generally cannot be sold for five years, and most accounts have not been claimed.",
+  "desks": [
+    "markets",
+    "politics"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-21T16:27:13Z",
+  "updated_at": "2026-12-24T08:15:00Z",
+  "what": [
+    "On Monday 21 December the U.S. Treasury said two shares of SpaceX had been put into more than 9 million Trump Accounts. One share came from SpaceX and one from Elon Musk, who runs it, CBS News reports. Trump Accounts are investment accounts with tax advantages for American children under 18.",
+    "The shares went only to accounts that a parent or guardian had claimed. NPR reports that more than 70 million accounts have been set up and that more than 9 million have been claimed. The Treasury says children born by 31 December 2026 can still get the gift if their accounts are claimed by December 2028. The shares must arrive before the year the child turns 18. Musk wrote on 21 December that shares will go out every month as more children are signed up.",
+    "NPR reports that SpaceX stock traded at just over $150 on 21 December, which made the two shares worth a little over $300 that day. CBS News reports that the gift would pass $21 billion if all 70 million accounts were claimed. Musk had said in November that his own share would come in June 2027, when a limit on parting with his stock ends. CNBC reports that SpaceX announced a waiver of that limit on 16 December.",
+    "The gift has limits. Treasury rules published on 30 September say donated stock may not be sold until five years after the gift or the end of the year the child turns 17, whichever comes first, with a few exceptions. Money generally cannot be taken out of the account before the end of that same year. After that, the rules for traditional individual retirement accounts generally apply. The IRS says early withdrawals from those, before age 59 and a half, generally carry a 10 percent extra tax, with exceptions.",
+    "SpaceX owns xAI, which makes Grok, the model that gathers the posts for this page."
+  ],
+  "why": "The gift reached millions of families on one day, in the week of Christmas. It also ties a company and its chief executive to a government program that carries the president's name.",
+  "next": "How many more accounts are claimed. Yahoo Finance reports that Musk has not said when the monthly deposits would end.",
+  "posts": [
+    {
+      "id": "2135049463123288355",
+      "role": "origin"
+    },
+    {
+      "id": "2135050659636400221",
+      "role": "origin"
+    },
+    {
+      "id": "2135141269823197218",
+      "role": "official"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Trump Accounts (U.S. government): Trump Accounts Receive SpaceX Shares Donated by Elon Musk and SpaceX",
+      "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk"
+    },
+    {
+      "label": "Federal Register, 30 September 2026: Trump Accounts, temporary regulations",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm"
+    },
+    {
+      "label": "IRS Topic 557: Additional tax on early distributions from IRAs",
+      "url": "https://www.irs.gov/taxtopics/tc557"
+    },
+    {
+      "label": "CBS News: SpaceX shares donated by company and Elon Musk land in kids' Trump Accounts",
+      "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+    },
+    {
+      "label": "NPR: 2 SpaceX shares arrive in millions of Trump Accounts for children",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+    },
+    {
+      "label": "CNBC, 25 November: SpaceX, Musk pledge to donate a share each to active Trump Accounts",
+      "url": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html"
+    },
+    {
+      "label": "CNBC, 17 December: SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+      "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html"
+    },
+    {
+      "label": "Yahoo Finance: SpaceX stock donations sparked 2.3 million Trump Account sign-ups",
+      "url": "https://finance.yahoo.com/technology/article/spacex-stock-donations-sparked-23-million-trump-account-sign-ups-theres-still-time-to-claim-yours-202344377.html"
+    },
+    {
+      "label": "Electrek: report noting SpaceX bought xAI earlier in 2026",
+      "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+    }
+  ]
+}
