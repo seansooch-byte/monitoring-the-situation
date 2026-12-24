@@ -1,10 +1,11 @@
-// The paper, Edition 3 "The Broadsheet": the front page is an edition (contract/PAPER.md), every day
+// The paper: the front page is an edition (contract/PAPER.md), every day
 // keeps its own, and every page wears the same head. Built from the demo fixture.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { plain } from '../tools/lib/typeset.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const run = (...args) => execFileSync('node', args, { cwd: root, encoding: 'utf8' });
@@ -53,7 +54,9 @@ test('today so far is a dated box of its own: what began today apart from what i
   const box = home.match(/<section class="today"[\s\S]*?<\/section>/);
   assert.ok(box, 'the front page has the box');
   assert.ok(home.indexOf('class="today"') < home.indexOf('class="dateline"'), 'above the edition and its date, not inside it');
-  assert.match(box[0], new RegExp(`<h2 id="today-h">Today so far</h2><p class="today-when"><time datetime="${today}">[^<]+</time>, midnight to <time datetime="[^"]+Z">\\d\\d:\\d\\d ET</time>`), 'it names its day and the hour it runs to');
+  assert.match(box[0], new RegExp(`<h2 id="today-h">Today so far</h2><span class="today-when"><time datetime="${today}">[^<]+</time>, midnight to <time datetime="[^"]+Z">\\d\\d:\\d\\d ET</time>`), 'it names its day and the hour it runs to');
+  assert.ok(box[0].indexOf('</summary>') < box[0].indexOf('Began today'), 'one line until it is opened');
+  assert.ok(!/began-earlier/.test(box[0].split('</summary>')[0]), 'and that line never carries a story from an earlier day');
   const [, began, still] = box[0].match(/<h3 class="lab">Began today<\/h3>([\s\S]*?)<h3 class="lab">Still moving from earlier<\/h3>([\s\S]*?)<h3 class="lab">Largest post written today<\/h3>/);
   const ids = (html) => [...html.matchAll(/href="\/story\/([^/]+)\/"/g)].map((m) => m[1]);
   const fresh_ = ed.stories.filter((s) => s.began_day === today).map((s) => s.id);
@@ -90,6 +93,29 @@ test('six section pages, each with its desks and its share of the day', () => {
     const page = read(`section/${g.id}/index.html`);
     for (const d of desks.filter((x) => x.group === g.id)) assert.ok(page.includes(`href="/desk/${d.id}/"`), `${g.id} links its desk ${d.id}`);
     assert.match(page, /Share of the day/);
+  }
+});
+
+// contract/PAPER.md, "The data": a row for each field, or a field named in the row of the one that holds it. Whoever
+// writes from an edition reads that and not the code, so a field that is published and not described is a fault.
+test('the contract describes every field of an edition and of a period', () => {
+  fresh();
+  const contract = readFileSync(root + 'contract/PAPER.md', 'utf8'), names = (t) => [...t.matchAll(/`([^`]+)`/g)].map((m) => m[1]);
+  for (const [kind, title] of [['edition', 'An edition'], ['period', 'A period']]) {
+    const part = contract.split(`### ${title}: `)[1]?.split('\n#')[0] ?? '';
+    const rows = new Map([...part.matchAll(/^\| (.+?) \| (.+) \|$/gm)].flatMap((m) => names(m[1]).map((n) => [n, new Set(names(m[2]))])));
+    const missing = new Set();
+    const walk = (value, path) => {
+      if (Array.isArray(value)) { for (const x of value) walk(x, path); return; }
+      if (value === null || typeof value !== 'object' || path === 'letter') return;
+      for (const [key, x] of Object.entries(value)) {
+        const at = path ? `${path}.${key}` : key;
+        if (!rows.has(at) && !rows.get(path)?.has(key)) missing.add(at);
+        walk(x, at);
+      }
+    };
+    for (const file of readdirSync(root + 'dist/data/' + kind)) walk(JSON.parse(read(`data/${kind}/${file}`)), '');
+    assert.deepEqual([...missing], [], `fields of ${kind === 'edition' ? 'an' : 'a'} ${kind} that contract/PAPER.md does not describe`);
   }
 });
 
@@ -133,12 +159,33 @@ test('the day\'s letter is a page of the Newsletter, with Harvard references, an
   assert.equal(refs.length, 2, 'both stories are in the reference list');
   assert.deepEqual(refs.map((m) => m[2]), ['a', 'b']);
   assert.deepEqual(refs.map((m) => m[4]).sort(), [a.id, b.id].sort());
-  assert.match(letter, /\(Accessed: 8 October 2026\)/, 'accessed on the day it was published');
+  assert.match(plain(letter), /\(Accessed: 8 October 2026\)/, 'accessed on the day it was published');
   assert.match(letter, /<span class="cite">\(<a href="#ref-first">Monitoring the Situation, \d{4}[ab]<\/a>\)<\/span>/, 'the text cites by author and year');
   assert.match(letter, /<b class="fig">1\.2M<\/b>/, 'a figure is set in its place');
   const band = read(`edition/${day}/index.html`).split('id="newsletter"')[1].split('</section>')[0];
   assert.ok(band.includes('What the invented day adds up to') && band.includes(`href="/newsletter/${day}/"`), 'the Paper prints the read and links the letter');
   assert.ok(read('newsletter/index.html').includes('What the invented day adds up to'), 'the Newsletter opens on the latest letter');
+  run('tools/make-demo.mjs');
+});
+
+// Found on 23 December 2026: the pages of a day and of a letter had no main heading, so a reader who moves by
+// headings met a page with no name. The parts under it are one step down, never two.
+test('every page has one main heading: the day on an edition, the subject on a letter', () => {
+  fresh();
+  const text = (t) => plain(t.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+  const heads = (rel) => [...read(rel).matchAll(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/g)].map((m) => ({ level: Number(m[1]), text: text(m[2]) }));
+  const main = (rel) => heads(rel).filter((h) => h.level === 1).map((h) => h.text);
+  assert.deepEqual(main('newsletter/index.html'), ['The first letter has not been written.'], 'a Newsletter with no letter yet has one too');
+  const day = frontDay();
+  writeLetter(day);
+  run('tools/build.mjs', '--demo');
+  for (const f of html()) assert.equal(main(f).length, 1, `${f} has ${main(f).length} main headings`);
+  assert.deepEqual(main(`edition/${day}/index.html`), [JSON.parse(read(`data/edition/${day}.json`)).edition.label.replace(',', '')], 'an edition is named by its day');
+  for (const f of ['newsletter/index.html', `newsletter/${day}/index.html`]) {
+    assert.deepEqual(main(f), ['Re: What the invented day adds up to'], `${f} is named by its letter`);
+    const hs = heads(f);
+    hs.forEach((h, i) => assert.ok(!i || h.level <= hs[i - 1].level + 1, `${f}: "${h.text}" skips a level`));
+  }
   run('tools/make-demo.mjs');
 });
 

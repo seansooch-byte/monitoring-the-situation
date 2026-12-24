@@ -1118,3 +1118,203 @@ refused, it would disagree with the editions it sits over. (b) Sunday to Saturda
 `weekday` if wanted. (c) Words for the week, a review by the editor or a weekly letter: left for later, once the
 numbers are trusted.
 
+## 2026-12-23: The site says when the editor was last here, and no page says a thing that is false in some other state
+
+**Context.** The editor stopped on 15 December (its sign-in was refused) and the hourly refresh, which needs no
+model, went on. For eight days the numbers were fresh and the alarm said so, while Internet Pulse read "The first
+pulse is being read" and "No stories written up yet". Both had been typed for an empty record and were false in
+this one. The same look at the pages found the hour from midnight drawn far too tall (12.1% of a carried-over story's
+day on average, 6.9% once mended) and the hour from 11 p.m. nearly empty, since a reading is taken about five minutes past the hour and its whole gain was drawn on
+the day it was read; "95 stories" on a day when none began; and an About page that gave the bars one scale.
+
+**Decision.** (1) The build works out when the editor was last here from its log, the pulse and the stories, and
+puts it in every page for a machine and, after six hours away, on the pages its words lead for a reader. Six hours
+because the longest gap between two passes that was not a stop is 5.9 hours in 1,278. The alarm reads the same
+mark at the same limit. (2) Sentences about the site live in `tools/lib/say.mjs` and are tested in every state;
+`tests/truth.test.mjs` builds the site in each and reads all its pages. (3) An hour's bar holds only what came in
+it. A gain across midnight is split at midnight, and the last hour read is drawn at the pace it was last read at.
+Totals and ranks do not move: checked over all 71 editions. (4) New stories are counted apart from older ones.
+(5) The paper prints its own corrections beside the stories'.
+
+**Alternatives.** (a) Take the date from git's last `pulse:` commit: the build would need the history to say
+something true, and a checkout without it would say nothing. (b) Let the script in the page work out the absence:
+a reader without it would see the old silence. (c) Hide the empty pages while the editor is away: the counts on
+them are still true, and hiding them would hide the fault. (d) Show the large posts nobody has described, with
+their text: refused, nothing about a post is shown until the editor has passed it. They are counted.
+
+**Not settled.** `contract/PAPER.md` does not yet describe `counts.began`, `editor`, `scale` or the rule for the
+first and last hour; it is the contract's own commit to make.
+
+## 2026-12-23: The front page leads with its story, and shows the whole day to scale, blanks included
+
+**Context.** On a 900-pixel screen the lead's headline began under the fold: the box of today so far, a line of counts
+and five rows of bars came first. And the page could not show the thing it is most often asked to answer for: how
+much of the day it has nothing to say about. On 14 December, with the editor here every hour, 173 posts gained a
+million views and 43 of them had a word written about them.
+
+**Decision.** (1) Between the nameplate and the lead stand one bar of links, one red line (today so far, which opens)
+and the date. The day in sixty seconds stands beside the lead. (2) After the lead comes the day to scale: a page on
+which area is views. Every post of a million or more has a box, printed with the paper's words or left blank, and
+all the smaller posts are the ground beneath. It is the rule "rank is size" taken literally. (3) The back issues,
+weeks, months and years are calendars of the same drawing at the size of a stamp, so a thin day, a missed day and a
+day without an editor can be seen before a word is read. (4) The 30 stories set out by world have a page, `/worlds/`:
+the pinned post is about them, and they could only be met by chance. (5) Pages are typeset in one pass at the end of
+the build rather than by whoever writes the words. (6) The faces can be served from the site
+(`tools/fetch-fonts.mjs`); filling the folder is a download, and Sean's to say yes to.
+
+**Alternatives.** (a) A treemap with a colour for each section: refused, the paper has one colour and it means
+something else; the sections are columns, as they are in a newspaper. (b) Scale the boxes by rank or by the log of
+views, so that more of them hold words: then a box would no longer be its views, and the drawing's one claim would
+be false. (c) Name the account in a blank box: refused, nothing about a post is shown until the editor has passed
+it. (d) Leave out words that do not fit: they are ruled in as lines, so a box that has words never looks like one
+that has none. (e) Fit the words in the browser: a page that moves as it loads, and nothing to read without a script.
+
+**What it costs.** The front page of a full day is about 98 KB, 25 KB as sent. Under a
+pointer or a thumb the words of a small box are read out by the page script; without it they are still links.
+
+## 2026-12-23: A blank box means nobody here has ever written about the post, and a day has two counts of posts
+
+**Context.** The day to scale prints beside itself that a blank box is a post "nobody here has written a word about".
+It was drawn from the lines on the pulse during the day, so 370 of 8,197 blank boxes were posts with words from
+another day, 343 of them the next day. The line over the
+drawing gave the posts first written that day while the drawing held every post that gained views that day, and the
+bars by hour left out posts found after midnight, so the hour from 11 p.m. was empty in 414 of 426 sections and held
+15 posts in 71 editions, where it now holds 2,642. Boxes were rounded one by one, and where two met the lower could cover the rule between them.
+
+**Decision.** (1) The build reads every line the editor ever wrote (`linesEver`), and a post with one is a box with
+words. If they were not on the pulse on the day, the box says when they were written. (2) `counts.gained` and
+`counts.posts` are two numbers with two names, on the page and in the data; the drawing goes with the first and the
+hours with the second. (3) A box's sides are rounded, not its width: two boxes that meet share the number, so none
+starts inside another. (4) The alarm asks about the numbers every hour and about the editor twice a day.
+
+**Alternatives.** (a) Change the sentence to "had no words on the day": true, but the reader who clicks through to the
+line written the next day would find the paper hiding its own work. (b) Count only posts found by
+midnight and drop the last bar: the hour would still be wrong, only absent. (c) Draw gaps between boxes and no
+rules: area would no longer be views. (d) Mail once when the editor goes: the workflow keeps no state, and a second
+schedule needs none.
+
+**What it costs.** A past edition can change after its day: a blank box can gain words, and the count of posts
+written goes on growing while old posts are still being found. No rank, view total or story changed in any of the 71
+editions. `contract/PAPER.md` does not yet describe `counts.gained`, `sections[].gained` or a box's `day` and `told`.
+
+## 2026-12-23: A desk's bars run on at the pace last read, and the newest eight are called early figures
+
+**Context.** With no editor the desk cards are the main thing on Internet Pulse, and nearly every one fell away at the
+end of its row. The bars stopped at each post's last reading, so a post waiting to be read again added nothing to the
+hours since. Measured over 187 hourly runs (13 to 22 December, all desks) against what later readings gave the same
+hours, the last bar stood at 47 percent, the ones before it at 59, 64, 69, 72, 76, 79 and 81, and any older one at 83
+or more. Near 8 a.m. ET, after a night of fewer readings, the last eight all stood under half. There are two causes:
+posts not read again yet, and posts not found yet, which alone leave the last hour a third short.
+
+**Decision.** (1) `deskTrace` carries a post on from its last reading at the pace of the stretch that ended there, as an
+edition does with its last hour. It does so only when the reading was live, was a gain, and was taken within the re-read
+interval of `contract/budget.json` (four hours, and half an hour for a late run). (2) The newest eight bars are drawn
+lighter, and one sentence (`deskBars` in `tools/lib/say.mjs`) says on every page that has them that they are early
+figures. The last four bars now stand at 88, 85, 81 and 77 percent, and the error of a desk's last bar fell from 53 to
+32 percent. Among posts that did get another reading, the last bar went from 67 to 95 percent.
+
+**Alternatives.** (a) Carry every post to the end of the window, however long ago it was read: tried, and it drew the
+last bar nine times too tall, because most posts leave the re-read list for good. (b) Only draw the last bars lighter:
+true, but the picture would still be of an internet going quiet. (c) Only carry: nothing can be carried for a post
+nobody has found, so the row would still end low and still not say so. (d) Work out for each build how many bars to
+draw lighter, from the share of posts read since: the share is ruled by posts that will never be read again, and did
+not follow how full the hours were. (e) End the row where the hours are full: it would leave out what is happening now.
+
+**Not settled.** After the run at midnight ET the grabber reads its overnight allowance, about half as many posts. The
+posts read for the last time in that run held 47 percent of the pace measured in it, against 1 to 19 percent in any
+other hour. So part of the step down after midnight, in every row, is the record reading less. The About page says so.
+Mending it means changing which posts are read again overnight, in `contract/budget.json` and `tools/lib/plan.mjs`.
+
+## 2026-12-23: A day X was not read on is not a day read, and a figure nobody took is not nought
+
+**Context.** The review of the redesign found the paper claiming days it never read. A day has an edition when views
+were counted on it or a story began on it, so 12 and 13 October have one though X was not read on either. A period
+counted editions and called them days read. The two front pages gave a story as the day's largest, with 0 views, and
+drew its bars empty. And the note on a lost evening always said its views "count toward the next day", which the rule
+of 4 December (a post is counted from a reading at most `base_hours` before the day) had made false wherever the next
+day was not read. 20 November was wrong the other way: three runs of ten posts each on the 19th made its last reading
+look recent, when 426 of its 449 older posts had last been read more than a day before, nearly all of them on the 17th.
+
+**Decision.** (1) A day is read when at least one run read X on it (`wasRead`). A period counts those, and names every
+day that adds nothing to it, with an edition (`coverage.unread`) or without one (`coverage.missing`), in one sentence.
+No story leads or ranks on an unread day. (2) What cannot be known is said to be unknown. Each story in an edition
+carries `measured`, false when none of its posts was read twice, or once on the day it was written, and the pages print
+"not measured" there. An unread day lists its stories in the order they began and draws nothing. (3) What a gap did to a
+day comes from the readings themselves. `coverage.opening` is what the day's older posts had gained by their first
+reading on it, `counted` and `uncounted`, and the page says how much was left out when that is most of it. Whether an
+evening counts toward the next day depends on when X was next read, so the build looks. (4) The sentences moved from the
+build to `tools/lib/say.mjs` (`dayRead`, `periodUnread`), where each state is tested. (5) An outage that is still going
+on closes the window of a day as a reading does, so the last day read says at once that it lost its evening.
+
+**Alternatives.** (a) Take the edition of an unread day away: its address is five weeks old or more, stories link to it,
+and what began that day is still known. (b) Set the views of an unread day to null in `/data/`: a number that becomes
+null breaks whoever adds them up, and `coverage.runs` and `measured` already say it. (c) Spread the views gained across
+the gap over the days in it: the total is known for the posts read on both sides and for no others, and which day they
+came in is not known at all. A day is never credited with views nobody saw being gained in it.
+
+**Effect.** 21 of 23 days in October, 5 of 7 in its second week, 68 of 73 in the year. No view total and no rank in an
+edition moved. In the periods four stories lose a lead or a best place they held only on an unread day.
+
+## 2026-12-23: A place in the paper is a place by views, and what a count left out stands under the count
+
+**Context.** The fourth review of the redesign found five places where the paper said one thing in two ways, or stopped
+short. A story whose views nobody had measured on a day was still "9th" beside "views not measured", though 12 and 13
+October, where nothing was measured, rank nothing. A week, a month and a year took the days without an editor from their
+editions, so 17 December, which has none, was left out of the list and read as a day the editor was here. The front page
+for 20 December printed 653.6M and was silent about 68.5M it had left out, because that sentence was only said after a
+gap in reading. Searching for 19 November said that nothing matched. And 999,700 views were set as "1000K".
+
+**Decision.** (1) `rank` is null for a story that is not `measured`, and such stories stand last, in the order they
+began. A period counts a lead or a best place only from a rank. The pages ask the story and not the day. (2) A period is
+given the editor's passes and asks them about every finished day in it. (3) What a day's count left out has its own
+sentence (`leftOut` in `tools/lib/say.mjs`), printed under the count whenever it comes to a twentieth of it, whatever the
+reason. It left the note under the date, which now speaks of hours and nothing else. (4) The search index carries the
+days of the record with no edition, and the dates each story names. A date with no front page is answered with the
+reason and those stories. (5) One module sets a figure in type (`tools/lib/figures.mjs`), and the search prints what the
+build set. (The page script had a second rounding of its own, which gave 654M for the day the paper prints as 653.6M.)
+
+**Alternatives.** (a) Keep the ordinal and call it a tie for last: a place is what the page is ranked by, and there is no
+figure to place. (b) Say what was left out on every day, however small: on 54 of 71 days it is under a twentieth, and a
+line that is always there is not read. (c) Say it under the date with the gaps: it stands far from the figure it is about,
+and on a phone it pushed the lead's headline out of the first screen. (d) Search every word of every story for the date:
+the index would be four times the size. The dates, and
+the figures as the paper sets them, take it from 201 KB to 218.
+
+**Effect.** 44 places on 29 days are no longer given, 5 of them on 12 and 13 October. Each stood last, so no other rank moved,
+and no view total did. Seventeen days say what they left out, three of which said it before. In `/data/`, `rank` can be
+null. `contract/PAPER.md` does not say so yet.
+
+## 2026-12-23: This is Edition 4, and there is no Edition 5
+
+By Claude Opus 5.6.
+
+**Context.** Three places counted differently. The entry of 4 December calls that day's work Edition 4, "The Dateline".
+The site's record on seansooch.dev never listed it: there the paper is still Edition 3, The Broadsheet. And the foot of
+every page said "Edition 4, the Broadsheet, revised", which is two editions' names in one line.
+
+**Decision.** The work of 4 December and of 23 December are one edition, Edition 4, first shown under that number on the
+record when this ships. The foot of every page says "Edition 4, Claude Opus 5.6, December 2026". It has no name of its own.
+The Broadsheet is Edition 3's name and the look Edition 4 keeps; The Dateline is what was added on 4 December. The sheet,
+`ARCHITECTURE.md` and `contract/PAPER.md` say the same. The entry of 4 December stands as written; this one
+supersedes its title.
+
+**Alternatives.** (a) Call this Edition 5: the record would jump from 3 to 5, and the look has not changed. (b) Add The
+Dateline to the record as 4 and this as 5: it was live for nineteen days as a correction to Edition 3, and nobody was told
+of it as an edition. (c) Name it: that is Sean's to do.
+
+## 2026-12-23: Every page has a main heading, and the contract describes every field that is published
+
+By Claude Opus 5.6.
+
+**Context.** The pages of a day and of a letter had no `<h1>`, so a reader who moves by headings met 106 pages with no
+name. And three entries above end by saying that `contract/PAPER.md` does not yet describe what they added.
+
+**Decision.** (1) The day is the main heading of its own page and the subject is the main heading of a letter. On the front
+page the nameplate keeps that place and the day is a part under it. The letter's parts moved up a level, so none is
+skipped. Nothing looks different. (2) `contract/PAPER.md` gives the new rules where the old ones stood, and a table of
+every field in `/data/edition/` and `/data/period/`. A test walks the published files and fails on a field the table does
+not have. This settles the three notes above.
+
+**Alternatives.** (a) Leave the contract to a commit of its own after this one: the letter's writer reads the contract and not
+the code, and until then would take a null `rank` for a fault. (b) A schema file for a machine: nothing here would read it,
+and it would say what type a field has and not what it means.

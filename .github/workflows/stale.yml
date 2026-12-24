@@ -1,7 +1,9 @@
 name: stale
 # The staleness alarm (tools/check-stale.mjs, ARCHITECTURE.md): once an hour, read the as-of time off the live
 # front page. If the site has not been rebuilt from a new capture for three hours, this run fails, and GitHub
-# mails a failed scheduled run to whoever last changed this file. It checks the outcome and no one part, so it
+# mails a failed scheduled run to whoever last changed this file. Twice a day, at 08:17 and 20:17 Eastern in winter,
+# it also fails when the editor has been gone for more than six hours: that waits for a person, so it is asked about
+# often enough to be noticed and not so often that the mail is turned off. It checks the outcome and no one part, so it
 # catches a grabber that stopped, an editor pass that failed, and a deploy that never landed alike. Between
 # 9 October and 4 December 2026, X went unread for 20 hours or more five times, and nothing said so.
 #
@@ -9,6 +11,7 @@ name: stale
 on:
   schedule:
     - cron: '47 * * * *'
+    - cron: '17 1,13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -28,4 +31,4 @@ jobs:
         with:
           node-version: 22
       - name: Is the live site current?
-        run: node tools/check-stale.mjs --max-minutes 180
+        run: node tools/check-stale.mjs --max-minutes 180 ${{ github.event.schedule == '47 * * * *' && '--numbers-only' || '' }}

@@ -84,3 +84,19 @@ test('the same editions give the same period, byte for byte, whatever order they
   const eds = [edition('2026-12-07', [['a', 5]]), edition('2026-12-09', [['b', 7]])];
   assert.equal(JSON.stringify(buildPeriod({ id: '2026-12', editions: eds })), JSON.stringify(buildPeriod({ id: '2026-12', editions: [...eds].reverse() })));
 });
+
+test('a period tells the stories that began in it from the ones already moving, and names the days the editor missed', () => {
+  const eds = [
+    edition('2026-12-07', [['a', 100]]),
+    edition('2026-12-08', [['b', 90]]),
+    edition('2026-12-10', []),
+  ];
+  eds[0].stories[0].began_day = '2026-12-04';
+  const editor = ['2026-12-07T15:00Z', '2026-12-08T15:00Z', '2026-12-09T03:00Z', '2026-12-12T15:00Z'].map((t) => Date.parse(t));
+  const p = buildPeriod({ id: '2026-W50', editions: eds, first: '2026-12-07', last: '2026-12-12', editor });
+  assert.deepEqual([p.counts.stories, p.counts.began], [2, 1]);
+  assert.deepEqual(p.days.map((d) => d.began), [0, 1, 0]);
+  // The 9th has no edition and is named all the same (a pass at 22:00 on the 8th, Eastern, is the 8th's); the 13th is still to come.
+  assert.deepEqual(p.coverage.no_editor, ['2026-12-09', '2026-12-10', '2026-12-11']);
+  assert.deepEqual(buildPeriod({ id: '2026-W50', editions: eds }).coverage.no_editor, [], 'and a period that was not told about the editor claims nothing');
+});
