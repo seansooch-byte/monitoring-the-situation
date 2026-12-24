@@ -4,3 +4,5 @@
 dist/
 fixtures/demo/
 node_modules/
+# Scratch files an editor pass could not delete; tools/ship.sh refuses a tree that holds any other stray file.
+.tmp-*
