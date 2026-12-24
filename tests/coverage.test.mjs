@@ -224,7 +224,11 @@ test('the real record: the unread days of October and November, on every page th
     assert.deepEqual(rows('2026-W42'), ['Not measured', 'Not measured', 24, 24, 24, 24, 24]);
     assert.deepEqual(rows('2026-W47'), [24, 24, 'Not measured', 'Not measured', 24, 24, 24]);
     assert.deepEqual(rows('2026-W41').slice(0, 5), [...Array(4).fill('Before the record began'), 24]);
-    assert.equal((html('archive').match(/>not measured</g) ?? []).length, 2);
+    // The days X was not read at all, from the record itself: a story filed later under such a day gives it an edition.
+    const unread = readdirSync(join(out, 'data', 'edition')).map((f) => json(`edition/${f}`)).filter((e) => e.coverage.runs === 0).map((e) => e.edition.day);
+    for (const d of ['2026-10-12', '2026-10-13']) assert.ok(unread.includes(d), d);
+    const unmeasured = html('archive').split('<tr').filter((r) => />not measured</.test(r)).map((r) => r.match(/\/edition\/([\d-]+)\//)?.[1]);
+    assert.deepEqual(unmeasured.sort(), unread.sort(), 'the archive says so of those days and of no other');
     assert.ok(json('find.json').days.filter((d) => ['2026-10-12', '2026-10-13'].includes(d.day)).every((d) => !('views' in d)));
     assert.ok(existsSync(join(out, 'edition', '2026-10-12', 'index.html')), 'no address has gone');
     for (const f of readdirSync(out, { recursive: true }).filter((x) => x.endsWith('index.html'))) assert.ok(!/\b\d*(1th|[^1]2th|[^1]3th)\b/.test(readFileSync(join(out, f), 'utf8').replace(/\b11th\b/g, '')), `${f} counts 21st, 22nd, 23rd`);
