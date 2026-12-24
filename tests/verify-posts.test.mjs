@@ -2,7 +2,7 @@
 // X's answer is read and compared; the network call is one thin function around them.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { textFromEmbed, compareToX, askX, WITHHELD } from '../tools/verify-posts.mjs';
+import { textFromEmbed, compareToX, askX, WITHHELD, checkPosts, AT_ONCE } from '../tools/verify-posts.mjs';
 import { ASK_TIMEOUT_MS } from '../tools/lib/gate2.mjs';
 
 // A real answer from publish.x.com/oembed, fetched 2026-10-09 for post 2108047268167274883.
@@ -110,4 +110,52 @@ test('the looser comparison still catches a record whose words are not what X sh
   const embed = { ...REUTERS, html: '<blockquote><p>are they finding all the mormon planets?</p>&mdash; x</blockquote>' };
   assert.equal(compareToX(record({ text: '@somewheresy they have found every planet already' }), embed).result, 'mismatch');
   assert.equal(compareToX(record({ text: '' }), embed).result, 'mismatch');
+});
+
+// ---- several posts are asked about at once (2026-12-24): one at a time, 854 cited posts took five
+// minutes of the editor's fifteen, and passes were cut off or left the check out
+
+const many = (n) => Array.from({ length: n }, (_, i) => String(1000 + i));
+const recordsOf = (ids) => new Map(ids.map((id) => [id, record({ id, url: `https://x.com/Reuters/status/${id}` })]));
+const quiet = { pauseMs: 0, log: () => {} };
+
+test('X is asked about several posts at once, never more than the limit, and about each post once', async () => {
+  const ids = many(AT_ONCE * 5 + 3), asked = [];
+  let open = 0, most = 0;
+  const ask = async (url) => { asked.push(url.split('/').pop()); most = Math.max(most, ++open); await new Promise((r) => setTimeout(r, 2)); open--; return REUTERS; };
+  const ledger = {};
+  assert.equal(await checkPosts(ids, { ...quiet, records: recordsOf(ids), ledger, ask }), 0);
+  assert.ok(AT_ONCE > 1);
+  assert.equal(most, AT_ONCE);
+  assert.deepEqual(asked.toSorted(), ids);
+  assert.deepEqual(Object.keys(ledger).sort(), ids);
+});
+
+test('each answer lands on its own post, whatever order the answers come back in', async () => {
+  const ids = many(AT_ONCE * 2), records = recordsOf(ids);
+  records.delete(ids[5]);
+  const says = { [ids[0]]: () => null, [ids[1]]: () => WITHHELD, [ids[2]]: () => { throw new Error('X answered 500'); }, [ids[3]]: () => ({ ...REUTERS, author_url: 'https://x.com/Other' }) };
+  // The first asked are the last to be answered.
+  const ask = async (url) => { const id = url.split('/').pop(); await new Promise((r) => setTimeout(r, 2 * (ids.length - ids.indexOf(id)))); return (says[id] ?? (() => REUTERS))(); };
+  const before = { result: 'ok', detail: null, checked_at: '2026-12-01T00:00:00Z', handle: 'Reuters', run: 'r0' };
+  const ledger = { [ids[2]]: before }, lines = [];
+  const bad = await checkPosts(ids, { ...quiet, log: (l) => lines.push(l), records, firstRun: new Map([[ids[4], 'r1']]), ledger, ask });
+  assert.equal(bad, 5, 'missing, withheld, no answer, another author, and a post no capture holds');
+  assert.deepEqual(ids.slice(0, 5).map((id) => ledger[id].result), ['missing', 'withheld', 'ok', 'mismatch', 'ok']);
+  assert.equal(ledger[ids[2]], before, 'an error is not recorded: what X said before stands');
+  assert.equal(ledger[ids[4]].run, 'r1');
+  assert.equal(ledger[ids[5]], undefined);
+  assert.equal(lines.length, ids.length, 'one line for each post');
+});
+
+test('what X said before is taken into account: an account renamed since stays confirmed, one never confirmed does not', async () => {
+  const [known, fresh] = many(2), ids = [known, fresh];
+  const ledger = { [known]: { result: 'ok', detail: null, checked_at: '2026-12-01T00:00:00Z', handle: 'Reuters', run: 'r0' } };
+  const ask = async () => ({ ...REUTERS, author_url: 'https://x.com/NewName' });
+  assert.equal(await checkPosts(ids, { ...quiet, records: recordsOf(ids), ledger, ask }), 1);
+  assert.equal(ledger[known].result, 'ok');
+  assert.equal(ledger[known].detail, 'the account is now @NewName');
+  assert.equal(ledger[known].handle, 'Reuters', 'the name the record has, so the next check knows it too');
+  assert.ok(ledger[known].checked_at > '2026-12-01T00:00:00Z');
+  assert.equal(ledger[fresh].result, 'mismatch');
 });

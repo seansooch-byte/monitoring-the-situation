@@ -22,6 +22,31 @@ import { textFromEmbed, compareToX, askX, WITHHELD } from './lib/gate2.mjs';
 export { textFromEmbed, compareToX, askX, WITHHELD };
 export function loadLedger() { return existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : {}; }
 
+// X is asked about AT_ONCE posts at a time, by as many lines sharing one queue; each line waits a
+// moment between its own questions. An error is not recorded: what X said before stands. Returns how
+// many posts X did not confirm.
+export const AT_ONCE = 8;
+export async function checkPosts(ids, { records, ledger, firstRun = new Map(), ask = askX, pauseMs = 250, log = console.log }) {
+  let bad = 0;
+  const check = async (id) => {
+    const rec = records.get(id);
+    if (!rec) { log(`UNKNOWN  ${id}  no capture has recorded this post`); bad++; return; }
+    let verdict;
+    try {
+      const answer = await ask(rec.url);
+      verdict = answer === WITHHELD ? { result: 'withheld', detail: 'X will not show this post without a login' } : compareToX(rec, answer, ledger[id]);
+    }
+    catch (e) { log(`ERROR    ${id}  ${e.message}; not recorded, try again`); bad++; return; }
+    ledger[id] = { ...verdict, checked_at: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'), handle: rec.author.handle, run: firstRun.get(id) ?? null };
+    if (verdict.result !== 'ok') bad++;
+    log(`${verdict.result.toUpperCase().padEnd(8)} ${id}  @${rec.author.handle}${verdict.detail ? '  ' + verdict.detail : ''}`);
+  };
+  const waiting = ids.values();   // shared: each line takes the next post nobody has taken
+  const line = async () => { for (const id of waiting) { await check(id); await new Promise((r) => setTimeout(r, pauseMs)); } };
+  await Promise.all(Array.from({ length: AT_ONCE }, line));
+  return bad;
+}
+
 async function main(argv) {
   // Each post is remembered with the run that first recorded it, so a run's record can be counted.
   const records = new Map(), firstRun = new Map();
@@ -40,21 +65,7 @@ async function main(argv) {
   for (const [id, v] of Object.entries(ledger)) if (v.run == null && firstRun.has(id)) v.run = firstRun.get(id);
   if (argv.includes('--recheck')) for (const [id, v] of Object.entries(ledger)) if (v.result !== 'ok' && records.has(id)) ids.push(id);
   ids = [...new Set(ids)];
-  let bad = 0;
-  for (const id of ids) {
-    const rec = records.get(id);
-    if (!rec) { console.log(`UNKNOWN  ${id}  no capture has recorded this post`); bad++; continue; }
-    let verdict;
-    try {
-      const answer = await askX(rec.url);
-      verdict = answer === WITHHELD ? { result: 'withheld', detail: 'X will not show this post without a login' } : compareToX(rec, answer, ledger[id]);
-    }
-    catch (e) { console.log(`ERROR    ${id}  ${e.message}; not recorded, try again`); bad++; continue; }
-    ledger[id] = { ...verdict, checked_at: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'), handle: rec.author.handle, run: firstRun.get(id) ?? null };
-    if (verdict.result !== 'ok') bad++;
-    console.log(`${verdict.result.toUpperCase().padEnd(8)} ${id}  @${rec.author.handle}${verdict.detail ? '  ' + verdict.detail : ''}`);
-    await new Promise((r) => setTimeout(r, 250));
-  }
+  const bad = await checkPosts(ids, { records, ledger, firstRun });
   mkdirSync(dirname(LEDGER), { recursive: true });
   writeFileSync(LEDGER, JSON.stringify(Object.fromEntries(Object.entries(ledger).sort()), null, 1) + '\n');
   // What X said about each run's posts: the grabber's record, counted.

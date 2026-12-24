@@ -1369,3 +1369,26 @@ again. (c) Let a mismatch only warn: then a wrong record is published.
 The Worker's sweep does not pass the earlier answer, so the store's own `checks` table can call such a post a mismatch. Only a
 `missing` post has any effect there. The post's evidence is the earlier answer: a ledger that has already recorded the
 mismatch has lost it, and needs the entry put back.
+
+## 2026-12-24: X is asked about eight posts at a time
+
+By Claude Opus 5.6.
+
+**Context.** Step 9 of an editor pass asks X again about every post any story cites (`--moments`). That was one post at a time
+with a quarter of a second between them, and there are now 854: about five minutes of a pulse pass, which is cut off at
+fifteen. On 24 December two pulse passes that ran it were cut off at that limit after shipping, and the two that left it out
+took 6m19s and 7m52s. Many passes have left it out since mid December, and while they do, nothing notices that a cited post has
+been deleted or changed. (A story pass has forty minutes and is not at risk.)
+
+**Decision.** `checkPosts` asks about eight posts at a time from one shared queue, each line keeping the quarter second between
+its own questions. Every post is still asked about, every time. Every way of running the check uses it.
+
+**Alternatives.** (a) Let pulse passes skip the check: a deleted post would stand until the next story pass, hours later.
+(b) Ask only about posts not confirmed lately: faster still, but the page would vouch for some posts on yesterday's answer,
+and it is not needed at this size. (c) Raise the pass's limit: the list grows with every story, so the limit would be met
+again. (d) No pause, or more lines: X publishes no limit for this endpoint, and there is nothing to gain.
+
+**Consequences.** Measured on 24 December from Sean's Mac: 854 posts in 54 seconds, no refusals, and the same answer for every
+post as the one-at-a-time check gave that afternoon. At this pace the list can grow several times over before it matters again.
+If X starts to refuse, the lines print `ERROR`, nothing is recorded for those posts and the earlier answers stand; then lower
+`AT_ONCE`.
