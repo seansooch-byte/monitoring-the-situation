@@ -1347,3 +1347,25 @@ would pass. (d) Read the whole backlog: it would spend the first pass, perhaps s
 **Consequences.** The site has a second public address, with the same headers (`noindex` among them) and the same token on
 `/ingest` and `/api`; there the token stands alone, without the zone's bot challenge in front of it. The alarm no longer proves that situation.seansooch.dev itself resolves; `tools/ship.sh` compares that
 address with the build every hour from grokbot's machine. Until the editor is signed in, the alarm mails about it, truly now.
+
+## 2026-12-24: An account that changes its name does not stop the site
+
+By Claude Opus 5.6.
+
+**Context.** The editor's first pass after its sign-in was renewed wrote a pulse and could not ship it. A story of 7 December
+cites a post by @HerryNews; that account is now @WorldNewsMinute, so Gate 2 called the post a mismatch, and a mismatch stops
+the build. Every pass asks again about every cited post, so each renamed account would stop every build until somebody
+edited an old story.
+
+**Decision.** `compareToX` is given what the ledger already says. When X has confirmed the post under the record's name, and
+now shows the same words at the same id under another, the post stays `ok` and the ledger's detail says what the account is
+called now. A name X never confirmed is still a mismatch, and so are other words.
+
+**Alternatives.** (a) Ignore the name whenever the words match: a capture that credits a post to the wrong account would pass,
+which is what the check is for. (b) Drop the post from the story: it is the same post, and the next renamed account does it
+again. (c) Let a mismatch only warn: then a wrong record is published.
+
+**Consequences.** The page goes on printing the name the account had when the post was captured; its link still opens the post.
+The Worker's sweep does not pass the earlier answer, so the store's own `checks` table can call such a post a mismatch. Only a
+`missing` post has any effect there. The post's evidence is the earlier answer: a ledger that has already recorded the
+mismatch has lost it, and needs the entry put back.

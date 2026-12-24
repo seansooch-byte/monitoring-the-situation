@@ -47,7 +47,7 @@ async function main(argv) {
     let verdict;
     try {
       const answer = await askX(rec.url);
-      verdict = answer === WITHHELD ? { result: 'withheld', detail: 'X will not show this post without a login' } : compareToX(rec, answer);
+      verdict = answer === WITHHELD ? { result: 'withheld', detail: 'X will not show this post without a login' } : compareToX(rec, answer, ledger[id]);
     }
     catch (e) { console.log(`ERROR    ${id}  ${e.message}; not recorded, try again`); bad++; continue; }
     ledger[id] = { ...verdict, checked_at: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'), handle: rec.author.handle, run: firstRun.get(id) ?? null };

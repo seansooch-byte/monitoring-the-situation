@@ -23,10 +23,15 @@ const words = (s) => decode(String(s ?? ''))
   .replace(/^(\s*@[A-Za-z0-9_]{1,15})+/, ' ')
   .replace(/[\u2026]/g, ' ').toLowerCase().replace(/\s+/g, '');
 
-export function compareToX(record, embed) {
+// `before` is what the ledger already says of this post. An id never changes hands on X, so a post X has
+// confirmed under the record's name, and now shows with the same words under another, is the same account
+// with a new name. Without that earlier answer another name is a mismatch: the record may be wrong.
+export function compareToX(record, embed, before = null) {
   if (!embed) return { result: 'missing', detail: 'X returned no post for this id' };
   const handle = (/x\.com\/([A-Za-z0-9_]+)/.exec(embed.author_url ?? '') ?? [])[1] ?? '';
-  if (handle.toLowerCase() !== String(record.author?.handle ?? '').toLowerCase()) {
+  const same = (a, b) => String(a ?? '').toLowerCase() === String(b ?? '').toLowerCase();
+  const renamed = !same(handle, record.author?.handle);
+  if (renamed && !(handle && before?.result === 'ok' && same(before.handle, record.author?.handle))) {
     return { result: 'mismatch', detail: `author: the record says @${record.author?.handle}, X says @${handle}` };
   }
   const theirs = words(textFromEmbed(embed.html)), ours = words(record.text);
@@ -35,7 +40,7 @@ export function compareToX(record, embed) {
   if (theirs.slice(0, n) !== ours.slice(0, n) || (n === 0 && theirs.length !== ours.length)) {
     return { result: 'mismatch', detail: `text: the record begins "${ours.slice(0, 70)}", X begins "${theirs.slice(0, 70)}"` };
   }
-  return { result: 'ok', detail: null };
+  return { result: 'ok', detail: renamed ? `the account is now @${handle}` : null };
 }
 
 // null: X has no such post. WITHHELD: X has it but will not show it without a login (sensitive

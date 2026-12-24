@@ -40,6 +40,22 @@ test('different words are a mismatch, and so is a different author', () => {
   assert.match(other.detail, /author/);
 });
 
+// Seen 2026-12-24: @HerryNews had become @WorldNewsMinute, and a story written on 7 December stopped every build.
+test('an account that took a new name since X confirmed the post is not a mismatch; the same words under a name X never confirmed are', () => {
+  const old = record({ url: 'https://x.com/OldName/status/2108047268167274883', author: { handle: 'OldName', name: 'x' } });
+  const confirmed = { result: 'ok', detail: null, handle: 'OldName' };
+  const renamed = compareToX(old, REUTERS, confirmed);
+  assert.deepEqual(renamed, { result: 'ok', detail: 'the account is now @Reuters' });
+  assert.deepEqual(compareToX(old, REUTERS, { ...confirmed, ...renamed }), renamed, 'and it stays so when asked again');
+  assert.equal(compareToX(old, REUTERS).result, 'mismatch', 'never asked before');
+  for (const result of ['mismatch', 'missing', 'withheld']) assert.equal(compareToX(old, REUTERS, { ...confirmed, result }).result, 'mismatch', result);
+  assert.equal(compareToX(old, REUTERS, { ...confirmed, handle: 'ThirdName' }).result, 'mismatch', 'confirmed under another name than the record has');
+  const words = compareToX({ ...old, text: 'Wall Street ends sharply higher on rate hopes' }, REUTERS, confirmed);
+  assert.equal(words.result, 'mismatch', 'a new name does not excuse other words');
+  assert.match(words.detail, /text/);
+  assert.equal(compareToX(old, null, confirmed).result, 'missing');
+});
+
 test('a post with no text matches an embed with no text', () => {
   const embed = { ...REUTERS, html: '<blockquote><p lang="zxx"><a href="https://t.co/abc">https://t.co/abc</a></p>&mdash; x</blockquote>' };
   assert.equal(compareToX(record({ text: 'https://t.co/abc' }), embed).result, 'ok');
