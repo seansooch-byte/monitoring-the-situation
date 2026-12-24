@@ -12852,3 +12852,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 1 id added to the watch list; plan rebuilt for 21Z. The 8 open requests are stale and unanswered; left as they are.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. The plan still reports 800 ids for watch.
+
+## 2026-12-24T21:40Z
+- Captures read: 2101Z (the only one after 2002Z). Last read: 2101Z. No new answers in the captures.
+- Not read: none.
+- X's check: 2101Z 82 confirmed, 1 missing (2136200238666764371, MarioNawfal Grinch post, not used), 0 mismatched, 0 withheld. `--moments` run in full: the new stories' posts are OK. Old stories still cite the withheld or missing posts listed by the build.
+- Pulse: 34 items (4 new: Red Cross sale, Bronny and LeBron on Christmas, Nolan on Die Hard, Hillary Clinton on Home Alone; 1 dropped past 36 hours: the Caribbean strike post). The build holds off four posts from accounts already shown.
+- Added: 2026-12-24-dutch-court-bans-meta-smart-glasses-sales (tech), 2026-12-24-red-cross-headquarters-sale-republican-aides (politics). Updated: none; the new capture carried nothing new on the live developing stories.
+- Left out: Tragedy Khadafi death post (Billboard headline only, no second source found); SpaceX and Starlink in Ukraine (the sources I opened disagree on the date of the SpaceX document); the DOJ Texas voter rolls post (one account, no source); Panetta's post against Musk (accusation, Musk's account holds a place); the Wall Street Journal El-Sayed correction (partisan posts, not researched); the 102-year-old Home Depot post (not researched).
+- Requests: none filed; watch list updated for the pulse and the two stories (plan rebuilt for 22Z). The 8 open requests are stale; left as they are.
+- Shipped: see report.
+- For the main editor: nothing new. The plan still reports 800 ids for watch.

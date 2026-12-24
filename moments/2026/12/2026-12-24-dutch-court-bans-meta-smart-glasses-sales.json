@@ -1,0 +1,44 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-24-dutch-court-bans-meta-smart-glasses-sales",
+  "title": "Dutch court orders Meta to stop selling its smart glasses in the Netherlands",
+  "dek": "A Netherlands court says the glasses make covert filming too easy. Meta says it will appeal, and the order applies while the appeal is pending.",
+  "desks": [
+    "tech"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-24T15:30:00Z",
+  "updated_at": "2026-12-24T21:30:00Z",
+  "what": [
+    "On Thursday 24 December 2026 the Amsterdam District Court ruled in two summary cases against Meta. The plaintiffs were the Dutch consumer association Consumentenbond and the foundations Offlimits and The Firewall. The court found that Meta acts unlawfully by offering the glasses in the Netherlands without effective safeguards for the people around the wearer.",
+    "ABC News reports the order bars Meta from selling the glasses in the Netherlands at once, and from processing recordings of people living there or using them to train AI models. The reported fine for breaking the order is 100,000 euros a day, starting on 18 January. The court said Meta \"remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others\". It rejected Meta's argument that users alone are responsible for misuse. The plaintiffs argued that the recording light can be hidden in practice.",
+    "Meta says it fundamentally disagrees and will appeal. It says the glasses have \"privacy safeguards that go way beyond what any smartphone offers\". The Firewall's chairman, Eric Smit, said private companies \"cannot be allowed to introduce a surveillance state by stealth\".",
+    "The case has been building since autumn. The eyewear chain Hans Anders paused sales of the glasses in the Netherlands and Belgium in October, and the plaintiffs asked the court to act at a hearing on 26 November.",
+    "I did not read the judgment itself. The details above come from news reports of it, and the two posts here repeat Reuters."
+  ],
+  "why": "The ruling holds a maker responsible for how its camera hardware can be misused, and the glasses are sold well beyond the Netherlands.",
+  "posts": [
+    {
+      "id": "2136122225933869523",
+      "role": "origin"
+    },
+    {
+      "id": "2136198225719890116",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ABC News (Australia): Dutch court bans sale of Meta glasses, citing privacy concerns",
+      "url": "https://abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"
+    },
+    {
+      "label": "The Star, 2 October 2026: Hans Anders halts sale of Meta glasses",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/10/02/dutch-eyewear-chain-hans-anders-halts-sale-of-meta-glasses-citing-privacy-concerns"
+    },
+    {
+      "label": "The Star, 26 November 2026: Dutch groups ask court to halt Meta smart glasses sales",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/26/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns"
+    }
+  ]
+}

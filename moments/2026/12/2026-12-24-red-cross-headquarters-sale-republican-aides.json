@@ -1,0 +1,40 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-24-red-cross-headquarters-sale-republican-aides",
+  "title": "Republican aides say senators may help block the $25 million sale of the Red Cross headquarters",
+  "dek": "The government agreed to sell the Washington block to Trump's presidential library foundation. The price is far below the city's assessed value.",
+  "desks": [
+    "politics"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-24T17:09:37Z",
+  "updated_at": "2026-12-24T21:30:00Z",
+  "what": [
+    "ABC News reports that the General Services Administration agreed to sell the Washington, D.C., city block that holds the American Red Cross headquarters to the Trump Presidential Library Foundation for $25 million. ABC says the agency got an unsolicited offer in July 2026 and signed a purchase agreement with a 90-day review period. The Hill reports Trump said the main purpose is to make it part of the White House complex, because the West Wing needs more space.",
+    "ABC gives the Washington tax assessment as about $111 million and a government appraisal as $17.2 million. The administration says the price is at least 45 percent above the appraisal. The Hill reports the property was not publicly marketed. ABC quotes the Red Cross chief executive as saying the charity sees \"no legal basis\" for the sale.",
+    "On Thursday 24 December The Hill reported that senior Senate Republican aides expect their party to join Democrats in blocking the deal. One aide told The Hill: \"The Red Cross thing, people are like, 'This looks gross.'\" The route named is the government funding bill that must pass by 19 March. Rep. Jared Moskowitz has proposed a ban on the sale in that bill.",
+    "The aides spoke without being named, and no senator has yet been quoted on the record in the reports I read. I could not open The Hill's page, so its account comes from the Daily Beast's summary of it."
+  ],
+  "why": "A sale of a well-known charity's building to the president's own foundation, at a price well under the assessed value, draws attention from both parties.",
+  "next": "The purchase agreement's 90-day review period and the government funding bill due by 19 March.",
+  "posts": [
+    {
+      "id": "2136147295871619267",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ABC News: Trump's deal for government to sell historic Red Cross HQ to his library foundation",
+      "url": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099"
+    },
+    {
+      "label": "The Daily Beast: Republican aides predict revolt over Red Cross sale (summarising The Hill)",
+      "url": "https://www.thedailybeast.com/republican-aides-predict-revolt-over-trumps-gross-plot-for-american-red-cross-sale"
+    },
+    {
+      "label": "The Hill: GOP aides predict Republicans will back Democrats in blocking Trump's Red Cross deal",
+      "url": "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/"
+    }
+  ]
+}

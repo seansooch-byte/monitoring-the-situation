@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-24T20:10:00Z",
-  "capture": "2026-12-24T2002Z",
+  "updated_at": "2026-12-24T21:35:00Z",
+  "capture": "2026-12-24T2101Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -108,9 +108,27 @@
       "also": []
     },
     {
-      "id": "2135659194984415664",
-      "desk": "defense",
-      "line": "Reuters reports that the US military says it struck a vessel in the Caribbean and killed two people.",
+      "id": "2136147295871619267",
+      "desk": "politics",
+      "line": "Allen Analysis says Senate Republicans are getting ready to join Democrats to kill the $25 million sale of the Red Cross headquarters to Trump's library foundation. It cites D.C. tax records and quotes an unnamed GOP aide to The Hill. See the story on this page.",
+      "also": []
+    },
+    {
+      "id": "2136178847586648197",
+      "desk": "sports",
+      "line": "The NBA promotes a Christmas Day game it calls the league's first father-son matchup, Bronny James against LeBron James, 76ers and Lakers on Friday 25 December at 5 p.m. Eastern.",
+      "also": []
+    },
+    {
+      "id": "2136193737369784563",
+      "desk": "entertainment",
+      "line": "DiscussingFilm quotes director Christopher Nolan saying Die Hard is a Christmas movie, and that the idea \"used to be a radical idea\". The post gives no date for the remarks.",
+      "also": []
+    },
+    {
+      "id": "2135858250700443911",
+      "desk": "entertainment",
+      "line": "Entertainment Weekly reports that Hillary Clinton says she loves Home Alone because her family had a similar experience when Chelsea Clinton was left behind at the Kremlin. The post gives no date for the incident.",
       "also": []
     },
     {
