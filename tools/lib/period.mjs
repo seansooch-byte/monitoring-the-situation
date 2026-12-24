@@ -5,9 +5,18 @@
 // reach on each day of the week: no new rule decides a number here. Pure: it touches no file and reads no clock.
 // The same editions give the same period, byte for byte.
 //
+// A day counts as read when X was read on it. One with no reading can still have an edition, because stories began on
+// it: it adds nothing to a figure, no story leads or ranks on it, and the period names it (`unread`) with the days
+// that have no edition at all (`missing`). (Until 2026-12-23 `days` counted editions, and October 2026 was headed
+// "23 of 23 days read" over two days on which X was not read once.)
+//
 // Weeks run Monday to Sunday, Eastern, named by ISO week: 2026-W50 is Monday 7 to Sunday 13 December 2026.
 // A period still under way is built "so far", through the last full edition, and says so; today's partial
 // edition is never part of one, as it is never part of the edition printed under today's box.
+
+import { dayBounds } from './clock.mjs';
+import { wasRead } from './edition.mjs';
+import { presence } from './editor.mjs';
 
 export const PERIOD_SCHEMA = 'mts.period/1';
 export const KINDS = ['week', 'month', 'year'];
@@ -85,8 +94,11 @@ function daysIn(from, to) {
 // count, and a partial edition (today, so far) is refused, since a period is made of whole days. `previous` is
 // the period before, when the change in each section's share is wanted. `first` is the record's first day: a day
 // before it was never read, so it is outside the record, not missing. `last` is the last day the record could
-// have a full edition for (yesterday, Eastern): a day after it is still to come, not missing.
-export function buildPeriod({ id, editions, previous = null, first = null, last = null }) {
+// have a full edition for (yesterday, Eastern): a day after it is still to come, not missing. `editor`
+// is the editor's passes in time order (loadPasses), when the days it missed are to be named: they are read from its
+// log and not from the editions, because a day with no edition can be a day with no editor too. (The week of 14 December
+// 2026 named the 16th and the 18th to the 20th, and so said that the editor was here on the 17th.)
+export function buildPeriod({ id, editions, previous = null, first = null, last = null, editor = null }) {
   const kind = kindOf(id);
   const [from, to] = periodDays(id);
   const mine = editions.filter((e) => e.edition.day >= from && e.edition.day <= to).sort((a, b) => (a.edition.day < b.edition.day ? -1 : 1));
@@ -110,11 +122,14 @@ export function buildPeriod({ id, editions, previous = null, first = null, last 
     posts += e.counts.posts;
     runs += e.coverage?.runs ?? 0;
     for (const s of e.stories) {
-      const x = stories.get(s.id) ?? { id: s.id, title: s.title, dek: s.dek, standing: s.standing, desks: s.desks, sections: s.sections, began_day: s.began_day, reach: 0, days: 0, led: 0, best: Infinity, first_day: d, last_day: d };
+      const x = stories.get(s.id) ?? { id: s.id, title: s.title, dek: s.dek, standing: s.standing, desks: s.desks, sections: s.sections, began_day: s.began_day, reach: 0, days: 0, led: 0, best: null, first_day: d, last_day: d };
       x.reach += s.reach;
       x.days += 1;
-      if (s.rank === 1) x.led += 1;
-      x.best = Math.min(x.best, s.rank);
+      // a story whose views were not measured on a day has no place on it
+      if (s.rank != null) {
+        if (s.rank === 1) x.led += 1;
+        x.best = Math.min(x.best ?? s.rank, s.rank);
+      }
       x.last_day = d;
       // the latest words the editor gave the story stand for it
       Object.assign(x, { title: s.title, dek: s.dek, standing: s.standing, desks: s.desks, sections: s.sections });
@@ -129,11 +144,11 @@ export function buildPeriod({ id, editions, previous = null, first = null, last 
       sections.set(sec.id, x);
     }
     const lead = e.stories[0] ?? null;
-    days.push({ day: d, label: e.edition.label, views: e.counts.views, posts: e.counts.posts, stories: e.counts.stories, lead: lead ? { id: lead.id, title: lead.title, reach: lead.reach } : null, gaps: e.coverage?.gaps ?? [] });
+    days.push({ day: d, label: e.edition.label, read: wasRead(e), views: e.counts.views, posts: e.counts.posts, stories: e.counts.stories, began: e.stories.filter((s) => s.began_day === d).length, lead: lead ? { id: lead.id, title: lead.title, reach: lead.reach } : null, gaps: e.coverage?.gaps ?? [] });
   }
 
   const ranked = [...stories.values()]
-    .sort((a, b) => b.reach - a.reach || a.best - b.best || (a.id < b.id ? -1 : 1))
+    .sort((a, b) => b.reach - a.reach || (a.best ?? Infinity) - (b.best ?? Infinity) || (a.id < b.id ? -1 : 1))
     .map((s, i) => ({ ...s, rank: i + 1 }));
   const before = new Map((previous?.sections ?? []).map((s) => [s.id, s.share]));
   const secs = [...sections.values()].map((s) => {
@@ -145,8 +160,11 @@ export function buildPeriod({ id, editions, previous = null, first = null, last 
   return {
     schema: PERIOD_SCHEMA,
     period: { kind, id, label: periodLabel(id), from, to, start, through, so_far: through < to, previous: shiftPeriod(id, -1), next: shiftPeriod(id, 1) },
-    coverage: { days: mine.length, of: span.length, missing, runs },
-    counts: { stories: ranked.length, posts, views, posts_per_day: mine.length ? Math.round(posts / mine.length) : 0 },
+    // `days`: the days of it X was read on. `unread`: the ones it was not, that have an edition all the same.
+    // `no_editor`: the days of it the editor missed, with an edition or without one (empty when no log was given)
+    coverage: { days: mine.filter(wasRead).length, of: span.length, missing, unread: mine.filter((e) => !wasRead(e)).map((e) => e.edition.day), runs, no_editor: editor ? span.filter((d) => !presence(editor, ...dayBounds(d)).passes) : [] },
+    // `began`: its stories that began inside it; the rest were already moving when it opened
+    counts: { stories: ranked.length, began: ranked.filter((s) => s.began_day >= from && s.began_day <= to).length, posts, views, posts_per_day: mine.length ? Math.round(posts / mine.length) : 0 },
     days,
     stories: ranked,
     sections: secs,

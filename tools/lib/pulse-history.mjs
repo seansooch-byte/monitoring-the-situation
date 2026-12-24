@@ -51,3 +51,12 @@ export function linesBetween(history, start, end) {
   }
   return out;
 }
+
+// Every line the editor has ever written, as { line, first }: its latest wording, and when the post first had one.
+export function linesEver(history) {
+  const out = {};
+  for (const v of history) {
+    for (const it of v.items) if (it && typeof it.id === 'string' && typeof it.line === 'string') out[it.id] = { line: it.line, first: out[it.id]?.first ?? v.t };
+  }
+  return out;
+}

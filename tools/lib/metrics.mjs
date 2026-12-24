@@ -86,22 +86,34 @@ export function storyNumbers(ids, series, now) {
 // Views gained per hour in each of `bins` equal slices of [from, to], for a set of posts.
 // A gain between two readings is spread evenly over the time between them; before the first
 // reading it is spread from the moment the post was created.
-export function deskTrace(posts, series, { from, to, bins }) {
+//
+// After its last reading a post is still gaining views that nobody has read yet. It is carried on to `to` at the
+// pace of the stretch that ended there, as an edition does with the last hour of a day (tools/lib/edition.mjs), but
+// only when that reading was live, was a gain and was taken in the last `carry` milliseconds: a post read longer ago
+// than the re-read list allows has left the list, and carrying it would draw views that no reading will ever bear
+// out. Without this a row of bars falls away at its end whatever its posts did.
+export function deskTrace(posts, series, { from, to, bins, carry = 0 }) {
   const out = new Array(bins).fill(0);
   const width = (to - from) / bins;
-  for (const p of posts) {
-    const pts = [{ at: p.created, views: 0 }, ...climbing(series.get(p.id)).filter((o) => o.at > p.created)];
-    for (let i = 1; i < pts.length; i++) {
-      const a = pts[i - 1], b = pts[i];
-      const gain = b.views - a.views;
-      if (gain <= 0 || b.at <= a.at) continue;
-      const first = Math.max(0, Math.floor((a.at - from) / width));
-      const last = Math.min(bins - 1, Math.floor((b.at - from) / width));
-      for (let k = first; k <= last; k++) {
-        const lo = Math.max(a.at, from + k * width), hi = Math.min(b.at, from + (k + 1) * width);
-        if (hi > lo) out[k] += gain * ((hi - lo) / (b.at - a.at));
-      }
+  const spread = (a, b, pace) => {
+    const first = Math.max(0, Math.floor((a - from) / width));
+    const last = Math.min(bins - 1, Math.floor((b - from) / width));
+    for (let k = first; k <= last; k++) {
+      const lo = Math.max(a, from + k * width), hi = Math.min(b, from + (k + 1) * width);
+      if (hi > lo) out[k] += pace * (hi - lo);
     }
+  };
+  for (const p of posts) {
+    const read = series.get(p.id) ?? [];
+    let prev = { at: p.created, views: 0 }, pace = 0;
+    for (const o of climbing(read)) {
+      if (o.at <= prev.at) continue;
+      pace = (o.views - prev.views) / (o.at - prev.at);
+      if (pace > 0) spread(prev.at, o.at, pace);
+      prev = o;
+    }
+    const last = read[read.length - 1];
+    if (pace > 0 && last.state === 'live' && last.at === prev.at && to - prev.at <= carry) spread(prev.at, to, pace);
   }
   return out.map((g) => g / (width / HOUR));
 }

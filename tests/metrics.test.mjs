@@ -59,6 +59,34 @@ test('a trace ignores a reading that goes backwards instead of drawing negative 
   assert.deepEqual(tr.map(Math.round), [6000, 0]);
 });
 
+// ---- the newest hours of a desk
+//
+// Until 2026-12-23 a post that had not been read again yet added nothing after its last reading, so on Internet Pulse
+// almost every desk seemed to fall away at the end of its row: the last bar held about half of what later readings
+// gave that hour, and at 7 a.m. the last eight held under half.
+
+test('a steady desk is drawn steady to the end of the window, whenever its posts were last read', () => {
+  // three posts that each gain 6000 an hour; one was read at the end, one an hour before it, one three hours before
+  const rows = (h) => [['a', 6000 * h], ...(h <= 7 ? [['b', 6000 * h]] : []), ...(h <= 5 ? [['c', 6000 * h]] : [])];
+  const s = seriesByPost([1, 2, 3, 4, 5, 6, 7, 8].map((h) => cap(h, rows(h))));
+  const own = ['a', 'b', 'c'].map((id) => ({ id, created: T }));
+  const win = { from: T, to: T + 8 * H, bins: 8 };
+  assert.deepEqual(deskTrace(own, s, { ...win, carry: 4.5 * H }).map(Math.round), Array(8).fill(18000));
+  assert.deepEqual(deskTrace(own, s, win).map(Math.round), [18000, 18000, 18000, 18000, 18000, 12000, 12000, 6000], 'with no carry, only what was read');
+});
+
+test('a post is carried on only while it is still being read, still live and still gaining', () => {
+  const win = { from: T, to: T + 8 * H, bins: 8, carry: 4.5 * H };
+  const last = (caps, id = 'a') => Math.round(deskTrace([{ id, created: T }], seriesByPost(caps), win).at(-1));
+  assert.equal(last([cap(2, [['a', 12000]]), cap(4, [['a', 24000]])]), 6000, 'last read four hours ago, when every recent post is due again');
+  assert.equal(last([cap(2, [['a', 12000]]), cap(3, [['a', 18000]])]), 0, 'last read five hours ago: it missed its turn, so it is no longer being read');
+  assert.equal(last([cap(5, [['a', 30000]]), cap(6, [['a', 30000]])]), 0, 'it had stopped');
+  assert.equal(last([cap(5, [['a', 30000]]), cap(6, [['a', 29000]])]), 0, 'its count went backwards at the last reading');
+  assert.equal(last([cap(5, [['a', 30000]]), cap(6, [['a', null, 'unavailable']])]), 0, 'it was gone at the last reading');
+  assert.equal(last([cap(6, [['a', 36000]])]), 6000, 'read once: its pace since it was written');
+  assert.deepEqual(deskTrace([{ id: 'a', created: T }], seriesByPost([cap(6, [['a', 36000]])]), { ...win, to: T + 6 * H, bins: 6 }).map(Math.round), Array(6).fill(6000), 'read at the end: nothing to carry');
+});
+
 // ---- one account, one place: no account may fill a list that is meant to be every corner of the internet
 
 test('an account keeps only its largest places in a ranked list, and the rest keep their order', () => {

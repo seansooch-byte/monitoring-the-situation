@@ -177,17 +177,96 @@ test('a story says when in the day it moved: its views by Eastern hour, adding u
   const alpha = e.stories[0];
   assert.equal(alpha.hours.length, 24);
   assert.equal(alpha.hours.reduce((a, b) => a + b, 0), alpha.reach, 'the hours add up to the reach');
-  // p1 was written at 10:00 Eastern and read at 11:00 with 1M: that first million is the 10 o'clock hour's.
-  assert.equal(alpha.hours[10], 1 * M);
+  // p1 was written at 10:00 Eastern and read at 11:00 with 1M, then at 23:00 with 3M: a million in the 10 o'clock
+  // hour, and two million spread evenly over the twelve hours after. The hour from 23:00 was not read to its
+  // end, so it is drawn at the pace of the stretch before it (see "11 p.m." below), and the whole is set to add
+  // up to p1's three million. p2, written at noon and read once at 23:30 with 2M, is drawn the same way.
+  const p1 = 3 / (1 + 2 * 13 / 12), p2 = 1 / 12;
+  const want = (h) => M * ((h === 10 ? p1 : h >= 11 ? p1 / 6 : 0) + (h >= 12 ? 2 * p2 : 0));
+  for (let h = 0; h < 24; h++) assert.ok(Math.abs(alpha.hours[h] - want(h)) < 2, `${h}: ${alpha.hours[h]} against ${want(h)}`);
   assert.deepEqual(alpha.hours.slice(0, 10), Array(10).fill(0), 'nothing before it was written');
-  // Its next reading, 3M, came twelve hours later: two million spread evenly over the hours between.
-  // p2, written at noon and read once at 23:30 with 2M, is spread over those eleven and a half hours.
-  const eleven = 2 * M / 12 + 0, noon = 2 * M / 12 + 2 * M / 11.5;
-  assert.ok(Math.abs(alpha.hours[11] - eleven) < 2 && Math.abs(alpha.hours[12] - noon) < 2, `${alpha.hours[11]} ${alpha.hours[12]}`);
-  // A story begun the day before, measured from a reading just before midnight, moves from the first hour.
   const beta = e.stories.find((s) => s.id === '2026-11-12-beta');
   assert.equal(beta.hours.reduce((a, b) => a + b, 0), beta.reach);
-  assert.ok(beta.hours[0] > 0 && beta.hours[22] > 0 && beta.hours[23] === 0, 'spread from midnight to its last reading at 23:00');
+});
+
+// ---- midnight and 11 p.m.
+//
+// Found on 22 December 2026. A story carried over from the day before was drawn with every view since its last
+// reading before midnight, up to an hour of the evening, packed in after midnight; and with nothing after the
+// day's last reading, at about 23:05. So 71% of carried-over stories since 1 November had midnight as their
+// busiest hour, and 11 p.m. was blank. The letter for 20 December repeated it: the Belgrade blast "drew its
+// largest hours just after midnight".
+
+// One story of the day before, one post, and the hours its edition draws.
+function carried(readings, runs = null) {
+  const r = record();
+  r.posts.push(post('q1', 'q', 'politics', '2026-11-12T15:00:00.000Z'));
+  r.ledger.q1 = { result: 'ok' };
+  r.observations.push(...readings.map(([at, views]) => obs('q1', at, views)));
+  r.moments.push({ id: '2026-11-12-carried', title: 'Carried', dek: 'A story begun the day before.', standing: 'established', desks: ['politics'],
+    started_at: '2026-11-12T15:00:00Z', posts: [{ id: 'q1', role: 'origin' }] });
+  if (runs) r.runs = runs;
+  return buildEdition(r).stories.find((s) => s.id === '2026-11-12-carried');
+}
+// A post read every hour at five past, from 23:05 the evening before to 23:05 on the day, gaining `by(i)` in each.
+function hourly(by, last = 24) {
+  const out = [];
+  let v = 1 * M;
+  for (let i = 0; i <= last; i++) { if (i) v += by(i); out.push([new Date(Date.parse('2026-11-13T04:05:00Z') + i * 3600000).toISOString(), v]); }
+  return out;
+}
+
+test('a steady story is drawn steady: midnight is no higher and 11 p.m. no lower than any other hour', () => {
+  const s = carried(hourly(() => 60000));
+  assert.equal(s.reach, 24 * 60000, 'the day\'s views are the ones it always had, reading to reading');
+  assert.equal(s.hours.reduce((a, b) => a + b, 0), s.reach);
+  for (let h = 0; h < 24; h++) assert.ok(Math.abs(s.hours[h] - 60000) <= 1, `${h}: ${s.hours[h]}`);
+});
+
+test('the evening before midnight is not drawn after it: a fading story fades from where it was', () => {
+  // 100,000 in the hour to 00:05, then 40,000 an hour. Five minutes of that first gain belong to the day.
+  const s = carried(hourly((i) => (i === 1 ? 100000 : 40000)));
+  const scale = s.reach / (100000 * (5 / 60) + 40000 * (23 + 55 / 60));
+  assert.ok(Math.abs(s.hours[0] - scale * (100000 * (5 / 60) + 40000 * (55 / 60))) < 2, `midnight: ${s.hours[0]}`);
+  assert.ok(s.hours[0] < 1.2 * s.hours[1], `midnight is close to the hour after it (${s.hours[0]}, ${s.hours[1]}), where it used to be drawn at more than three times it`);
+});
+
+test('the Belgrade blast, 20 December: the midnight hour from its real readings', () => {
+  // The two gains round midnight as the record has them: +10,804 from 04:04Z to 05:08Z, +9,107 to 06:04Z.
+  const at = (t) => `2026-11-13T${t}:00Z`; // the same clock on the test's own day: midnight is 05:00Z
+  const s = carried([[at('04:04'), 500000], [at('05:08'), 510804], [at('06:04'), 519911], [at('07:04'), 529018]]);
+  const raw = 10804 * (8 / 64) + 9107 * (52 / 56); // 9,807 views after midnight
+  const drawn = s.hours[0] / (s.hours[0] + s.hours[1] + s.hours[2]);
+  assert.ok(Math.round(raw) === 9807 && Math.abs(drawn - 0.349) < 0.01, `the midnight hour is about a third of the three (${drawn.toFixed(3)}), as its readings are`);
+});
+
+test('the hour a post was last read in is drawn at the pace it was read at, and no hour after it is drawn at all', () => {
+  // Read hourly until 20:05 and then dropped from the re-read list: 21:00, 22:00 and 23:00 are unknown, not carried on.
+  const s = carried(hourly(() => 60000, 21));
+  assert.ok(Math.abs(s.hours[20] - s.hours[19]) <= 1, `20:00, read for five minutes, is drawn at its pace (${s.hours[19]}, ${s.hours[20]})`);
+  assert.deepEqual(s.hours.slice(21), [0, 0, 0]);
+  // A post whose last two readings are the same has stopped, and no pace is carried into its last hour.
+  const flat = carried([['2026-11-13T04:05:00Z', 1 * M], ['2026-11-13T20:05:00Z', 2 * M], ['2026-11-13T21:05:00Z', 2 * M]]);
+  assert.ok(flat.hours[15] > 0 && flat.hours[16] === 0, JSON.stringify(flat.hours));
+  // CONTROL: a post read last a minute before the hour turns is drawn to the end of that hour, and the next is the
+  // record's own hour too when the day's last run came just before it: 22:59 stands for 23:00.
+  const early = carried(hourly(() => 60000).map(([at, v]) => [new Date(Date.parse(at) - 6 * 60000).toISOString(), v]));
+  assert.ok(Math.abs(early.hours[23] - early.hours[22]) <= 1, `11 p.m. is drawn from a last reading at 22:59 (${early.hours[22]}, ${early.hours[23]})`);
+});
+
+test('a day still in progress is drawn to the hour the record has reached and no further', () => {
+  const upTo = hourly(() => 60000, 10); // last read at 09:05 Eastern
+  const s = carried(upTo, runsAt(...upTo.map(([at]) => at)));
+  assert.ok(Math.abs(s.hours[9] - s.hours[8]) <= 1, 'the hour in progress is drawn at its pace, not as a dip');
+  assert.deepEqual(s.hours.slice(10), Array(14).fill(0));
+});
+
+test('a story carried over loses no total to the drawing: rank and reach are as they were', () => {
+  const e = buildEdition(record());
+  assert.deepEqual(e.stories.map((s) => [s.id, s.reach]), [['2026-11-13-alpha', 5 * M], ['2026-11-12-beta', 1 * M], ['2026-11-13-gamma', 0]]);
+  // Beta gained a million from 23:00 to 23:00: twenty-four even hours.
+  const beta = e.stories[1];
+  for (const h of beta.hours) assert.ok(Math.abs(h - 1 * M / 24) <= 1, `${h}`);
 });
 
 test('readings that go backwards do not break the hours, which still add up to the views on the day', () => {
@@ -217,7 +296,9 @@ test('an edition says how well its day was read, and names every long stretch wi
   const hourly = [];
   for (let t = Date.parse('2026-11-13T04:05:00Z'); t < Date.parse('2026-11-14T06:00:00Z'); t += 3600000) hourly.push({ at: new Date(t).toISOString(), status: 'partial' });
   const full = buildEdition({ ...record(), runs: hourly });
-  assert.deepEqual(full.coverage, { runs: 24, to: '2026-11-14T05:00:00.000Z', gaps: [] }, 'read every hour: no gap');
+  const { opening, ...read } = full.coverage; // what older posts opened the day with is tests/coverage.test.mjs's
+  assert.deepEqual(read, { runs: 24, to: '2026-11-14T05:00:00.000Z', gaps: [] }, 'read every hour: no gap');
+  assert.deepEqual(Object.keys(opening), ['counted', 'uncounted']);
   assert.equal(buildEdition(record()).coverage, null, 'CONTROL: with no runs handed in, the edition claims nothing about them');
 
   // Read the evening before at 22:11 UTC, then not until 20:17 UTC on the day, then hourly to 23:17.
@@ -236,6 +317,15 @@ test('an edition says how well its day was read, and names every long stretch wi
   const first = buildEdition({ ...record(), runs: [{ at: '2026-11-13T06:00:00Z', status: 'down' }, { at: '2026-11-13T12:00:00Z', status: 'ok' }, { at: '2026-11-14T08:00:00Z', status: 'ok' }] });
   assert.equal(first.coverage.runs, 1);
   assert.deepEqual(first.coverage.gaps[0], { from: '2026-11-13T05:00:00.000Z', to: '2026-11-13T12:00:00.000Z', last_read: null });
+});
+
+test('an edition says how many times the editor was here on its day, and nothing when it was not told', () => {
+  const at = (...t) => t.map((x) => Date.parse(x));
+  assert.equal(buildEdition(record()).editor, null, 'CONTROL: with no log handed in, no claim');
+  assert.deepEqual(buildEdition({ ...record(), editor: at('2026-11-12T22:00:00Z', '2026-11-13T15:00:00Z', '2026-11-13T16:00:00Z') }).editor, { passes: 2, last: '2026-11-13T16:00:00.000Z' });
+  const missed = { ...record(), editor: at('2026-11-12T22:00:00Z') };
+  assert.deepEqual(buildEdition(missed).editor, { passes: 0, last: '2026-11-12T22:00:00.000Z' });
+  assert.equal(JSON.stringify(buildEdition({ ...missed, editor: [...missed.editor, Date.parse('2026-11-14T09:00:00Z')] })), JSON.stringify(buildEdition(missed)), 'a pass after the day never changes its edition');
 });
 
 test('a story begun after the day is not in that day\'s edition, whatever its posts gained that day', () => {
@@ -271,7 +361,7 @@ test('posts the editor described and no story cites: news sections are not yet a
 
 test('the counts and the sections are the day', () => {
   const e = buildEdition(record());
-  assert.deepEqual(e.counts, { posts: 5, accounts: 4, desks: 4, stories: 3, views: 18 * M });
+  assert.deepEqual(e.counts, { gained: 6, posts: 5, accounts: 4, desks: 4, stories: 3, began: 2, views: 18 * M }, 'five posts written on it, and p3 from the day before gained views too; three stories, two of which began that day');
   const by = Object.fromEntries(e.sections.map((s) => [s.id, s]));
   assert.deepEqual(e.sections.map((s) => s.id), ['news', 'money', 'online'], 'in the order of contract/desks.json');
   assert.deepEqual([by.news.posts, by.news.views, by.online.posts, by.online.views, by.money.posts, by.money.views], [3, 9 * M, 2, 9 * M, 0, 0]);
@@ -282,6 +372,39 @@ test('the counts and the sections are the day', () => {
   assert.deepEqual(by.news.stories, ['2026-11-13-alpha', '2026-11-13-gamma']);
   assert.deepEqual(by.news.items.map((p) => [p.id, p.line]), [['p6', 'A line about p6, which the editor moved to politics.']]);
   assert.deepEqual(by.online.stories, ['2026-11-12-beta']);
+  assert.deepEqual(e.sections.map((s) => s.gained), [3, 0, 3], 'the posts behind each section\'s views');
+  for (const s of e.sections) {
+    const drawn = e.scale.sections.find((x) => x.id === s.id);
+    assert.equal(drawn.boxes.reduce((n, b) => n + b.posts, 0) + drawn.rest.posts, s.gained, `${s.id}: the drawing holds the posts the count gives`);
+  }
+});
+
+// The day's last reading comes a few minutes past 11 p.m. A post written after it was in no count and no bar, so
+// the hour from 11 p.m. was drawn empty in 414 of 426 sections, and held 15 posts in 71 editions, until 23 December.
+test('a post written after the day\'s last reading is counted in the hour it was written, and adds no views to the day', () => {
+  const before = buildEdition(record());
+  const r = record();
+  r.posts.push(post('late', 'z', 'politics', '2026-11-14T04:40:00.000Z')); // 23:40 Eastern on the 13th
+  r.observations.push(obs('late', '2026-11-14T05:05:00Z', 3 * M)); // first read at five past midnight
+  r.ledger.late = { result: 'ok' };
+  const e = buildEdition(r);
+  const news = e.sections.find((s) => s.id === 'news');
+  assert.equal(news.hours[23], 1);
+  assert.equal(news.posts, 4);
+  assert.equal(news.hours.reduce((a, b) => a + b, 0), news.posts, 'the bars add up to the count beside them');
+  assert.equal(e.counts.posts, before.counts.posts + 1);
+  assert.deepEqual([e.counts.views, e.counts.gained], [before.counts.views, before.counts.gained], 'what it gained is the next day\'s');
+  assert.deepEqual(e.stories, before.stories);
+  const next = buildEdition({ ...r, day: '2026-11-14' });
+  assert.equal(next.counts.posts, 0, 'CONTROL: it is not a post of the day it was first read');
+});
+
+test('a post that was read and gained nothing is not one of the posts that gained views', () => {
+  const r = record();
+  r.posts.push(post('still', 'z', 'politics', '2026-11-12T15:00:00.000Z'));
+  r.observations.push(obs('still', '2026-11-13T04:30:00Z', 2 * M), obs('still', '2026-11-14T03:00:00Z', 2 * M));
+  r.ledger.still = { result: 'ok' };
+  assert.equal(buildEdition(r).counts.gained, buildEdition(record()).counts.gained);
 });
 
 test('a post with no desk of its own takes the desk of the story that cites it', () => {

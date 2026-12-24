@@ -57,7 +57,7 @@ Dashed nodes and arrows are Planned; the phase that builds each is in `PROGRAM.m
 | Gate 2, existence (**Built**: `tools/verify-posts.mjs`) | Confirm against X that each post exists and that its author and words match | `capture/`, `moments/` (to know which posts stories cite), X's public oEmbed endpoint | `verified/posts.json`: for each post `ok`, `mismatch`, `missing` or `withheld`, when it was checked, and the run that first recorded it; a count per run is printed | A post that is not `ok` is never published and counts for nothing in any total. First full pass, 2026-10-09: 272 confirmed, 0 missing, 0 mismatched, 2 withheld by X. |
 | Editor | Group posts into stories, research them, write every word | confirmed posts, reporting on the web | `moments/`, `briefs/`, `requests/` | A story it cannot stand behind is not written. |
 | Edition (**Built** 2026-11-14: `tools/lib/edition.mjs`, `tools/lib/letter.mjs`, `tools/edition.mjs`; the build makes one for every day and the front page is the latest) | Turn one Eastern day of the record into the paper's edition: stories ranked by the views their posts gained that day, each with the day it began and the hours it moved in, the lead, the briefing, posts not yet a story, posts watched, six sections, how well the day was read, the day's letter. Rules: `contract/PAPER.md`; numbers: `contract/paper.json` | `capture/` (through `tools/lib/record.mjs`, as the build reads it), `verified/posts.json`, `moments/`, the history of `pulse/current.json`, `contract/desks.json`, `newsletter/<day>.json` | `<out>/<day>.json`, schema `mts.edition/3` | A broken letter refuses the edition with every reason, exit 1. A post that does not count is left out of every list. A post not read in the 24 hours before the day is measured from its first reading of the day (DECISIONS.md, 2026-12-04). Same record, same bytes, from the tool or from the build; a test compares them. |
-| Periods (**Built** 2026-12-12: `tools/lib/period.mjs`) | Add the full editions of a week, a month or a year into one page: stories ranked by views gained across it, the days or months that made it, long runners, section shares against the period before, when its stories moved. Rules: `contract/PAPER.md`, Periods | the editions the build makes | `/week/`, `/month/`, `/year/` pages and `/data/period/<id>.json`, schema `mts.period/1` | A partial edition passed in is refused. A day of the record with no edition is named on the page, never skipped silently. |
+| Periods (**Built** 2026-12-12: `tools/lib/period.mjs`) | Add the full editions of a week, a month or a year into one page: stories ranked by views gained across it, the days or months that made it, long runners, section shares against the period before, when its stories moved. Rules: `contract/PAPER.md`, Periods | the editions the build makes; the headings of `editor/LOG.md`, for the days the editor missed | `/week/`, `/month/`, `/year/` pages and `/data/period/<id>.json`, schema `mts.period/1` | A partial edition passed in is refused. A day of the record with no edition is named on the page, never skipped silently, and so is a day with no editor, whether or not it has an edition. |
 | Build (**Built**: `tools/build.mjs`) | Render the site | `moments/`, `capture/`, `verified/posts.json`, `contract/desks.json`, `site.json` | `dist/` | Refuses to build if a story or the pulse cites a post that no capture recorded, that X shows with other words or another author (`mismatch`), or that the grabber flagged. A capture file that is not JSON is left out with a warning. A pulse item older than 36 hours is left off and named. A cited post X withholds, has no answer for, or has not been asked about yet is never shown and counts for nothing, and does not stop the build: a story shows a note ("Unavailable on X") and the post's id in its place, a pulse item or related post is left out, and the build prints a warning naming the story or item and the post (2026-11-03, DECISIONS.md). Desk traces and totals use confirmed posts only. `--demo` reads `fixtures/demo` and skips the ledger; `MTS_LEDGER` points the build at another copy of the ledger, and with `--demo` makes it check. |
 | Cloudflare (**Built**: `wrangler.jsonc`, `tools/ship.sh`) | Serve `dist/` at situation.seansooch.dev | `dist/` | the public site | The previous version stays live. `tools/ship.sh` refuses a dirty tree, failing tests or a demo build, and compares the live page with the build afterwards. |
 | Read planner (**Planned** until phase 0's done test passes; code landed 2026-10-28: `tools/plan-reads.mjs`, `tools/lib/plan.mjs`) | Turn the day's remaining budget into the next run's read list, in the contract's order | the last three days of captures, `requests/watch.json` and `open.json`, `contract/desks.json`, `contract/budget.json` | `requests/plan.json` (`contract/PLAN.md`): reads in order, a budget line each | A day that cannot afford the list is cut in `budget.json`'s order, never the re-read list or the counts; a plan still over budget says so. A missing or stale plan sends the grabber back to the standing orders, which it says in `run.reason`. A planner error never stops the refresh. |
@@ -153,13 +153,22 @@ editor's words and the engine's numbers.
 | `site.json` | Editor | The site's name, its pinned post and its statement of purpose. **Built.** |
 | `briefs/` | Editor | One file per day: the daily briefing by desk. **Planned.** |
 | `site/` | Editor | The stylesheet, the page script, the icon, and the two pictures a phone and a link preview ask for (`apple-touch-icon.png`, `og.png`: the nameplate on newsprint, 1200 by 630). Page templates live in `tools/build.mjs`. **Built.** |
+| `tools/lib/editor.mjs` | Editor | When the editor was here, from the headings of `editor/LOG.md`: its last mark, whether it is away (six hours), its passes on a given day. **Built** 2026-12-23. |
+| `tools/lib/say.mjs` | Editor | Every sentence the site writes about itself (the editor's absence, the days and hours X was not read, what a day's count left out, an empty page, a day's counts), as text, tested in each state it can be said in. A page never types one of its own. **Built** 2026-12-23. |
+| `tools/lib/scale.mjs` | Editor | A day to scale: the posts that gained a million views or more, by section, as boxes with a story, a line or no words (`edition.scale`). A line or a story written after the day counts as words and carries its date, so a blank box is a post nobody here has ever written about. Also `layoutDay`, which places them with exact areas, and `miniature`, the same drawing as three outlines for a back issue. Drawn by the build on every edition and calendar. **Built** 2026-12-23. |
+| `tools/lib/fit.mjs` | Editor | Copyfitting: how large some words can be set in a box, from the measured widths of the letters, so the build sets every box of the day to scale without a browser. **Built** 2026-12-23. |
+| `tools/lib/typeset.mjs` | Editor | One pass over every finished page: quotes turned, scores and sums kept on one line. A post's own words and every attribute are left as written. **Built** 2026-12-23. |
+| `tools/lib/fonts.mjs`, `tools/fetch-fonts.mjs` | Editor | Where the four faces come from. The tool fills `site/fonts/` from Google Fonts, once; when that folder is there the build serves the faces itself and the policy names no other host, and when it is not the pages ask Google Fonts, as they always have. **Built** 2026-12-23; `site/fonts/` is not filled yet. |
+| `tools/lib/figures.mjs` | Editor | How a count is set in type (653.6M, 20K, 1 view). The build sets every figure with it, the ones the search prints included. **Built** 2026-12-23. |
+| `tools/lib/find.mjs` | Editor | Find a story: the index (`/data/find.json`) and the matching, shipped unchanged as `/find.js` and run by `site/app.js`, on `/find/` only. It knows the days of the record that have no edition, says why, and gives the stories that name such a date. **Built** 2026-12-23. |
+| `tools/lib/corrections.mjs` | Editor | `/corrections/`: every correction in `moments/`, and the paper's own (`PAPER_CORRECTIONS`, written by hand, newest first). **Built** 2026-12-23. |
 | `tools/lib/metrics.mjs` | Editor | Arithmetic on readings: magnitude, a story's totals and trend, a desk's trace. **Built.** |
 | `tools/lib/clock.mjs` | Editor | The site's clock: turns a stored UTC instant into the Eastern time a reader sees, and into the dateline every page prints (`stamp`: Thu 3 Dec, 14:05 ET). The only place a time zone is named. **Built.** |
 | `tools/lib/record.mjs` | Editor | The record as every tool reads it: the run files in time order, each post once, every reading, and the files it could not read. The build and `tools/edition.mjs` both go through it, so they make the same edition. **Built** 2026-12-04. |
 | `tools/lib/files.mjs` | Editor | The one directory walk, used by the build, Gate 1 and Gate 2: regular files only, never a symlink (the grabber's scratch has held links that loop on a case-insensitive disk). **Built.** |
 | `tools/make-demo.mjs`, `tools/demo-stories.mjs` | Editor | An invented day in the real file formats, for design work. A build from it is marked on every page and leaves a `DEMO` file so it is never deployed. **Built.** |
 | `.github/workflows/check.yml` | Editor | Runs the tests and Gate 1 on every push, and fails a capture commit that touches anything outside `capture/`. **Built.** |
-| `.github/workflows/stale.yml` | Editor | The staleness alarm on a schedule: `tools/check-stale.mjs` against the live site every hour. **Built** 2026-12-04. |
+| `.github/workflows/stale.yml` | Editor | The staleness alarm on a schedule: `tools/check-stale.mjs` against the live site, the numbers every hour and the editor twice a day. **Built** 2026-12-04, the editor 2026-12-23. |
 
 ## Who runs when
 
@@ -174,13 +183,15 @@ editor's words and the engine's numbers.
 - **`tools/refresh.sh`** runs after every capture and is the fallback when a pass fails or is
   skipped. No model: it delivers any capture the store does not yet hold, asks X about posts not
   yet checked, writes the next run's plan, commits the ledger and the plan, and ships (**Built**).
-- **The staleness alarm**, `node tools/check-stale.mjs [url] [--max-minutes N]`, reads the as-of
-  time off the live front page (`id="asof"`, the newest capture the build read) and prints one
-  line: `FRESH: as of ... (n min old)` and exit 0 within N minutes (default 180), `STALE: ...`
-  and exit 1 past them, `UNREACHABLE:` or `NOASOF:` and exit 2 when the page cannot be fetched
-  within 20 seconds or carries no as-of time. The url defaults to `MTS_SITE_URL`, then
+- **The staleness alarm**, `node tools/check-stale.mjs [url] [--max-minutes N] [--max-editor-minutes N] [--numbers-only]`,
+  reads two times off the live front page: the as-of time (`id="asof"`, the newest capture the build
+  read) and when the editor was last here (`<meta name="mts:editor">`). It prints one line: `FRESH: ...`
+  and exit 0 when both are inside their limits (180 and 360 minutes), `STALE: ...`, `NO EDITOR: ...` or
+  both and exit 1 past them, `UNREACHABLE:`, `NOASOF:` or `NOEDITOR:` and exit 2 when the page cannot be
+  fetched within 20 seconds or does not carry a time. Numbers refresh with nobody writing, so until
+  2026-12-23 a site whose editor had stopped passed as fresh (eight days, from 15 December). The url defaults to `MTS_SITE_URL`, then
   situation.seansooch.dev. It checks the outcome rather than any one part, so it catches a site
-  that has stopped updating for any reason (a refused build once left it about 35 hours old). Since 2026-12-04 `.github/workflows/stale.yml` runs it every hour at :47 with a limit of 180 minutes; a stale site fails the run and GitHub mails the failure. It changes nothing, and disabling the workflow stops the mail.
+  that has stopped updating for any reason (a refused build once left it about 35 hours old). Since 2026-12-04 `.github/workflows/stale.yml` runs it every hour at :47 with a limit of 180 minutes; a stale site fails the run and GitHub mails the failure. The hourly run passes `--numbers-only`, which still prints a missing editor but does not fail for one; a second schedule, 01:17 and 13:17 UTC, asks about both, so an editor who is away is two mails a day and not twenty-four. It changes nothing, and disabling the workflow stops the mail.
 - **The Worker's cron** runs the deletion sweep every ten minutes (`worker/index.mjs`), eight posts a
   run: a purge still owed, then posts a reading found unavailable, then a round of every other post.
   The first sweep (2026-10-28) ran hourly and never finished a run; see DECISIONS, 2026-11-16.
@@ -242,34 +253,40 @@ none of which trust the grabber's own word:
 
 One static build, no server and no database, until phase 1 of `PROGRAM.md` moves the record to a
 store; the pages stay as they are. `node tools/build.mjs` writes `dist/`. Since 2026-11-14 the site is
-a newspaper of the record (Edition 3, "The Broadsheet"; DECISIONS.md 2026-11-14), and since 2026-12-04
-every time on it names its day (Edition 4, "The Dateline"; DECISIONS.md 2026-12-04):
+a newspaper of the record (Edition 3, "The Broadsheet"; DECISIONS.md 2026-11-14). Edition 4 keeps its look: since
+2026-12-04 every time on it names its day ("The Dateline"), and since 2026-12-23 it draws the day to scale and owns up
+to its gaps. Both are Edition 4 (DECISIONS.md 2026-12-23):
 
-- `/` the front page: first a box of today so far, dated and ending at the as-of time (what began
+- `/` the front page: one line for today so far, which opens (dated and ending at the as-of time: what began
   today, what is still moving from earlier, the largest post written today); then the latest complete
-  Eastern day as an edition (`contract/PAPER.md`) under its date. The day in sixty seconds (the five
-  largest stories, each drawn against the 24 hours it moved in), the lead story in columns with
-  what each world is seeing and what is on the record, beside it the posts that are big on X and not
-  yet a story, the next three stories across the page, the stories further down, the
-  read from the day's letter (Soochiebot's, or a line saying there is none), what the internet watched, and the six
-  sections with their posts, views and hourly bars. On the record's first day, or after a day
-  with no story, the front page is today so far, and says so.
+  Eastern day as an edition (`contract/PAPER.md`) under its date. The lead story comes first, in columns, with
+  what each world is seeing and what is on the record; beside it the day in sixty seconds (the five largest
+  stories, each drawn against the 24 hours it moved in). Then **the day to scale**: six columns as wide as each
+  section's share of the day, every post of a million views or more in a box as large as its views, with the
+  paper's words in it or none, and every smaller post in the ruled ground beneath; the day's counts stand over
+  it. Then the next three stories, those further down, the posts big on X and not yet a story, the
+  read from the day's letter (Soochiebot's, or a line saying there is none), what the internet watched, the six
+  sections with their posts, views and hourly bars, and seven days' front pages in small. On the record's first
+  day, or after a day with no story, the front page is today so far, and says so.
 - `/edition/<day>/` the front page of every day of the record, kept as the record stood at that
   day's end; `/data/edition/<day>.json` the same edition as data.
 - `/section/<group>/` six section fronts: the day's numbers and hours, its stories in the
   paper's order, its described posts, its desks, its recent stories.
 - `/pulse/` the wire: the largest post on the pulse on its own; a card per desk (24 bars, against the
-  desk's own busiest hour, with a gap at midnight) that is
+  desk's own busiest hour, with a gap at midnight, the newest eight lighter) that is
   also the switch for the reader's own desks; **Internet Pulse**, the rest of `pulse/current.json`
   under the editor's lines, ranked by views, one place to an account, nothing older than 36 hours, each
   post with the day and time it was written; the researched stories.
 - `/newsletter/` the Newsletter: the latest letter and the earlier ones; `/newsletter/<day>/` each letter, set as a
   letter with Harvard references (`contract/NEWSLETTER.md`). A switch under the nameplate turns every page between
-  the Paper and the Newsletter. `/archive/` back issues (every edition) and the stories that have
-  left the wire; `/stories/` the researched stories of the last 48 hours.
+  the Paper and the Newsletter. `/archive/` back issues (a calendar of every edition as a small front page, drawn from the
+  same figures, then the same days as a list) and the stories that have left the wire; `/week/`, `/month/` and
+  `/year/` open with the same calendar; `/stories/` the researched stories of the last 48 hours.
 - `/story/<id>/` one page per story, with the day it began and was last updated, a notice above the
   headline once it is no longer current, when its numbers were last read, and where it ran in the
   paper ("In the paper: Lead, Fri 13 Nov"); `/desk/<id>/` one per desk; `/desks/`; `/about/`.
+- `/worlds/` every story that groups of people described differently: each account in its own column, and what is
+  on the record beneath. `/find/` the search, over every story, day and letter. `/corrections/` what was changed.
 - `/data/pulse.json` the pulse's numbers for machines, each post with `created_at`, each story with `started_at`.
 
 Purpose, which decides the design: people who read different things come away with different
@@ -282,9 +299,23 @@ How a number reaches the page: on the front page and the editions, a story's rea
 its posts gained during the day (`tools/lib/edition.mjs`); on the wire and a story's own page,
 magnitude is the base ten log of views across its posts at their latest reading; a desk's 24 bars
 are views gained per hour by the posts the grabber labelled with that desk, spread over the time
-between readings. The editor's lines for a past day come from the git history of
+between readings. A post last read within the re-read interval (`contract/budget.json`, four hours)
+is carried on to the end of the row at the pace it was last read at, and the newest eight bars
+(`EARLY` in the build) are drawn lighter and called early figures. The editor's lines for a past day come from the git history of
 `pulse/current.json` (`tools/lib/pulse-history.mjs`: one log and one cat-file, about half a second
 for the whole history).
+
+A day has two counts of posts, and the pages name which. `counts.gained` is the posts that gained views on the day,
+whenever they were written: it is what the day to scale draws and what a share is a share of. `counts.posts` is the
+posts written on the day, by every reading the record holds, less those gone from X by the day's end: it is what the
+bars by hour add up to. A post is often found hours after it is written, so the second goes on growing for a few days.
+
+How the day to scale is set: the boxes are placed once for a wide page and once for a phone, as shares of the
+section they stand in, so a page can stretch and every area stays in proportion. The words are fitted three times
+(`SETTINGS` in the build, one media query each in the sheet): a box holds its words whole, cut short, up its side,
+or ruled in as lines where they would be under 12 px. All of them are in the page, whatever size the box is, and
+`site/app.js` reads out the one under a pointer, the keyboard or a thumb. A blank box carries its number and its
+desk and is hidden from a screen reader, which is given the sentence beneath that counts them.
 
 How the page is drawn (Edition 3, kept in Edition 4): newsprint and ink; four faces, each with
 one job (blackletter for the nameplate only, Playfair Display for headlines, Libre Caslon Text to
@@ -293,8 +324,11 @@ part of the front page still moving (Today so far). The wire's list is still one
 `site/app.js` sorts by moving items. `tests/build.test.mjs` pins what the pages rest on, including
 that every class on every page is styled by the sheet or read by the script; `tests/paper.test.mjs`
 pins the paper (the front page is the edition, in the edition's order; every page wears the same
-head; a broken letter stops the build; the Harvard references and their a, b suffixes). `tests/letter.test.mjs`
-pins the letter's rules, each with a case that breaks it. Test files run one at a time (`npm test`), since two of
+head and has one main heading; every field of the published data is described in `contract/PAPER.md`;
+a broken letter stops the build; the Harvard references and their a, b suffixes). `tests/letter.test.mjs`
+pins the letter's rules, each with a case that breaks it. `tests/coverage.test.mjs` pins
+what is said of a day X was not read on, or not read enough. `tests/front.test.mjs` pins the order of the front page, the
+areas on the day to scale, the calendars, the worlds page and the search. Test files run one at a time (`npm test`), since two of
 them rebuild the same demo.
 
 Every time on a page is Eastern time, labelled ET, and names its day (`stamp` in
@@ -303,7 +337,7 @@ ids, file names and each `datetime` attribute stay in UTC. A story's id begins w
 it began (ids written before 2026-12-04 begin with the UTC date and are kept).
 
 The reader's own desks are kept in their browser only (`localStorage`); nothing is sent anywhere.
-Fonts come from Google Fonts. No other third party is contacted. Every page is `noindex`
+Fonts come from the site itself once `site/fonts/` is filled, and from Google Fonts until then. No other third party is contacted. Every page is `noindex`
 (a header and `robots.txt`) until Sean opens the site to search engines.
 
 Not built yet: Soochiebot's first letter written for the Newsletter (No. 1 is the Field Notes post of 12 November, moved
@@ -320,7 +354,8 @@ them is Sean's decision.
 
 ## Third parties
 
-At runtime, two: Google Fonts (the stylesheet and one font family), and Cloudflare's web
+At runtime, two: Google Fonts (the stylesheet and four faces; none once `site/fonts/` is filled by
+`node tools/fetch-fonts.mjs`), and Cloudflare's web
 analytics beacon, which Cloudflare adds to every HTML page on the seansooch.dev zone and which
 counts visits without cookies. Nothing else is loaded from another origin, and an enforced
 Content-Security-Policy in `_headers` holds it to that. Cloudflare also adds an inline bot-check

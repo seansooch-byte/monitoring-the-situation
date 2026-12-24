@@ -8,6 +8,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { stripEdge } from '../tools/audit-live.mjs';
+import { FACES, ownFonts } from '../tools/lib/fonts.mjs';
+import { plain } from '../tools/lib/typeset.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const run = (...args) => execFileSync('node', args, { cwd: root, encoding: 'utf8' });
@@ -38,9 +40,11 @@ test('the demo build writes the paper, the wire, a page per desk and a page per 
   assert.ok(!archive.includes('A dog walks onto a live weather forecast'), 'which does not repeat the bulletin');
   assert.ok(!home.includes(String.fromCharCode(0x2014)), 'no em dash on the page');
   // every element the page script looks up by id exists in the markup: the stale notice on every page,
-  // the worlds picker on the wire
+  // the worlds picker on the wire, the search on its own page, the day to scale on the front page
   const script = readFileSync(root + 'site/app.js', 'utf8');
-  for (const [, id] of script.matchAll(/getElementById\('([^']+)'\)/g)) assert.ok(wire.includes(`id="${id}"`), `#${id} exists on the wire`);
+  const search = readFileSync(root + 'dist/find/index.html', 'utf8');
+  for (const [, id] of script.matchAll(/getElementById\('([^']+)'\)/g)) assert.ok([wire, search, home].some((page) => page.includes(`id="${id}"`)), `#${id} exists on the wire, the search page or the front page`);
+  for (const id of ['mine-tools', 'mine-count', 'mine-clear']) assert.ok(wire.includes(`id="${id}"`), `#${id} exists on the wire`);
   for (const id of ['asof', 'stale']) assert.ok(home.includes(`id="${id}"`), `#${id} exists on the front page`);
 });
 
@@ -111,6 +115,52 @@ test('every desk has a card on the wire with one bar for each of the last 24 hou
   }
 });
 
+test('the gap in a desk\'s row stands at midnight, between the last bar of yesterday and the first of today', () => {
+  // The bars end when the last run did, a few minutes past the hour, so midnight falls inside one: the gap goes to
+  // whichever end of that bar is nearer, and never to the outside of the row, where it would not show.
+  const read = (f) => readFileSync(root + 'dist/' + f, 'utf8');
+  const gapAt = (finished) => {
+    run('tools/make-demo.mjs');
+    const file = root + 'fixtures/demo/capture/2026/10/08/2200Z.json', c = JSON.parse(readFileSync(file, 'utf8'));
+    writeFileSync(file, JSON.stringify({ ...c, run: { ...c.run, finished_at: finished } }));
+    run('tools/build.mjs', '--demo');
+    const row = read(`desk/${desks[0].id}/index.html`).match(/<span class="dk-bars dk-bars-wide"[\s\S]*?<\/span>/)[0];
+    assert.equal(row.includes(' mid"') || row.includes('"mid"'), read('pulse/index.html').includes('the gap is midnight'), 'the words speak of a gap when there is one');
+    return row.match(/<i [^>]*>/g).flatMap((b, i) => (/class="[^"]*\bmid\b/.test(b) ? [i] : []));
+  };
+  try {
+    assert.deepEqual(gapAt('2026-10-08T22:04:00Z'), [6], 'to 18:04 ET: bar 6 runs from 00:04, so the gap is before it');
+    assert.deepEqual(gapAt('2026-10-08T22:50:00Z'), [5], 'to 18:50 ET: bar 5 runs from 23:50, so the gap is before it');
+    assert.deepEqual(gapAt('2026-10-09T03:04:00Z'), [1], 'to 23:04 ET: the first bar is the last hour of yesterday');
+    assert.deepEqual(gapAt('2026-10-09T03:50:00Z'), [], 'to 23:50 ET: the row is today from end to end, but for ten minutes');
+  } finally { run('tools/make-demo.mjs'); }
+});
+
+test('the newest hours of a desk are drawn as early figures, and every page that draws them says so', () => {
+  run('tools/make-demo.mjs');
+  run('tools/build.mjs', '--demo');
+  const read = (f) => readFileSync(root + 'dist/' + f, 'utf8');
+  const d = desks[0];
+  const rows = {
+    'pulse/index.html': new RegExp(`<button type="button" class="dk" data-desk="${d.id}"[\\s\\S]*?</button>`),
+    'desks/index.html': new RegExp(`<a class="dk" id="desk-${d.id}"[\\s\\S]*?</a>`),
+    [`section/${d.group}/index.html`]: new RegExp(`<a class="dk" id="desk-${d.id}"[\\s\\S]*?</a>`),
+    [`desk/${d.id}/index.html`]: /<span class="dk-bars dk-bars-wide"[\s\S]*?<\/span>/,
+  };
+  for (const [f, row] of Object.entries(rows)) {
+    const bars = read(f).match(row)[0].match(/<i [^>]*>/g);
+    assert.equal(bars.length, 24, f);
+    bars.forEach((b, i) => {
+      assert.equal(/class="[^"]*\bearly\b/.test(b), i >= 16, `${f}: bar ${i + 1} of 24`);
+      assert.equal(/early figure/.test(b), i >= 16, `${f}: what bar ${i + 1} says when pointed at`);
+    });
+    const said = read(f).replace(/<[^>]*>/g, ' ').match(/The last eight are lighter: they are early figures/g) ?? [];
+    assert.equal(said.length, 1, `${f} says what the lighter bars are, once`);
+  }
+  assert.match(read('about/index.html'), /The last eight are drawn lighter/, 'the About page says how they are made');
+  assert.match(read('styles.css'), /\.dk-bars i\.early\s*\{/, 'and the sheet draws them apart');
+});
+
 test('the pulse list is tiered by position, so its only children are the items themselves', () => {
   const home = readFileSync(root + 'dist/pulse/index.html', 'utf8');
   const list = home.match(/<ol class="pg" id="pulse-list">([\s\S]*?)<\/ol>/);
@@ -132,7 +182,7 @@ test('a post on the pulse keeps its related posts and its link to X', () => {
 });
 
 test('the page script only reaches for what the pages have, and the stylesheet is whole', () => {
-  const pages = readFileSync(root + 'dist/pulse/index.html', 'utf8') + readFileSync(root + 'dist/stories/index.html', 'utf8');
+  const pages = ['', 'pulse/', 'stories/', 'find/'].map((p) => readFileSync(`${root}dist/${p}index.html`, 'utf8')).join('');
   const script = readFileSync(root + 'site/app.js', 'utf8');
   const classes = new Set();
   // The script asks through querySelector or through its own all() helper; both are read here.
@@ -143,7 +193,9 @@ test('the page script only reaches for what the pages have, and the stylesheet i
   assert.equal((css.match(/{/g) ?? []).length, (css.match(/}/g) ?? []).length, 'every rule is closed');
   assert.equal((css.match(/\/\*/g) ?? []).length, (css.match(/\*\//g) ?? []).length, 'every comment is closed');
   // The Broadsheet's four faces are loaded, each for one job, and the earlier editions' are gone.
-  for (const face of ['UnifrakturMaguntia', 'Playfair+Display', 'Libre+Caslon+Text', 'Libre+Franklin']) assert.ok(pages.includes(`family=${face}`), `${face} is loaded`);
+  const own = ownFonts(root + 'site/fonts');
+  for (const face of FACES) assert.ok(own || pages.includes(`family=${face.replace(/ /g, '+')}`), `${face} is loaded`);
+  assert.equal(pages.includes('/fonts/fonts.css'), Boolean(own), 'from the site itself when it has the files, and only then');
   for (const old of ['B612', 'STIX Two', 'Schibsted Grotesk']) assert.ok(!css.includes(old) && !pages.includes(old.replace(/ /g, '+')), `${old} is gone`);
   // Every class on every page is styled by the sheet or read by the script: a class typed wrong shows here.
   const known = css + script;
@@ -289,12 +341,13 @@ test('a pulse of nothing, and a pulse of one, still build a whole wire', () => {
   run('tools/make-demo.mjs');
   const file = root + 'fixtures/demo/pulse/current.json';
   const pulse = JSON.parse(readFileSync(file, 'utf8'));
-  // nothing passed yet: no lead, and the list says so instead of standing empty
+  // nothing on it, though the editor is here: no lead, no list, and the page says why instead of standing empty
   writeFileSync(file, JSON.stringify({ ...pulse, items: [] }));
   run('tools/build.mjs', '--demo');
   let home = readFileSync(root + 'dist/pulse/index.html', 'utf8');
   assert.ok(!home.includes('class="lead"') && !home.includes('<ol class="pg"'));
-  assert.match(home, /The first pulse is being read\./);
+  assert.match(home, /No post is on the pulse\./);
+  assert.ok(!home.includes('The first pulse is being read'), 'a pulse that has run is not the first (tests/truth.test.mjs has the record that has none)');
   for (const d of desks) assert.ok(home.includes(`data-desk="${d.id}"`), `${d.id} still has its card`);
   // one post: it leads, and no empty list follows it
   writeFileSync(file, JSON.stringify({ ...pulse, items: pulse.items.slice(0, 1) }));
@@ -476,7 +529,7 @@ test('a story that loses every post it cites still builds: its words, its worlds
   assert.match(r.stderr, /posts not shown because X has not confirmed them/);
   const page = read(`story/${s.id}/index.html`);
   assert.equal((page.match(/data-unavailable="withheld"/g) ?? []).length, 4, 'two in the worlds and two in the list of posts');
-  for (const w of s.worlds) assert.ok(page.includes(escHtml(w.sees)));
+  for (const w of s.worlds) assert.ok(plain(page).includes(plain(escHtml(w.sees))));
   assert.match(page, /<dt class="lab">Posts tracked<\/dt><dd>0<\/dd>/);
   for (const p of s.posts) assertNothingOf(page, fixtureRecords().get(p.id));
   assert.ok(read('stories/index.html').includes(`id="s-${s.id}"`), 'it stays on the list of stories');
