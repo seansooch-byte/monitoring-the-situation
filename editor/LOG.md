@@ -12797,3 +12797,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 19 ids added to the watch list; plan rebuilt.
 - Shipped: see the board report.
 - For the main editor: nothing.
+
+## 2026-12-24T10:25Z
+- Captures read: the last 48 hours (2026-12-22T1101Z to 2026-12-24T1007Z), by size and by desk. Last read: 1007Z.
+- Not read: before 2026-12-22T10Z. No new answers in the captures.
+- X's check: 1007Z 21 confirmed, 0 missing, 0 mismatched, 0 withheld. Run 0406Z had 1 mismatch (the renamed account, now kept ok by Gate 2, commit 0d7595fe). Post 2135691307255291946 (driko_dev, gaming) is a mismatch in the ledger and was not used.
+- Pulse: 35 items on 15 desks (all new; the old pulse was from 15 December). Quiet: life, offbeat, internet (largest posts were private people, unclear video, or unconfirmed accusations); music has one.
+- Added: none. Updated: none (pulse pass).
+- Left out: Tucker Carlson's post on Hegseth (insinuates bribery through his wife; a story already describes it); Taurus_Groove video, RT_com Taser clip, solidsitiszen (point unclear, or private person or graphic); the Brandon Gill family photo post (accusation touching a private person); the Ethan Klein cocaine claim (unconfirmed); Orlando Health IT thread (small account, unchecked); Tesla Autopilot and SpaceX employee lawsuit posts (private persons). The build held off two posts from SpaceX and Reuters (one account, one place).
+- Requests: none filed; watch list rebuilt to the pulse, the last 48 hours of stories and the pinned post (51 ids); plan rebuilt for 11Z.
+- Shipped: see the board report.
+- For the main editor: board answer #1966 applied (clone was clean; 2130493887953125581 builds). The plan says 552 ids over cap although watch.json holds 51 ids; worth a look.

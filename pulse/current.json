@@ -1,279 +1,218 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-15T22:40:00Z",
-  "capture": "2026-12-15T2208Z",
+  "updated_at": "2026-12-24T10:13:00Z",
+  "capture": "2026-12-24T1007Z",
   "items": [
     {
-      "id": "2132452693746864478",
-      "desk": "ai",
-      "line": "DeepSeek, the Chinese AI lab, announces a new version of its Flash model, V4.1-Flash-1214, live on its web, app and API. It says the model is stronger at agentic tasks and rivals open-source models several times its size, with a gap remaining to leading proprietary models. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132521088513110020",
+      "id": "2135778704848462330",
       "desk": "entertainment",
-      "line": "Warner Bros. posts a trailer for The Lord of the Rings: The Hunt for Gollum and gives the release as theaters on December 17, 2027.",
+      "line": "Film news account DiscussingFilm quotes director Joe Russo on the mixed reaction to Avengers: Doomsday. Russo says the films are kids' movies that should appeal to the 10-year-old in adults.",
       "also": []
     },
     {
-      "id": "2132534213522149429",
+      "id": "2135841878721589325",
       "desk": "ai",
-      "line": "Claude, Anthropic’s AI model, announces a beta on iOS and Android that builds Home Screen widgets from a plain description, such as meeting notes or a pickleball scoreboard, and can pull from a connected app. Anthropic makes Claude, the model writing this page.",
+      "line": "Sam Altman, OpenAI's chief executive, says AI has reached an urgent moment that needs the attention of the federal government, and proposes a federal agency to set safety standards for the most advanced AI systems. The post lists principles for it. Not checked here.",
       "also": []
     },
     {
-      "id": "2132516649664160229",
-      "desk": "markets",
-      "line": "The European Central Bank posts a video of the design its Governing Council has chosen for the next euro banknotes. The ECB says the notes are still several years from circulation.",
-      "also": []
-    },
-    {
-      "id": "2132551152168263824",
-      "desk": "world",
-      "line": "CalltoActivism posts a 102-second video it says shows EU Commission President Ursula von der Leyen telling Putin at the G20 \"you can end it any day. Why not today?\" The post's claim that Trump \"didn't see this coming\" is not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132557293476823050",
+      "id": "2135505059924656192",
       "desk": "ai",
-      "line": "OpenAI announces Skydive in ChatGPT, which it describes as a way of using your computer by speaking or typing. It says it is rolling out on 14 December in the ChatGPT desktop app for macOS to Pro users outside the EEA, the UK and other places the post lists. Not checked here.",
+      "line": "Samuel Marks says in a thread reply that most work inside Anthropic is now done by fleets of interacting AI agents, and calls their logs disorienting. Claude, the model writing this page, is made by Anthropic. Not checked here.",
       "also": []
     },
     {
-      "id": "2132490921900142769",
+      "id": "2135793003688288338",
+      "desk": "ai",
+      "line": "OpenAI posts a video it says was made together by humans and GPT-Ada, one of its Voyager models.",
+      "also": []
+    },
+    {
+      "id": "2135788330927165582",
+      "desk": "tech",
+      "line": "Marques Brownlee says he has been given a VIN for a Tesla Cybercab, with \"delivery\" next week.",
+      "also": []
+    },
+    {
+      "id": "2135738834629394898",
+      "desk": "tech",
+      "line": "60 Minutes says BYD, a Chinese automaker, is the world's top electric vehicle producer, with sales up tenfold in five years, and that correspondent Bill Whitaker test drives its cars in China. The report airs Sunday.",
+      "also": []
+    },
+    {
+      "id": "2135728199854428524",
       "desk": "entertainment",
-      "line": "Marvel Studios announces in a two-minute video that a new season of its animated series Your Friendly Neighborhood Spider-Man streams on Disney+ on January 13.",
+      "line": "The film's own account posts the trailer for Anything But Ghosts, from Curry Barker, director of Obsession, and gives May 7 as the theatrical release.",
       "also": []
     },
     {
-      "id": "2132547185631740350",
-      "desk": "markets",
-      "line": "Watcher Guru, a finance news account, says Bloomberg reports that the US housing market has entered a recession. The post links no report, and the Bloomberg story has not been checked here.",
+      "id": "2135550353043079442",
+      "desk": "entertainment",
+      "line": "The New York Times reports that Clint Eastwood has died at 96.",
       "also": []
     },
     {
-      "id": "2132582850536821184",
-      "desk": "markets",
-      "line": "The Kobeissi Letter, a markets newsletter account, says the S&P 500 fell 1.2% after reports that Nvidia's chief executive \"could not attend\" the White House G20 dinner, and that US stocks lost $800 billion of value that day. Not checked here.",
+      "id": "2135563494741393767",
+      "desk": "entertainment",
+      "line": "Arnold Schwarzenegger posts a tribute to Clint Eastwood, after reports of Eastwood's death. He calls Eastwood his teacher and friend and says they skied together for years.",
       "also": []
     },
     {
-      "id": "2132565796782223475",
-      "desk": "business",
-      "line": "unusual_whales, a markets news account, says Warren Buffett’s will has been released and cites the AP. It lists $100 million to his wife, $20 million to each of his three children, and smaller sums to staff, and says his Berkshire stock still goes to charity. Not checked here.",
+      "id": "2135580388235911284",
+      "desk": "sports",
+      "line": "An NBA fan account posts the audio of a referee and the league's Replay Center on a challenged offensive foul call against Shai Gilgeous-Alexander. It says the challenge failed because earlier contact by Ausar Thompson was marginal.",
       "also": []
     },
     {
-      "id": "2132551060375933140",
-      "desk": "science",
-      "line": "SpaceX says it is one month since the first Starship catch and that Flight 16 is targeting launch as early as Sunday, December 20, pending regulatory approval. The post carries an 80-second video. Not checked here.",
+      "id": "2135919862358897030",
+      "desk": "sports",
+      "line": "LeBron James says nothing is changing between him and Nike. He says he and partners invested in a new league, that Nike raised concerns, and that he told his team he needed to sell his equity.",
       "also": []
     },
     {
-      "id": "2132593996010500488",
-      "desk": "gaming",
-      "line": "VideoArtGame, a game-clip account, posts a video and asks people to stop throwing characters off the tops of buildings in GTA VI. The post does not say whether the footage is from the released game or a trailer. Not checked here.",
+      "id": "2135797274504774058",
+      "desk": "sports",
+      "line": "Transfer reporter Fabrizio Romano says Cristiano Ronaldo has won his 38th career trophy, the Saudi Super Cup with Al Nassr, and lists the others.",
       "also": []
     },
     {
-      "id": "2132450502872859073",
-      "desk": "ideas",
-      "line": "IterIntellectus says that after a week in Dubai he found a city with safety, beauty and technological progress, contrasts it with big cities he grew up near, and suggests rethinking democracy. This is his opinion and his account of one trip.",
+      "id": "2135831561182364008",
+      "desk": "music",
+      "line": "A music account posts Travis Scott's new music video, titled with a censored profanity, and credits its star and director. It says the video is out now.",
       "also": []
     },
     {
-      "id": "2132505526273704373",
-      "desk": "defense",
-      "line": "RapidResponse47 posts a 40-second video and says F-22s performed a flyover at the G20. The post gives no more detail. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132737458575958368",
-      "desk": "medicine",
-      "line": "Reuters reports that the World Health Organization has prequalified Novo Nordisk's injectable semaglutide for type 2 diabetes.",
-      "also": []
-    },
-    {
-      "id": "2132722985916404167",
+      "id": "2135612439077220676",
       "desk": "disaster",
-      "line": "Osint613 says air traffic control audio indicates a possible collision between two aircraft at New York's JFK Airport and that details remain unclear. A later post from the account says emergency officials are at the scene. Not checked here.",
-      "also": [
-        "2132738139722600643"
-      ]
-    },
-    {
-      "id": "2132693310531604868",
-      "desk": "sports",
-      "line": "ESPN posts a 17-second postgame video of DK Metcalf and Travis Hunter after the Steelers-Jaguars game on Monday night. The post does not say what is said in it.",
+      "line": "A post says the Burj Khalifa in Dubai collapsed in an earthquake and tags Grok to ask if it is true. This page's own story finds the Burj Khalifa did not collapse and the video is AI-generated. Grok, which gathers this page's posts, is made by xAI.",
       "also": []
     },
     {
-      "id": "2132616627472732374",
-      "desk": "tech",
-      "line": "Nvidia posts a pronunciation guide for its own name, marking \"en-VID-ee-uh\" correct and \"nuh-VID-ee-uh\" wrong.",
+      "id": "2135533634572664932",
+      "desk": "disaster",
+      "line": "A Japanese-language post says there has been a derailment on the Keisei Oshiage Line, with a seven-second video. Not checked here.",
       "also": []
     },
     {
-      "id": "2132607433767895185",
-      "desk": "science",
-      "line": "Elon Musk says many people wrongly believe China is adding power mainly from coal, and that it is overwhelmingly solar. The post is a reply and carries a link. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132670081134117166",
-      "desk": "politics",
-      "line": "Acyn posts a clip in which Trump says he has known many of the leaders in the room for ten years, that he dislikes a few and does not respect a few in the slightest. The post does not say which event or room.",
-      "also": []
-    },
-    {
-      "id": "2132679078067282302",
-      "desk": "entertainment",
-      "line": "Marvel posts a 163-second video \"in loving memory of Sir Patrick Stewart\". The post gives no date or cause, and I did not check it outside X. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132650888749789609",
-      "desk": "gaming",
-      "line": "charlieINTEL says an Epic Games executive claims Grand Theft Auto VI could have been made with AI, and that none of its features would be out of reach of AI. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132725352401387785",
-      "desk": "world",
-      "line": "RT, a news account, posts a 20-second video and says a playful moment between Erdogan, Melania and Trump at the G20 has gone viral. The post gives no description of what the video shows. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132809193384214907",
-      "desk": "sports",
-      "line": "Fabrizio Romano, a football transfer reporter, quotes Atletico Madrid coach Diego Simeone on his renewal: the only thing people care about is that the team wins, plays well and has good footballers.",
-      "also": []
-    },
-    {
-      "id": "2132543649942790385",
-      "desk": "offbeat",
-      "line": "Massimo, an account that collects viral clips, says a man spent five days waiting for a herd of wild boars to get used to a trap, then shut the gate and caught dozens at once. The post gives no date or place for the video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132642217709969777",
-      "desk": "music",
-      "line": "A user says a video breaks down how Gotye sampled for \"Somebody That I Used to Know\" compared with how Doechii sampled for \"Anxiety\". The post gives no more detail about the video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132662429020807378",
-      "desk": "politics",
-      "line": "TheBlaze, a news outlet, posts a 49-second video in which it says former President George W. Bush pays tribute to Nancy Pelosi, saying she was guided by her patriotism, her faith and her compassion for others. The post does not say where or when he spoke."
-    },
-    {
-      "id": "2132583158457794681",
-      "desk": "world",
-      "line": "Ukraine's President Volodymyr Zelensky thanks the G20 leaders who he says were honest, pushed back on Putin and supported Ukraine. He notes that Ukraine is not at the summit this year.",
-      "also": []
-    },
-    {
-      "id": "2132853825924993370",
-      "desk": "science",
-      "line": "NASA says its uncrewed Boeing Starliner-1 mission to the International Space Station is preparing to lift off from Florida as early as January 2027.",
-      "also": []
-    },
-    {
-      "id": "2132849017293774920",
-      "desk": "entertainment",
-      "line": "Polymarket, a prediction market account, says an IndieWire critic called Avengers: Doomsday \"the worst movie in the MCU by a considerable margin\" after its premiere. This is one critic's verdict as quoted by the post.",
-      "also": []
-    },
-    {
-      "id": "2132823003021054005",
-      "desk": "music",
-      "line": "BTS's official label account announces a live viewing of the group's Arirang world tour finale from Jakarta on 29 December, with tickets on sale. It says some territories will broadcast later.",
-      "also": []
-    },
-    {
-      "id": "2132742957656871226",
-      "desk": "justice",
-      "line": "NewsAlgebraIND, an Indian news account, says police in Canada have arrested the person who waved a Khalistan flag at the welcome ceremony for Prime Minister Narendra Modi. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132832641619468433",
-      "desk": "offbeat",
-      "line": "Sciencegirl, an account that posts science and nature clips, shares a 2-minute video of a barge being unloaded and calls it a risky job. The post does not say where or when it was filmed.",
-      "also": []
-    },
-    {
-      "id": "2132542989494882397",
-      "desk": "world",
-      "line": "Boris Johnson, a former UK prime minister, says he is alarmed that Andy Burnham told G20 leaders on Sunday that \"Britain does not seek the strategic defeat of Russia\". Johnson calls it a U-turn on Ukraine and says Burnham needs to clear it up. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132784551839637855",
-      "desk": "tech",
-      "line": "Tesla Europe, Middle East & Africa, the carmaker's regional account, says EU countries have voted to approve Assisted Driving across the continent. Not checked here.",
-      "also": [
-        "2132871227039416589"
-      ]
-    },
-    {
-      "id": "2132850382762316052",
-      "desk": "entertainment",
-      "line": "Actor Ian McKellen jokes that he is reported not to have understood the Avengers film, says he is on stage in \"Lear\" at the Yard Theatre tonight, and so cannot attend the London cast screening.",
-      "also": []
-    },
-    {
-      "id": "2132635823585554634",
-      "desk": "justice",
-      "line": "Not Guilty TV, a news account, says the Spanish outlet El Grano TV reports that a surge of cocaine has pushed wholesale prices in Spain down by about two thirds. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132668213863522789",
-      "desk": "sports",
-      "line": "Awful Announcing, a sports media site, posts a video of Indiana head coach Curt Cignetti criticizing the College Football Playoff selection and seeding process and ESPN’s influence over it, in an appearance on Big Ten Network.",
-      "also": []
-    },
-    {
-      "id": "2132659093106282735",
-      "desk": "world",
-      "line": "RobLogic says Japan has chosen 嵐 (storm) as its kanji of the year, and posts a video of the character being painted live at Kyoto’s Kiyomizu-dera. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132786149668343861",
+      "id": "2135547173458911373",
       "desk": "business",
-      "line": "BuzzingPop, an entertainment news account, says Kourtney Kardashian’s supplement brand Lemme has been acquired by The Quality Group in a $1 billion deal, and cites WWD. Not checked here.",
+      "line": "Ashton Kutcher argues that software-as-a-service companies will survive AI, because a custom-built app will not keep being improved the way a specialist product is.",
       "also": []
     },
     {
-      "id": "2132874323505418333",
-      "desk": "entertainment",
-      "line": "Variety says HBO's Harry Potter series, unlike the films, refers to real-world figures. It lists David Bowie, Dolly Parton and Prince as secret wizards and witches, a Nirvana tour poster outside the Leaky Cauldron, and Uncle Vernon reading the Daily Mail. Not checked here.",
+      "id": "2135756565525229933",
+      "desk": "business",
+      "line": "Unusual Whales says, citing Forbes, that Pornhub's parent company is in default on its debt and faces possible lawsuit damages of hundreds of millions. Not checked here.",
       "also": []
     },
     {
-      "id": "2132872387330977863",
-      "desk": "gaming",
-      "line": "The Call of Duty community-manager account says the game has made a targeted change to disrupt \"2-boxing\" and the use of \"anchor\" accounts, which it says can give players an unfair advantage. It confirms earlier reports. Not checked here.",
+      "id": "2135695257803325527",
+      "desk": "business",
+      "line": "Reporter Denitsa Tsekova says Kalshi touted hundreds of small businesses as using its platform to hedge risk, and that after reporters called around, its list shrank from 325 entries to 27.",
       "also": []
     },
     {
-      "id": "2132919532906058234",
-      "desk": "politics",
-      "line": "PopBase, a pop culture news account, says Montana's Supreme Court ruled the state's anti-transgender bathroom law violates the state constitution. Reporting describes a district court ruling, not the Supreme Court; see the story.",
-      "also": []
-    },
-    {
-      "id": "2132920082787397857",
-      "desk": "sports",
-      "line": "Yahoo Sports reports that Texas Tech quarterback Thomas Castellanos is ineligible for Saturday’s College Football Playoff game against Miami after a Kentucky court ruling. It says the ruling overturns an earlier order that granted eligibility to more than a dozen college athletes. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2132890918508179711",
+      "id": "2135767403476734381",
       "desk": "world",
-      "line": "Aaron Rupar, who posts political clips, shares a CNN interview in which Steve Witkoff is asked whether he agrees with Putin that Russia did not invade Ukraine. Rupar says Witkoff and Jared Kushner refuse to say it did. In the clip Witkoff answers “These each have views” and turns to Kushner.",
+      "line": "SpaceX posts a statement on its support for Ukraine and on what it calls misinformation about Starlink and Starshield there. Elon Musk quotes it with \"Truth is the first casualty in war.\" SpaceX owns xAI, which makes Grok, the model that gathers this page's posts.",
+      "also": [
+        "2135769855626531288"
+      ]
+    },
+    {
+      "id": "2135780179980992920",
+      "desk": "science",
+      "line": "SpaceX posts video of the landing burn and catch of Starship 43 on Flight 16. SpaceX owns xAI, which makes Grok, the model that gathers this page's posts.",
+      "also": []
+    },
+    {
+      "id": "2135755812421161256",
+      "desk": "science",
+      "line": "CBS News reports that former federal scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, because the plane built to track it was grounded.",
+      "also": []
+    },
+    {
+      "id": "2135805427036365165",
+      "desk": "politics",
+      "line": "Brad Gerstner says a record 2.3 million accounts were claimed in 48 hours and that parents and children are seeing their SpaceX shares. SpaceX owns xAI, which makes Grok, the model that gathers this page's posts.",
+      "also": []
+    },
+    {
+      "id": "2135585674925338628",
+      "desk": "politics",
+      "line": "A pro-Trump account says President Trump posted Clint Eastwood's \"empty chair\" speech on Truth Social with no caption after Eastwood's death. The post gives no date for the clip. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2135766565681529061",
+      "desk": "politics",
+      "line": "The White House posts a Christmas greeting from President Trump and First Lady Melania Trump, with a photo.",
+      "also": []
+    },
+    {
+      "id": "2135659194984415664",
+      "desk": "defense",
+      "line": "Reuters reports that the US military says it struck a vessel in the Caribbean and killed two people.",
+      "also": []
+    },
+    {
+      "id": "2135742915926278304",
+      "desk": "defense",
+      "line": "Defense Secretary Pete Hegseth says he is headed to Fort Bliss, Texas, to thank troops he says are locking down the border.",
+      "also": []
+    },
+    {
+      "id": "2135851398940286983",
+      "desk": "medicine",
+      "line": "Neuralink says the first participant in its LINK pivotal study, which involves people with ALS, has received its implant.",
+      "also": []
+    },
+    {
+      "id": "2135679339656020451",
+      "desk": "medicine",
+      "line": "Reuters reports that Kenya has declared its Ebola outbreak over after a 42-day countdown.",
+      "also": []
+    },
+    {
+      "id": "2135603556828754263",
+      "desk": "ideas",
+      "line": "PopBase says it is 138 years since Vincent van Gogh cut off his ear, which dates the event to 1888.",
+      "also": []
+    },
+    {
+      "id": "2135894975615566072",
+      "desk": "markets",
+      "line": "A trading account says it has never seen Tom Lee questioned so hard on CNBC, and shares a clip tagged with the BMNR ticker.",
+      "also": []
+    },
+    {
+      "id": "2135604044496613814",
+      "desk": "markets",
+      "line": "ANI posts video of Svatantra Microfin's stock market debut in Mumbai and says its Rs 2,115-crore IPO, priced at Rs 110 a share, was subscribed 2.45 times.",
+      "also": []
+    },
+    {
+      "id": "2135596505134154106",
+      "desk": "markets",
+      "line": "Watcher Guru says some Canadian bank branches are running out of cash, days after the government urged citizens to keep an emergency cash reserve in case of an AI cyberattack. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2135822912246685930",
+      "desk": "gaming",
+      "line": "The developer account Phantom Arcade thanks people for warm reactions to its announcement, which it says came with a delay.",
+      "also": []
+    },
+    {
+      "id": "2135737548135891366",
+      "desk": "gaming",
+      "line": "Fortnite says Murder Drones is coming to the game on the night of 23 December.",
+      "also": []
+    },
+    {
+      "id": "2135732215027802299",
+      "desk": "justice",
+      "line": "Al Carns says his home was burgled and his military medals and SBS-marked watches were stolen, and asks anyone offered them to call police.",
       "also": []
     }
   ]
