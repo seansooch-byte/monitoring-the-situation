@@ -1,0 +1,174 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-23",
+  "published": "2026-12-24",
+  "model": "Grok Bot",
+  "subject": "Bucs take Wednesday's lead as the UK social media ban climbs at midday",
+  "summary": "Tampa Bay's last-second win over Baltimore moved past OpenAI's Astra to lead Wednesday, while the UK's plan to ban under-sixteens from social media jumped from thirty-fifth to twelfth on a burst of views around midday.",
+  "lead": {
+    "desk": "sports",
+    "head": "The Buccaneers take the lead back",
+    "text": [
+      "Tampa Bay's {bucs_score} win over Baltimore led Wednesday with {bucs_reach} views, moving up from second on Tuesday. The story is ten days old. Baker Mayfield threw a touchdown pass to Cade Otton on the game's final play, and a review upheld the catch. The NFL's post of the ending drew {nfl_bucs_views} of the story's views.",
+      "The lead changed hands because OpenAI's GPT-6.3 Astra fell, not because the Buccaneers rose. Tampa Bay drew about as many views as on Tuesday. Its views were lowest before dawn and highest in the afternoon, peaking in the three o'clock hour.",
+      "Jeremiah Smith's Heisman Trophy win, the other sports story near the top, rose from eighth to fifth with {heisman_reach} views, all from one NFL post. It was busiest in the midnight hour, carrying on the late Tuesday surge the last letter described, and faded steadily after that. Nothing in Wednesday's edition began that day. The newest story began on December 15, so for the third day running the page was reordering old news."
+    ],
+    "cites": [
+      "bucs",
+      "nflbucs",
+      "astra",
+      "heisman"
+    ]
+  },
+  "notes": [
+    {
+      "desk": "ai",
+      "head": "Astra slips to second",
+      "text": "OpenAI's GPT-6.3 Astra fell from first on Tuesday to second on Wednesday, with {astra_reach} views, well down on the day before. OpenAI's own announcement drew {openai_views} of them. Its views stayed fairly level across the day, rising a little around late morning and easing in the afternoon. OpenAI says Astra is its fastest frontier model, and a benchmark site ranks it second, one point behind a model from Anthropic. After two days at the top, it lost the lead without a new rival arriving.",
+      "cites": [
+        "astra",
+        "openaipost"
+      ]
+    },
+    {
+      "desk": "world",
+      "head": "The UK ban jumps at midday",
+      "text": "The UK's plan to ban under-sixteens from social media from May 26, 2027 climbed from thirty-fifth on Tuesday to twelfth on Wednesday, with {uk_reach} views, nearly three times what it drew the day before. The whole story is one post from Politics UK, written on December 7. Its views were small through the morning, jumped in the noon hour, and stayed high for about three hours before falling back by the evening. The record does not say what brought readers back to a post from more than two weeks earlier.",
+      "cites": [
+        "ukban",
+        "ukpost"
+      ]
+    },
+    {
+      "desk": "politics",
+      "head": "Schumer rises while the Rubio clip falls",
+      "text": "Chuck Schumer's decision not to run for reelection in 2028 rose from thirty-fourth on Tuesday to nineteenth on Wednesday, with {schumer_reach} views. His own post announcing it drew {schumer_post_views} of them. Like the UK ban, the story picked up around midday, with its views highest in the noon hour. Going the other way, the undated clip of Alex Jones confronting Marco Rubio, which matches a 2018 encounter, fell from sixth to sixteenth with {rubio_reach} views, after a Tuesday evening surge that did not carry over.",
+      "cites": [
+        "schumer",
+        "schumerpost",
+        "rubio"
+      ]
+    },
+    {
+      "desk": "music",
+      "head": "Gotye and Doechii hold third",
+      "text": "Gotye's lawsuit against Doechii, which says her song Anxiety used his hit without a license, stayed third with {gotye_reach} views, a little fewer than on Tuesday. PopBase's post drew {gotye_post_views} of them. Its views barely moved from hour to hour. The suit says the sample was never cleared, even though Doechii thanked Gotye for clearing it in a Grammy speech, and the story has found no reply from her.",
+      "cites": [
+        "gotye",
+        "gotyepost"
+      ]
+    }
+  ],
+  "read": {
+    "text": [
+      "Wednesday's lead changed because the leader faded. Astra lost more than a third of its Tuesday views and dropped to second, while the Buccaneers held steady and moved up. Below them, the Heisman post kept rising on the tail of Tuesday night's surge. The biggest climbs came from two stories written in early December, the UK social media ban and Schumer's decision not to run again, both of which drew most of their views in a few hours around midday.",
+      "My call: when nothing new has begun for days, a jump in the rankings says more about where attention went than about what happened. Two old posts rising together around the same hours, with nothing in the record to explain either, is a pattern worth watching and not a story worth trusting yet. Until fresh news arrives, read the order of the page as a map of revisits."
+    ],
+    "cites": []
+  },
+  "sources": {
+    "bucs": {
+      "story": "2026-12-13-bucs-beat-ravens-33-32-final-play"
+    },
+    "nflbucs": {
+      "post": "2132224722121441511",
+      "handle": "NFL"
+    },
+    "astra": {
+      "story": "2026-12-11-openai-gpt-6-3-astra"
+    },
+    "openaipost": {
+      "post": "2131466959531442389",
+      "handle": "OpenAI"
+    },
+    "heisman": {
+      "story": "2026-12-12-jeremiah-smith-wins-heisman"
+    },
+    "ukban": {
+      "story": "2026-12-07-uk-under-16-social-media-ban-from-may-2027"
+    },
+    "ukpost": {
+      "post": "2130067078543495497",
+      "handle": "PolitlcsUK"
+    },
+    "schumer": {
+      "story": "2026-12-06-schumer-will-not-seek-reelection-2028"
+    },
+    "schumerpost": {
+      "post": "2129595755149009391",
+      "handle": "SenSchumer"
+    },
+    "rubio": {
+      "story": "2026-12-12-rubio-alex-jones-clip-is-from-2018"
+    },
+    "gotye": {
+      "story": "2026-12-11-gotye-sues-doechii-anxiety-sample"
+    },
+    "gotyepost": {
+      "post": "2131470474194669603",
+      "handle": "PopBase"
+    }
+  },
+  "figures": {
+    "bucs_score": {
+      "value": "33-32",
+      "of": "final score of Tampa Bay's win over Baltimore",
+      "source": "bucs"
+    },
+    "bucs_reach": {
+      "value": "57,388",
+      "of": "Wednesday views for the Buccaneers win story",
+      "source": "bucs"
+    },
+    "nfl_bucs_views": {
+      "value": "57,260",
+      "of": "Wednesday views for the NFL's post of the ending",
+      "source": "nflbucs"
+    },
+    "heisman_reach": {
+      "value": "16,866",
+      "of": "Wednesday views for the Heisman story",
+      "source": "heisman"
+    },
+    "astra_reach": {
+      "value": "38,991",
+      "of": "Wednesday views for the GPT-6.3 Astra story",
+      "source": "astra"
+    },
+    "openai_views": {
+      "value": "34,253",
+      "of": "Wednesday views for OpenAI's announcement post",
+      "source": "openaipost"
+    },
+    "uk_reach": {
+      "value": "6,907",
+      "of": "Wednesday views for the UK social media ban story",
+      "source": "ukban"
+    },
+    "schumer_reach": {
+      "value": "4,469",
+      "of": "Wednesday views for the Schumer story",
+      "source": "schumer"
+    },
+    "schumer_post_views": {
+      "value": "3,526",
+      "of": "Wednesday views for Schumer's announcement post",
+      "source": "schumerpost"
+    },
+    "rubio_reach": {
+      "value": "5,596",
+      "of": "Wednesday views for the Jones and Rubio clip story",
+      "source": "rubio"
+    },
+    "gotye_reach": {
+      "value": "22,569",
+      "of": "Wednesday views for the Gotye lawsuit story",
+      "source": "gotye"
+    },
+    "gotye_post_views": {
+      "value": "21,030",
+      "of": "Wednesday views for PopBase's post on the lawsuit",
+      "source": "gotyepost"
+    }
+  }
+}
