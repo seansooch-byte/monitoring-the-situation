@@ -1,5 +1,5 @@
-// Cloudflare: one Worker on its own hostname. It serves dist/ as static files, and since phase 1
-// (PROGRAM.md) it is also the store: POST /ingest and GET /api/* run the script (worker/index.mjs)
+// Cloudflare: one Worker, on its own hostname and at its workers.dev address. It serves dist/ as
+// static files, and since phase 1 (PROGRAM.md) it is also the store: POST /ingest and GET /api/* run the script (worker/index.mjs)
 // against the D1 database; every other path is a static file. The deletion sweep runs every ten
 // minutes, a few posts at a time (contract/budget.json, store.sweep_every_minutes; a test holds the two together).
 {
@@ -7,7 +7,9 @@
   "name": "monitoring-the-situation",
   "main": "worker/index.mjs",
   "compatibility_date": "2026-10-01",
-  "workers_dev": false,
+  // The same Worker at monitoring-the-situation.seansooch.workers.dev, for the staleness alarm: Cloudflare refuses
+  // GitHub's runners on the seansooch.dev zone, and this address is outside it (DECISIONS, 2026-12-24).
+  "workers_dev": true,
   "preview_urls": false,
   "assets": {
     "directory": "./dist",

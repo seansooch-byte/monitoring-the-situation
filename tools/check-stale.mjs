@@ -11,9 +11,9 @@
 // numbers can be mended within the hour, so they are asked about every hour. An editor is away until somebody signs
 // it back in, and a mail an hour about that is a mail nobody reads: the schedule asks about it twice a day.
 // The url defaults to MTS_SITE_URL, then https://situation.seansooch.dev/; the limits to 180 and 360.
-// Exit 0: FRESH. Exit 1: STALE, NO EDITOR, or both. Exit 2: UNREACHABLE (no page), NOASOF or NOEDITOR (the page
-// does not carry the time, so nothing can be said). One line is printed either way, so a scheduler can mail it
-// as it is. This file stands alone: the scheduled check fetches it and nothing else (.github/workflows/stale.yml).
+// Exit 0: FRESH. Exit 1: STALE, NO EDITOR, or both. Exit 2: UNREACHABLE (no page), BLOCKED (Cloudflare answered
+// this machine with a challenge, so the page was never seen), NOASOF or NOEDITOR (the page does not carry the
+// time): nothing can be said. One line is printed either way, so a scheduler can mail it as it is. This file stands alone: the scheduled check fetches it and nothing else (.github/workflows/stale.yml).
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -75,6 +75,10 @@ async function main(argv) {
   let html;
   try {
     const r = await fetch(url, { redirect: 'follow', headers: { 'cache-control': 'no-cache' }, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
+    if (r.headers.get('cf-mitigated') === 'challenge') {
+      console.log(`BLOCKED: ${url} answered ${r.status} with a Cloudflare challenge to this machine, which says nothing about the site; ask from elsewhere, or at the Worker's workers.dev address`);
+      return 2;
+    }
     if (!r.ok) throw new Error(`answered ${r.status}`);
     html = await r.text();
   } catch (e) {

@@ -90,6 +90,17 @@ test('the schedule asks about the numbers every hour and about the editor twice 
   assert.ok(yml.includes("github.event.schedule == '47 * * * *' && '--numbers-only' || ''"), 'the hourly run, and only it, leaves the editor out of its verdict');
 });
 
+// Cloudflare answers GitHub's runners on the seansooch.dev zone with a bot challenge. From the day the schedule was
+// added, 4 December 2026, all 56 of its runs were refused that way and not one saw the page.
+test('the schedule asks at the address outside the zone, and the Worker is served there', () => {
+  const yml = readFileSync(`${root}.github/workflows/stale.yml`, 'utf8').replace(/^\s*#.*$/gm, '');
+  const config = readFileSync(`${root}wrangler.jsonc`, 'utf8').replace(/^\s*\/\/.*$/gm, '');
+  const name = /"name":\s*"([^"]+)"/.exec(config)[1];
+  const asked = /node tools\/check-stale\.mjs (https:\/\/\S+)/.exec(yml)?.[1];
+  assert.equal(asked, `https://${name}.seansooch.workers.dev/`);
+  assert.match(config, /"workers_dev":\s*true/, 'or that address answers 404 and the alarm is blind again');
+});
+
 const cli = (...args) => new Promise((done) => execFile('node', ['tools/check-stale.mjs', ...args], { cwd: root, encoding: 'utf8' }, (e, stdout) => done({ code: e ? e.code : 0, out: stdout.trim() })));
 
 test('the command line exits 0, 1 or 2 with one line, and gives up on a page that will not load', async () => {
@@ -100,6 +111,8 @@ test('the command line exits 0, 1 or 2 with one line, and gives up on a page tha
     if (req.url === '/old') return res.end(page(old));
     if (req.url === '/none') return res.end('<html></html>');
     if (req.url === '/gone') return res.end(page(now, old));
+    if (req.url === '/challenge') { res.writeHead(403, { 'cf-mitigated': 'challenge' }); return res.end('Just a moment...'); }
+    if (req.url === '/refused') { res.statusCode = 403; return res.end('no'); }
     res.statusCode = 503; res.end('down');
   });
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
@@ -129,6 +142,13 @@ test('the command line exits 0, 1 or 2 with one line, and gives up on a page tha
     assert.equal(r.code, 2); assert.match(r.out, /^NOASOF: /);
     r = await cli(`${base}/down`);
     assert.equal(r.code, 2); assert.match(r.out, /^UNREACHABLE: .* answered 503$/);
+    r = await cli(`${base}/challenge`);
+    assert.equal(r.code, 2, 'an alarm that cannot see is never a pass');
+    assert.match(r.out, /^BLOCKED: \S+ answered 403 with a Cloudflare challenge[^\n]*says nothing about the site/, 'and never reads as a site that is down');
+    r = await cli(`${base}/challenge`, '--numbers-only');
+    assert.equal(r.code, 2, 'the hourly look is as blind');
+    r = await cli(`${base}/refused`);
+    assert.match(r.out, /^UNREACHABLE: .* answered 403$/, 'CONTROL: a 403 of the site\'s own is the site\'s');
   } finally {
     server.close();
   }

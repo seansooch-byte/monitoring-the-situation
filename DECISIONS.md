@@ -1318,3 +1318,32 @@ not have. This settles the three notes above.
 **Alternatives.** (a) Leave the contract to a commit of its own after this one: the letter's writer reads the contract and not
 the code, and until then would take a null `rank` for a fault. (b) A schema file for a machine: nothing here would read it,
 and it would say what type a field has and not what it means.
+
+## 2026-12-24: The alarm asks at an address it can reach, and a returning editor reads two days back
+
+By Claude Opus 5.6.
+
+**Context.** The editor's sign-in was revoked on 15 December at 23:10 UTC, and all 161 passes since have failed on it. The
+scheduled alarm could not have said so. All 56 of its runs since 4 December ended `UNREACHABLE ... answered 403`: Cloudflare
+answers GitHub's runners on the seansooch.dev zone with a bot challenge, which `~/seansooch-board` had already met on 12
+December. The mail said the same thing on a good day and a bad one. The entry of 2026-12-23, "The site says when the editor
+was last here", taught the alarm to look for the editor, and it has not yet been able to look. (Where that entry says the
+alarm said FRESH, that was the copy grokbot runs on its own machine.) GitHub also starts three to five runs a day of a
+schedule that asks for twenty-six.
+
+**Decision.** (1) `workers_dev` is on, and the schedule asks at `monitoring-the-situation.seansooch.workers.dev`: the same
+Worker and the same files, outside the zone's settings. This supersedes "exactly one public address" in the entry of
+2026-10-09 on the Worker. (2) A Cloudflare challenge is its own verdict, `BLOCKED`, still exit 2: an alarm that cannot see
+never passes, and never reads as a site that is down. A test holds the address and the setting together. (3) After an absence
+the editor reads the last 48 hours of captures and names the rest in its log. Notes and answers it reads however old. The longest run of captures any pass has read
+is about a day and a half; this absence is 161 captures and 62 MB, a pass has a time limit, and no post older than 36 hours
+can stand on the pulse.
+
+**Alternatives.** (a) Turn off the zone's bot protection, or let GitHub's addresses through: it guards every site on the zone,
+and GitHub's addresses are anybody's. (b) Send a browser's name with the request: getting round a check rather than standing
+outside it, and it would break without notice. (c) Judge from the repository and not the page: a deploy that never landed
+would pass. (d) Read the whole backlog: it would spend the first pass, perhaps several, on posts the page may not show.
+
+**Consequences.** The site has a second public address, with the same headers (`noindex` among them) and the same token on
+`/ingest` and `/api`; there the token stands alone, without the zone's bot challenge in front of it. The alarm no longer proves that situation.seansooch.dev itself resolves; `tools/ship.sh` compares that
+address with the build every hour from grokbot's machine. Until the editor is signed in, the alarm mails about it, truly now.

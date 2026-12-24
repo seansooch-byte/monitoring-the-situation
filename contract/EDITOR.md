@@ -56,6 +56,10 @@ what you can do. The board is not in git, so the board is not in the table above
    line with its id: that is the grabber's record and Sean wants to see it.
 3. **Read what is new.** `editor/LOG.md` names the last capture the previous pass read. Read every
    capture after it, the new lines of `capture/NOTES.md`, and the `answers` to open requests.
+   When that capture is more than 48 hours old, read those of the last 48 hours and none before: the pulse takes
+   no post older than 36 hours, and the days before are the record's, not a bulletin's. Read the
+   new lines of `NOTES.md` and the `answers` however old they are: the grabber gives an answer once.
+   Name in the log the captures you did not read.
 4. **Look at the stories already live** (`moments/`, those started in the last 48 hours). For each
    `developing` or `disputed` story, check whether its facts have moved. A storm, a count, a court
    date: go back to the source listed on the story and update the text. Change `updated_at`. When
@@ -231,6 +235,7 @@ posts, is made by a company in the story.
 ```
 ## 2026-10-09T08:10Z
 - Captures read: 0629Z, 0658Z. Last read: 0658Z.
+- Not read: 2026-10-05T0702Z to 2026-10-07T0802Z. (Only after more than 48 hours away; step 3.)
 - X's check: 0658Z 143 confirmed, 0 missing, 0 mismatched, 1 withheld.
 - Pulse: 34 items on 19 desks (6 new, 4 dropped). Quiet: ideas.
 - Added: 2026-10-09-example-slug (markets). Updated: 2026-10-08-isaias-pensacola-beach (advisory 12).
