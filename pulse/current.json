@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T14:35:00Z",
-  "capture": "2026-12-25T1405Z",
+  "updated_at": "2026-12-25T15:55:00Z",
+  "capture": "2026-12-25T1507Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -156,12 +156,6 @@
       "also": []
     },
     {
-      "id": "2135953042835194338",
-      "desk": "medicine",
-      "line": "A user says, in a personal account, that their 29-year-old older brother felt his chest flutter last Christmas Eve, and that his wife had him run a smartwatch ECG, which flagged atrial fibrillation with a heart rate of 136 at rest. This is the first of two posts and the account is not checked here.",
-      "also": []
-    },
-    {
       "id": "2136135522032504940",
       "desk": "justice",
       "line": "The Daily Mail reports that a race discrimination lawsuit alleges the chief executive of American Express made demeaning remarks about several ethnic and religious groups. The post gives no court or filing date. The allegations are the lawsuit's and are not checked here.",
@@ -243,6 +237,18 @@
       "id": "2136223889747497254",
       "desk": "offbeat",
       "line": "Turkish news-bulletin account Gusholder Haber Bülteni says, in Turkish, that children prepared a bad surprise for a driver who kept wrecking their snowmen. A 10-second video is attached. The video and the account of it have not been checked here.",
+      "also": []
+    },
+    {
+      "id": "2136147540898627881",
+      "desk": "defense",
+      "line": "News account LeadingReport says men aged 18 to 25 will now be automatically registered in the U.S. military draft pool, per federal law. The post names no law and gives no date. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136160403638133218",
+      "desk": "world",
+      "line": "The account of Israeli prime minister Benjamin Netanyahu posts a video with a Hebrew caption that reads \"The whole truth about Iran\". The post is not in English, and I could not tell from it what the video says. Not checked here.",
       "also": []
     }
   ]

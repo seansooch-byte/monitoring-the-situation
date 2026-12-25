@@ -13039,3 +13039,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list 51 ids; plan rebuilt for 15Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T15:55Z
+- Captures read: 1507Z. Last read: 1507Z. No new answers.
+- Not read: none.
+- X's check: 1405Z 122 confirmed, 0 missing, 0 mismatched, 1 withheld (already logged); 1507Z 48 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 40 items on the file (2 new, 1 dropped at about 36 hours: hotdogbebrave post). New: LeadingReport draft-registration claim (defense), Netanyahu Iran video (world, not in English). The build holds off three posts from accounts already shown and shows 37.
+- Added: none. Updated: none (pulse pass).
+- Left out: replies to the LeadingReport post (flagged private_individual); Megatron_ron Trump-on-Cuba post and nicksortor 82nd Airborne post (politics full); RapSheet Ertz and Shams Christmas schedule (sports full); Finland Kh-101 posts by MarioNawfal (account already shown); Nigeria ballot-bag and nelfund posts (unclear, unverified); Dexerto robotic thumb (small). The draft claim and the Finland Kh-101 interception are for the next story pass.
+- Requests: none filed; watch list updated; plan rebuilt for 16Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
