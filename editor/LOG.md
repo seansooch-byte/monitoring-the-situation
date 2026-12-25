@@ -12907,3 +12907,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list and plan unchanged.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T02:45Z
+- Captures read: 0203Z (the only one after 0102Z). Last read: 0203Z. No new answers.
+- Not read: none.
+- X's check: 0203Z 111 confirmed, 0 missing, 0 mismatched, 0 withheld. `--moments`: only withheld or missing posts of old stories, listed by the build.
+- Pulse: 40 items (2 new: Mullin murder-rate clip, Muppet AI parody trailer; 4 dropped past 36 hours: BYD 60 Minutes, Hegseth Fort Bliss, Fortnite Murder Drones, Al Carns burglary). The build holds off three posts from accounts already shown.
+- Added: none. Updated: none. No new story: the Mullin "110%" claim needs the clip's full context and the crime figures opened first; one search found nothing naming the claim. Noted for the next story pass.
+- Left out: Musk posts (same account already shown); the Trump and child clip (a minor); James Woods Apple post and immigration-raids rent post (unchecked); old-content posts.
+- Requests: none filed; 2 ids added to the watch list; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.

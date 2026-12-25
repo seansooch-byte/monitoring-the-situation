@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T01:35:00Z",
-  "capture": "2026-12-25T0102Z",
+  "updated_at": "2026-12-25T02:40:00Z",
+  "capture": "2026-12-25T0203Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -31,12 +31,6 @@
       "id": "2135788330927165582",
       "desk": "tech",
       "line": "Marques Brownlee says he has been given a VIN for a Tesla Cybercab, with \"delivery\" next week.",
-      "also": []
-    },
-    {
-      "id": "2135738834629394898",
-      "desk": "tech",
-      "line": "60 Minutes says BYD, a Chinese automaker, is the world's top electric vehicle producer, with sales up tenfold in five years, and that correspondent Bill Whitaker test drives its cars in China. The report airs Sunday.",
       "also": []
     },
     {
@@ -120,12 +114,6 @@
       "also": []
     },
     {
-      "id": "2135742915926278304",
-      "desk": "defense",
-      "line": "Defense Secretary Pete Hegseth says he is headed to Fort Bliss, Texas, to thank troops he says are locking down the border.",
-      "also": []
-    },
-    {
       "id": "2135851398940286983",
       "desk": "medicine",
       "line": "Neuralink says the first participant in its LINK pivotal study, which involves people with ALS, has received its implant.",
@@ -141,18 +129,6 @@
       "id": "2135822912246685930",
       "desk": "gaming",
       "line": "The developer account Phantom Arcade thanks people for warm reactions to its announcement, which it says came with a delay.",
-      "also": []
-    },
-    {
-      "id": "2135737548135891366",
-      "desk": "gaming",
-      "line": "Fortnite says Murder Drones is coming to the game on the night of 23 December.",
-      "also": []
-    },
-    {
-      "id": "2135732215027802299",
-      "desk": "justice",
-      "line": "Al Carns says his home was burgled and his military medals and SBS-marked watches were stolen, and asks anyone offered them to call police.",
       "also": []
     },
     {
@@ -257,6 +233,18 @@
       "id": "2136222634945790377",
       "desk": "ai",
       "line": "Elon Musk says xAI chose a 1.8 trillion parameter looped model for Grok 4.8, that it is now in reinforcement learning, and that a beta comes shortly after Christmas. Grok gathers this page's posts, and xAI makes it. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136128558074368229",
+      "desk": "politics",
+      "line": "Journalist Aaron Rupar posts an 18-second clip of Senator Markwayne Mullin saying murder rates are down 110% because of President Trump's policies. The figure is Mullin's claim. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136195205975982551",
+      "desk": "entertainment",
+      "line": "The account DangerousThinkg shares an AI-made parody trailer that mixes the Muppets with Avengers: Doomsday. It credits an Instagram account, Alternate Reality Movies.",
       "also": []
     }
   ]
