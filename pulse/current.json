@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T15:55:00Z",
-  "capture": "2026-12-25T1507Z",
+  "updated_at": "2026-12-25T16:30:00Z",
+  "capture": "2026-12-25T1607Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -184,12 +184,6 @@
       ]
     },
     {
-      "id": "2136422617275908422",
-      "desk": "defense",
-      "line": "Visegrád 24, a news aggregator, says Finland's president and prime minister confirm that the object shot down on 23 December was a Russian Kh-101 cruise missile with an explosive warhead, three minutes from a weapons depot. The photo has no description. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2136419290471346379",
       "desk": "sports",
       "line": "NFL reporter Adam Schefter says Eagles tight end Zach Ertz needed one catch in the final home game of the season to pass Harold Carmichael (589) for the most receptions in franchise history, and got no catch or target. He quotes coach Nick Sirianni: \"I wish he would've got it today.\"",
@@ -249,6 +243,44 @@
       "id": "2136160403638133218",
       "desk": "world",
       "line": "The account of Israeli prime minister Benjamin Netanyahu posts a video with a Hebrew caption that reads \"The whole truth about Iran\". The post is not in English, and I could not tell from it what the video says. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136487154658226394",
+      "desk": "defense",
+      "line": "Reuters reports that Finland says the object its air force shot down on 23 December was likely a Russian cruise missile. The Visegrád 24 post on the same story is attached; its claim about a weapons depot is not checked here.",
+      "also": [
+        "2136422617275908422"
+      ]
+    },
+    {
+      "id": "2136250084409155762",
+      "desk": "politics",
+      "line": "Political-clip account Acyn posts a video in which a reporter asks Donald Trump about Vice President Vance being booed at Turning Point. Trump says \"Today he wasn't\", and when the reporter says it was last week, asks if the question is a little old.",
+      "also": []
+    },
+    {
+      "id": "2136484613333627248",
+      "desk": "science",
+      "line": "NASA posts a Christmas greeting with a photo of a star cluster about 2,500 light-years away, which it says the Chandra X-ray telescope captured and which looks like a Christmas tree.",
+      "also": []
+    },
+    {
+      "id": "2136482611828568117",
+      "desk": "entertainment",
+      "line": "DiscussingFilm posts a one-minute first trailer for Netflix's 2027 TV slate and lists One Piece season 3, Bridgerton season 5, The Watcher season 2, The Night Agent season 4, The Hunting Wives season 3 and Avatar: The Last Airbender season 3.",
+      "also": []
+    },
+    {
+      "id": "2136480838355231025",
+      "desk": "disaster",
+      "line": "Reuters reports that heavy rain linked to an exceptionally strong El Niño has forced mass evacuations in parts of South America, and posts a 49-second video that includes a flooded home in Asunción. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136480770621358562",
+      "desk": "internet",
+      "line": "Elon Musk posts a Christmas greeting to his followers made of emoji. It is not a statement about anything else.",
       "also": []
     }
   ]

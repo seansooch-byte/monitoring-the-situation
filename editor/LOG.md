@@ -13050,3 +13050,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated; plan rebuilt for 16Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T16:35Z
+- Captures read: 1607Z. Last read: 1607Z. No new answers.
+- Not read: none.
+- X's check: 1507Z 48 confirmed, 0 missing, 0 mismatched, 0 withheld; 1607Z 61 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 45 items on the file (6 new, 1 swapped: the Visegrád 24 Finland post is now attached to the Reuters post). New: Reuters Finland (defense), Acyn Trump on Vance (politics), NASA Chandra tree (science), Netflix 2027 slate trailer (entertainment), Reuters El Niño floods (disaster), Musk Christmas greeting (internet). The build holds off eight posts from accounts already shown and shows 37.
+- Added: 2026-12-25-finland-shoots-down-object-likely-russian-cruise-missile (world, defense). Updated: none; the other live stories were not re-checked against their sources this pass.
+- Left out: Coinbase $80M exploit (scottmelker, WatcherGuru; a search found no confirmation outside X, only an unrelated Coldcard wallet theft of similar size); Stafford video (shows young boys who lost a father); Reuters Davyd, 6 (a child); unusual_whales stock-supply post naming Anthropic (not researched; for a later pass); political_rock Texas voter-rolls post (unconfirmed); Marvel comic post (old_content); replies to the Musk greeting (private individuals).
+- Requests: none filed; watch list 58 ids; plan rebuilt for 17Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new. Only one story added this pass, and the bulletin has 9 current stories, below the ten to sixteen aim.
