@@ -12973,3 +12973,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; Gerstner post removed from the watch list; plan rebuilt for 08Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T08:20Z
+- Captures read: 0803Z (the only one after 0708Z). Last read: 0803Z. No new answers.
+- Not read: none.
+- X's check: 0803Z 17 confirmed, 0 missing, 1 mismatched (not on the pulse), 0 withheld.
+- Pulse: 36 items on the file (0 new, 4 dropped at about 36 hours: Altman on AI and government, Kelsey Conway Burrow crystals, and two others written about 36 hours ago and no longer in the recent captures). The build holds off three posts from accounts already shown (PopBase, Reuters, MarioNawfal).
+- Added: none. Updated: none (pulse pass).
+- Left out: Bitcoin $50,000 and Santa rally posts (markets full, WatcherGuru already shown); Tom Lee pay post, OpenAI agents post and US unemployment cyberattack post (small, one-sided claims, not checked); Trump call with service members (Acyn, a characterisation of a named person, small).
+- Requests: none filed; watch list rewritten (38 ids); plan rebuilt for 09Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
