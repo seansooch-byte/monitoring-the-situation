@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T11:55:00Z",
-  "capture": "2026-12-25T1106Z",
+  "updated_at": "2026-12-25T12:25:00Z",
+  "capture": "2026-12-25T1209Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -31,12 +31,6 @@
       "id": "2136193737369784563",
       "desk": "entertainment",
       "line": "DiscussingFilm quotes director Christopher Nolan saying Die Hard is a Christmas movie, and that the idea \"used to be a radical idea\". The post gives no date for the remarks.",
-      "also": []
-    },
-    {
-      "id": "2135894975615566072",
-      "desk": "markets",
-      "line": "A trading account says it has never seen Tom Lee questioned so hard on CNBC, and shares a clip tagged with the BMNR ticker.",
       "also": []
     },
     {
@@ -87,12 +81,6 @@
       "id": "2136025127049478343",
       "desk": "defense",
       "line": "GeromanAT, an account that posts on the war in Ukraine, shares a video it says shows a Russian soldier shooting down a Hornet drone with a \"Yolka\" interceptor. The post gives no place or date for the footage. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2135893530501685493",
-      "desk": "ai",
-      "line": "OpenAI Developers says ChatGPT and Codex now make better sound, including effects, ambience, music and speech in stereo, and posts a video of it. This is the company describing its own product. Not checked here.",
       "also": []
     },
     {
@@ -226,9 +214,21 @@
       ]
     },
     {
-      "id": "2135893467889070477",
-      "desk": "gaming",
-      "line": "The account SourceVI shares a short video in which the actress behind Andy in GTA 6 says Dylan Rourke is very different from Jason in real life. The post does not name the actress. Not checked here.",
+      "id": "2136422617275908422",
+      "desk": "defense",
+      "line": "Visegrád 24, a news aggregator, says Finland's president and prime minister confirm that the object shot down on 23 December was a Russian Kh-101 cruise missile with an explosive warhead, three minutes from a weapons depot. The photo has no description. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136419290471346379",
+      "desk": "sports",
+      "line": "NFL reporter Adam Schefter says Eagles tight end Zach Ertz needed one catch in the final home game of the season to pass Harold Carmichael (589) for the most receptions in franchise history, and got no catch or target. He quotes coach Nick Sirianni: \"I wish he would've got it today.\"",
+      "also": []
+    },
+    {
+      "id": "2136323963064340523",
+      "desk": "business",
+      "line": "Vlad Tenev posts a picture with the line \"Santa's checking the App Store twice for @TrumpAccounts.\" The post gives no description of the image and does not say what the account is for. Not checked here.",
       "also": []
     }
   ]
