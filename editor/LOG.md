@@ -13083,3 +13083,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list covers every pulse id; plan rebuilt for 19Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T19:30Z
+- Captures read: 1905Z. Last read: 1905Z. No new answers.
+- Not read: none.
+- X's check: 1905Z 58 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (1802Z 2 mismatched, neither on the pulse, already logged).
+- Pulse: 45 items on the file (1 new, 1 dropped). New: White House Christmas message (ideas). Dropped: Reuters Finland second post (defense; small, the Finland story is live). The build holds off six posts from accounts already shown and shows 39. Two items (34 hours old) will age out next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: Kevin Love and JR Smith/KDTrey5 posts and the Jake Paul knockout copies (same event or account already shown, or sports already full); Hazbin Hotel Kirk parody (a real person who has died); crazyclipsonly BBL clip (2024, old_content, private individual); replies and private-individual life posts.
+- Requests: none filed; watch list updated for the swap; plan rebuilt for 20Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.

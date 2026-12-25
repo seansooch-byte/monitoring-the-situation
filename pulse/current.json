@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T18:25:00Z",
-  "capture": "2026-12-25T1802Z",
+  "updated_at": "2026-12-25T19:30:00Z",
+  "capture": "2026-12-25T1905Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -234,14 +234,6 @@
       "also": []
     },
     {
-      "id": "2136487154658226394",
-      "desk": "defense",
-      "line": "Reuters reports that Finland says the object its air force shot down on 23 December was likely a Russian cruise missile. The Visegrád 24 post on the same story is attached; its claim about a weapons depot is not checked here.",
-      "also": [
-        "2136422617275908422"
-      ]
-    },
-    {
       "id": "2136250084409155762",
       "desk": "politics",
       "line": "Political-clip account Acyn posts a video in which a reporter asks Donald Trump about Vice President Vance being booed at Turning Point. Trump says \"Today he wasn't\", and when the reporter says it was last week, asks if the question is a little old.",
@@ -281,6 +273,12 @@
       "id": "2136026594728722520",
       "desk": "ai",
       "line": "Mario Nawfal says AI found a way to beat Super Mario Bros in under 90 seconds, against a human record he gives as 4 minutes 54 seconds. He says no human has done it live and the run was put together with software. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136464757968224706",
+      "desk": "ideas",
+      "line": "The White House account posts a Christmas Day message saying \"God became man\" and that the administration joins Christians in celebrating the birth of Jesus. The post carries one photo.",
       "also": []
     }
   ]
