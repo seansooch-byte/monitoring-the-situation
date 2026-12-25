@@ -13072,3 +13072,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list 56 ids; plan rebuilt for 18Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T18:25Z
+- Captures read: 1802Z. Last read: 1802Z. No new answers.
+- Not read: none.
+- X's check: 1802Z 73 confirmed, 0 missing, 2 mismatched (EricLDaugh 2136511682696327443, TrumpDailyPosts 2136513116007788948; neither on the pulse), 0 withheld. Earlier runs unchanged (1308Z mismatch RedChilliesEnt 2136394427296018684 and 1405Z withheld already logged).
+- Pulse: 45 items on the file (0 new, 0 dropped; capture id and time refreshed). The 1802Z posts are all small beside what is already shown, and nothing is older than 36 hours. The build holds off seven posts from accounts already shown and shows 38.
+- Added: none. Updated: none (pulse pass).
+- Left out: JamieMetzl "Russia has attacked Finland" (a claim, small, not checked); Hazbin Hotel Charlie Kirk parody trailer (a real person who has died); Paapa Essiedu "reportedly" post and the Secret Wars script leak (unconfirmed, entertainment full); replies and private-individual life posts.
+- Requests: none filed; watch list covers every pulse id; plan rebuilt for 19Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
