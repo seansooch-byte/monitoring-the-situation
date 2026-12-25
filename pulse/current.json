@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T02:40:00Z",
-  "capture": "2026-12-25T0203Z",
+  "updated_at": "2026-12-25T03:40:00Z",
+  "capture": "2026-12-25T0304Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -52,12 +52,6 @@
       "also": []
     },
     {
-      "id": "2135756565525229933",
-      "desk": "business",
-      "line": "Unusual Whales says, citing Forbes, that Pornhub's parent company is in default on its debt and faces possible lawsuit damages of hundreds of millions. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2135767403476734381",
       "desk": "world",
       "line": "SpaceX posts a statement on its support for Ukraine and on what it calls misinformation about Starlink and Starshield there. Elon Musk quotes it with \"Truth is the first casualty in war.\" SpaceX owns xAI, which makes Grok, the model that gathers this page's posts.",
@@ -69,12 +63,6 @@
       "id": "2135780179980992920",
       "desk": "science",
       "line": "SpaceX posts video of the landing burn and catch of Starship 43 on Flight 16. SpaceX owns xAI, which makes Grok, the model that gathers this page's posts.",
-      "also": []
-    },
-    {
-      "id": "2135755812421161256",
-      "desk": "science",
-      "line": "CBS News reports that former federal scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, because the plane built to track it was grounded.",
       "also": []
     },
     {
@@ -245,6 +233,18 @@
       "id": "2136195205975982551",
       "desk": "entertainment",
       "line": "The account DangerousThinkg shares an AI-made parody trailer that mixes the Muppets with Avengers: Doomsday. It credits an Instagram account, Alternate Reality Movies.",
+      "also": []
+    },
+    {
+      "id": "2135931311500165252",
+      "desk": "internet",
+      "line": "Fan-news account PopBase says tweets that mention “Christmas” now show a special animation on the like button. The post carries two photos. The post is about X, the platform Grok gathers this page’s posts from, and xAI makes Grok. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2135784277367533998",
+      "desk": "tech",
+      "line": "Elon Musk posts “First Cybercab delivery to an external customer,” quoting a post from another account that reads “Arrived!” Tesla makes the Cybercab. The delivery was not checked here.",
       "also": []
     }
   ]

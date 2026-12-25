@@ -12918,3 +12918,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 2 ids added to the watch list; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T03:45Z
+- Captures read: 0304Z (the only one after 0203Z). Last read: 0304Z. No new answers.
+- Not read: none.
+- X's check: 0304Z 79 confirmed, 0 missing, 3 mismatched (2136278897365074387, 2136281754323546294, 2136284381811745174; none on the pulse), 0 withheld.
+- Pulse: 40 items (2 new: PopBase Christmas like animation, Musk Cybercab delivery; 2 dropped past 36 hours: Unusual Whales Pornhub parent, CBS News Iowa plume). The build holds off five posts from accounts already shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: Amex CEO lawsuit (allegation about a named person, unchecked); Brandon Gill family photo post (insult, family member); Karl-Anthony Towns extension (sports already full); hotdogbebrave health post and the 92-year-old shoving clip (private persons); NewsFromGoogle tips (promotion).
+- Requests: none filed; 2 ids added to the watch list; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
