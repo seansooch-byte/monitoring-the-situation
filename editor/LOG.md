@@ -12962,3 +12962,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list rewritten (49 ids); plan rebuilt for 07Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T07:20Z
+- Captures read: 0708Z (the only one after 0606Z). Last read: 0708Z. No new answers.
+- Not read: none.
+- X's check: 0708Z 27 confirmed, 0 missing, 2 mismatched (2136313550671085866 NFL, 2136314531437851088 NFL; not on the pulse), 0 withheld.
+- Pulse: 40 items on the file (0 new, 1 dropped at over 36 hours: Brad Gerstner SpaceX shares). The build holds off three posts from accounts already shown (PopBase, Reuters, MarioNawfal) and shows 37.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk Neuralink post (written 2026-04-10, far past 36 hours); Kurrco Future lawsuit (rape allegation against a named person, not confirmed outside X); Fabrizio Romano Vinicius on Messi (sports desk already full); NFL, Barstool and NFLMemes Eagles-Texans posts (small, sports full); anniversary and greeting posts (small); hayasaka_aryan meme (spreads on a religious group).
+- Requests: none filed; Gerstner post removed from the watch list; plan rebuilt for 08Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
