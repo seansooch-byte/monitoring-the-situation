@@ -13116,3 +13116,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list swapped for the pulse; plan rebuilt for 22Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T22:30Z
+- Captures read: 2204Z. Last read: 2204Z. No new answers.
+- Not read: none.
+- X's check: 2204Z 122 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (1802Z and 2002Z mismatches already logged, none on the pulse).
+- Pulse: 45 items (4 new, 4 dropped). New: Nigeria Calabar crowd crush (disaster), Argentina recession (markets), Tennessee truck chase (justice), Funke Akindele clip (life). Dropped: Emily in Paris and NASA spacewalk (both past 35 hours), AboutMusicYT Wonwoo, allenanalysis Senate. The build holds off four posts from accounts already shown and shows 41. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Gates measles patch claim (NicHulscher, unconfirmed health claim); talicide hospital posts (private individuals); McEntee family-home post (family, likely minors); Rowley extradition claim again (unconfirmed claim about a real person); private-individual life posts. The Calabar crowd crush and Argentina recession rest on aggregator posts only: candidates for the next story pass.
+- Requests: none filed; watch list updated for the swap; plan rebuilt for 23Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.

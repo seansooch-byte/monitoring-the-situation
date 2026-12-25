@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T21:40:00Z",
-  "capture": "2026-12-25T2101Z",
+  "updated_at": "2026-12-25T22:30:00Z",
+  "capture": "2026-12-25T2204Z",
   "items": [
-    {
-      "id": "2136127258142056579",
-      "desk": "music",
-      "line": "K-pop news account AboutMusicYT says Wonwoo of SEVENTEEN will be discharged from the military in one week. The post carries two photos and gives no source. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136147295871619267",
-      "desk": "politics",
-      "line": "Allen Analysis says Senate Republicans are getting ready to join Democrats to kill the $25 million sale of the Red Cross headquarters to Trump's library foundation. It cites D.C. tax records and quotes an unnamed GOP aide to The Hill. See the story on this page.",
-      "also": []
-    },
     {
       "id": "2136178847586648197",
       "desk": "sports",
@@ -25,18 +13,6 @@
       "id": "2136193737369784563",
       "desk": "entertainment",
       "line": "DiscussingFilm quotes director Christopher Nolan saying Die Hard is a Christmas movie, and that the idea \"used to be a radical idea\". The post gives no date for the remarks.",
-      "also": []
-    },
-    {
-      "id": "2136048192622060005",
-      "desk": "entertainment",
-      "line": "Fan-news account PopBase says Emily in Paris has ended after six seasons. Netflix announced in May that season 6 would be the last, and the final season was set to premiere on 24 December.",
-      "also": []
-    },
-    {
-      "id": "2136054423281406069",
-      "desk": "science",
-      "line": "NASA posts a live broadcast of a spacewalk by the astronauts @astro_anil and @astro_kutryk to begin replacing one of the space station's two external cooling loops.",
       "also": []
     },
     {
@@ -279,6 +255,30 @@
       "id": "2136552565999390773",
       "desk": "science",
       "line": "Gaming and culture outlet Dexerto says NASA is letting people adopt a pixel of its new telescope's photo of the Carina Nebula for free, and that over 1.6 million people have claimed one. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136538522748379241",
+      "desk": "disaster",
+      "line": "The Spectator Index, a news aggregator, says at least 19 people were killed in a crowd crush in Calabar, Nigeria, on Christmas Day, after false rumors of a rice handout drew large crowds. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136178826757771385",
+      "desk": "markets",
+      "line": "Globe Eye News, a news aggregator, says Argentina has officially entered a recession. The post carries two images and names no source. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136245840935096498",
+      "desk": "justice",
+      "line": "Reporter Rob Carpenter posts a video of about two and a half minutes of a high-speed police chase of a stolen Kenworth truck in East Tennessee. He says it ended in a crash and an arrest near Kingsport, Sullivan County, just after 3 p.m.",
+      "also": []
+    },
+    {
+      "id": "2136148380703510567",
+      "desk": "life",
+      "line": "The account carter8f posts a clip of about two minutes in which the Nigerian actor and director Funke Akindele is quoted on dating a man who has less money than she does. The post gives no date or source for the clip.",
       "also": []
     }
   ]
