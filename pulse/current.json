@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T20:30:00Z",
-  "capture": "2026-12-25T2002Z",
+  "updated_at": "2026-12-25T21:40:00Z",
+  "capture": "2026-12-25T2101Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -37,12 +37,6 @@
       "id": "2136054423281406069",
       "desk": "science",
       "line": "NASA posts a live broadcast of a spacewalk by the astronauts @astro_anil and @astro_kutryk to begin replacing one of the space station's two external cooling loops.",
-      "also": []
-    },
-    {
-      "id": "2136093298905190778",
-      "desk": "disaster",
-      "line": "Reuters reports that the death toll from floods in Nepal has reached 4,568, with hundreds of missing people declared dead. Not checked here.",
       "also": []
     },
     {
@@ -87,12 +81,6 @@
       "id": "2136195205975982551",
       "desk": "entertainment",
       "line": "The account DangerousThinkg shares an AI-made parody trailer that mixes the Muppets with Avengers: Doomsday. It credits an Instagram account, Alternate Reality Movies.",
-      "also": []
-    },
-    {
-      "id": "2136116537589469635",
-      "desk": "markets",
-      "line": "Newsletter account The Kobeissi Letter says the S&P 500 rose 0.7% on Christmas Eve to its highest since 16 November, with the Nasdaq 100 up 0.8%. It says the index is up 8% from its low. Not checked here.",
       "also": []
     },
     {
@@ -222,18 +210,6 @@
       "also": []
     },
     {
-      "id": "2136160403638133218",
-      "desk": "world",
-      "line": "The account of Israeli prime minister Benjamin Netanyahu posts a video with a Hebrew caption that reads \"The whole truth about Iran\". The post is not in English, and I could not tell from it what the video says. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136250084409155762",
-      "desk": "politics",
-      "line": "Political-clip account Acyn posts a video in which a reporter asks Donald Trump about Vice President Vance being booed at Turning Point. Trump says \"Today he wasn't\", and when the reporter says it was last week, asks if the question is a little old.",
-      "also": []
-    },
-    {
       "id": "2136484613333627248",
       "desk": "science",
       "line": "NASA posts a Christmas greeting with a photo of a star cluster about 2,500 light-years away, which it says the Chandra X-ray telescope captured and which looks like a Christmas tree.",
@@ -279,6 +255,30 @@
       "id": "2136522865004708092",
       "desk": "ai",
       "line": "Trading-news account unusual_whales reports figures from a Justworks and US Chamber of Commerce survey of small businesses: 23% that use AI raised hiring over the past year, against 9% that do not. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136550142291427474",
+      "desk": "defense",
+      "line": "Poland's president, Karol Nawrocki, says Poland stands in full solidarity with Finland after the missile incident there, and that it shows NATO needs a stronger posture on its eastern flank. He blames Russia's war and its actions across Europe and tags Finland's president.",
+      "also": []
+    },
+    {
+      "id": "2136556197343846643",
+      "desk": "music",
+      "line": "Fan-news account PopBase says Ariana Grande is the first female artist to pass 130 million monthly listeners on Spotify. The post carries one photo. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136536163813044229",
+      "desk": "music",
+      "line": "Fan-news account PopCrave says Wham!'s \"Last Christmas\" is the first song to be UK Christmas number one in three different years, 2023, 2024 and 2026. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136552565999390773",
+      "desk": "science",
+      "line": "Gaming and culture outlet Dexerto says NASA is letting people adopt a pixel of its new telescope's photo of the Carina Nebula for free, and that over 1.6 million people have claimed one. Not checked here.",
       "also": []
     }
   ]

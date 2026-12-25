@@ -13105,3 +13105,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated for the swap; plan rebuilt for 21Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T21:40Z
+- Captures read: 2101Z. Last read: 2101Z. No new answers.
+- Not read: none.
+- X's check: 2101Z 53 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (1802Z and 2002Z mismatches already logged, none on the pulse).
+- Pulse: 45 items (4 new, 4 dropped). New: Nawrocki on Finland (defense), PopBase Ariana Grande and PopCrave Last Christmas (music), Dexerto NASA pixel adoption (science). Dropped: Kobeissi S&P, Netanyahu video, Acyn clip, Reuters Nepal floods. The build holds off six posts from accounts already shown and shows 39. Two items (about 35 hours old) age out next pass.
+- Added: none. Updated: none. The Finland story was checked against a search; nothing newer than its text.
+- Left out: Rowley extradition claim (Shadow_empire01, unconfirmed claim about a real person); Epstein/Blanche "guilty" post (opinion); private-individual life posts; Modric old clip (old_content); Harry Potter goblins (point unclear); NFL injury posts (sports full). Thin research this pass: no new story added.
+- Requests: none filed; watch list swapped for the pulse; plan rebuilt for 22Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
