@@ -12984,3 +12984,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list rewritten (38 ids); plan rebuilt for 09Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T09:15Z
+- Captures read: 0906Z (the only one after 0803Z). Last read: 0906Z. No new answers.
+- Not read: none.
+- X's check: 0906Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 35 items on the file (0 new, 1 dropped at over 36 hours: Nintendo of America). The build holds off three posts from accounts already shown (PopBase, Reuters, MarioNawfal) and shows 32.
+- Added: none. Updated: none (pulse pass).
+- Left out: Raphinha posts (sports desk full); Rams-Seahawks NFL promo, Joe Russo posts, Jungkook streams post (small or promotional); Booty Tokyo post (sexual); mmpadellan chip bill post (small, a characterisation, not checked).
+- Requests: none filed; watch list rewritten (37 ids); plan rebuilt for 10Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
