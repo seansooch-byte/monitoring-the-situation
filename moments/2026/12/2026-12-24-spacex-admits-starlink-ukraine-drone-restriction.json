@@ -1,0 +1,46 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-24-spacex-admits-starlink-ukraine-drone-restriction",
+  "title": "SpaceX says it restricted Ukraine's drone use of Starlink; a congressman and Musk trade accusations",
+  "dek": "SpaceX gave its reason for an October cut on Wednesday 23 December. Lawmakers who asked who ordered it now want testimony.",
+  "desks": [
+    "defense",
+    "politics"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-24T16:11:43Z",
+  "updated_at": "2026-12-25T11:50:00Z",
+  "what": [
+    "On Wednesday 23 December 2026 SpaceX publicly acknowledged that it had restricted Ukraine's use of its satellite service in October. CNN reports that SpaceX said it detected \"drone-based Starlink use on terminals not registered with the contract\" and that drone warfare \"does not conform to the terms of the contract\". It said neither Ukraine nor the US government had bought \"aerial use\", and that it had not agreed to provide it.",
+    "CNN also reports that SpaceX executive Gwynne Shotwell told reporters the company does not want its network \"used in the kill chain\". A Ukrainian diplomat, Denys Sienik, said Ukraine \"never received any communication indicating that Starlink-based communications were being misused\". The White House denied directing the slowdown. Air Force Secretary Troy Meink told Senator Richard Blumenthal that SpaceX \"complied with the terms of the contract\" for the service, and that the Air Force is moving its needs to government-controlled networks as fast as practicable.",
+    "In October, Representatives Sam Liccardo, Jimmy Panetta and Ro Khanna wrote to the White House asking who ordered the limits. The Pentagon's inspector general later declined a request to investigate.",
+    "On Thursday 24 December Representative Panetta posted that SpaceX now admits the restriction, that he joined a letter demanding an investigation, and that Congress must compel testimony and examine any White House involvement. Elon Musk replied to him the same day. The visible text of the reply calls Panetta a traitor, says an investigation should be made into who pays him, and says civilian systems are not meant for offensive use. I could not confirm any of Musk's claims about Panetta, and I did not read the rest of the reply.",
+    "I did not read SpaceX's statement itself. The figures and quotes above come from CNN's report of it."
+  ],
+  "why": "Who decides whether a private satellite network can be used in a war is an open question in Washington, and the admission gave both sides something to quote.",
+  "next": "Whether Congress holds a hearing or the inspector general reverses its refusal.",
+  "posts": [
+    {
+      "id": "2136132723613851728",
+      "role": "origin"
+    },
+    {
+      "id": "2136157058399695006",
+      "role": "reply"
+    }
+  ],
+  "sources": [
+    {
+      "label": "CNN via local news: SpaceX says it restricted Ukraine's use of Starlink over its use of attack drones",
+      "url": "https://localnews8.com/politics/cnn-us-politics/2026/12/23/musks-spacex-says-it-restricted-ukraines-use-of-starlink-over-its-use-of-attack-drones-on-network-against-russia/"
+    },
+    {
+      "label": "CTV News: Pentagon watchdog tells lawmakers it won't investigate Starlink slowdowns to Ukraine",
+      "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/pentagon-watchdog-tells-lawmakers-it-wont-investigate-starlink-slowdowns-to-ukraine/"
+    },
+    {
+      "label": "SF Standard, 23 October: Liccardo, Panetta, Khanna letter to the White House on Starshield in Ukraine",
+      "url": "https://sfstandard.com/2026/10/23/liccardo-panetta-khanna-letter-white-house-starshield-ukraine/"
+    }
+  ]
+}

@@ -12995,3 +12995,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list rewritten (37 ids); plan rebuilt for 10Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T11:55Z
+- Captures read: 1007Z, 1106Z. Last read: 1106Z. No new answers.
+- Not read: none.
+- X's check: 1007Z 17 confirmed, 0 missing, 0 mismatched, 0 withheld; 1106Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 37 items on the file (3 new, 0 dropped). The build holds off four posts from accounts already shown (elonmusk, PopBase, Reuters, MarioNawfal).
+- Added: 2026-12-23-clint-eastwood-dies-at-96 (entertainment), 2026-12-24-spacex-admits-starlink-ukraine-drone-restriction (defense, politics). Updated: none. Christmas truce and Red Cross stories checked; searches gave nothing new I could trust (the truce results mixed in older material), so left as written.
+- Left out: Ethan Klein stream claim (claim about a named person, one post); Universal Orlando death (a private person); Super Mario AI run (MarioNawfal already shown); Burnham Christmas message (I could not see its content).
+- Requests: none filed; watch list extended by 5 ids; plan rebuilt for 12Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.

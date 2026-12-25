@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T10:11:00Z",
-  "capture": "2026-12-25T1007Z",
+  "updated_at": "2026-12-25T11:55:00Z",
+  "capture": "2026-12-25T1106Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -207,6 +207,28 @@
       "id": "2136251151515300060",
       "desk": "gaming",
       "line": "Elon Musk says he defeated the first boss in PoE2 (Path of Exile 2) by punching it in the butt, and posts a 2-minute video.",
+      "also": []
+    },
+    {
+      "id": "2136106645730333185",
+      "desk": "entertainment",
+      "line": "The account sithdaddyx posts a video of about three and a half minutes it calls the most emotional Clint Eastwood tribute of the day. Eastwood died on 22 December at 96, according to news reports. See the story on this page.",
+      "also": [
+        "2135950810429186396"
+      ]
+    },
+    {
+      "id": "2136132723613851728",
+      "desk": "politics",
+      "line": "Rep. Jimmy Panetta says SpaceX now admits it restricted Starlink service in Ukraine, and that he joined a letter demanding an investigation. Elon Musk replies, calling him a traitor and calling for an investigation into who pays him. Not checked here. See the story on this page.",
+      "also": [
+        "2136157058399695006"
+      ]
+    },
+    {
+      "id": "2135893467889070477",
+      "desk": "gaming",
+      "line": "The account SourceVI shares a short video in which the actress behind Andy in GTA 6 says Dylan Rourke is very different from Jason in real life. The post does not name the actress. Not checked here.",
       "also": []
     }
   ]
