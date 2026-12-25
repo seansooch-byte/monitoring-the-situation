@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T22:30:00Z",
-  "capture": "2026-12-25T2204Z",
+  "updated_at": "2026-12-25T23:45:00Z",
+  "capture": "2026-12-25T2302Z",
   "items": [
     {
       "id": "2136178847586648197",
@@ -33,7 +33,9 @@
       "id": "2136232070296850474",
       "desk": "sports",
       "line": "Boxing account IFN says Cédric Doumbé knocked out Jake Paul in round 6, with an 8-second clip it credits to DAZN Boxing. Other accounts in the capture say the same. The result was not checked against a fight report here.",
-      "also": []
+      "also": [
+        "2136436183064305766"
+      ]
     },
     {
       "id": "2136141541014163679",
@@ -84,12 +86,6 @@
       "also": []
     },
     {
-      "id": "2136289304871911563",
-      "desk": "world",
-      "line": "OSINTdefender, a news account, says President Trump has said the United States now has \"total control\" over and \"ownership\" of Greenland. The post does not say when or where he said it. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2136313501572374610",
       "desk": "defense",
       "line": "Reuters reports, citing unnamed sources, that Turkey will begin transferring Russian S-400 air defence systems to Indonesia \"in coming hours\". Not checked here.",
@@ -133,12 +129,6 @@
       "id": "2136419290471346379",
       "desk": "sports",
       "line": "NFL reporter Adam Schefter says Eagles tight end Zach Ertz needed one catch in the final home game of the season to pass Harold Carmichael (589) for the most receptions in franchise history, and got no catch or target. He quotes coach Nick Sirianni: \"I wish he would've got it today.\"",
-      "also": []
-    },
-    {
-      "id": "2136323963064340523",
-      "desk": "business",
-      "line": "Vlad Tenev posts a picture with the line \"Santa's checking the App Store twice for @TrumpAccounts.\" The post gives no description of the image and does not say what the account is for. Not checked here.",
       "also": []
     },
     {
@@ -280,6 +270,16 @@
       "desk": "life",
       "line": "The account carter8f posts a clip of about two minutes in which the Nigerian actor and director Funke Akindele is quoted on dating a man who has less money than she does. The post gives no date or source for the clip.",
       "also": []
+    },
+    {
+      "id": "2136443006018630137",
+      "desk": "entertainment",
+      "line": "RiotBase posts an 8-second video it calls Snape’s stare at Harry Potter in 2001 and in 2026. The post does not say which 2026 production it shows, and the video is not described in the record."
+    },
+    {
+      "id": "2136581164223873065",
+      "desk": "sports",
+      "line": "NFL reporter Rob Demovsky posts a 77-second video of Zaire Franklin on his tackle of Kyle Monangai in the Christmas Day game. Franklin says he has never played dirty and that he and his family have already received threats. Other posts say Monangai was hurt on the play; that has not been checked here."
     }
   ]
 }
