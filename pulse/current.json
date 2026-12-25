@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T12:25:00Z",
-  "capture": "2026-12-25T1209Z",
+  "updated_at": "2026-12-25T13:30:00Z",
+  "capture": "2026-12-25T1308Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -93,12 +93,6 @@
       "id": "2136141541014163679",
       "desk": "politics",
       "line": "Prediction-market account Polymarket says a YouGov poll found 34% of Americans disapprove of Elon Musk gifting SpaceX stock to 9.2 million children through Trump Accounts. The poll was not checked here.",
-      "also": []
-    },
-    {
-      "id": "2135909901427958051",
-      "desk": "offbeat",
-      "line": "A Portuguese-language post says its author is liking every Christmas tweet just to see this cute reindeer. It carries a 6-second video with no description.",
       "also": []
     },
     {
@@ -230,6 +224,26 @@
       "desk": "business",
       "line": "Vlad Tenev posts a picture with the line \"Santa's checking the App Store twice for @TrumpAccounts.\" The post gives no description of the image and does not say what the account is for. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2136123866627879180",
+      "desk": "offbeat",
+      "line": "The account pisscupine posts a video and says the dog actually opens the present.",
+      "also": []
+    },
+    {
+      "id": "2136266737834504589",
+      "desk": "gaming",
+      "line": "Nintendo Japan, in Japanese, announces a New Year sale on its eShop starting 28 December 2026.",
+      "also": []
+    },
+    {
+      "id": "2136361059892203860",
+      "desk": "world",
+      "line": "AdityaRajKaul says the Maldives issued an order on 21 December banning non-Muslims from celebrating their festivals in the country. RT, in an attached post, says the Maldives bans Christmas. Not checked here.",
+      "also": [
+        "2136406220231590359"
+      ]
     }
   ]
 }

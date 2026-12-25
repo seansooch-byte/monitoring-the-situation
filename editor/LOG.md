@@ -13017,3 +13017,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list 41 ids; plan rebuilt for 13Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T13:30Z
+- Captures read: 1308Z. Last read: 1308Z. No new answers.
+- Not read: none.
+- X's check: 1209Z 39 confirmed, 0 missing, 0 mismatched, 0 withheld; 1308Z 96 confirmed, 0 missing, 1 mismatched (2136394427296018684, RedChilliesEnt, the record's hashtags differ from X's), 0 withheld.
+- Pulse: 37 items on the file (3 new, 1 dropped at about 36 hours: thisdracarys reindeer post). New: pisscupine dog video (offbeat), Nintendo Japan eShop sale (gaming), AdityaRajKaul Maldives claim with RT attached (world). The build holds off four posts from accounts already shown and shows 35.
+- Added: none. Updated: none (pulse pass).
+- Left out: Jake Paul and Doumbé follow-ups, Doncic and DeRozan posts (sports full); Bridgerton and RDJ posts (entertainment full); awkwardgoogle "Instant karma" video (I could not tell what it shows); King post by RedChilliesEnt (mismatched, promotional); Mickey J Meyer farewell post (unclear); Bobbi Althoff post (a personal dispute).
+- Requests: none filed; watch list rewritten; plan rebuilt for 14Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
