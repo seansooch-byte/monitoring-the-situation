@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T05:35:00Z",
-  "capture": "2026-12-25T0507Z",
+  "updated_at": "2026-12-25T06:20:00Z",
+  "capture": "2026-12-25T0606Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -231,6 +231,24 @@
       "id": "2135934932732043772",
       "desk": "life",
       "line": "A user quotes an earlier post and says someone wrote that \"white american cooking is just unboxing\", and that they cannot unsee it. The joke is about home cooking.",
+      "also": []
+    },
+    {
+      "id": "2136289304871911563",
+      "desk": "world",
+      "line": "OSINTdefender, a news account, says President Trump has said the United States now has \"total control\" over and \"ownership\" of Greenland. The post does not say when or where he said it. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136313501572374610",
+      "desk": "defense",
+      "line": "Reuters reports, citing unnamed sources, that Turkey will begin transferring Russian S-400 air defence systems to Indonesia \"in coming hours\". Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136326114196742172",
+      "desk": "markets",
+      "line": "WatcherGuru, a crypto news account, posts a list of Bitcoin's price on Christmas Day for each year from 2010 to 2026. The figures are the account's own. Not checked here.",
       "also": []
     }
   ]
