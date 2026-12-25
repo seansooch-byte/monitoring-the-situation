@@ -12951,3 +12951,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list rewritten (49 ids); plan rebuilt for 06Z. All 8 open requests are over three days old and stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T06:25Z
+- Captures read: 0606Z (the only one after 0507Z). Last read: 0606Z. No new answers.
+- Not read: none.
+- X's check: 0606Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 41 items on the file (3 new: Greenland claim on world, Reuters S-400 transfer on defense, Bitcoin Christmas prices on markets; 0 dropped, the oldest kept post is under 36 hours). The build holds off three posts from accounts already shown (PopBase, Reuters, MarioNawfal) and shows 38.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk 2027 superintelligence post and Tesla Christmas post (account already shown); WatcherGuru copy of the Musk post (ai desk already has three); unusual_whales Trump Santa clip (politics full); Gerashchenko photo post (no media description); Charlamagne call post (stream gossip, small); Osint613 Trinidad and Tobago, Cointelegraph and Reuters Pope posts (small).
+- Requests: none filed; watch list rewritten (49 ids); plan rebuilt for 07Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
