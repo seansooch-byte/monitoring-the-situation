@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T03:40:00Z",
-  "capture": "2026-12-25T0304Z",
+  "updated_at": "2026-12-25T04:20:00Z",
+  "capture": "2026-12-25T0403Z",
   "items": [
     {
       "id": "2136127258142056579",
       "desk": "music",
       "line": "K-pop news account AboutMusicYT says Wonwoo of SEVENTEEN will be discharged from the military in one week. The post carries two photos and gives no source. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2135778704848462330",
-      "desk": "entertainment",
-      "line": "Film news account DiscussingFilm quotes director Joe Russo on the mixed reaction to Avengers: Doomsday. Russo says the films are kids' movies that should appeal to the 10-year-old in adults.",
       "also": []
     },
     {
@@ -52,29 +46,9 @@
       "also": []
     },
     {
-      "id": "2135767403476734381",
-      "desk": "world",
-      "line": "SpaceX posts a statement on its support for Ukraine and on what it calls misinformation about Starlink and Starshield there. Elon Musk quotes it with \"Truth is the first casualty in war.\" SpaceX owns xAI, which makes Grok, the model that gathers this page's posts.",
-      "also": [
-        "2135769855626531288"
-      ]
-    },
-    {
-      "id": "2135780179980992920",
-      "desk": "science",
-      "line": "SpaceX posts video of the landing burn and catch of Starship 43 on Flight 16. SpaceX owns xAI, which makes Grok, the model that gathers this page's posts.",
-      "also": []
-    },
-    {
       "id": "2135805427036365165",
       "desk": "politics",
       "line": "Brad Gerstner says a record 2.3 million accounts were claimed in 48 hours and that parents and children are seeing their SpaceX shares. SpaceX owns xAI, which makes Grok, the model that gathers this page's posts.",
-      "also": []
-    },
-    {
-      "id": "2135766565681529061",
-      "desk": "politics",
-      "line": "The White House posts a Christmas greeting from President Trump and First Lady Melania Trump, with a photo.",
       "also": []
     },
     {
@@ -135,12 +109,6 @@
       "id": "2136038607236235318",
       "desk": "disaster",
       "line": "News account Mario Nawfal reports, citing Malay Mail and TV3, a large factory fire in Kepong, north Kuala Lumpur, with thick black smoke visible from the city centre. It says at least nine fire engines were sent and that there was no word on injuries or cause. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2135786915664404675",
-      "desk": "ai",
-      "line": "Serena Williams says she is building an AI agent and gives no detail beyond \"stay tuned.\" She says she never thought she would be a builder.",
       "also": []
     },
     {
@@ -242,9 +210,15 @@
       "also": []
     },
     {
-      "id": "2135784277367533998",
-      "desk": "tech",
-      "line": "Elon Musk posts “First Cybercab delivery to an external customer,” quoting a post from another account that reads “Arrived!” Tesla makes the Cybercab. The delivery was not checked here.",
+      "id": "2135857076366684481",
+      "desk": "justice",
+      "line": "Cyber news account IntCyberDigest says a lawsuit alleges a Tesla on Autopilot tracked a truck for 11 seconds, then hit it, and killed an Illinois driver. The post gives no date for the crash and no court. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136116537589469635",
+      "desk": "markets",
+      "line": "Newsletter account The Kobeissi Letter says the S&P 500 rose 0.7% on Christmas Eve to its highest since 16 November, with the Nasdaq 100 up 0.8%. It says the index is up 8% from its low. Not checked here.",
       "also": []
     }
   ]

@@ -12929,3 +12929,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 2 ids added to the watch list; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T04:25Z
+- Captures read: 0403Z (the only one after 0304Z). Last read: 0403Z. No new answers.
+- Not read: none.
+- X's check: 0403Z 36 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 36 items (2 new: Tesla Autopilot lawsuit post on justice, Kobeissi S&P 500 post on markets; 6 dropped at or near 36 hours: SpaceX Ukraine, White House greeting, Starship 43 catch, Russo on Avengers, Cybercab delivery, Serena Williams AI agent). The build holds off two posts from accounts already shown (PopBase, MarioNawfal) and shows 34.
+- Added: none. Updated: none (pulse pass).
+- Left out: Musk Tesla sounds post (same account already shown); Reuters withdrawal notice (the story it withdrew is not in the record); Mario Nawfal Mario speedrun (account already shown); hotdogbebrave and Bernardo Villa posts (private persons); Kurrco A$AP Rocky party post (entertainment already full).
+- Requests: none filed; 2 ids added to the watch list, 6 removed; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
