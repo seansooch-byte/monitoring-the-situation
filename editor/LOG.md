@@ -13061,3 +13061,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list 58 ids; plan rebuilt for 17Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new. Only one story added this pass, and the bulletin has 9 current stories, below the ten to sixteen aim.
+
+## 2026-12-25T17:25Z
+- Captures read: 1704Z. Last read: 1704Z. No new answers.
+- Not read: none.
+- X's check: 1704Z 44 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (1308Z 1 mismatch and 1405Z 1 withheld already logged).
+- Pulse: 45 items on the file (2 new, 2 dropped). New: MoSalah Christmas greeting (sports), MarioNawfal Super Mario AI run (ai). Dropped: two older MarioNawfal posts (Christmas ceasefire count, Kepong factory fire), now small. The build holds off seven posts from accounts already shown and shows 38.
+- Added: none. Updated: none (pulse pass).
+- Left out: visegrad24 Aftonbladet Karlskoga arrest post (new, small, not checked outside X; for the next story pass); KDTrey5 second post and other Jake Paul knockout copies (same account or same event already shown); replies and private-individual life posts.
+- Requests: none filed; watch list 56 ids; plan rebuilt for 18Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.

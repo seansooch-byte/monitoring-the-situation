@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T16:30:00Z",
-  "capture": "2026-12-25T1607Z",
+  "updated_at": "2026-12-25T17:20:00Z",
+  "capture": "2026-12-25T1704Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -28,21 +28,9 @@
       "also": []
     },
     {
-      "id": "2136038157334286467",
-      "desk": "world",
-      "line": "News account Mario Nawfal says Russia claims Ukraine has broken the 48-hour Christmas ceasefire 346 times, and that Russian troops are \"strictly observing\" it. The post cites Reuters, Metro and Clash Report. The count is Russia's claim and is not checked here.",
-      "also": []
-    },
-    {
       "id": "2136048192622060005",
       "desk": "entertainment",
       "line": "Fan-news account PopBase says Emily in Paris has ended after six seasons. Netflix announced in May that season 6 would be the last, and the final season was set to premiere on 24 December.",
-      "also": []
-    },
-    {
-      "id": "2136038607236235318",
-      "desk": "disaster",
-      "line": "News account Mario Nawfal reports, citing Malay Mail and TV3, a large factory fire in Kepong, north Kuala Lumpur, with thick black smoke visible from the city centre. It says at least nine fire engines were sent and that there was no word on injuries or cause. Not checked here.",
       "also": []
     },
     {
@@ -281,6 +269,18 @@
       "id": "2136480770621358562",
       "desk": "internet",
       "line": "Elon Musk posts a Christmas greeting to his followers made of emoji. It is not a statement about anything else.",
+      "also": []
+    },
+    {
+      "id": "2136337039843062206",
+      "desk": "sports",
+      "line": "Footballer Mohamed Salah posts a Christmas greeting, the hashtag #MerryChristmas with a photo. The photo is not described in the record.",
+      "also": []
+    },
+    {
+      "id": "2136026594728722520",
+      "desk": "ai",
+      "line": "Mario Nawfal says AI found a way to beat Super Mario Bros in under 90 seconds, against a human record he gives as 4 minutes 54 seconds. He says no human has done it live and the run was put together with software. Not checked here.",
       "also": []
     }
   ]
