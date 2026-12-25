@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-24T23:15:00Z",
-  "capture": "2026-12-24T2303Z",
+  "updated_at": "2026-12-25T00:25:00Z",
+  "capture": "2026-12-25T0000Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -257,6 +257,12 @@
       "id": "2135909901427958051",
       "desk": "offbeat",
       "line": "A Portuguese-language post says its author is liking every Christmas tweet just to see this cute reindeer. It carries a 6-second video with no description.",
+      "also": []
+    },
+    {
+      "id": "2136222634945790377",
+      "desk": "ai",
+      "line": "Elon Musk says xAI chose a 1.8 trillion parameter looped model for Grok 4.8, that it is now in reinforcement learning, and that a beta comes shortly after Christmas. Grok gathers this page's posts, and xAI makes it. Not checked here.",
       "also": []
     }
   ]

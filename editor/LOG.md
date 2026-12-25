@@ -12885,3 +12885,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 3 ids added to the watch list; plan rebuilt for 00Z. Open requests left as they are.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T00:30Z
+- Captures read: 0000Z (the only one after 2303Z). Last read: 0000Z. No new answers.
+- Not read: none.
+- X's check: 0000Z 58 confirmed, 0 missing, 0 mismatched, 0 withheld. `--moments`: only the withheld or missing posts of four old stories, listed by the build.
+- Pulse: 43 items (1 new: Elon Musk on the Grok 4.8 model; 0 dropped, none past 36 hours). The build holds off three posts from accounts already shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: the Jake Paul and KSI face-off post (same account as the knockout item); Musk's China solar post (same account, smaller); the Gaza church, Santa crash and Bank of India posts (small, unchecked); old Zhuque-3 posts (old content); the Jake Paul reply posts (private individuals).
+- Requests: none filed; 1 id added to the watch list; plan rebuilt for 01Z. Open requests left as they are.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
