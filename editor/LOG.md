@@ -13028,3 +13028,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list rewritten; plan rebuilt for 14Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T14:40Z
+- Captures read: 1405Z. Last read: 1405Z. No new answers.
+- Not read: none.
+- X's check: 1308Z 96 confirmed, 0 missing, 1 mismatched (2136394427296018684, RedChilliesEnt, already logged); 1405Z 122 confirmed, 0 missing, 0 mismatched, 1 withheld (2136106580861231438, SinTryBest).
+- Pulse: 39 items on the file (3 new, 3 dropped: PopBase Christmas animation and the 3n7rpy cooking post at about 35.5 hours, LeBron/Nike post past 36 hours). New: Yl5Acr block-meme site (internet), imnotchalk Claude Code guides (ai, Anthropic noted), gusholderhaber snowman video (offbeat). The build holds off three posts from accounts already shown and shows 36.
+- Added: none. Updated: none (pulse pass).
+- Left out: MoSalah #MerryChristmas photo (the largest new post; replies describe a family photo, so it may show minors); RyBen3 gift-swap post (names a private person); WUFang40615703 Claude Opus warning (unconfirmed claim, for the next story pass); Ecomvikings free-AI list (promotional); Coinbase $80 million corporate cash bug (WatcherGuru and CoinbaseSupport, small, for the next story pass); SinTryBest post (withheld by X); NBA__Courtside, KDTrey5 second post, Doumbé clip copies (same stories already shown).
+- Requests: none filed; watch list 51 ids; plan rebuilt for 15Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
