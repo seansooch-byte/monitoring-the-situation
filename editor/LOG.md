@@ -12896,3 +12896,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 1 id added to the watch list; plan rebuilt for 01Z. Open requests left as they are.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T01:40Z
+- Captures read: 0102Z (the only one after 0000Z). Last read: 0102Z. No new answers.
+- Not read: none.
+- X's check: 0102Z 99 confirmed, 0 missing, 3 mismatched (2136101767146610848, 2136101770053206026, 2136250424428757025: hashtag or spacing differences, none on the pulse), 1 withheld (2136127766177132677, not used).
+- Pulse: 42 items (0 new; 1 dropped: the Anything But Ghosts trailer post, past 36 hours). The build holds off three posts from accounts already shown.
+- Added: none. Updated: none (pulse pass).
+- Left out: Karl-Anthony Towns extension and DeRozan posts (sports already has seven items); Serena Williams travel post; Andy Burnham Christmas message; two private_individual posts.
+- Requests: none filed; watch list and plan unchanged.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
