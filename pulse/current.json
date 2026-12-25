@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T04:20:00Z",
-  "capture": "2026-12-25T0403Z",
+  "updated_at": "2026-12-25T05:35:00Z",
+  "capture": "2026-12-25T0507Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -16,27 +16,9 @@
       "also": []
     },
     {
-      "id": "2135793003688288338",
-      "desk": "ai",
-      "line": "OpenAI posts a video it says was made together by humans and GPT-Ada, one of its Voyager models.",
-      "also": []
-    },
-    {
-      "id": "2135788330927165582",
-      "desk": "tech",
-      "line": "Marques Brownlee says he has been given a VIN for a Tesla Cybercab, with \"delivery\" next week.",
-      "also": []
-    },
-    {
       "id": "2135919862358897030",
       "desk": "sports",
       "line": "LeBron James says nothing is changing between him and Nike. He says he and partners invested in a new league, that Nike raised concerns, and that he told his team he needed to sell his equity.",
-      "also": []
-    },
-    {
-      "id": "2135797274504774058",
-      "desk": "sports",
-      "line": "Transfer reporter Fabrizio Romano says Cristiano Ronaldo has won his 38th career trophy, the Saudi Super Cup with Al Nassr, and lists the others.",
       "also": []
     },
     {
@@ -115,12 +97,6 @@
       "id": "2135863501604163769",
       "desk": "entertainment",
       "line": "An account called Syn posts a 45-second video it calls a sneak peek of Helluva Boss season 3, part 2. The post says nothing more about it.",
-      "also": []
-    },
-    {
-      "id": "2135793788165779599",
-      "desk": "sports",
-      "line": "College sports reporter Shane Tuttle says Michigan transfer quarterback Bryce Underwood will hold a first-ever \"NIL Auction\" for his next team, with bidding from $10 million, and will sign with the highest bidder. Not checked here.",
       "also": []
     },
     {
@@ -219,6 +195,42 @@
       "id": "2136116537589469635",
       "desk": "markets",
       "line": "Newsletter account The Kobeissi Letter says the S&P 500 rose 0.7% on Christmas Eve to its highest since 16 November, with the Nasdaq 100 up 0.8%. It says the index is up 8% from its low. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136120171622175068",
+      "desk": "entertainment",
+      "line": "Serena Williams says she is about to start \"programming\", that she told her daughter she can watch Paw Patrol while flying, and that she goes back to the office for Starfire Ventures once the holidays are over.",
+      "also": []
+    },
+    {
+      "id": "2136154615737634871",
+      "desk": "politics",
+      "line": "ICE, the US immigration enforcement agency, posts an 18-second video with the words \"All we want for Christmas are mass deportations.\"",
+      "also": []
+    },
+    {
+      "id": "2136245269129785741",
+      "desk": "sports",
+      "line": "NBA reporter Shams Charania reports that Karl-Anthony Towns has agreed to a four-year, $220 million extension with the New York Knicks, through the 2030-31 season, citing his agent at CAA. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2135842887061451039",
+      "desk": "gaming",
+      "line": "Nintendo of America posts a photo about the dimensions of the Nintendo Switch 2, with a Christmas question about what is under the tree.",
+      "also": []
+    },
+    {
+      "id": "2136119982467735638",
+      "desk": "world",
+      "line": "X Freeze, a fan account of Elon Musk, says Japan's death rate is now more than twice its birth rate, and gives figures it attributes to official data for January to October 2026. It also recalls a May 2022 warning from Musk. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2135934932732043772",
+      "desk": "life",
+      "line": "A user quotes an earlier post and says someone wrote that \"white american cooking is just unboxing\", and that they cannot unsee it. The joke is about home cooking.",
       "also": []
     }
   ]

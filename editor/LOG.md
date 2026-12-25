@@ -12940,3 +12940,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 2 ids added to the watch list, 6 removed; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T05:36Z
+- Captures read: 0507Z (the only one after 0403Z). Last read: 0507Z. No new answers.
+- Not read: none.
+- X's check: 0507Z 85 confirmed, 0 missing, 3 mismatched (2136295895427948551 Stray_Kids, 2136309921637646526 NFL, 2136312697994293611 NFL; text differs only by hashtags or hidden characters), 0 withheld.
+- Pulse: 38 items on the file (6 new: Serena Williams on entertainment, ICE video on politics, Towns extension on sports, Switch 2 on gaming, Japan births and deaths on world, cooking joke on life; 4 dropped at about 36 hours: MKBHD Cybercab VIN, OpenAI GPT-Ada video, Underwood NIL auction, Ronaldo trophy). The build holds off two posts from accounts already shown (PopBase, MarioNawfal) and shows 36.
+- Added: none. Updated: none (pulse pass).
+- Left out: Amex CEO post (DailyMail, claims about a named person not confirmed outside X); Brandon Gill wife post (private person, insults); Mario Nawfal AI Mario speedrun (aggregator, account already shown); Musk reply to Rep. Panetta (account already shown, insult exchange); Harry Potter Snape recast (single unreliable source); hotdogbebrave (private person); Clint Eastwood tribute video (no description, cannot tell what it shows); Ethan Klein cocaine claim (unconfirmed accusation).
+- Requests: none filed; watch list rewritten (49 ids); plan rebuilt for 06Z. All 8 open requests are over three days old and stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.
