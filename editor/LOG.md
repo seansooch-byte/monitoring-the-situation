@@ -13094,3 +13094,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated for the swap; plan rebuilt for 20Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-25T20:30Z
+- Captures read: 2002Z. Last read: 2002Z. No new answers.
+- Not read: none.
+- X's check: 2002Z 53 confirmed, 0 missing, 1 mismatched (ResonanceEnter1 2002777542189892014, a February post, not on the pulse), 0 withheld. Earlier runs unchanged (1802Z 2 mismatched, neither on the pulse, already logged).
+- Pulse: 45 items on the file (2 new, 2 dropped). New: visegrad24 on the Finnish president and the Kh-101 missile (defense), unusual_whales small-business AI hiring survey (ai). Dropped: GeromanAT Hornet drone clip (defense) and MarioNawfal Super Mario AI run (ai), both past 35 hours. The build holds off six posts from accounts already shown and shows 39.
+- Added: none. Updated: none (pulse pass).
+- Left out: MLFootball anthem singer post (private individual); gagadaily "Jesus Christ" birthday post (point unclear); DiscussingFilm Mickey and Minnie post (entertainment already full from that account); a second Elon Musk internet post (account already shown there); Gerashchenko_en cat photos (old_content, February).
+- Requests: none filed; watch list updated for the swap; plan rebuilt for 21Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the starting message had no instructions beyond the contract. Nothing new.

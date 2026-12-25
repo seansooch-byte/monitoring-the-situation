@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T19:30:00Z",
-  "capture": "2026-12-25T1905Z",
+  "updated_at": "2026-12-25T20:30:00Z",
+  "capture": "2026-12-25T2002Z",
   "items": [
     {
       "id": "2136127258142056579",
@@ -57,12 +57,6 @@
       "id": "2136175152350286205",
       "desk": "tech",
       "line": "Tesla says a coming update, FSD v15.2, will let a driver tap anywhere in its Reality View and have the car park in that spot, pull over at the curb or leave a garage. The post carries a 32-second video and says the feature is \"rolling out shortly\". Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136025127049478343",
-      "desk": "defense",
-      "line": "GeromanAT, an account that posts on the war in Ukraine, shares a video it says shows a Russian soldier shooting down a Hornet drone with a \"Yolka\" interceptor. The post gives no place or date for the footage. Not checked here.",
       "also": []
     },
     {
@@ -270,15 +264,21 @@
       "also": []
     },
     {
-      "id": "2136026594728722520",
-      "desk": "ai",
-      "line": "Mario Nawfal says AI found a way to beat Super Mario Bros in under 90 seconds, against a human record he gives as 4 minutes 54 seconds. He says no human has done it live and the run was put together with software. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2136464757968224706",
       "desk": "ideas",
       "line": "The White House account posts a Christmas Day message saying \"God became man\" and that the administration joins Christians in celebrating the birth of Jesus. The post carries one photo.",
+      "also": []
+    },
+    {
+      "id": "2136464841581736371",
+      "desk": "defense",
+      "line": "News account visegrad24 says Finland's president, Alexander Stubb, has said that the object shot down over Finland on 23 December was a Russian Kh-101 cruise missile with an explosive warhead. The post carries a video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136522865004708092",
+      "desk": "ai",
+      "line": "Trading-news account unusual_whales reports figures from a Justworks and US Chamber of Commerce survey of small businesses: 23% that use AI raised hiring over the past year, against 9% that do not. Not checked here.",
       "also": []
     }
   ]
