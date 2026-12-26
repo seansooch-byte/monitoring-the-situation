@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-26T01:20:00Z",
-  "capture": "2026-12-26T0106Z",
+  "updated_at": "2026-12-26T02:25:00Z",
+  "capture": "2026-12-26T0206Z",
   "items": [
-    {
-      "id": "2136178847586648197",
-      "desk": "sports",
-      "line": "The NBA promotes a Christmas Day game it calls the league's first father-son matchup, Bronny James against LeBron James, 76ers and Lakers on Friday 25 December at 5 p.m. Eastern.",
-      "also": []
-    },
     {
       "id": "2136155994203840516",
       "desk": "sports",
@@ -68,12 +62,6 @@
       "also": []
     },
     {
-      "id": "2136326114196742172",
-      "desk": "markets",
-      "line": "WatcherGuru, a crypto news account, posts a list of Bitcoin's price on Christmas Day for each year from 2010 to 2026. The figures are the account's own. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2136135522032504940",
       "desk": "justice",
       "line": "The Daily Mail reports that a race discrimination lawsuit alleges the chief executive of American Express made demeaning remarks about several ethnic and religious groups. The post gives no court or filing date. The allegations are the lawsuit's and are not checked here.",
@@ -84,14 +72,6 @@
       "desk": "gaming",
       "line": "Elon Musk says he defeated the first boss in PoE2 (Path of Exile 2) by punching it in the butt, and posts a 2-minute video.",
       "also": []
-    },
-    {
-      "id": "2136106645730333185",
-      "desk": "entertainment",
-      "line": "The account sithdaddyx posts a video of about three and a half minutes it calls the most emotional Clint Eastwood tribute of the day. Eastwood died on 22 December at 96, according to news reports. See the story on this page.",
-      "also": [
-        "2135950810429186396"
-      ]
     },
     {
       "id": "2136132723613851728",
@@ -194,12 +174,6 @@
       "also": []
     },
     {
-      "id": "2136522865004708092",
-      "desk": "ai",
-      "line": "Trading-news account unusual_whales reports figures from a Justworks and US Chamber of Commerce survey of small businesses: 23% that use AI raised hiring over the past year, against 9% that do not. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2136550142291427474",
       "desk": "defense",
       "line": "Poland's president, Karol Nawrocki, says Poland stands in full solidarity with Finland after the missile incident there, and that it shows NATO needs a stronger posture on its eastern flank. He blames Russia's war and its actions across Europe and tags Finland's president.",
@@ -209,12 +183,6 @@
       "id": "2136556197343846643",
       "desk": "music",
       "line": "Fan-news account PopBase says Ariana Grande is the first female artist to pass 130 million monthly listeners on Spotify. The post carries one photo. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136536163813044229",
-      "desk": "music",
-      "line": "Fan-news account PopCrave says Wham!'s \"Last Christmas\" is the first song to be UK Christmas number one in three different years, 2023, 2024 and 2026. Not checked here.",
       "also": []
     },
     {
@@ -267,6 +235,44 @@
       "id": "2136296876702130180",
       "desk": "gaming",
       "line": "Pirat_Nation, an aggregator account, says French voice actors for Overwatch are refusing to sign new contracts with Blizzard and Microsoft, because clauses would let the companies use their voice recordings to train AI. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136623741551673723",
+      "desk": "sports",
+      "line": "The NBA posts a 9-second clip headed \"Bronny James guarding LeBron James\" from the Christmas Day game between the Lakers and the 76ers. The league calls it the first father-son matchup in its history.",
+      "also": [
+        "2136627245750104080"
+      ]
+    },
+    {
+      "id": "2136504968953880677",
+      "desk": "music",
+      "line": "Chart account chart data lists the most streamed song on global Spotify on each Christmas Eve since 2017. It shows \"All I Want For Christmas Is You\" every year to 2025, and \"Last Christmas\" for 2026. The list was not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136437049263620471",
+      "desk": "science",
+      "line": "World of Statistics says SpaceX made 170 orbital launch attempts in 2025 against 159 for the rest of the world combined, and cites Jonathan McDowell. SpaceX is the company of Elon Musk, who owns X. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136552580637499778",
+      "desk": "ai",
+      "line": "Jack Raines says he had GrokBot log into his Amex cards, enrol in the temporary retailer rewards and send him a list of the highest-value ones. Grok gathers this page's posts, and xAI makes it. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136571560794505624",
+      "desk": "defense",
+      "line": "OSINTdefender, an open-source intelligence account, says seven US Air Force KC-135R tankers are leaving Fairchild Air Force Base in Washington for MacDill Air Force Base in Florida, and that more were seen leaving Travis Air Force Base in California. It gives no reason. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136477065654182008",
+      "desk": "entertainment",
+      "line": "Netflix posts a 60-second video naming shows it says return in 2027, among them Bridgerton, Wednesday, One Piece, Ginny & Georgia and The Four Seasons.",
       "also": []
     }
   ]

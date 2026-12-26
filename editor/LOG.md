@@ -13149,3 +13149,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list swapped for the pulse; plan rebuilt for 02Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (see the 00:10Z entry). The starting message had no instructions beyond the contract.
+
+## 2026-12-26T02:30Z
+- Captures read: 0206Z. Last read: 0206Z. No new answers.
+- Not read: none.
+- X's check: 0206Z 118 confirmed, 0 missing, 0 mismatched, 0 withheld. The 0106Z mismatch (2136466766947901778) is already logged and not on the pulse.
+- Pulse: 44 items (6 new, 5 dropped). New: NBA clip of Bronny guarding LeBron (sports, replaces the NBA promo), chartdata Spotify Christmas Eve list (music), World of Statistics SpaceX launches (science), Jack Raines GrokBot Amex (ai), OSINTdefender tanker moves (defense), Netflix 2027 slate (entertainment). Dropped: sithdaddyx video (ageing out), NBA promo, WatcherGuru Bitcoin, unusual_whales Justworks, PopCrave Last Christmas. The build holds off two Elon Musk posts and shows 42. Quiet: medicine.
+- Added: 2026-12-24-lebron-bronny-first-father-son-matchup-christmas (sports). Updated: 2026-12-24-christmas-truce-russia-ukraine-violation-claims (truce ended, Kyiv ballistic attack, violation counts; correction added).
+- Left out: heichouwu hospital post (private individuals); Rowling reply to an Iranian user (private individual); old_content posts; Calabar crowd crush and Argentina recession (aggregator posts only, not researched this pass); Doumbé v Paul result and the US tanker moves (not researched this pass).
+- Requests: none filed; watch list updated; plan rebuilt for 03Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: npm test fails with this pass's changes. tests/coverage.test.mjs line 234 reports "section/news/index.html counts 21st, 22nd, 23rd": the news section prints a rank "111th in the paper" and the regex strips only "11th", so "111th" trips it. A test bug, not a story fault. The build still warns that four old stories cite posts X withholds or cannot find. The starting message had no instructions beyond the contract.
