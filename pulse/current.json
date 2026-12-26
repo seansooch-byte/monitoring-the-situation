@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-26T15:40:00Z",
-  "capture": "2026-12-26T1510Z",
+  "updated_at": "2026-12-26T16:40:00Z",
+  "capture": "2026-12-26T1606Z",
   "items": [
     {
       "id": "2136419290471346379",
@@ -22,12 +22,6 @@
       "also": [
         "2136627245750104080"
       ]
-    },
-    {
-      "id": "2136337039843062206",
-      "desk": "sports",
-      "line": "Footballer Mohamed Salah posts a Christmas greeting, the hashtag #MerryChristmas with a photo. The photo is not described in the record.",
-      "also": []
     },
     {
       "id": "2136600987192218087",
@@ -182,12 +176,6 @@
       "also": []
     },
     {
-      "id": "2136326823038628176",
-      "desk": "music",
-      "line": "PopBase marks ten years since George Michael died on Christmas Day.",
-      "also": []
-    },
-    {
       "id": "2136660334773678194",
       "desk": "disaster",
       "line": "In Japanese, the poster says Sapporo has \"disaster-level\" snow and that trains, flights and expressways have probably all stopped. A 6-second video is attached. Not checked here.",
@@ -258,6 +246,16 @@
       "desk": "music",
       "line": "BTS Charts & News posts a 16-second video and says the first BTS concert in Jakarta has started, as part of the group's Arirang world tour. The post gives no other detail.",
       "also": []
+    },
+    {
+      "id": "2136796816574206438",
+      "desk": "defense",
+      "line": "Fox News posts a video saying a US Navy warship has been spotted off the coast of Cuba, amid reports of a possible American strike. The post gives no ship name or source for the strike reports. Not checked here."
+    },
+    {
+      "id": "2136852555804348517",
+      "desk": "tech",
+      "line": "Watcher Guru says more than 50 Chinese payment firms were hit by an AI-driven cyberattack and that hackers stole millions of yuan. The post names no source. Not checked here."
     }
   ]
 }

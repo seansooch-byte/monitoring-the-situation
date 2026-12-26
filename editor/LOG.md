@@ -13182,3 +13182,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list now 53 ids; plan rebuilt for 16Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as the 14:20Z entry). The starting message had no instructions beyond the contract.
+
+## 2026-12-26T16:45Z
+- Captures read: 1606Z. Last read: 1606Z. No new answers.
+- Not read: none.
+- X's check: 1606Z 98 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged from the 15:45Z entry. I did not list the ids; none is on the pulse.
+- Pulse: 42 items (2 new, 2 dropped). New: Fox News on the warship off Cuba (defense), Watcher Guru on the reported cyberattack on Chinese payment firms (tech, marked not checked). Dropped: Salah greeting and PopBase George Michael (about 35 hours old). The build holds one Reuters item off the front and shows 41. Quiet: justice, medicine.
+- Added: 2026-12-25-us-warship-off-cuba-guantanamo-drills-china-warns (world, politics, defense). Updated: none; the truce and Finland stories had no new facts I could source.
+- Left out: EricLDaugh clip of Rubio saying Congress was notified (could not date it; similar words match earlier Iran and Venezuela statements); Houthi missile at Riyadh (Reuters; for the next story pass); Calabar crowd crush (no new sourcing); Starbucks shoplifter and Louisiana wife-and-boss video (private individuals); the Ilhan Omar husband post (unconfirmed claim about real people); LED lights post (old, health claim).
+- Requests: none filed; watch list updated for the pulse and the new story; plan rebuilt for 17Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.

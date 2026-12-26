@@ -1,0 +1,59 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-25-us-warship-off-cuba-guantanamo-drills-china-warns",
+  "title": "A US warship is reported off Cuba as Marines head to Guantanamo and China warns Washington",
+  "dek": "The Pentagon calls the Guantanamo moves training. Posts on X read them as steps toward a strike. No attack has been announced.",
+  "desks": [
+    "world",
+    "politics",
+    "defense"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-25T23:06:25Z",
+  "updated_at": "2026-12-26T16:30:00Z",
+  "what": [
+    "On Friday 25 December, Republican Senator Bill Cassidy posted that a preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States, and that there had been \"zero effort\" to make the case that Cuba is a significant national security risk. His post is the earliest in the record of this story. It follows weeks of reports, covered in an earlier story here, that the administration has weighed military options against Cuba's leaders.",
+    "On Saturday 26 December, Fox News posted a video saying a US Navy warship was spotted off the coast of Cuba \"as reports emerge of a possible American military strike.\" Earlier that morning the account unusual_whales posted that a warship was sailing toward Cuba, \"per ABC.\" I did not find an ABC or Pentagon statement about that ship. Search results point to reports that a US Navy ship was photographed off Cuba's northern coast on Christmas Day, but I could not open those pages. The sighting rests on posts and on those summaries.",
+    "What is on the record from before the weekend: ABC News reported on 22 December that several hundred Marines would go to Naval Station Guantanamo Bay for training in maritime interdiction, personnel recovery and casualty evacuation. A Southern Command spokesperson confirmed the exercises. The stated reason was training against \"hemispheric threats to include narco-terrorists.\" ABC's sources described it as part of the US pressure campaign on Cuba. CBS News reported the same week that the buildup is smaller than the one before the January 2026 capture of Venezuela's Nicolas Maduro, but not normal. On Saturday the open-source account OSINTtechnical posted that several US Air Force HC-130J aircraft were flying south over Florida from Moody Air Force Base. The post does not say where they were going.",
+    "China has answered in public. Al Jazeera reports that on Monday 21 December Chinese foreign ministry spokesperson Guo Jiakun told the US to stop threatening Cuba with force and to end sanctions and what he called a blockade. Al Jazeera's English account posted on 26 December that Beijing condemned threats to Cuba and said any use of force could bring unpredictable consequences for the US. I did not find the text of a new Chinese statement dated 26 December, so I cannot say whether that post repeats the earlier one. Cuban foreign minister Bruno Rodriguez has called for \"serious, responsible and respectful\" dialogue, according to ABC.",
+    "Some posts on the day carry clips of US officials said to be speaking about Cuba and Congress. I could not date a clip of Secretary of State Marco Rubio saying Congress leaders had been notified, and I have not used it. The White House has not announced a decision to attack."
+  ],
+  "why": "Ship sightings, aircraft tracks and drills are easy to see and easy to read as a countdown. Officials call the moves training, and supporters and critics of the administration read the same moves in opposite ways.",
+  "next": "Whether the Pentagon or the White House says what the ship is doing, what the Guantanamo exercises cover, and whether Congress votes on a war powers resolution.",
+  "posts": [
+    {
+      "id": "2136599473031889039",
+      "role": "origin"
+    },
+    {
+      "id": "2136677244558840074",
+      "role": "voice"
+    },
+    {
+      "id": "2136796816574206438",
+      "role": "voice"
+    },
+    {
+      "id": "2136834075570966994",
+      "role": "voice"
+    },
+    {
+      "id": "2136772100786696274",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ABC News, 22 December: Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba",
+      "url": "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652"
+    },
+    {
+      "label": "CBS News: U.S. ramps up military activity near Cuba as tensions with Havana escalate",
+      "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
+    },
+    {
+      "label": "Al Jazeera, 22 December: China warns the US over threats to Cuba. What can it do?",
+      "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do"
+    }
+  ]
+}
