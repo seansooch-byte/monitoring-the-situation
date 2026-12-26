@@ -13127,3 +13127,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated for the swap; plan rebuilt for 23Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the starting message had no instructions beyond the contract. Nothing new.
+
+## 2026-12-26T00:10Z
+- Captures read: 2302Z, 0001Z. Last read: 0001Z. No new answers.
+- Not read: none.
+- X's check: 2302Z 99 confirmed, 0 missing, 0 mismatched, 0 withheld. 0001Z 60 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (already logged, none on the pulse).
+- Pulse: 43 items (2 new, 4 dropped). New: Sky News on Kyiv missile attack (world), Pirat_Nation on Overwatch French voice actors (gaming). Dropped: atrupar Mullin clip, Muppet Doomsday parody, DiscussingFilm Nolan Die Hard (no longer among the largest), Reuters S-400 (small). The build holds off two Elon Musk posts and shows 41. Items near 34 hours (Eastwood tribute, Serena, Japan death rate) age out in the next pass or two.
+- Added: none. Updated: none (pulse pass). The Kyiv strike at the end of the ceasefire is a candidate for the next story pass: only aggregator and outlet posts so far.
+- Left out: Polymarket and EricLDaugh Trump posts (account already shown / partisan framing); MeidasTouch Kyiv post (claims about Putin's intent and a refused extension); crypto "whale" posts (promotional); private-individual and old_content posts.
+- Requests: none filed; watch list swapped for the pulse; plan rebuilt for 01Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build warns that four old stories cite posts X now withholds or cannot find (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy, 2026-11-27-taliban-balkh-women-names-bibi). The starting message had no instructions beyond the contract.

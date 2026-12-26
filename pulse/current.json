@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-25T23:45:00Z",
-  "capture": "2026-12-25T2302Z",
+  "updated_at": "2026-12-26T00:08:00Z",
+  "capture": "2026-12-26T0001Z",
   "items": [
     {
       "id": "2136178847586648197",
       "desk": "sports",
       "line": "The NBA promotes a Christmas Day game it calls the league's first father-son matchup, Bronny James against LeBron James, 76ers and Lakers on Friday 25 December at 5 p.m. Eastern.",
-      "also": []
-    },
-    {
-      "id": "2136193737369784563",
-      "desk": "entertainment",
-      "line": "DiscussingFilm quotes director Christopher Nolan saying Die Hard is a Christmas movie, and that the idea \"used to be a radical idea\". The post gives no date for the remarks.",
       "also": []
     },
     {
@@ -50,18 +44,6 @@
       "also": []
     },
     {
-      "id": "2136128558074368229",
-      "desk": "politics",
-      "line": "Journalist Aaron Rupar posts an 18-second clip of Senator Markwayne Mullin saying murder rates are down 110% because of President Trump's policies. The figure is Mullin's claim. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136195205975982551",
-      "desk": "entertainment",
-      "line": "The account DangerousThinkg shares an AI-made parody trailer that mixes the Muppets with Avengers: Doomsday. It credits an Instagram account, Alternate Reality Movies.",
-      "also": []
-    },
-    {
       "id": "2136120171622175068",
       "desk": "entertainment",
       "line": "Serena Williams says she is about to start \"programming\", that she told her daughter she can watch Paw Patrol while flying, and that she goes back to the office for Starfire Ventures once the holidays are over.",
@@ -83,12 +65,6 @@
       "id": "2136119982467735638",
       "desk": "world",
       "line": "X Freeze, a fan account of Elon Musk, says Japan's death rate is now more than twice its birth rate, and gives figures it attributes to official data for January to October 2026. It also recalls a May 2022 warning from Musk. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136313501572374610",
-      "desk": "defense",
-      "line": "Reuters reports, citing unnamed sources, that Turkey will begin transferring Russian S-400 air defence systems to Indonesia \"in coming hours\". Not checked here.",
       "also": []
     },
     {
@@ -280,6 +256,18 @@
       "id": "2136581164223873065",
       "desk": "sports",
       "line": "NFL reporter Rob Demovsky posts a 77-second video of Zaire Franklin on his tackle of Kyle Monangai in the Christmas Day game. Franklin says he has never played dirty and that he and his family have already received threats. Other posts say Monangai was hurt on the play; that has not been checked here."
+    },
+    {
+      "id": "2136600987192218087",
+      "desk": "world",
+      "line": "Sky News reports that Kyiv is under ballistic missile attack as a two-day ceasefire ends, citing the city's mayor, Vitali Klitschko, who urged people to stay in shelters. The post carries a 71-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136296876702130180",
+      "desk": "gaming",
+      "line": "Pirat_Nation, an aggregator account, says French voice actors for Overwatch are refusing to sign new contracts with Blizzard and Microsoft, because clauses would let the companies use their voice recordings to train AI. Not checked here.",
+      "also": []
     }
   ]
 }
