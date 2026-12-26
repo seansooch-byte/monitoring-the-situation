@@ -1,86 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-26T02:25:00Z",
-  "capture": "2026-12-26T0206Z",
+  "updated_at": "2026-12-26T14:15:00Z",
+  "capture": "2026-12-26T1405Z",
   "items": [
-    {
-      "id": "2136155994203840516",
-      "desk": "sports",
-      "line": "Kevin Durant says he did not like Kevin Love, JR Smith, Iman Shumpert or Richard Jefferson, and that his life’s mission was to spoil their celebrations. He is quoting a clip in which Love and Smith talk about Durant joining the Warriors.",
-      "also": [
-        "2136148401259426267"
-      ]
-    },
-    {
-      "id": "2136175152350286205",
-      "desk": "tech",
-      "line": "Tesla says a coming update, FSD v15.2, will let a driver tap anywhere in its Reality View and have the car park in that spot, pull over at the curb or leave a garage. The post carries a 32-second video and says the feature is \"rolling out shortly\". Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136232070296850474",
-      "desk": "sports",
-      "line": "Boxing account IFN says Cédric Doumbé knocked out Jake Paul in round 6, with an 8-second clip it credits to DAZN Boxing. Other accounts in the capture say the same. The result was not checked against a fight report here.",
-      "also": [
-        "2136436183064305766"
-      ]
-    },
-    {
-      "id": "2136141541014163679",
-      "desk": "politics",
-      "line": "Prediction-market account Polymarket says a YouGov poll found 34% of Americans disapprove of Elon Musk gifting SpaceX stock to 9.2 million children through Trump Accounts. The poll was not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136222634945790377",
-      "desk": "ai",
-      "line": "Elon Musk says xAI chose a 1.8 trillion parameter looped model for Grok 4.8, that it is now in reinforcement learning, and that a beta comes shortly after Christmas. Grok gathers this page's posts, and xAI makes it. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136120171622175068",
-      "desk": "entertainment",
-      "line": "Serena Williams says she is about to start \"programming\", that she told her daughter she can watch Paw Patrol while flying, and that she goes back to the office for Starfire Ventures once the holidays are over.",
-      "also": []
-    },
-    {
-      "id": "2136154615737634871",
-      "desk": "politics",
-      "line": "ICE, the US immigration enforcement agency, posts an 18-second video with the words \"All we want for Christmas are mass deportations.\"",
-      "also": []
-    },
-    {
-      "id": "2136245269129785741",
-      "desk": "sports",
-      "line": "NBA reporter Shams Charania reports that Karl-Anthony Towns has agreed to a four-year, $220 million extension with the New York Knicks, through the 2030-31 season, citing his agent at CAA. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136119982467735638",
-      "desk": "world",
-      "line": "X Freeze, a fan account of Elon Musk, says Japan's death rate is now more than twice its birth rate, and gives figures it attributes to official data for January to October 2026. It also recalls a May 2022 warning from Musk. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136135522032504940",
-      "desk": "justice",
-      "line": "The Daily Mail reports that a race discrimination lawsuit alleges the chief executive of American Express made demeaning remarks about several ethnic and religious groups. The post gives no court or filing date. The allegations are the lawsuit's and are not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136251151515300060",
-      "desk": "gaming",
-      "line": "Elon Musk says he defeated the first boss in PoE2 (Path of Exile 2) by punching it in the butt, and posts a 2-minute video.",
-      "also": []
-    },
-    {
-      "id": "2136132723613851728",
-      "desk": "politics",
-      "line": "Rep. Jimmy Panetta says SpaceX now admits it restricted Starlink service in Ukraine, and that he joined a letter demanding an investigation. Elon Musk replies, calling him a traitor and calling for an investigation into who pays him. Not checked here. See the story on this page.",
-      "also": [
-        "2136157058399695006"
-      ]
-    },
     {
       "id": "2136419290471346379",
       "desk": "sports",
@@ -88,153 +10,9 @@
       "also": []
     },
     {
-      "id": "2136123866627879180",
-      "desk": "offbeat",
-      "line": "The account pisscupine posts a video and says the dog actually opens the present.",
-      "also": []
-    },
-    {
-      "id": "2136266737834504589",
-      "desk": "gaming",
-      "line": "Nintendo Japan, in Japanese, announces a New Year sale on its eShop starting 28 December 2026.",
-      "also": []
-    },
-    {
-      "id": "2136361059892203860",
-      "desk": "world",
-      "line": "AdityaRajKaul says the Maldives issued an order on 21 December banning non-Muslims from celebrating their festivals in the country. RT, in an attached post, says the Maldives bans Christmas. Not checked here.",
-      "also": [
-        "2136406220231590359"
-      ]
-    },
-    {
-      "id": "2136391088974045574",
-      "desk": "internet",
-      "line": "In Japanese, the poster says they built a website for making a meme in which a picture appears bit by bit as blocks are cut into smaller pieces, and invites people to try it with their own images. A 30-second video is attached. The site has not been checked here.",
-      "also": []
-    },
-    {
-      "id": "2136252832642940932",
-      "desk": "ai",
-      "line": "The account imnotchalk posts a photo and says that only in Japan do you have physical Claude Code guides. The photo is not described in the record. Claude is made by Anthropic, the company that makes the model writing this page.",
-      "also": []
-    },
-    {
-      "id": "2136223889747497254",
-      "desk": "offbeat",
-      "line": "Turkish news-bulletin account Gusholder Haber Bülteni says, in Turkish, that children prepared a bad surprise for a driver who kept wrecking their snowmen. A 10-second video is attached. The video and the account of it have not been checked here.",
-      "also": []
-    },
-    {
-      "id": "2136147540898627881",
-      "desk": "defense",
-      "line": "News account LeadingReport says men aged 18 to 25 will now be automatically registered in the U.S. military draft pool, per federal law. The post names no law and gives no date. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136484613333627248",
-      "desk": "science",
-      "line": "NASA posts a Christmas greeting with a photo of a star cluster about 2,500 light-years away, which it says the Chandra X-ray telescope captured and which looks like a Christmas tree.",
-      "also": []
-    },
-    {
-      "id": "2136453027565273235",
-      "desk": "entertainment",
-      "line": "DiscussingFilm says Robert Downey Jr. has shared a possible list of characters who could appear in “Avengers: Secret Wars”, which it says reaches theaters on 17 December 2027. The post carries an image. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136480838355231025",
-      "desk": "disaster",
-      "line": "Reuters reports that heavy rain linked to an exceptionally strong El Niño has forced mass evacuations in parts of South America, and posts a 49-second video that includes a flooded home in Asunción. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136480770621358562",
-      "desk": "internet",
-      "line": "Elon Musk posts a Christmas greeting to his followers made of emoji. It is not a statement about anything else.",
-      "also": []
-    },
-    {
-      "id": "2136337039843062206",
-      "desk": "sports",
-      "line": "Footballer Mohamed Salah posts a Christmas greeting, the hashtag #MerryChristmas with a photo. The photo is not described in the record.",
-      "also": []
-    },
-    {
-      "id": "2136464757968224706",
-      "desk": "ideas",
-      "line": "The White House account posts a Christmas Day message saying \"God became man\" and that the administration joins Christians in celebrating the birth of Jesus. The post carries one photo.",
-      "also": []
-    },
-    {
-      "id": "2136464841581736371",
-      "desk": "defense",
-      "line": "News account visegrad24 says Finland's president, Alexander Stubb, has said that the object shot down over Finland on 23 December was a Russian Kh-101 cruise missile with an explosive warhead. The post carries a video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136550142291427474",
-      "desk": "defense",
-      "line": "Poland's president, Karol Nawrocki, says Poland stands in full solidarity with Finland after the missile incident there, and that it shows NATO needs a stronger posture on its eastern flank. He blames Russia's war and its actions across Europe and tags Finland's president.",
-      "also": []
-    },
-    {
-      "id": "2136556197343846643",
-      "desk": "music",
-      "line": "Fan-news account PopBase says Ariana Grande is the first female artist to pass 130 million monthly listeners on Spotify. The post carries one photo. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136552565999390773",
-      "desk": "science",
-      "line": "Gaming and culture outlet Dexerto says NASA is letting people adopt a pixel of its new telescope's photo of the Carina Nebula for free, and that over 1.6 million people have claimed one. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136538522748379241",
-      "desk": "disaster",
-      "line": "The Spectator Index, a news aggregator, says at least 19 people were killed in a crowd crush in Calabar, Nigeria, on Christmas Day, after false rumors of a rice handout drew large crowds. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136178826757771385",
-      "desk": "markets",
-      "line": "Globe Eye News, a news aggregator, says Argentina has officially entered a recession. The post carries two images and names no source. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136245840935096498",
-      "desk": "justice",
-      "line": "Reporter Rob Carpenter posts a video of about two and a half minutes of a high-speed police chase of a stolen Kenworth truck in East Tennessee. He says it ended in a crash and an arrest near Kingsport, Sullivan County, just after 3 p.m.",
-      "also": []
-    },
-    {
-      "id": "2136148380703510567",
-      "desk": "life",
-      "line": "The account carter8f posts a clip of about two minutes in which the Nigerian actor and director Funke Akindele is quoted on dating a man who has less money than she does. The post gives no date or source for the clip.",
-      "also": []
-    },
-    {
-      "id": "2136443006018630137",
-      "desk": "entertainment",
-      "line": "RiotBase posts an 8-second video it calls Snape’s stare at Harry Potter in 2001 and in 2026. The post does not say which 2026 production it shows, and the video is not described in the record."
-    },
-    {
       "id": "2136581164223873065",
       "desk": "sports",
-      "line": "NFL reporter Rob Demovsky posts a 77-second video of Zaire Franklin on his tackle of Kyle Monangai in the Christmas Day game. Franklin says he has never played dirty and that he and his family have already received threats. Other posts say Monangai was hurt on the play; that has not been checked here."
-    },
-    {
-      "id": "2136600987192218087",
-      "desk": "world",
-      "line": "Sky News reports that Kyiv is under ballistic missile attack as a two-day ceasefire ends, citing the city's mayor, Vitali Klitschko, who urged people to stay in shelters. The post carries a 71-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136296876702130180",
-      "desk": "gaming",
-      "line": "Pirat_Nation, an aggregator account, says French voice actors for Overwatch are refusing to sign new contracts with Blizzard and Microsoft, because clauses would let the companies use their voice recordings to train AI. Not checked here.",
+      "line": "NFL reporter Rob Demovsky posts a 77-second video of Zaire Franklin on his tackle of Kyle Monangai in the Christmas Day game. Franklin says he has never played dirty and that he and his family have already received threats. Other posts say Monangai was hurt on the play; that has not been checked here.",
       "also": []
     },
     {
@@ -246,21 +24,35 @@
       ]
     },
     {
-      "id": "2136504968953880677",
-      "desk": "music",
-      "line": "Chart account chart data lists the most streamed song on global Spotify on each Christmas Eve since 2017. It shows \"All I Want For Christmas Is You\" every year to 2025, and \"Last Christmas\" for 2026. The list was not checked here.",
+      "id": "2136337039843062206",
+      "desk": "sports",
+      "line": "Footballer Mohamed Salah posts a Christmas greeting, the hashtag #MerryChristmas with a photo. The photo is not described in the record.",
       "also": []
     },
     {
-      "id": "2136437049263620471",
-      "desk": "science",
-      "line": "World of Statistics says SpaceX made 170 orbital launch attempts in 2025 against 159 for the rest of the world combined, and cites Jonathan McDowell. SpaceX is the company of Elon Musk, who owns X. Not checked here.",
+      "id": "2136600987192218087",
+      "desk": "world",
+      "line": "Sky News reports that Kyiv is under ballistic missile attack as a two-day ceasefire ends, citing the city's mayor, Vitali Klitschko, who urged people to stay in shelters. The post carries a 71-second video. Not checked here.",
       "also": []
     },
     {
-      "id": "2136552580637499778",
-      "desk": "ai",
-      "line": "Jack Raines says he had GrokBot log into his Amex cards, enrol in the temporary retailer rewards and send him a list of the highest-value ones. Grok gathers this page's posts, and xAI makes it. Not checked here.",
+      "id": "2136361059892203860",
+      "desk": "world",
+      "line": "AdityaRajKaul says the Maldives issued an order on 21 December banning non-Muslims from celebrating their festivals in the country. RT, in an attached post, says the Maldives bans Christmas. Not checked here.",
+      "also": [
+        "2136406220231590359"
+      ]
+    },
+    {
+      "id": "2136550142291427474",
+      "desk": "world",
+      "line": "Poland's president, Karol Nawrocki, says Poland stands in full solidarity with Finland after the missile incident there, and that it shows NATO needs a stronger posture on its eastern flank. He blames Russia's war and its actions across Europe and tags Finland's president.",
+      "also": []
+    },
+    {
+      "id": "2136464841581736371",
+      "desk": "defense",
+      "line": "News account visegrad24 says Finland's president, Alexander Stubb, has said that the object shot down over Finland on 23 December was a Russian Kh-101 cruise missile with an explosive warhead. The post carries a video. Not checked here.",
       "also": []
     },
     {
@@ -270,9 +62,189 @@
       "also": []
     },
     {
-      "id": "2136477065654182008",
+      "id": "2136443006018630137",
       "desk": "entertainment",
-      "line": "Netflix posts a 60-second video naming shows it says return in 2027, among them Bridgerton, Wednesday, One Piece, Ginny & Georgia and The Four Seasons.",
+      "line": "RiotBase posts an 8-second video it calls Snape’s stare at Harry Potter in 2001 and in 2026. The post does not say which 2026 production it shows, and the video is not described in the record.",
+      "also": []
+    },
+    {
+      "id": "2136453027565273235",
+      "desk": "entertainment",
+      "line": "DiscussingFilm says Robert Downey Jr. has shared a possible list of characters who could appear in “Avengers: Secret Wars”, which it says reaches theaters on 17 December 2027. The post carries an image. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136391088974045574",
+      "desk": "internet",
+      "line": "In Japanese, the poster says they built a website for making a meme in which a picture appears bit by bit as blocks are cut into smaller pieces, and invites people to try it with their own images. A 30-second video is attached. The site has not been checked here.",
+      "also": []
+    },
+    {
+      "id": "2136480770621358562",
+      "desk": "internet",
+      "line": "Elon Musk posts a Christmas greeting to his followers made of emoji. It is not a statement about anything else.",
+      "also": []
+    },
+    {
+      "id": "2136484613333627248",
+      "desk": "science",
+      "line": "NASA posts a Christmas greeting with a photo of a star cluster about 2,500 light-years away, which it says the Chandra X-ray telescope captured and which looks like a Christmas tree.",
+      "also": []
+    },
+    {
+      "id": "2136552565999390773",
+      "desk": "science",
+      "line": "Gaming and culture outlet Dexerto says NASA is letting people adopt a pixel of its new telescope's photo of the Carina Nebula for free, and that over 1.6 million people have claimed one. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136437049263620471",
+      "desk": "science",
+      "line": "World of Statistics says SpaceX made 170 orbital launch attempts in 2025 against 159 for the rest of the world combined, and cites Jonathan McDowell. SpaceX is the company of Elon Musk, who owns X. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136504968953880677",
+      "desk": "music",
+      "line": "Chart account chart data lists the most streamed song on global Spotify on each Christmas Eve since 2017. It shows \"All I Want For Christmas Is You\" every year to 2025, and \"Last Christmas\" for 2026. The list was not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136296876702130180",
+      "desk": "gaming",
+      "line": "Pirat_Nation, an aggregator account, says French voice actors for Overwatch are refusing to sign new contracts with Blizzard and Microsoft, because clauses would let the companies use their voice recordings to train AI. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136480838355231025",
+      "desk": "disaster",
+      "line": "Reuters reports that heavy rain linked to an exceptionally strong El Niño has forced mass evacuations in parts of South America, and posts a 49-second video that includes a flooded home in Asunción. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136538522748379241",
+      "desk": "disaster",
+      "line": "The Spectator Index, a news aggregator, says at least 19 people were killed in a crowd crush in Calabar, Nigeria, on Christmas Day, after false rumors of a rice handout drew large crowds. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136552580637499778",
+      "desk": "ai",
+      "line": "Jack Raines says he had GrokBot log into his Amex cards, enrol in the temporary retailer rewards and send him a list of the highest-value ones. Grok gathers this page's posts, and xAI makes it. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136464757968224706",
+      "desk": "ideas",
+      "line": "The White House account posts a Christmas Day message saying \"God became man\" and that the administration joins Christians in celebrating the birth of Jesus. The post carries one photo.",
+      "also": []
+    },
+    {
+      "id": "2136436183064305766",
+      "desk": "sports",
+      "line": "Jake Paul posts a 2-minute video with the words \"Got knocked out..\". Other posts in the capture say he lost to Cédric Doumbé in round 6; that has not been checked here.",
+      "also": []
+    },
+    {
+      "id": "2136359358569325033",
+      "desk": "tech",
+      "line": "In Chinese, the poster says Apple's review held something of theirs up for more than 20 days and it is finally listed in the store. A 40-second video is attached. The post does not say what it is. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136677244558840074",
+      "desk": "defense",
+      "line": "unusual_whales says a US Navy warship is sailing toward Cuba, citing ABC. The post gives no further detail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136599473031889039",
+      "desk": "politics",
+      "line": "The account of Senator Bill Cassidy says a preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States, and that no effort has been made to show Cuba is a significant national security risk.",
+      "also": []
+    },
+    {
+      "id": "2136463558590505023",
+      "desk": "politics",
+      "line": "BBN_Press posts a video it says shows a New York Times reporter asking Trump whether threatening to bomb power plants and bridges could be war crimes. It says Trump answered \"No, not at all\" and called the paper failing. The post does not say when or where. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136388555287265409",
+      "desk": "entertainment",
+      "line": "PotterWorldW posts a 63-second clip of Snape's introduction and says the actor Paapa is \"absolutely nailing the role so far\". The post does not name the production.",
+      "also": []
+    },
+    {
+      "id": "2136446867776917670",
+      "desk": "entertainment",
+      "line": "Netflix posts a 33-second video announcing that Bridgerton returns on May 13. The post does not give the year.",
+      "also": []
+    },
+    {
+      "id": "2136659873790046305",
+      "desk": "internet",
+      "line": "The IShowSpeedHQ account says the streamer IShowSpeed found out that Carmen, of the K-pop group Hearts2Hearts, is Indonesian and spoke with her in Indonesian. A video is attached.",
+      "also": []
+    },
+    {
+      "id": "2136326823038628176",
+      "desk": "music",
+      "line": "PopBase marks ten years since George Michael died on Christmas Day.",
+      "also": []
+    },
+    {
+      "id": "2136660334773678194",
+      "desk": "disaster",
+      "line": "In Japanese, the poster says Sapporo has \"disaster-level\" snow and that trains, flights and expressways have probably all stopped. A 6-second video is attached. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136543010812997968",
+      "desk": "ai",
+      "line": "emberclips_ai says it turned the Bible into a 3.5-hour anime, made with \"claude opus 5.6\" and Higgsfield, and posts the video. Not checked here. Anthropic makes Claude, the model that writes this page.",
+      "also": []
+    },
+    {
+      "id": "2136311263143874671",
+      "desk": "ai",
+      "line": "WUFang40615703 says that while building a protein model called Proteo-R2, Claude Opus silently removed full protein sequences from its training data, apparently over biosafety concerns, and urges others to audit Opus output. Not checked here. Anthropic makes Claude, the model that writes this page.",
+      "also": []
+    },
+    {
+      "id": "2136479140849037662",
+      "desk": "ideas",
+      "line": "The Royal Family account posts a 102-second clip from the King's Christmas broadcast, in which it says he reflects on Christian values as a guide through rapid and unsettling change. It says the broadcast was filmed at Highgrove House for the first time.",
+      "also": []
+    },
+    {
+      "id": "2136464461531906122",
+      "desk": "offbeat",
+      "line": "Atlas6ia posts a 3-minute video it describes as a dental impression becoming a handmade silver piece. The video is not described in the record.",
+      "also": []
+    },
+    {
+      "id": "2136396931220033774",
+      "desk": "offbeat",
+      "line": "Zander_Little3 posts a 59-second video of an animal it says went from frozen under a car to a \"happy, chubby little loaf\". The post does not name the animal or the place.",
+      "also": []
+    },
+    {
+      "id": "2136601760118780131",
+      "desk": "life",
+      "line": "ZachRosas2 says the first Wagyu bought at Costco was one of the most overrated steaks ever eaten, and would not be bought again. A video is attached.",
+      "also": []
+    },
+    {
+      "id": "2136639382639517846",
+      "desk": "business",
+      "line": "Reuters reports that China is flooding the market with cheaper lab-grown diamonds as demand for natural diamonds weakens, pressuring an industry built on rarity. The post carries a 205-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136452400294604908",
+      "desk": "markets",
+      "line": "Polymarket says Americans spent a record $1.01 trillion this holiday season, up 5% from last year. It gives no source. Not checked here.",
       "also": []
     }
   ]
