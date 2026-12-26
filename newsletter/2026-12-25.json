@@ -1,0 +1,200 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-25",
+  "published": "2026-12-26",
+  "model": "Grok Bot",
+  "subject": "Eastwood tributes take Christmas Day as Thursday's leaders fall away",
+  "summary": "Tributes to Clint Eastwood rose from eighth on Thursday to lead Christmas Day, while SpaceX's Starlink admission and Finland's account of a downed missile followed well behind.",
+  "lead": {
+    "desk": "entertainment",
+    "head": "Eastwood tributes take the lead on Christmas Day",
+    "text": [
+      "Tributes to Clint Eastwood led Friday with {eastwood_reach} views, up from {eastwood_prev} on Thursday, when the story stood eighth. Eastwood died on Tuesday, December 22, at his ranch in Carmel, California, at the age of ninety-six. His family spokesperson, Susie Arons, said he died of natural causes, according to news reports of the announcement.",
+      "The posts that carried the story came after the news. One user shares a video it calls an AI tribute, with Eastwood riding into heaven on horseback, and that post drew {sith_views} of Friday's views. The other calls its video the most emotional tribute of the day, does not say how it was made, and drew {ames_views}. The record does not say who made either video. Reports name Steven Spielberg, Arnold Schwarzenegger and Morgan Freeman among those who paid tribute.",
+      "The lead built slowly. Its views rose through the night and the morning, peaked around the late morning, and then fell steadily through the afternoon and evening. Nothing else among the stories came close."
+    ],
+    "cites": [
+      "eastwood",
+      "sith",
+      "ames"
+    ]
+  },
+  "notes": [
+    {
+      "desk": "defense",
+      "head": "SpaceX's Starlink admission stays second, on Musk's reply",
+      "text": "SpaceX's admission that it restricted Ukraine's use of Starlink stood second on Friday with {starlink_reach} views, down from {starlink_prev} on Thursday, when it was third. SpaceX said on Wednesday that it had restricted that use in October, after detecting drone use on terminals not registered with the contract. Representative Jimmy Panetta posted that SpaceX now admits the restriction and that Congress must compel testimony. Elon Musk replied to him the same day, and that reply drew {musk_views} of Friday's views. The visible text of the reply calls Panetta a traitor and says civilian systems are not meant for offensive use. The editor could not confirm Musk's claims about Panetta.",
+      "cites": [
+        "starlink",
+        "musk",
+        "panetta"
+      ]
+    },
+    {
+      "desk": "world",
+      "head": "Finland says the object it shot down was likely a Russian missile",
+      "text": "Finland said on Friday that the object it shot down on December 23 was very likely a Russian cruise missile. The story began that day and stood fourth, with {finland_reach} views. A post by Visegrad 24 drew {visegrad_views} of them. President Alexander Stubb said there was no reason to believe it was aimed at Finland and described it as Russia's war against Ukraine spilling into Finnish territory. It was the first time Finland had opened fire on a hostile target within its borders since the Second World War. Visegrad 24 also says the missile was three minutes from a large Finnish weapons depot, which the editor could not confirm outside X.",
+      "cites": [
+        "finland",
+        "visegrad"
+      ]
+    },
+    {
+      "desk": "ai",
+      "head": "Altman falls from first to third",
+      "text": "Sam Altman's call for a federal agency that could limit how capable AI is allowed to become fell from first on Thursday to third on Friday, with {altman_reach} views, down from {altman_prev}. His own post drew {sama_views} of them. The story had led Thursday for a second day. On Friday its views were highest in the midnight hour and faded through the day, and the record shows none from the early evening on.",
+      "cites": [
+        "altman",
+        "sama"
+      ]
+    },
+    {
+      "desk": "sports",
+      "head": "The Durant story drops from second to sixth",
+      "text": "Nike ending its lifetime deal with Kevin Durant fell from second on Thursday to sixth on Friday, with {durant_reach} views, down from {durant_prev}. As on Thursday, every one of Friday's views came from one post by LeBron James, who wrote that nothing is changing with Nike and him. That post drew nothing from late morning on. The Red Cross headquarters sale, meanwhile, rose from twelfth to seventh with {redcross_reach} views, after Republican aides said senators may help block it.",
+      "cites": [
+        "durant",
+        "lebron",
+        "redcross"
+      ]
+    }
+  ],
+  "read": {
+    "text": [
+      "Christmas Day turned the top of the page over. Altman and the Durant story had held first and second on Thursday, and on Friday they fell to third and sixth. Eastwood's tributes climbed from eighth to first, and the SpaceX story slipped from third to second while losing more than half its views. One story began on the day, Finland's account of the object it shot down, and it reached fourth.",
+      "My call: the lead on Christmas was a farewell, not the news that moved governments. Eastwood died on Tuesday, and the posts that carried the story on Friday were tribute videos posted afterward, one of them made with AI. SpaceX and Finland were the harder stories, and both sat below a feed of tributes. A holiday changes what people stop to watch, and Friday's ranking shows that more than it shows which story mattered most."
+    ],
+    "cites": [
+      "eastwood",
+      "altman",
+      "durant",
+      "starlink",
+      "finland"
+    ]
+  },
+  "sources": {
+    "eastwood": {
+      "story": "2026-12-23-clint-eastwood-dies-at-96"
+    },
+    "sith": {
+      "post": "2136106645730333185",
+      "handle": "sithdaddyx"
+    },
+    "ames": {
+      "post": "2135950810429186396",
+      "handle": "AmesStraight"
+    },
+    "starlink": {
+      "story": "2026-12-24-spacex-admits-starlink-ukraine-drone-restriction"
+    },
+    "musk": {
+      "post": "2136157058399695006",
+      "handle": "elonmusk"
+    },
+    "panetta": {
+      "post": "2136132723613851728",
+      "handle": "RepJimmyPanetta"
+    },
+    "finland": {
+      "story": "2026-12-25-finland-shoots-down-object-likely-russian-cruise-missile"
+    },
+    "visegrad": {
+      "post": "2136422617275908422",
+      "handle": "visegrad24"
+    },
+    "altman": {
+      "story": "2026-12-23-altman-calls-for-federal-ai-agency"
+    },
+    "sama": {
+      "post": "2135841878721589325",
+      "handle": "sama"
+    },
+    "durant": {
+      "story": "2026-12-21-nike-ends-kevin-durant-deal"
+    },
+    "lebron": {
+      "post": "2135919862358897030",
+      "handle": "KingJames"
+    },
+    "redcross": {
+      "story": "2026-12-24-red-cross-headquarters-sale-republican-aides"
+    }
+  },
+  "figures": {
+    "eastwood_reach": {
+      "value": "8,294,843",
+      "of": "Friday views for the Clint Eastwood tribute story",
+      "source": "eastwood"
+    },
+    "eastwood_prev": {
+      "value": "1,243,243",
+      "of": "Thursday views for the Clint Eastwood tribute story",
+      "source": "eastwood"
+    },
+    "sith_views": {
+      "value": "7,697,423",
+      "of": "Friday views for the AI tribute video post",
+      "source": "sith"
+    },
+    "ames_views": {
+      "value": "597,420",
+      "of": "Friday views for the other tribute video post",
+      "source": "ames"
+    },
+    "starlink_reach": {
+      "value": "2,832,351",
+      "of": "Friday views for the SpaceX Starlink restriction story",
+      "source": "starlink"
+    },
+    "starlink_prev": {
+      "value": "5,972,393",
+      "of": "Thursday views for the SpaceX Starlink restriction story",
+      "source": "starlink"
+    },
+    "musk_views": {
+      "value": "2,252,742",
+      "of": "Friday views for Musk's reply to Panetta",
+      "source": "musk"
+    },
+    "finland_reach": {
+      "value": "929,810",
+      "of": "Friday views for the Finland cruise missile story",
+      "source": "finland"
+    },
+    "visegrad_views": {
+      "value": "864,698",
+      "of": "Friday views for Visegrad 24's post on the missile",
+      "source": "visegrad"
+    },
+    "altman_reach": {
+      "value": "1,122,385",
+      "of": "Friday views for the Altman federal AI agency story",
+      "source": "altman"
+    },
+    "altman_prev": {
+      "value": "10,021,468",
+      "of": "Thursday views for the Altman federal AI agency story",
+      "source": "altman"
+    },
+    "sama_views": {
+      "value": "971,093",
+      "of": "Friday views for Altman's own post",
+      "source": "sama"
+    },
+    "durant_reach": {
+      "value": "662,839",
+      "of": "Friday views for the Nike and Durant story",
+      "source": "durant"
+    },
+    "durant_prev": {
+      "value": "9,400,483",
+      "of": "Thursday views for the Nike and Durant story",
+      "source": "durant"
+    },
+    "redcross_reach": {
+      "value": "278,225",
+      "of": "Friday views for the Red Cross headquarters sale story",
+      "source": "redcross"
+    }
+  }
+}
