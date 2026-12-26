@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-26T16:40:00Z",
-  "capture": "2026-12-26T1606Z",
+  "updated_at": "2026-12-26T17:35:00Z",
+  "capture": "2026-12-26T1705Z",
   "items": [
     {
       "id": "2136419290471346379",
@@ -256,6 +256,26 @@
       "id": "2136852555804348517",
       "desk": "tech",
       "line": "Watcher Guru says more than 50 Chinese payment firms were hit by an AI-driven cyberattack and that hackers stole millions of yuan. The post names no source. Not checked here."
+    },
+    {
+      "id": "2136744618876145709",
+      "desk": "entertainment",
+      "line": "Siddharth Anand says the team behind the film KING has decided to remove \"a certain sequence that may have been interpreted otherwise\" after hearing from fans, and that the new version will be shorter. Shah Rukh Khan posts a similar message. Neither says what the sequence shows.",
+      "also": [
+        "2136833783710306807"
+      ]
+    },
+    {
+      "id": "2136737548106133767",
+      "desk": "justice",
+      "line": "NDTV reports that Umar Khalid was heckled with cries of \"anti-national\" as he returned to Tihar Jail when his four-day interim bail in the Delhi riots case ended, and posts a video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136592997282463840",
+      "desk": "sports",
+      "line": "NFL reporter Ian Rapoport says, citing sources, that early tests suggest Bears running back Kyle Monangai's ACL is intact, but that there is concern about his meniscus and MCL. He says an MRI was due the next morning. Not checked here.",
+      "also": []
     }
   ]
 }

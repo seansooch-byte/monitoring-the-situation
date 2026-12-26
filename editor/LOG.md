@@ -13193,3 +13193,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated for the pulse and the new story; plan rebuilt for 17Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.
+
+## 2026-12-26T17:35Z
+- Captures read: 1705Z. Last read: 1705Z. No new answers.
+- Not read: none.
+- X's check: 1705Z 149 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged from the 15:45Z entry. I did not list the ids; none is on the pulse.
+- Pulse: 45 items (3 new, 0 dropped). New: Siddharth Anand on removing a sequence from KING, with Shah Rukh Khan's similar post attached (entertainment), NDTV on Umar Khalid's return to Tihar Jail (justice, marked not checked), Ian Rapoport on Kyle Monangai's injury tests (sports, marked not checked). The build holds one Reuters item off the front and shows 44. Quiet: medicine. Next to age out: the cats_juice and AdityaRajKaul posts (about 34 hours).
+- Added: none. Updated: none (pulse pass).
+- Left out: Salah greeting (36 hours old at publish); Rowling replies (to private individuals); Jim Carrey Grinch post and Kylie Jenner breakup report (unconfirmed claims about real people); wokdior Zaire Franklin posts; hanzotalks free Spotify post (promotion); Devin Olsen FSD voice post (private individual; tech already has three); the 26/26/26 date post (that date does not exist); the Packers fan fight videos, ItsBigBroZo, worldisharmonys, JakeAndBall (private individuals or a minor); talicide nurse post (private person, medical claim).
+- Requests: none filed; watch list now 59 ids; plan rebuilt for 18Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.
