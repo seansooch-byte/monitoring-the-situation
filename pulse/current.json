@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-26T22:20:00Z",
-  "capture": "2026-12-26T2201Z",
+  "updated_at": "2026-12-26T23:15:00Z",
+  "capture": "2026-12-26T2304Z",
   "items": [
     {
       "id": "2136581164223873065",
@@ -66,12 +66,6 @@
       "also": []
     },
     {
-      "id": "2136552565999390773",
-      "desk": "science",
-      "line": "Gaming and culture outlet Dexerto says NASA is letting people adopt a pixel of its new telescope's photo of the Carina Nebula for free, and that over 1.6 million people have claimed one. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2136437049263620471",
       "desk": "science",
       "line": "World of Statistics says SpaceX made 170 orbital launch attempts in 2025 against 159 for the rest of the world combined, and cites Jonathan McDowell. SpaceX is the company of Elon Musk, who owns X. Not checked here.",
@@ -81,12 +75,6 @@
       "id": "2136504968953880677",
       "desk": "music",
       "line": "Chart account chart data lists the most streamed song on global Spotify on each Christmas Eve since 2017. It shows \"All I Want For Christmas Is You\" every year to 2025, and \"Last Christmas\" for 2026. The list was not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136480838355231025",
-      "desk": "disaster",
-      "line": "Reuters reports that heavy rain linked to an exceptionally strong El Niño has forced mass evacuations in parts of South America, and posts a 49-second video that includes a flooded home in Asunción. Not checked here.",
       "also": []
     },
     {
@@ -273,6 +261,12 @@
       "id": "2136848321318961370",
       "desk": "entertainment",
       "line": "Global Box Office, an aggregator, says \"Avengers: Doomsday\" took $38.6M on its second Friday in the US, a 79% fall from opening day, and calls it one of the worst such drops in Marvel history. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136926572468646257",
+      "desk": "gaming",
+      "line": "Synth Potato, a gaming account, says many modern games hold the player's hand too much, and that watching the average GTA 6 stream shows why. The post carries a video that is not described in the record.",
       "also": []
     },
     {
