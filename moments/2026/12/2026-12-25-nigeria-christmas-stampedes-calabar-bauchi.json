@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-25-nigeria-christmas-stampedes-calabar-bauchi",
+  "title": "Two crowd crushes at Christmas handouts in Nigeria kill at least 39",
+  "dek": "Crowds gathered for food and gifts in Calabar on Friday and in Bauchi on Saturday. President Tinubu has ordered both investigated.",
+  "desks": ["disaster", "world"],
+  "standing": "developing",
+  "started_at": "2026-12-25T19:04:13Z",
+  "updated_at": "2026-12-26T21:45:00Z",
+  "what": [
+    "On Friday 25 December a crowd crush in Calabar, in southern Nigeria, killed at least 19 people. CNN reports that police told the Associated Press the crowd gathered after misinformation about a food distribution at a Christmas charity event. ThisDay names the event as a City Boys food distribution.",
+    "On Saturday 26 December a second crush happened in Bauchi, in the north. CNN reports that Governor Bala Mohammed told Reuters a crowd broke the gate at Government House during an annual Christmas gift event: \"The stampede was too much. The gate was broken, and so we are now handling the emergency.\" CNN puts the Bauchi toll at at least 20, mostly women. ThisDay, written earlier, says only that many are feared dead. I could not open the wire reports or a statement from the Bauchi government, so the Bauchi figure rests on CNN's account of them.",
+    "President Bola Tinubu said on X on Saturday that he was deeply saddened by both tragedies. He asked the authorities to make sure the injured get the best care and that the circumstances of both are investigated, which ThisDay also reports. CNN reports that Amnesty International called the Calabar deaths a sign that Nigeria's economic crisis has deepened hunger.",
+    "The Spectator Index, a news aggregator, posted the Calabar toll on Friday and said false rumours of a rice handout drew the crowd. Police, as CNN relays them, say misinformation about a food distribution. Neither source I found says who started the rumour."
+  ],
+  "why": "Two deadly crushes in two days, in two regions, at events meant to help people. Posts about them ran into a wider argument about hunger and prices in Nigeria.",
+  "next": "The results of the investigations Tinubu ordered, and an official final toll for Bauchi.",
+  "posts": [
+    { "id": "2136538522748379241", "role": "origin" },
+    { "id": "2136876251067437344", "role": "official" }
+  ],
+  "sources": [
+    { "label": "ThisDay, 26 December: Tinubu orders probe into stampedes in Bauchi, Calabar", "url": "https://www.thisdaylive.com/2026/12/26/tinubu-orders-probe-into-stampedes-in-bauchi-calabar/" },
+    { "label": "CNN via KEYT, 26 December: Two crowd crushes at Christmas events in Nigeria leave dozens dead", "url": "https://keyt.com/news/national-world/cnn-world/2026/12/26/two-crowd-crushes-at-christmas-events-in-nigeria-leave-dozens-dead/" }
+  ]
+}

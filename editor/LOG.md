@@ -13237,3 +13237,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list now 59 ids; plan rebuilt for 21Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.
+
+## 2026-12-26T21:58Z
+- Captures read: 2101Z. Last read: 2101Z. No new answers.
+- Not read: none.
+- X's check: 2101Z 176 confirmed, 0 missing, 2 mismatched, 1 withheld. I did not list the ids; none is on the pulse or in a new story. Earlier runs unchanged.
+- Pulse: 47 items (4 new, 0 dropped). New: NYT on the Kyiv strike after the truce (world), President Tinubu on the stampedes (disaster), Global Box Office on the Avengers: Doomsday second Friday (entertainment, marked not checked), nexindie fighting-game footage (gaming). The build holds one Reuters item off the front and shows 46.
+- Added: 2026-12-25-nigeria-christmas-stampedes-calabar-bauchi (disaster). Updated: 2026-12-24-christmas-truce-russia-ukraine-violation-claims (Kyiv attack casualties and statements, with a correction line).
+- Left out: Avengers box office as a story (I found no source for the second-Friday figure); Iraq alert post (MarioNawfal, unconfirmed); California booster seat post (unchecked); CruellaXiii hospital post (private individuals); Rashford, Garnacho and De Zerbi transfer posts (no outside confirmation).
+- Requests: added r-2026-12-26-01 (Bauchi and Calabar official statements). Watch list extended by 5 ids; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four).

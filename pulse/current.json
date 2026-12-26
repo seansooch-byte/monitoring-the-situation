@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-26T20:06:00Z",
-  "capture": "2026-12-26T2001Z",
+  "updated_at": "2026-12-26T21:50:00Z",
+  "capture": "2026-12-26T2101Z",
   "items": [
     {
       "id": "2136419290471346379",
@@ -261,6 +261,30 @@
       "id": "2136830633729003525",
       "desk": "sports",
       "line": "Football transfer reporter Fabrizio Romano posts a list of Aston Villa’s last 13 Premier League results, from a 2-0 win over Leeds to a 3-2 win over Tottenham. He says it adds up to zero defeats. The post gives no dates for the games.",
+      "also": []
+    },
+    {
+      "id": "2136657143788970400",
+      "desk": "world",
+      "line": "The New York Times reports, citing the mayor of Kyiv, that Russia struck the city with ballistic missiles minutes after the Christmas truce ended.",
+      "also": []
+    },
+    {
+      "id": "2136876251067437344",
+      "desk": "disaster",
+      "line": "Nigeria's president, Bola Tinubu, says he is deeply saddened by the stampedes in Calabar on Friday and in Bauchi on Saturday, and asks that both be investigated. News reports put the deaths at dozens.",
+      "also": []
+    },
+    {
+      "id": "2136848321318961370",
+      "desk": "entertainment",
+      "line": "Global Box Office, an aggregator, says \"Avengers: Doomsday\" took $38.6M on its second Friday in the US, a 79% fall from opening day, and calls it one of the worst such drops in Marvel history. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136676228446785992",
+      "desk": "gaming",
+      "line": "The indie games account nexindie posts gameplay footage of \"Saturday AM: Battle Manga\", a 2v2 fighting game with rollback netcode, which it says is coming to PC and PS5 in 2027.",
       "also": []
     }
   ]

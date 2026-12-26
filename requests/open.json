@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-12-26T19:13:00Z",
+  "updated_at": "2026-12-26T21:55:00Z",
   "requests": [
     {
       "id": "r-2026-12-10-01",
@@ -49,6 +49,12 @@
       "kind": "context",
       "post": "2132919532906058234",
       "ask": "Reactions to the Montana HB 121 ruling from Attorney General Knudsen, Governor Gianforte, the ACLU of Montana or Legal Voice."
+    },
+    {
+      "id": "r-2026-12-26-01",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from the Bauchi state government, police or governor Bala Mohammed on the 26 December Government House stampede: the number of dead and injured and the cause. Also Cross River state or police posts on the Calabar crush of 25 December."
     }
   ]
 }

@@ -8,13 +8,13 @@
   ],
   "standing": "developing",
   "started_at": "2026-12-24T09:55:57Z",
-  "updated_at": "2026-12-26T02:25:00Z",
+  "updated_at": "2026-12-26T21:45:00Z",
   "what": [
     "Russia announced on 14 December, after a request from President Trump, a pause in attacks for Catholic and Protestant Christmas, 24 to 26 December. Al Jazeera reports the Russian Defence Ministry said there would be no attacks on Ukrainian territory with artillery, missiles, long-range precision weapons or drones, but only if Ukraine did the same. It is the first of three planned 48-hour pauses, with others for New Year and for Orthodox Christmas in January.",
     "The truce took effect late on Wednesday 23 December. Before it began, Russia fired a large barrage of missiles and drones at Ukraine. Reports differ on the toll: the Associated Press says 17 people were killed, and France 24 says at least 12.",
     "On Thursday 24 December Russia's Defence Ministry accused Ukraine of breaking the truce by continuing to attack Russian positions, according to the Associated Press. A post by the news account Mario Nawfal says Russia counts 346 Ukrainian violations and that Russian troops are \"strictly observing\" the truce. I did not find the 346 figure in a Russian or other source I opened, so it rests on that post. Ukraine's side of the count is not in the record I found.",
     "Kremlin spokesman Dmitry Peskov said Russia would respond \"massively\" and at once to any Ukrainian breach. President Volodymyr Zelensky said Ukraine would \"respond in kind\" to any Russian violation. He also said Ukraine had proposed that the pause run unbroken through the two weeks to Orthodox Christmas, RTE reports.",
-    "The truce ended at 11:01 p.m. Kyiv time on Friday 25 December. About an hour later Kyiv Mayor Vitali Klitschko warned that the capital was under ballistic missile attack. Al Jazeera reports that an infrastructure facility was hit and that power and water outages followed. I found no casualty figure in the reports I read. Sky News and the account OSINTtechnical posted the first reports on X.",
+    "The truce ended at 11:01 p.m. Kyiv time on Friday 25 December. About an hour later Kyiv Mayor Vitali Klitschko said the capital was under ballistic missile attack. RTE reports that at least one person died and 14 were hurt in Kyiv, that an infrastructure facility was hit, and that water supply was cut to the east bank of the Dnipro and parts of the west bank. RTE quotes President Zelensky saying Russia used 11 ballistic missiles, some supplied by North Korea, and dozens of drones. It reports Ukraine's air force counted 73 drones, 56 downed, and that Russia's Defence Ministry said that after the ceasefire expired its forces were continuing the \"special military operation\". Sky News, The New York Times and the account OSINTtechnical posted early reports on X.",
     "Al Jazeera also reports that Ukraine said Russian strikes killed two people in Donetsk region during the truce, and that Ukraine's General Staff counted 101 Russian attacks on Christmas Day. It says Russia accused Ukraine of more than 3,000 breaches, mostly drone strikes. Neither count is independently verified. Ukraine asked for the pause to run to 8 January. Al Jazeera reports the Kremlin declined, saying Vladimir Putin had received no concrete proposals. Two more 48-hour pauses are scheduled, from 30 December and from 5 January.",
     "Earlier holiday truces in this war, such as the Orthodox Easter pauses, ended with each side claiming hundreds or thousands of violations at the front. Neither side's count was independently verified."
   ],
@@ -24,6 +24,10 @@
     {
       "at": "2026-12-26T02:25:00Z",
       "text": "Added the end of the truce at 11:01 p.m. Kyiv time on 25 December, the ballistic missile attack on Kyiv an hour later, and each side's later violation counts. The earlier figure of 346 Russian-counted violations is now followed by a report of more than 3,000."
+    },
+    {
+      "at": "2026-12-26T21:45:00Z",
+      "text": "Replaced 'I found no casualty figure' with RTE's report of at least one death and 14 injured in Kyiv, and added Zelensky's and Russia's statements on the attack."
     }
   ],
   "posts": [
@@ -37,6 +41,10 @@
     },
     {
       "id": "2136614074255335888",
+      "role": "voice"
+    },
+    {
+      "id": "2136657143788970400",
       "role": "voice"
     }
   ],
@@ -60,6 +68,10 @@
     {
       "label": "Associated Press, on KOIN: A US-brokered Christmas truce begins between Russia and Ukraine (from a search summary; the page did not open for me)",
       "url": "https://www.koin.com/news/international/ap-a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"
+    },
+    {
+      "label": "RTE, 26 December: Missiles strike Kyiv an hour after truce ends, mayor says",
+      "url": "https://www.rte.ie/news/2026/1226/1604044-missiles-kyiv-truce/"
     }
   ]
 }
