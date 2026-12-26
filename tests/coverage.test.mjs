@@ -164,6 +164,14 @@ test('a period counts the days X was read on, and no story leads or ranks on the
 
 // ---- the pages of the real record
 
+// A count that ends in 1, 2 or 3 takes st, nd or rd, unless it ends in 11, 12 or 13: 21st, and 111th.
+const misordered = (t) => /(?<!1)[123]th\b/.test(t);
+
+test('the check on ordinals passes every right one, past a hundred too, and stops every wrong one', () => {
+  for (const t of ['1st', '4th', '11th', '12th', '13th', '101st', '110th', '111th', '112th', '113th', '1011th']) assert.ok(!misordered(`${t} in the paper`), t);
+  for (const t of ['1th', '2th', '3th', '21th', '22th', '23th', '101th', '121th']) assert.ok(misordered(`${t} in the paper`), `CONTROL: ${t}`);
+});
+
 test('the real record: the unread days of October and November, on every page that speaks of them', () => {
   const out = mkdtempSync(join(tmpdir(), 'mts-coverage-'));
   try {
@@ -231,6 +239,6 @@ test('the real record: the unread days of October and November, on every page th
     assert.deepEqual(unmeasured.sort(), unread.sort(), 'the archive says so of those days and of no other');
     assert.ok(json('find.json').days.filter((d) => ['2026-10-12', '2026-10-13'].includes(d.day)).every((d) => !('views' in d)));
     assert.ok(existsSync(join(out, 'edition', '2026-10-12', 'index.html')), 'no address has gone');
-    for (const f of readdirSync(out, { recursive: true }).filter((x) => x.endsWith('index.html'))) assert.ok(!/\b\d*(1th|[^1]2th|[^1]3th)\b/.test(readFileSync(join(out, f), 'utf8').replace(/\b11th\b/g, '')), `${f} counts 21st, 22nd, 23rd`);
+    for (const f of readdirSync(out, { recursive: true }).filter((x) => x.endsWith('index.html'))) assert.ok(!misordered(readFileSync(join(out, f), 'utf8')), `${f} counts 21st, 22nd, 23rd`);
   } finally { rmSync(out, { recursive: true, force: true }); }
 });
