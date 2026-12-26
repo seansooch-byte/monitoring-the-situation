@@ -13171,3 +13171,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list swapped for the pulse and recent stories (51 ids); plan rebuilt for 15Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy, 2026-11-27-taliban-balkh-women-names-bibi). Board #2118 and #2119 report that passes since 02:30Z pushed nothing; npm test passes now. The starting message had no instructions beyond the contract.
+
+## 2026-12-26T15:45Z
+- Captures read: 1510Z. Last read: 1510Z. No new answers.
+- Not read: none.
+- X's check: 1510Z 175 confirmed, 0 missing, 1 mismatched, 2 withheld. I did not list the ids; none is on the pulse (the build shows every chosen item as confirmed).
+- Pulse: 42 items (4 new, 2 dropped). New: NFL_DovKleiman on Mike McDaniel's Netflix debut (sports), Raindrops Media on the GTA 6 voice actor (gaming), Thomas Massie on wars (politics), BTS Jakarta concert (music). Dropped: Pirat_Nation (36 hours old) and WUFang40615703 (35.5 hours, would age out within the hour). The build holds one Reuters item off the front and shows 41. Quiet: justice, medicine. Next to age out: Salah greeting (33.8 hours), PopBase George Michael (34.5).
+- Added: none. Updated: none (pulse pass).
+- Left out: 0xSynapz and crazyclips_ (private individuals); USDefense_ "lockdown in China" and USmilitaryupdt (unconfirmed, sensational); Truthleak001 Epstein claims (unconfirmed); Jim Carrey Grinch post (unchecked factual claim about a real person); wokdior Zaire Franklin posts (claims of injury and ban, not checked; Demovsky's post with his own statement stays); Rowling replies (to private individuals); Gamingclipxcte GTA clip (missing at X).
+- Requests: none filed; watch list now 53 ids; plan rebuilt for 16Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as the 14:20Z entry). The starting message had no instructions beyond the contract.
