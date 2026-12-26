@@ -13248,3 +13248,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-26-01 (Bauchi and Calabar official statements). Watch list extended by 5 ids; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four).
+
+## 2026-12-26T22:20Z
+- Captures read: 2201Z. Last read: 2201Z. Answers: r-2026-12-26-01 answered not_found (no Bauchi or Cross River official post found).
+- Not read: none.
+- X's check: 2201Z 95 confirmed, 0 missing, 0 mismatched, 2 withheld. I did not list the ids of the withheld; none is on the pulse. Earlier runs unchanged.
+- Pulse: 46 items (0 new, 1 dropped). Dropped: Adam Schefter's Zach Ertz post (about 35 hours old). The build holds one Reuters item off the front and shows 45. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Rowling replies (no context in the record), Kylie Jenner relationship rumour (real person's claim, unconfirmed), Bears and Packers fan video (private people), Finland attack claim (unconfirmed), more Musk posts (account already holds a place).
+- Requests: none filed; r-2026-12-26-01 is answered not_found, for the next story pass to decide. Watch list now 62 ids; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
