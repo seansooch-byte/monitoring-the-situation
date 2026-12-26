@@ -13138,3 +13138,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list swapped for the pulse; plan rebuilt for 01Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build warns that four old stories cite posts X now withholds or cannot find (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy, 2026-11-27-taliban-balkh-women-names-bibi). The starting message had no instructions beyond the contract.
+
+## 2026-12-26T01:25Z
+- Captures read: 0106Z. Last read: 0106Z. No new answers.
+- Not read: none.
+- X's check: 0106Z 104 confirmed, 0 missing, 1 mismatched (2136466766947901778, official_jo1; not on the pulse), 0 withheld. Earlier runs unchanged.
+- Pulse: 43 items (1 new, 1 dropped). New: DiscussingFilm on Robert Downey Jr.'s Avengers: Secret Wars character list (entertainment), in place of DiscussingFilm's smaller Netflix slate post (same account). Nothing aged past 36 hours. The build holds off two Elon Musk posts and shows 41. The Eastwood tribute (14:28Z on the 24th) ages out after 02:28Z.
+- Added: none. Updated: none (pulse pass).
+- Left out: two videos with no description and no clear point (GTA joke, "Instant karma"); SeeRacists Michigan woman post (private individual); Clavicular post (personal claim about a named person); JamieMetzl Finland claim (unconfirmed). The Finland missile incident and the Kyiv strike remain candidates for the next story pass.
+- Requests: none filed; watch list swapped for the pulse; plan rebuilt for 02Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (see the 00:10Z entry). The starting message had no instructions beyond the contract.
