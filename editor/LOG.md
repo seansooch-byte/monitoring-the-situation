@@ -13226,3 +13226,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list now 61 ids; plan rebuilt for 20Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.
+
+## 2026-12-26T20:10Z
+- Captures read: 2001Z. Last read: 2001Z. No new answers.
+- Not read: none.
+- X's check: 2001Z 99 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier runs unchanged from the 19:15Z entry. I did not list the id of the withheld; it is not on the pulse.
+- Pulse: 43 items (1 new, 3 dropped). New: Fabrizio Romano's list of Aston Villa's last 13 league results (sports). Dropped: PotterWorldW, Yl5Acr and Zander_Little3 posts (about 35 hours). The build holds one Reuters item off the front and shows 42. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Kalshi tankers-in-Florida post (claim rests on a Miami Herald report not checked here; Cuba is already on the pulse; for the next story pass); spectatorindex TikTok fine post (account already holds a place); Oye_Nik Avengers cast, Cybertruck motorcycle, Wonyoung, khansmeme and Clipnewz posts (point unclear, or a real person's claim or a private person).
+- Requests: none filed; watch list now 59 ids; plan rebuilt for 21Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.

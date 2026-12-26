@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-26T19:12:00Z",
-  "capture": "2026-12-26T1900Z",
+  "updated_at": "2026-12-26T20:06:00Z",
+  "capture": "2026-12-26T2001Z",
   "items": [
     {
       "id": "2136419290471346379",
@@ -57,12 +57,6 @@
       "id": "2136453027565273235",
       "desk": "entertainment",
       "line": "DiscussingFilm says Robert Downey Jr. has shared a possible list of characters who could appear in “Avengers: Secret Wars”, which it says reaches theaters on 17 December 2027. The post carries an image. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136391088974045574",
-      "desk": "internet",
-      "line": "In Japanese, the poster says they built a website for making a meme in which a picture appears bit by bit as blocks are cut into smaller pieces, and invites people to try it with their own images. A 30-second video is attached. The site has not been checked here.",
       "also": []
     },
     {
@@ -144,12 +138,6 @@
       "also": []
     },
     {
-      "id": "2136388555287265409",
-      "desk": "entertainment",
-      "line": "PotterWorldW posts a 63-second clip of Snape's introduction and says the actor Paapa is \"absolutely nailing the role so far\". The post does not name the production.",
-      "also": []
-    },
-    {
       "id": "2136446867776917670",
       "desk": "entertainment",
       "line": "Netflix posts a 33-second video announcing that Bridgerton returns on May 13. The post does not give the year.",
@@ -183,12 +171,6 @@
       "id": "2136464461531906122",
       "desk": "offbeat",
       "line": "Atlas6ia posts a 3-minute video it describes as a dental impression becoming a handmade silver piece. The video is not described in the record.",
-      "also": []
-    },
-    {
-      "id": "2136396931220033774",
-      "desk": "offbeat",
-      "line": "Zander_Little3 posts a 59-second video of an animal it says went from frozen under a car to a \"happy, chubby little loaf\". The post does not name the animal or the place.",
       "also": []
     },
     {
@@ -273,6 +255,12 @@
       "id": "2136838680686051837",
       "desk": "tech",
       "line": "GCSA, a security research group, says Microsoft acknowledged its report of CVE-2026-122717, a Windows privilege-escalation flaw in a telemetry component that it rates high severity at 7.0. The post links what it calls Microsoft's advisory. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136830633729003525",
+      "desk": "sports",
+      "line": "Football transfer reporter Fabrizio Romano posts a list of Aston Villa’s last 13 Premier League results, from a 2-0 win over Leeds to a 3-2 win over Tottenham. He says it adds up to zero defeats. The post gives no dates for the games.",
       "also": []
     }
   ]
