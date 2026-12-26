@@ -13204,3 +13204,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list now 59 ids; plan rebuilt for 18Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.
+
+## 2026-12-26T18:40Z
+- Captures read: 1809Z. Last read: 1809Z. No new answers.
+- Not read: none.
+- X's check: 1809Z 98 confirmed, 0 missing, 1 mismatched (2136869690941362219, forwarddeploy, text differs only in invisible characters), 1 withheld (1492695013158907905, NIXXXBOT). Earlier runs unchanged. Neither is on the pulse.
+- Pulse: 43 items (0 new, 2 dropped). Dropped: the AdityaRajKaul and cats_juice posts (about to pass 36 hours). The build holds one Reuters item off the front and shows 42. Nothing in 1809Z was large or sure enough to add. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Rogers cyberattack post (WatcherGuru) and World Liberty Financial transfer post (unusual_whales): claims not confirmed outside X; for the next story pass.
+- Requests: none filed; plan rebuilt for 19Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.
