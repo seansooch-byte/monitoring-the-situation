@@ -13215,3 +13215,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; plan rebuilt for 19Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.
+
+## 2026-12-26T19:15Z
+- Captures read: 1900Z. Last read: 1900Z. No new answers.
+- Not read: none.
+- X's check: 1900Z 183 confirmed, 0 missing, 0 mismatched, 3 withheld. Earlier runs unchanged from the 18:40Z entry. I did not list the ids of the withheld; none is on the pulse.
+- Pulse: 45 items (2 new, 0 dropped). New: Al Jazeera English on the death of South African influencer Sbahle Mpisane (justice, marked not checked), GCSA on a Windows flaw it says Microsoft acknowledged (tech, marked not checked). The build holds one Reuters item off the front and shows 44. Next to age out: the PotterWorldW and Yl5Acr posts (about 34 hours). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Adam Schefter's second post (Rosenhaus statement; he already holds the sports place); mattvanswol Cuba timeline (unconfirmed claims; Cuba is already on the pulse); youlovebeejay "Infinite money glitch" (point unclear); kakarPathan_ boyfriend post (private individual, sexual); Rowling and Franklin posts as before.
+- Requests: none filed; watch list now 61 ids; plan rebuilt for 20Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four as before). The starting message had no instructions beyond the contract.

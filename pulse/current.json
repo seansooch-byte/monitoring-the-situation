@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-26T18:40:00Z",
-  "capture": "2026-12-26T1809Z",
+  "updated_at": "2026-12-26T19:12:00Z",
+  "capture": "2026-12-26T1900Z",
   "items": [
     {
       "id": "2136419290471346379",
@@ -261,6 +261,18 @@
       "id": "2136592997282463840",
       "desk": "sports",
       "line": "NFL reporter Ian Rapoport says, citing sources, that early tests suggest Bears running back Kyle Monangai's ACL is intact, but that there is concern about his meniscus and MCL. He says an MRI was due the next morning. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136832036929515565",
+      "desk": "justice",
+      "line": "Al Jazeera English reports that South African fitness influencer Sbahle Mpisane, known online as FitnessBunnie, was found stabbed to death in Johannesburg on Christmas Eve, aged 33. It says she had shared her recovery from a near-fatal car crash with millions of followers. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136838680686051837",
+      "desk": "tech",
+      "line": "GCSA, a security research group, says Microsoft acknowledged its report of CVE-2026-122717, a Windows privilege-escalation flaw in a telemetry component that it rates high severity at 7.0. The post links what it calls Microsoft's advisory. Not checked here.",
       "also": []
     }
   ]
