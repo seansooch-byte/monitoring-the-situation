@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T17:15:00Z",
-  "capture": "2026-12-27T1700Z",
+  "updated_at": "2026-12-27T18:15:00Z",
+  "capture": "2026-12-27T1802Z",
   "items": [
-    {
-      "id": "2136699084329382188",
-      "desk": "gaming",
-      "line": "Raindrops Media says Michael Jai White, who voices Kordell Grant in GTA 6, says that playing the game as a grown man is the definition of a waste of time. The post is a video with no description. Not checked here.",
-      "also": []
-    },
     {
       "id": "2136831233728590210",
       "desk": "politics",
@@ -90,14 +84,6 @@
       "desk": "markets",
       "line": "Unusual Whales reports a Bankrate study finding that Americans 55 and older account for 45% of US consumer spending and hold nearly $140 trillion in net worth. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2136706028171641333",
-      "desk": "internet",
-      "line": "MrBeast says a video of his has hit 1 billion views, and that he used to wonder if anyone would watch. The post does not name the video; news reports say it is his 2021 Squid Game recreation.",
-      "also": [
-        "2136707889267867938"
-      ]
     },
     {
       "id": "2137009519335182585",
@@ -233,6 +219,24 @@
       "id": "2137125948659237308",
       "desk": "music",
       "line": "OnThinIce, a fan account, says Frank Ocean has posted a new song on Instagram and shares a 5-minute-52-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137066034675036414",
+      "desk": "internet",
+      "line": "The account konemuted says streamer xQc has built an office where he can see what each AI agent is working on for his vibe-coded games. The post is a 41-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136831453707305115",
+      "desk": "gaming",
+      "line": "The account chetaslua says a \"Super Mario 3D\" made with \"6.3 Astra\" runs as one HTML file with no external assets, and links a playable page and a GitHub page. The post includes an 80-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136862026303422757",
+      "desk": "defense",
+      "line": "The account mattvanswol says the US Air Force moved large refuelling planes into Florida within 24 hours, and gives a timeline of US military moves near Cuba since 3 December, shown in a 48-second animation it says it made. Not checked here.",
       "also": []
     }
   ]

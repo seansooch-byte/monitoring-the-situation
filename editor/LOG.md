@@ -13457,3 +13457,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list -2, +1 (49 ids); plan rebuilt for 18Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T18:15Z
+- Captures read: 1802Z. Last read: 1802Z. No new answers.
+- Not read: none.
+- X's check: 1802Z 186 confirmed, 0 missing, 1 mismatched (2132911055483621612), 1 withheld (2137148777257672994). Neither is on the pulse.
+- Pulse: 39 items (3 new, 2 dropped at the 36-hour edge: MrBeast on 1 billion views, Raindrops Media on GTA 6). New: konemuted on xQc's AI agent office (internet), chetaslua on Super Mario 3D in one HTML file (gaming), mattvanswol on tanker planes and the Cuba timeline (defense). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: philarekt Apple Music offer (a promo link, point unclear); SharpTakeX Harry Potter scene (no media description, vague claim, tiny account); Kalshi and sentdefender defense posts (topic already shown); SkySportsPL Carragher (sports already has five); earlier exclusions stand (Kohli, yenzo_kuhl, x7i4n, ChicagoCritter, Kick_Champ, Elon Tesla posts, HappyPunch, NewsArenaIndia).
+- Requests: none filed; watch list -1, +3 (51 ids); plan rebuilt for 19Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
