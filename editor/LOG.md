@@ -13391,3 +13391,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list already covers the pulse, plan unchanged. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T11:45Z
+- Captures read: 1107Z. Last read: 1107Z. No new answers.
+- Not read: none.
+- X's check: 1107Z 53 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 31 items (0 new, 4 dropped at the 36-hour edge: Sky News Kyiv, Cassidy on Cuba, ZachRosas2 Wagyu, Rapoport on Bears). The build shows 30 (Unusual Whales held off the front). Quiet: medicine, ideas.
+- Added: 2026-12-26-israel-strikes-hezbollah-chief-of-staff-near-beirut (world, defense). Updated: none (live stories checked; Cuba and Kyiv reporting found nothing newer than their text).
+- Left out: Burnham Christmas dinner picture (point unclear); "lose access to a movie" post (point unclear); Bekaa strike count (only on a post, flagged in the story).
+- Requests: none filed; watch list +2 (the story's posts); plan rebuilt for 12Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find. The starting message had no instructions beyond the contract.

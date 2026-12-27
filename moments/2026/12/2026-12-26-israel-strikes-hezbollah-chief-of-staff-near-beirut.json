@@ -1,0 +1,28 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-26-israel-strikes-hezbollah-chief-of-staff-near-beirut",
+  "title": "Israel says it killed Hezbollah's military chief in a strike south of Beirut",
+  "dek": "It is the first strike on a senior Hezbollah figure since Gadi Eisenkot became prime minister on 10 December. Hezbollah confirmed the death on Sunday.",
+  "desks": ["world", "defense"],
+  "standing": "developing",
+  "started_at": "2026-12-26T22:54:42Z",
+  "updated_at": "2026-12-27T11:45:00Z",
+  "what": [
+    "On Saturday 26 December the Israeli military said it struck and killed Mohammad Ali Sharaf, known as Hajj Abu Issa, Hezbollah's chief of staff, \"at a hideout in the Mount Lebanon area to remove an immediate threat\", Al Jazeera reports. Lebanon's state news agency said the attack hit an apartment building in Dohet al-Hoss, south of Beirut. It is described as the closest strike to the capital in months.",
+    "Hezbollah confirmed on Sunday 27 December that Abu Issa had been killed. It said a public funeral would be held in southern Lebanon that day. Al Jazeera reports he took over as chief of staff about a year ago, after an Israeli strike killed his predecessor, Haytham Ali Tabatabai, in Beirut.",
+    "An Israeli official told Al Jazeera that over the past several months Israel had seen repeated attempts by Hezbollah to rebuild its military capabilities. Al Jazeera also reports that Washington was told in advance.",
+    "A second post, on Sunday morning, says Israel launched a wave of airstrikes across the Bekaa Valley, with at least 19 strikes and more to come. It cites \"our sources\". Search results from news outlets tie Israeli strikes in the Bekaa to the killing, but I could not open a report that gives a count for Sunday. The 19 figure rests on the post.",
+    "The first post asks whether Israel has \"reopened the war with Iran\". No source I opened says that. It is the poster's question, not a report."
+  ],
+  "why": "A named military chief was killed close to Beirut, the first such strike under a new Israeli prime minister. Accounts that watch the region are now asking whether it begins a wider round of fighting.",
+  "next": "Whether Hezbollah or Lebanon's government responds, and whether Israel or Lebanese officials report the Bekaa strikes and give a count.",
+  "posts": [
+    { "id": "2136958912167342423", "role": "origin" },
+    { "id": "2137112479289192476", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Al Jazeera: Israeli strike kills Hezbollah's chief of staff near Beirut", "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut" },
+    { "label": "Times of Israel: IDF kills Hezbollah's latest military chief in first Beirut-area strike since June", "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/" },
+    { "label": "SCMP: Israel says it killed Hezbollah chief of staff in Lebanon", "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon" }
+  ]
+}
