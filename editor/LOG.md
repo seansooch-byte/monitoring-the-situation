@@ -13446,3 +13446,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list -3, +2 (48 ids); plan rebuilt for 16Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T17:15Z
+- Captures read: 1559Z, 1700Z. Last read: 1700Z. No new answers. (No log entry exists for 1559Z; the pulse had been refreshed to it.)
+- Not read: none.
+- X's check: 1559Z 182 confirmed, 0 missing, 2 mismatched, 2 withheld. 1700Z 132 confirmed, 0 missing, 0 mismatched, 0 withheld. The ids not ok in 1559Z are not on the pulse.
+- Pulse: 38 items (1 new, 2 dropped at the 36-hour edge: unusual_whales on the Navy warship, Brand_Anuj piles video). New: liil_snoo cat tower post (offbeat). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: x7i4n cold shower video (no description, point unclear); Schefter, Romano, RapSheet and SkySports NFL and football items (sports already has five); jonathanvswan on the Air Force study (too small so far); earlier exclusions stand (yenzo_kuhl, NewsArenaIndia, slave_2_liberty, USA_Polling, Kohli, ChicagoCritter, Elon Tesla posts, HappyPunch).
+- Requests: none filed; watch list -2, +1 (49 ids); plan rebuilt for 18Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
