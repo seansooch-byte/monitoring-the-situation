@@ -13303,3 +13303,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated (2 added, 13 removed, 800 ids); plan rebuilt for 03Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T03:20Z
+- Captures read: 0304Z. Last read: 0304Z. No new answers.
+- Not read: none.
+- X's check: 0304Z 113 confirmed, 0 missing, 2 mismatched (2133791878877442084, 2136858484062683507), 1 withheld (2136742892265959901). None is on the pulse.
+- Pulse: 37 items (0 new, 2 dropped). Dropped: Royal Family King's broadcast (past 36 hours) and Elon Musk Christmas greeting (at the 36-hour edge). The build shows 36 (Unusual Whales held off the front). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: JK Rowling replies (pile-on, replies without their parents), Kylie Jenner/Chalamet (unconfirmed report), Elon SpaceX training post (involves xAI, would need a disclosure line; left for a story pass), Oye_Nik Avengers cast (19 photos, no description), toys-for-tots and Packers fan posts (private people or minors), sports posts (sports already full).
+- Requests: none filed; watch list updated (2 removed); plan rebuilt for 04Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
