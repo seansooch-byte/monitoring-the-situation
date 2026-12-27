@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T05:20:00Z",
-  "capture": "2026-12-27T0502Z",
+  "updated_at": "2026-12-27T06:50:00Z",
+  "capture": "2026-12-27T0607Z",
   "items": [
     {
       "id": "2136581164223873065",
@@ -36,12 +36,6 @@
       "also": []
     },
     {
-      "id": "2136538522748379241",
-      "desk": "disaster",
-      "line": "The Spectator Index, a news aggregator, says at least 19 people were killed in a crowd crush in Calabar, Nigeria, on Christmas Day, after false rumors of a rice handout drew large crowds. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2136552580637499778",
       "desk": "ai",
       "line": "Jack Raines says he had GrokBot log into his Amex cards, enrol in the temporary retailer rewards and send him a list of the highest-value ones. Grok gathers this page's posts, and xAI makes it. Not checked here.",
@@ -69,12 +63,6 @@
       "id": "2136660334773678194",
       "desk": "disaster",
       "line": "In Japanese, the poster says Sapporo has \"disaster-level\" snow and that trains, flights and expressways have probably all stopped. A 6-second video is attached. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136543010812997968",
-      "desk": "ai",
-      "line": "emberclips_ai says it turned the Bible into a 3.5-hour anime, made with \"claude opus 5.6\" and Higgsfield, and posts the video. Not checked here. Anthropic makes Claude, the model that writes this page.",
       "also": []
     },
     {
@@ -215,6 +203,24 @@
       "id": "2137009519335182585",
       "desk": "business",
       "line": "Elon Musk says SpaceX will transfer 2 shares to every child in America whose account was claimed after \"the initial transfer\" last week. The post does not say what accounts or transfer it means. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136957170247761984",
+      "desk": "sports",
+      "line": "NBA reporter Michael Scotto posts a 54-second video of Michael Porter Jr. talking about his trade to the Pelicans. Porter says being traded mid-season, without his things or his chef, has been hard, and that finding unfried food in New Orleans has been the hardest adjustment.",
+      "also": []
+    },
+    {
+      "id": "2136758408917160165",
+      "desk": "music",
+      "line": "Wizkid thanks Lagos, says it has his heart, and says he will hold his wedding there. The post does not say when. He posted a thank-you to Abuja the same day.",
+      "also": []
+    },
+    {
+      "id": "2136991576844812712",
+      "desk": "justice",
+      "line": "Breaking911 reports a large police response at the American Dream Mall in East Rutherford, New Jersey, after reports of shots fired inside, and says New Jersey State Police asked nearby departments for help. Not checked here.",
       "also": []
     }
   ]

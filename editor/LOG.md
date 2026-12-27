@@ -13336,3 +13336,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated (1 added, 1 removed); plan rebuilt for 06Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T06:50Z
+- Captures read: 0607Z. Last read: 0607Z. No new answers.
+- Not read: none.
+- X's check: 0607Z 46 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 36 items (3 new, 2 dropped). New: Michael Scotto's video of Michael Porter Jr. on his trade (sports), Wizkid on Lagos (music), Breaking911 on the American Dream Mall response (justice; unconfirmed, line says so). Dropped: Spectator Index Calabar stampede and emberclips_ai Bible anime (at the 36-hour edge). The build shows 35 (Unusual Whales held off the front). Quiet: medicine, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: earlier exclusions stand (Rowling replies, Elon Grok/SpaceX training posts, philarekt promotion, thsottiaux "It is time", Notts goal clip); Packers fan fight (private people), Indonesian post about women in India (insults about a nationality), mosque rifles post (unverified, religion), JakeAndBall kid clip (minor).
+- Requests: none filed; watch list updated (3 added, 2 removed); plan rebuilt for 07Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
