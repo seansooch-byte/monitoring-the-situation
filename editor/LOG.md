@@ -13402,3 +13402,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list +2 (the story's posts); plan rebuilt for 12Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find. The starting message had no instructions beyond the contract.
+
+## 2026-12-27T12:20Z
+- Captures read: 1204Z. Last read: 1204Z. No new answers.
+- Not read: none.
+- X's check: 1204Z 155 confirmed, 0 missing, 3 mismatched, 2 withheld. None of the five is on the pulse.
+- Pulse: 33 items (2 new, 0 dropped). New: Ezjie2 AI-made Demon Slayer film (entertainment; names Claude, so the line says Anthropic makes the model writing the page), josh1862 goal clip (sports). The build shows 32 (Unusual Whales held off the front). Quiet: medicine, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: Kohli children post and JakeAndBall kid clip (private people, a minor); rebukanrain video (Indonesian, crowd around a woman in India, private person); ChicagoCritter fan altercation (private people); philarekt promotion; Elon Tesla chauffeur post (product promotion); ZacksJerryRig Tesla clip and Oye_Nik Avengers cast post (point unclear from the text).
+- Requests: none filed; watch list +2 (47 ids); plan rebuilt for 13Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.

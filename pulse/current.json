@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T11:45:00Z",
-  "capture": "2026-12-27T1107Z",
+  "updated_at": "2026-12-27T12:20:00Z",
+  "capture": "2026-12-27T1204Z",
   "items": [
     {
       "id": "2136623741551673723",
@@ -191,6 +191,18 @@
       "id": "2136691127994720397",
       "desk": "offbeat",
       "line": "Brand_Anuj posts a 4-minute video titled \"Concrete Bottom Piles Diameter 80cm\". The post gives no caption beyond the title and does not say where or when it was filmed.",
+      "also": []
+    },
+    {
+      "id": "2136947595197214846",
+      "desk": "entertainment",
+      "line": "Ezjie2 says they made the whole Demon Slayer Sunrise Countdown finale into a 103-minute movie alone in about five days, using AI tools including Kling, Suno and Claude. Claude, the model writing this page, is made by Anthropic. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136851035834740953",
+      "desk": "sports",
+      "line": "The account josh1862 posts a 23-second video and calls it a goal of the season contender, tagged #Notts. The post does not say which match or when it was played. Not checked here.",
       "also": []
     }
   ]
