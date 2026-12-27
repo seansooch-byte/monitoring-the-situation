@@ -13468,3 +13468,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list -1, +3 (51 ids); plan rebuilt for 19Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T19:20Z
+- Captures read: 1901Z. Last read: 1901Z. No new answers.
+- Not read: none.
+- X's check: 1901Z 113 confirmed, 0 missing, 0 mismatched, 2 withheld. The withheld ids are not on the pulse.
+- Pulse: 39 items, none new, none dropped (oldest is 35 hours). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: the 1901Z newcomers were all small or already covered (Schefter and RapSheet on the Jets QB, NFL game clips: sports already has five); earlier exclusions stand (Kohli, philarekt, yenzo_kuhl, SharpTakeX, x7i4n, ChicagoCritter, Elon Tesla posts, HappyPunch, NewsArenaIndia).
+- Requests: none filed; watch list unchanged (51 ids); plan rebuilt for 20Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
