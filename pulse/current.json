@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-26T23:15:00Z",
-  "capture": "2026-12-26T2304Z",
+  "updated_at": "2026-12-27T00:40:00Z",
+  "capture": "2026-12-27T0004Z",
   "items": [
     {
       "id": "2136581164223873065",
@@ -42,12 +42,6 @@
       "also": []
     },
     {
-      "id": "2136443006018630137",
-      "desk": "entertainment",
-      "line": "RiotBase posts an 8-second video it calls Snape’s stare at Harry Potter in 2001 and in 2026. The post does not say which 2026 production it shows, and the video is not described in the record.",
-      "also": []
-    },
-    {
       "id": "2136453027565273235",
       "desk": "entertainment",
       "line": "DiscussingFilm says Robert Downey Jr. has shared a possible list of characters who could appear in “Avengers: Secret Wars”, which it says reaches theaters on 17 December 2027. The post carries an image. Not checked here.",
@@ -63,12 +57,6 @@
       "id": "2136484613333627248",
       "desk": "science",
       "line": "NASA posts a Christmas greeting with a photo of a star cluster about 2,500 light-years away, which it says the Chandra X-ray telescope captured and which looks like a Christmas tree.",
-      "also": []
-    },
-    {
-      "id": "2136437049263620471",
-      "desk": "science",
-      "line": "World of Statistics says SpaceX made 170 orbital launch attempts in 2025 against 159 for the rest of the world combined, and cites Jonathan McDowell. SpaceX is the company of Elon Musk, who owns X. Not checked here.",
       "also": []
     },
     {
@@ -93,12 +81,6 @@
       "id": "2136464757968224706",
       "desk": "ideas",
       "line": "The White House account posts a Christmas Day message saying \"God became man\" and that the administration joins Christians in celebrating the birth of Jesus. The post carries one photo.",
-      "also": []
-    },
-    {
-      "id": "2136436183064305766",
-      "desk": "sports",
-      "line": "Jake Paul posts a 2-minute video with the words \"Got knocked out..\". Other posts in the capture say he lost to Cédric Doumbé in round 6; that has not been checked here.",
       "also": []
     },
     {
@@ -165,12 +147,6 @@
       "id": "2136639382639517846",
       "desk": "business",
       "line": "Reuters reports that China is flooding the market with cheaper lab-grown diamonds as demand for natural diamonds weakens, pressuring an industry built on rarity. The post carries a 205-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136452400294604908",
-      "desk": "markets",
-      "line": "Polymarket says Americans spent a record $1.01 trillion this holiday season, up 5% from last year. It gives no source. Not checked here.",
       "also": []
     },
     {
@@ -270,9 +246,27 @@
       "also": []
     },
     {
-      "id": "2136676228446785992",
-      "desk": "gaming",
-      "line": "The indie games account nexindie posts gameplay footage of \"Saturday AM: Battle Manga\", a 2v2 fighting game with rollback netcode, which it says is coming to PC and PS5 in 2027.",
+      "id": "2136862250333852063",
+      "desk": "world",
+      "line": "Ukraine's president, Volodymyr Zelensky, says Russia attacked Ukraine before the Christmas ceasefire and again right after it, and that Russia is negating diplomacy and trying to demean America's efforts. The post carries a video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136950232176906556",
+      "desk": "science",
+      "line": "SpaceX announces a Falcon 9 launch of 27 Starlink satellites from California and shares a link to watch it.",
+      "also": []
+    },
+    {
+      "id": "2136874971901419590",
+      "desk": "tech",
+      "line": "The account DevinOlsenn posts a 36-second video of asking Grok to drive home, play music and quiet the screen in a Tesla, and says FSD V15.2 \"is going to blow your mind\". Grok is made by xAI, which also makes the model that gathers this page's posts. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136945399399072154",
+      "desk": "markets",
+      "line": "Unusual Whales reports a Bankrate study finding that Americans 55 and older account for 45% of US consumer spending and hold nearly $140 trillion in net worth. Not checked here.",
       "also": []
     }
   ]

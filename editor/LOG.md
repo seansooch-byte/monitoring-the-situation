@@ -13270,3 +13270,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated (one added, two removed); plan rebuilt for 00Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T00:40Z
+- Captures read: 0004Z. Last read: 0004Z. No new answers.
+- Not read: none.
+- X's check: 0004Z 182 confirmed, 0 missing, 0 mismatched, 2 withheld. I did not list the ids of the withheld; none is on the pulse. Earlier runs on 26 Dec show mismatches (up to 4 in a run); none of those ids is on the pulse.
+- Pulse: 44 items (4 new, 5 dropped). New: Zelensky on the ceasefire attacks (world), SpaceX Starlink launch (science), DevinOlsenn on Grok in a Tesla (tech, xAI disclosed), Unusual Whales on spending by those 55 and older (markets). Dropped: stats_feed, Jake Paul and RiotBase (past 36 hours), Polymarket (about to pass 36 hours), nexindie (smallest of gaming). The build holds the Unusual Whales item off the front (that account already holds a place) and shows 43 there. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Rowling reply pile-on (no context in the record), Michael Jordan and Nike claim (unconfirmed, real people), Black Hawks posts (Cuba claims unconfirmed, account already holds a place on defense), Pfizer warehouse tornado posts (unconfirmed), other Musk posts (account already holds a place), "RIP Netflix" promo, britishkangaroo website joke (point unclear), CaliRN619 (reads as health advice).
+- Requests: none filed; watch list updated (4 added, 5 removed, 60 ids); plan rebuilt for 01Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
