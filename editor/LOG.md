@@ -13358,3 +13358,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the watch list already covers every pulse post, plan unchanged. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T08:30Z
+- Captures read: 0806Z. Last read: 0806Z. No new answers.
+- Not read: none.
+- X's check: 0806Z 36 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 35 items (1 new, 2 dropped). New: Rep. Carlos Gimenez on Cuba as a listed State Sponsor of Terrorism (world; line says not checked). Dropped: Nawrocki on Finland and Jack_Raines GrokBot Amex (both past the 36-hour edge). The build shows 34 (Unusual Whales held off the front). Quiet: medicine, ideas, ai.
+- Added: none. Updated: none (pulse pass).
+- Left out: Virat Kohli's post about his children on a trip (media undescribed and may show minors; when in doubt); Elon Musk SpaceX and Grok posts, forwarddeploy hiring ad, alexandr_wang reply (point unclear); earlier exclusions stand.
+- Requests: none filed; watch list updated (1 added, 2 removed); plan rebuilt for 09Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). An untracked scratch file _up.mjs is left in the repo root because deleting it needed approval. The starting message had no instructions beyond the contract.

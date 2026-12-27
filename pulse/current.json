@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T07:15:00Z",
-  "capture": "2026-12-27T0707Z",
+  "updated_at": "2026-12-27T08:30:00Z",
+  "capture": "2026-12-27T0806Z",
   "items": [
     {
       "id": "2136581164223873065",
@@ -24,21 +24,9 @@
       "also": []
     },
     {
-      "id": "2136550142291427474",
-      "desk": "world",
-      "line": "Poland's president, Karol Nawrocki, says Poland stands in full solidarity with Finland after the missile incident there, and that it shows NATO needs a stronger posture on its eastern flank. He blames Russia's war and its actions across Europe and tags Finland's president.",
-      "also": []
-    },
-    {
       "id": "2136571560794505624",
       "desk": "defense",
       "line": "OSINTdefender, an open-source intelligence account, says seven US Air Force KC-135R tankers are leaving Fairchild Air Force Base in Washington for MacDill Air Force Base in Florida, and that more were seen leaving Travis Air Force Base in California. It gives no reason. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136552580637499778",
-      "desk": "ai",
-      "line": "Jack Raines says he had GrokBot log into his Amex cards, enrol in the temporary retailer rewards and send him a list of the highest-value ones. Grok gathers this page's posts, and xAI makes it. Not checked here.",
       "also": []
     },
     {
@@ -221,6 +209,12 @@
       "id": "2136991576844812712",
       "desk": "justice",
       "line": "Breaking911 reports a large police response at the American Dream Mall in East Rutherford, New Jersey, after reports of shots fired inside, and says New Jersey State Police asked nearby departments for help. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136855413773742233",
+      "desk": "world",
+      "line": "Rep. Carlos A. Gimenez says Cuba's government is a listed State Sponsor of Terrorism that threatens US national security, and that people who suggest otherwise are repeating the regime's talking points. The post carries an image. Not checked here.",
       "also": []
     }
   ]
