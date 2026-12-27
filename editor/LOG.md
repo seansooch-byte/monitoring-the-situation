@@ -13512,3 +13512,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; liil_snoo removed from the watch list (59 ids); plan rebuilt for 23Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T23:35Z
+- Captures read: 2309Z. Last read: 2309Z. No new answers.
+- Not read: none.
+- X's check: 2309Z 69 confirmed, 1 missing, 0 mismatched, 1 withheld. Missing: 2137320620908023818 (NBA). Withheld: 2137082674984661101 (KourtneyKakes1). Neither is on the pulse.
+- Pulse: 43 items in the file (42 on the build; elonmusk's second post held off the front page), none new, 1 dropped: Fox News on the warship off Cuba (35 hours old, at the edge). The Cuba story still cites it, so it stays on the watch list. Oldest item now about 33 hours. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Virat Kohli's statement about fans stopping his car (largest new post, but its video and photo are undescribed and may show his children; for the next story pass if a source confirms it); Zendaya wedding clip (private person); Arteta on Lewis-Skelly (Fabrizio Romano already holds sports); earlier exclusions stand.
+- Requests: none filed; watch list unchanged (58 ids); plan rebuilt for 00Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
