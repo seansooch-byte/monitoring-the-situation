@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T19:20:00Z",
-  "capture": "2026-12-27T1901Z",
+  "updated_at": "2026-12-27T20:15:00Z",
+  "capture": "2026-12-27T2003Z",
   "items": [
     {
       "id": "2136831233728590210",
@@ -18,12 +18,6 @@
       "id": "2136852555804348517",
       "desk": "tech",
       "line": "Watcher Guru says more than 50 Chinese payment firms were hit by an AI-driven cyberattack and that hackers stole millions of yuan. The post names no source. Not checked here."
-    },
-    {
-      "id": "2136737548106133767",
-      "desk": "justice",
-      "line": "NDTV reports that Umar Khalid was heckled with cries of \"anti-national\" as he returned to Tihar Jail when his four-day interim bail in the Delhi riots case ended, and posts a video. Not checked here.",
-      "also": []
     },
     {
       "id": "2136832036929515565",
@@ -237,6 +231,48 @@
       "id": "2136862026303422757",
       "desk": "defense",
       "line": "The account mattvanswol says the US Air Force moved large refuelling planes into Florida within 24 hours, and gives a timeline of US military moves near Cuba since 3 December, shown in a 48-second animation it says it made. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136952730593948051",
+      "desk": "ai",
+      "line": "Elon Musk tells readers to give Grok Bot their hardest tasks and links to it. Grok is made by xAI, which also makes the model that gathers this page's posts.",
+      "also": []
+    },
+    {
+      "id": "2136958654708670817",
+      "desk": "offbeat",
+      "line": "The account ambowski says a cat was struggling in his litter box, and that X-rays at the vet showed a stool too large for him to pass. The post jokes about the $1,000 bill. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136972741081465134",
+      "desk": "gaming",
+      "line": "The account Jurrisco posts a 15-second video of a player in a game and calls it the greatest game ever. The video is not described in the record, and the post does not say which game it is.",
+      "also": []
+    },
+    {
+      "id": "2137028200370692315",
+      "desk": "world",
+      "line": "NewsAlgebraIND, an Indian news account, says Sheikh Hasina has appealed to Bangladesh's army not to follow any undemocratic order from the government. The post shows one photo, which has no description in the record. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137248000909148651",
+      "desk": "politics",
+      "line": "Watcher Guru, a news account, says President Trump has announced an executive order to ban money transfers from the US to Somalia. The post gives no source. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137267151421767708",
+      "desk": "ai",
+      "line": "Senator Bernie Sanders says OpenAI chief executive Sam Altman has stockpiled guns, gold, antibiotics and gas masks and is adding $1.4 million of solar power, generators, water tanks and propane to his home. He asks why billionaires are preparing for doomsday. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137210321236611375",
+      "desk": "justice",
+      "line": "PicturesFoIder, an entertainment account, says Dua Lipa has received court approval to move forward with her $15 million lawsuit against Samsung over unauthorized use of her image. Not checked here.",
       "also": []
     }
   ]

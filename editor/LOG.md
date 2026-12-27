@@ -13479,3 +13479,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list unchanged (51 ids); plan rebuilt for 20Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T20:15Z
+- Captures read: 2003Z. Last read: 2003Z. No new answers.
+- Not read: none.
+- X's check: 2003Z 198 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 45 items (7 new, 1 dropped at the 36-hour edge: NDTV on Umar Khalid). New: Elon Musk Grok Bot (ai), ambowski cat (offbeat), Jurrisco game clip (gaming), NewsAlgebraIND on Hasina (world), Watcher Guru on Somalia transfers (politics), Bernie Sanders on Altman (ai), PicturesFoIder on Dua Lipa v Samsung (justice). The build holds back the second posts from elonmusk and watcherguru on the front page; they stand on their desk pages. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Chris Long on Trump (profanity, quarrel between two people); NFL Aaron Glenn flag clip (sports already has six); Kalshi on Trump Accounts (topic covered by Musk's post); earlier exclusions stand.
+- Requests: none filed; watch list -1, +7 (57 ids); plan rebuilt for 21Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
