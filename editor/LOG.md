@@ -13491,13 +13491,13 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
 
-## 2026-12-26T21:58Z
-- Captures read: 2101Z. Last read: 2101Z. No new answers.
+## 2026-12-27T21:58Z
+- Captures read: 2104Z. Last read: 2104Z. No new answers.
 - Not read: none.
-- X's check: 2101Z 176 confirmed, 0 missing, 2 mismatched, 1 withheld. I did not list the ids; none is on the pulse or in a new story. Earlier runs unchanged.
-- Pulse: 47 items (4 new, 0 dropped). New: NYT on the Kyiv strike after the truce (world), President Tinubu on the stampedes (disaster), Global Box Office on the Avengers: Doomsday second Friday (entertainment, marked not checked), nexindie fighting-game footage (gaming). The build holds one Reuters item off the front and shows 46.
-- Added: 2026-12-25-nigeria-christmas-stampedes-calabar-bauchi (disaster). Updated: 2026-12-24-christmas-truce-russia-ukraine-violation-claims (Kyiv attack casualties and statements, with a correction line).
-- Left out: Avengers box office as a story (I found no source for the second-Friday figure); Iraq alert post (MarioNawfal, unconfirmed); California booster seat post (unchecked); CruellaXiii hospital post (private individuals); Rashford, Garnacho and De Zerbi transfer posts (no outside confirmation).
-- Requests: added r-2026-12-26-01 (Bauchi and Calabar official statements). Watch list extended by 5 ids; plan rebuilt for 22Z.
-- Shipped: see report.
-- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four).
+- X's check: 2104Z 85 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatch 2132911055483621612 and withheld 2137148777257672994 stand; neither is on the pulse.
+- Pulse: 44 items (2 new, 3 out: Wizkid at the 36-hour edge; Watcher Guru's Somalia post replaced by the White House origin). New: WhiteHouse on the Somalia remittance ban (politics), Polymarket on the chip bill and Taiwan (ai). Quiet: medicine.
+- Added: 2026-12-27-trump-says-ban-remittances-to-somalia (politics), 2026-12-27-chip-export-bill-veto-decision-taiwan-warning (politics). Updated: 2026-12-25-us-warship-off-cuba-guantanamo-drills-china-warns (Trump's 27 December missiles and drones remark, CARICOM offer, ship named; correction added).
+- Left out: Pastor Bolaji Idowu allegation (sexual allegation about a named person, no confirmation); Marbles on Stream AI boycott (no source found); Marlins "Pedro" post (could not tell what happened); Rainmaker1973 toddler clip (private individual); cernovich cancer fraud post (vague); earlier exclusions stand.
+- Requests: added r-2026-12-27-01 (remittance order text and reactions) and r-2026-12-27-02 (the Axios Taiwan report). Watch list 60 ids; plan rebuilt for 22Z. 8 open requests stale.
+- Shipped: yes, commit 243261bb carried a stale log block (an old 2026-12-26T21:58Z entry appended by mistake from a leftover temp script); removed in the next commit.
+- For the main editor: the build still warns about the same four old stories citing posts X withholds or cannot find. The Axios page returned 403 to my fetch. The starting message had no instructions beyond the contract.
