@@ -13369,3 +13369,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated (1 added, 2 removed); plan rebuilt for 09Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). An untracked scratch file _up.mjs is left in the repo root because deleting it needed approval. The starting message had no instructions beyond the contract.
+
+## 2026-12-27T09:50Z
+- Captures read: 0906Z. Last read: 0906Z. No new answers.
+- Not read: none.
+- X's check: 0906Z 49 confirmed, 0 missing, 1 mismatched, 1 withheld. The mismatch and the withheld post are not on the pulse.
+- Pulse: 35 items (3 new, 3 dropped). New: Shah Rukh Khan on removing the KING sequence (entertainment; replaces Siddharth Anand's post, now in also), David Ornstein on Bayern and Rashford (sports), Brand_Anuj concrete piles video (offbeat). Dropped: Demovsky on Zaire Franklin and sentdefender KC-135 tankers (both at the 36-hour edge), Siddharth Anand (moved to also). The build shows 34 (Unusual Whales held off the front). Quiet: medicine, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: earlier exclusions stand; Kohli children post, philarekt promotion, Rowling replies, Elon Grok/SpaceX posts; JakeAndBall kid clip (minor); Kick_Champ Blueface family fight (private people); hammerito "religion" post (point unclear); 0906Z posts under 650k views not among the largest.
+- Requests: none filed; watch list rebuilt (43 ids); plan rebuilt for 10Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.

@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T08:30:00Z",
-  "capture": "2026-12-27T0806Z",
+  "updated_at": "2026-12-27T09:50:00Z",
+  "capture": "2026-12-27T0906Z",
   "items": [
-    {
-      "id": "2136581164223873065",
-      "desk": "sports",
-      "line": "NFL reporter Rob Demovsky posts a 77-second video of Zaire Franklin on his tackle of Kyle Monangai in the Christmas Day game. Franklin says he has never played dirty and that he and his family have already received threats. Other posts say Monangai was hurt on the play; that has not been checked here.",
-      "also": []
-    },
     {
       "id": "2136623741551673723",
       "desk": "sports",
@@ -21,12 +15,6 @@
       "id": "2136600987192218087",
       "desk": "world",
       "line": "Sky News reports that Kyiv is under ballistic missile attack as a two-day ceasefire ends, citing the city's mayor, Vitali Klitschko, who urged people to stay in shelters. The post carries a 71-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136571560794505624",
-      "desk": "defense",
-      "line": "OSINTdefender, an open-source intelligence account, says seven US Air Force KC-135R tankers are leaving Fairchild Air Force Base in Washington for MacDill Air Force Base in Florida, and that more were seen leaving Travis Air Force Base in California. It gives no reason. Not checked here.",
       "also": []
     },
     {
@@ -92,14 +80,6 @@
       "id": "2136852555804348517",
       "desk": "tech",
       "line": "Watcher Guru says more than 50 Chinese payment firms were hit by an AI-driven cyberattack and that hackers stole millions of yuan. The post names no source. Not checked here."
-    },
-    {
-      "id": "2136744618876145709",
-      "desk": "entertainment",
-      "line": "Siddharth Anand says the team behind the film KING has decided to remove \"a certain sequence that may have been interpreted otherwise\" after hearing from fans, and that the new version will be shorter. Shah Rukh Khan posts a similar message. Neither says what the sequence shows.",
-      "also": [
-        "2136833783710306807"
-      ]
     },
     {
       "id": "2136737548106133767",
@@ -215,6 +195,26 @@
       "id": "2136855413773742233",
       "desk": "world",
       "line": "Rep. Carlos A. Gimenez says Cuba's government is a listed State Sponsor of Terrorism that threatens US national security, and that people who suggest otherwise are repeating the regime's talking points. The post carries an image. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136833783710306807",
+      "desk": "entertainment",
+      "line": "Shah Rukh Khan says the makers of the film KING have removed a sequence that caused concern and that if any part of it hurt anyone, that matters to them. He does not say what the sequence showed. Director Siddharth Anand's similar message is attached.",
+      "also": [
+        "2136744618876145709"
+      ]
+    },
+    {
+      "id": "2136883522476626117",
+      "desk": "sports",
+      "line": "Journalist David Ornstein reports for The Athletic that Bayern Munich have made preliminary enquiries about Marcus Rashford. He says it is early and complex, that Bayern favour a loan, that Manchester United are opposed and that a permanent deal would need a suitable replacement.",
+      "also": []
+    },
+    {
+      "id": "2136691127994720397",
+      "desk": "offbeat",
+      "line": "Brand_Anuj posts a 4-minute video titled \"Concrete Bottom Piles Diameter 80cm\". The post gives no caption beyond the title and does not say where or when it was filmed.",
       "also": []
     }
   ]
