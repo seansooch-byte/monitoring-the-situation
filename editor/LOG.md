@@ -13413,3 +13413,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list +2 (47 ids); plan rebuilt for 13Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T13:40Z
+- Captures read: 1304Z. Last read: 1304Z. No new answers.
+- Not read: none.
+- X's check: 1304Z 118 confirmed, 0 missing, 0 mismatched, 2 withheld. Neither is on the pulse.
+- Pulse: 35 items (4 new, 2 dropped at the 36-hour edge: NBA Bronny/LeBron clip, Reuters lab-grown diamonds). New: PopBase on Doja Cat mixtape (music), Abdul El-Sayed on Cuba (politics), NoLimitGains question (life), GadSaad on @bot (ai; names Grok, so the line says xAI makes the model gathering the posts). The build shows 34 (Unusual Whales held off the front). Quiet: medicine, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new in 1304Z is among the largest posts that may be shown (the big new ones are old posts flagged old_content or private_individual); RadioGenoa mosque video (no place or date, worshippers); Kick_Champ stream fight (private person); Elon Tesla posts (promotion); Kohli, JakeAndBall, rebukanrain, ChicagoCritter (earlier exclusions stand).
+- Requests: none filed; watch list +6, -8 (47 to 45 ids); plan rebuilt for 14Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.

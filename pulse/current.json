@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T12:20:00Z",
-  "capture": "2026-12-27T1204Z",
+  "updated_at": "2026-12-27T13:35:00Z",
+  "capture": "2026-12-27T1304Z",
   "items": [
-    {
-      "id": "2136623741551673723",
-      "desk": "sports",
-      "line": "The NBA posts a 9-second clip headed \"Bronny James guarding LeBron James\" from the Christmas Day game between the Lakers and the 76ers. The league calls it the first father-son matchup in its history.",
-      "also": [
-        "2136627245750104080"
-      ]
-    },
     {
       "id": "2136677244558840074",
       "desk": "defense",
@@ -27,12 +19,6 @@
       "id": "2136660334773678194",
       "desk": "disaster",
       "line": "In Japanese, the poster says Sapporo has \"disaster-level\" snow and that trains, flights and expressways have probably all stopped. A 6-second video is attached. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136639382639517846",
-      "desk": "business",
-      "line": "Reuters reports that China is flooding the market with cheaper lab-grown diamonds as demand for natural diamonds weakens, pressuring an industry built on rarity. The post carries a 205-second video. Not checked here.",
       "also": []
     },
     {
@@ -204,6 +190,32 @@
       "desk": "sports",
       "line": "The account josh1862 posts a 23-second video and calls it a goal of the season contender, tagged #Notts. The post does not say which match or when it was played. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2136872368786026704",
+      "desk": "music",
+      "line": "PopBase, an entertainment news account, says Doja Cat surprise released a new mixtape called \"GIRLJUNK\". The post links to it on Spotify.",
+      "also": []
+    },
+    {
+      "id": "2136847813128462594",
+      "desk": "politics",
+      "line": "Abdul El-Sayed, a US politician, says President Trump appears to be setting up some kind of military action in Cuba, and says US sanctions are shutting down Cuban hospitals. The claims are his own. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136850235167212012",
+      "desk": "life",
+      "line": "NoLimitGains asks readers to name something that raised their quality of life a great deal for less than $1,000.",
+      "also": []
+    },
+    {
+      "id": "2136895608279433425",
+      "desk": "ai",
+      "line": "GadSaad says he tried @bot for his online content and found it amazing, and thanks Elon Musk and the team. A post from mattyp, attached, calls the product Grok Bot. Grok, the model that gathers this page's posts, is made by xAI, a company in the story.",
+      "also": [
+        "2136837347169726718"
+      ]
     }
   ]
 }
