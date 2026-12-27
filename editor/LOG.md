@@ -13501,3 +13501,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-27-01 (remittance order text and reactions) and r-2026-12-27-02 (the Axios Taiwan report). Watch list 60 ids; plan rebuilt for 22Z. 8 open requests stale.
 - Shipped: yes, commit 243261bb carried a stale log block (an old 2026-12-26T21:58Z entry appended by mistake from a leftover temp script); removed in the next commit.
 - For the main editor: the build still warns about the same four old stories citing posts X withholds or cannot find. The Axios page returned 403 to my fetch. The starting message had no instructions beyond the contract.
+
+## 2026-12-27T22:15Z
+- Captures read: 2201Z. Last read: 2201Z. Answers r-2026-12-27-01 and -02 were not_found; nothing to add.
+- Not read: none.
+- X's check: 2201Z 75 confirmed, 0 missing, 0 mismatched, 1 withheld. The withheld id is not on the pulse.
+- Pulse: 43 items on the build (44 in the file, one more held off the front page for the one-per-account rule: elonmusk), none new, 1 dropped: liil_snoo's cat tower post (X could no longer find it in the watch read). The oldest item is about 34 hours. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: AmericanDebunk's image-fraud claim about a named 2018 study (medicine; accuses its authors, nothing outside X confirms it; for the next story pass if it grows); AvengersUpdated on Secret Wars filming (entertainment already has three); SenSanders and WatcherGuru Cuba and chip posts (small, topics covered); earlier exclusions stand.
+- Requests: none filed; liil_snoo removed from the watch list (59 ids); plan rebuilt for 23Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
