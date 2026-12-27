@@ -13347,3 +13347,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated (3 added, 2 removed); plan rebuilt for 07Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T07:15Z
+- Captures read: 0707Z. Last read: 0707Z. No new answers.
+- Not read: none.
+- X's check: 0707Z 49 confirmed, 0 missing, 0 mismatched, 0 withheld. Mismatches in 0209Z, 0304Z and 0502Z are not on the pulse.
+- Pulse: 36 items (0 new, 0 dropped). Nothing in 0707Z is among the largest posts that may be shown (largest new one, a Hugh Jackman post, is about 170k views). Nawrocki and Jack_Raines reach the 36-hour edge soon and go next pass. The build shows 35 (Unusual Whales held off the front). Quiet: medicine, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: earlier exclusions stand.
+- Requests: none filed; the watch list already covers every pulse post, plan unchanged. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
