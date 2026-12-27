@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T04:25:00Z",
-  "capture": "2026-12-27T0409Z",
+  "updated_at": "2026-12-27T05:20:00Z",
+  "capture": "2026-12-27T0502Z",
   "items": [
     {
       "id": "2136581164223873065",
@@ -87,12 +87,6 @@
       "id": "2136639382639517846",
       "desk": "business",
       "line": "Reuters reports that China is flooding the market with cheaper lab-grown diamonds as demand for natural diamonds weakens, pressuring an industry built on rarity. The post carries a 205-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136513439657054636",
-      "desk": "sports",
-      "line": "NFL account NFL_DovKleiman posts a video and says Mike McDaniel made his broadcasting debut on Netflix, breaking down the Packers vs. Bears game. The video has no description. The poster says McDaniel was born to be an analyst.",
       "also": []
     },
     {
@@ -216,6 +210,12 @@
       "also": [
         "2136707889267867938"
       ]
+    },
+    {
+      "id": "2137009519335182585",
+      "desk": "business",
+      "line": "Elon Musk says SpaceX will transfer 2 shares to every child in America whose account was claimed after \"the initial transfer\" last week. The post does not say what accounts or transfer it means. Not checked here.",
+      "also": []
     }
   ]
 }

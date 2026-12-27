@@ -13325,3 +13325,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated (2 removed); plan rebuilt for 05Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T05:20Z
+- Captures read: 0502Z. Last read: 0502Z. No new answers.
+- Not read: none.
+- X's check: 0502Z 150 confirmed, 0 missing, 2 mismatched, 3 withheld. None is on the pulse.
+- Pulse: 35 items (1 new, 1 dropped). New: Elon Musk on SpaceX shares for children (business). Dropped: NFL_DovKleiman McDaniel video (at the 36-hour edge). The build shows 34 (Unusual Whales held off the front). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: earlier exclusions stand (Rowling replies, Elon Grok/SpaceX training posts, Packers and Toys for Tots posts, philarekt promotion, thsottiaux "It is time"); Notts goal clip (no description, match unnamed).
+- Requests: none filed; watch list updated (1 added, 1 removed); plan rebuilt for 06Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
