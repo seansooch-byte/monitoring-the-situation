@@ -1,24 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T14:14:00Z",
-  "capture": "2026-12-27T1405Z",
+  "updated_at": "2026-12-27T15:35:00Z",
+  "capture": "2026-12-27T1507Z",
   "items": [
     {
       "id": "2136677244558840074",
       "desk": "defense",
       "line": "unusual_whales says a US Navy warship is sailing toward Cuba, citing ABC. The post gives no further detail. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136659873790046305",
-      "desk": "internet",
-      "line": "The IShowSpeedHQ account says the streamer IShowSpeed found out that Carmen, of the K-pop group Hearts2Hearts, is Indonesian and spoke with her in Indonesian. A video is attached.",
-      "also": []
-    },
-    {
-      "id": "2136660334773678194",
-      "desk": "disaster",
-      "line": "In Japanese, the poster says Sapporo has \"disaster-level\" snow and that trains, flights and expressways have probably all stopped. A 6-second video is attached. Not checked here.",
       "also": []
     },
     {
@@ -71,12 +59,6 @@
       "id": "2136830633729003525",
       "desk": "sports",
       "line": "Football transfer reporter Fabrizio Romano posts a list of Aston Villa’s last 13 Premier League results, from a 2-0 win over Leeds to a 3-2 win over Tottenham. He says it adds up to zero defeats. The post gives no dates for the games.",
-      "also": []
-    },
-    {
-      "id": "2136657143788970400",
-      "desk": "world",
-      "line": "The New York Times reports, citing the mayor of Kyiv, that Russia struck the city with ballistic missiles minutes after the Christmas truce ended.",
       "also": []
     },
     {
@@ -239,6 +221,18 @@
       "id": "2137047522111820074",
       "desk": "life",
       "line": "Anand Mahindra, an Indian businessman, shares a video of landscapes across India that he says may have had some AI touch-up. He says India is a place its own people have yet to discover, and wishes readers curiosity in the new year.",
+      "also": []
+    },
+    {
+      "id": "2137034758945448033",
+      "desk": "sports",
+      "line": "The NBA account says Dallas guard Cooper Flagg scored 41 points with 7 rebounds and 15 assists in a Mavericks win, the youngest player in NBA history to reach 40 points and 15 assists in one game. A highlight video is attached. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137032230476333092",
+      "desk": "ai",
+      "line": "A user who goes by Tibo says the holidays are putting \"our GPU fleet\" to the test and that he did not expect people to have so much to do. The post does not name the company.",
       "also": []
     }
   ]

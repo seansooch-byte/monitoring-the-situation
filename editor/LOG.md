@@ -13435,3 +13435,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list +4 (49 ids); plan rebuilt for 15Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T15:37Z
+- Captures read: 1507Z. Last read: 1507Z. No new answers.
+- Not read: none.
+- X's check: 1507Z 90 confirmed, 0 missing, 4 mismatched (2019651128602886194, 2137026003189023040, 2137188322611179821, 2137194656006099372), 1 withheld (2136990458186223682). None is on the pulse.
+- Pulse: 38 items (2 new, 3 dropped at the 36-hour edge: nytimes, IShowSpeedHQ, YNS_1981). New: NBA on Cooper Flagg's 41-point game (sports), Tibo on the GPU fleet over the holidays (ai). The build shows 37 (Unusual Whales held off the front). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: HappyPunch MMA knockout (graphic); posts repeating Abdul El-Sayed on Cuba (copies); FabrizioRomano Caicedo quote (account already holds a place); RapSheet and Schefter NFL items (sports already has four); rebukanrain, Kohli, JakeAndBall, ChicagoCritter, Elon Tesla posts (earlier exclusions stand).
+- Requests: none filed; watch list -3, +2 (48 ids); plan rebuilt for 16Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
