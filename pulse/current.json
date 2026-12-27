@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T13:35:00Z",
-  "capture": "2026-12-27T1304Z",
+  "updated_at": "2026-12-27T14:14:00Z",
+  "capture": "2026-12-27T1405Z",
   "items": [
     {
       "id": "2136677244558840074",
@@ -216,6 +216,30 @@
       "also": [
         "2136837347169726718"
       ]
+    },
+    {
+      "id": "2136960820886307027",
+      "desk": "politics",
+      "line": "Nick Shirley, an independent video creator, marks a year since his video on Minnesota daycares. He lists results he credits to it, including closures, criminal charges and new anti-fraud bills, and says it changed his life. None of these claims is checked here.",
+      "also": []
+    },
+    {
+      "id": "2136917562654892412",
+      "desk": "ideas",
+      "line": "FMobberleyX says Egyptologist Zahi Hawass told an audience in Norway that he cannot say what was found behind doors inside the Great Pyramid, and is saving it for a Netflix show in February. The post is a 20-second clip. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2136834352252108818",
+      "desk": "markets",
+      "line": "LeadingReport says the bottom 99.9% of Americans would need an additional $38 trillion in net worth to regain their 2019 share of US wealth, citing the Wall Street Journal. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137047522111820074",
+      "desk": "life",
+      "line": "Anand Mahindra, an Indian businessman, shares a video of landscapes across India that he says may have had some AI touch-up. He says India is a place its own people have yet to discover, and wishes readers curiosity in the new year.",
+      "also": []
     }
   ]
 }
