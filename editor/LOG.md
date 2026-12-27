@@ -13314,3 +13314,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated (2 removed); plan rebuilt for 04Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T04:30Z
+- Captures read: 0409Z. Last read: 0409Z. No new answers.
+- Not read: none.
+- X's check: 0409Z 159 confirmed, 0 missing, 0 mismatched, 3 withheld. None of the withheld is on the pulse.
+- Pulse: 35 items (0 new, 2 dropped). Dropped: NASA Christmas greeting (past 36 hours) and chart data Spotify list (at the 36-hour edge). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing new; earlier exclusions stand (Rowling replies, Kylie Jenner/Chalamet report, Elon SpaceX training posts, Packers and Toys for Tots posts, philarekt Apple Music promotion).
+- Requests: none filed; watch list updated (2 removed); plan rebuilt for 05Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
