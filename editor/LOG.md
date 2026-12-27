@@ -13424,3 +13424,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list +6, -8 (47 to 45 ids); plan rebuilt for 14Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T14:20Z
+- Captures read: 1405Z. Last read: 1405Z. No new answers.
+- Not read: none.
+- X's check: 1405Z 167 confirmed, 0 missing, 1 mismatched, 2 withheld. None of the three is on the pulse.
+- Pulse: 39 items (4 new, 0 dropped). New: nickshirleyy on his Minnesota daycare video (politics), FMobberleyX on Hawass and the pyramid doors (ideas), LeadingReport on the WSJ wealth-share figure (markets), Anand Mahindra's India landscape video (life). The build shows 38 (Unusual Whales held off the front). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: yenzo_kuhl pork post and KidFriendlyUser email post (point unclear); NewsArenaIndia swapping-party arrests and the pastor allegations clip (private people); slave_2_liberty booster-seat video (unchecked claim, no description); USA_Polling Florida post (image only, point unclear); marklevinshow Israel budget claim (anonymous source); AhmedMoor Ukraine essay (world desk already full); Kohli, JakeAndBall, rebukanrain, ChicagoCritter, Elon Tesla posts (earlier exclusions stand).
+- Requests: none filed; watch list +4 (49 ids); plan rebuilt for 15Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
