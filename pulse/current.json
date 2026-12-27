@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T15:35:00Z",
-  "capture": "2026-12-27T1507Z",
+  "updated_at": "2026-12-27T16:15:00Z",
+  "capture": "2026-12-27T1559Z",
   "items": [
     {
       "id": "2136677244558840074",
@@ -19,12 +19,6 @@
       "id": "2136831233728590210",
       "desk": "politics",
       "line": "Thomas Massie (account RepThomasMassie) says he is against the war in Iran, the war in Ukraine, the war in Gaza and the next war too, and that the country should take care of its own.",
-      "also": []
-    },
-    {
-      "id": "2136798317753536590",
-      "desk": "music",
-      "line": "BTS Charts & News posts a 16-second video and says the first BTS concert in Jakarta has started, as part of the group's Arirang world tour. The post gives no other detail.",
       "also": []
     },
     {
@@ -233,6 +227,18 @@
       "id": "2137032230476333092",
       "desk": "ai",
       "line": "A user who goes by Tibo says the holidays are putting \"our GPU fleet\" to the test and that he did not expect people to have so much to do. The post does not name the company.",
+      "also": []
+    },
+    {
+      "id": "2137141555320287367",
+      "desk": "science",
+      "line": "NASA is streaming a spacewalk live. It says two astronauts, @astro_anil and @Astro_Kutryk, will go outside the space station to restore functionality to one of its external cooling loops.",
+      "also": []
+    },
+    {
+      "id": "2137125948659237308",
+      "desk": "music",
+      "line": "OnThinIce, a fan account, says Frank Ocean has posted a new song on Instagram and shares a 5-minute-52-second video. Not checked here.",
       "also": []
     }
   ]
