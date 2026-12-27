@@ -1,0 +1,40 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-27-trump-says-ban-remittances-to-somalia",
+  "title": "Trump says an executive order will ban money transfers from the US to Somalia",
+  "dek": "The White House quotes the president on a planned ban, a week after a court paused a plan to remove Somali refugees. No order has been published.",
+  "desks": [
+    "politics",
+    "justice"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-27T17:08:02Z",
+  "updated_at": "2026-12-27T21:40:00Z",
+  "what": [
+    "On Sunday 27 December the White House account posted a statement from President Trump. In it he says \"Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS\" who \"looted BILLIONS in Welfare Dollars\", and that the money is sent to Somalia, where it \"routinely winds up in the hands of criminals, terrorists, and radical jihadists.\" He says he is directing his administration to \"institute a BAN\" on remittances from the United States to Somalia, to be \"fully-implemented via an upcoming Executive Order.\" Fox News posted about the announcement an hour and a half later.",
+    "I could not find the order itself. The statement does not say when it will be signed, how a ban would work, or whether it covers every sender or only some. PBS News reports the announcement and says the article gives no details of how it would be carried out. I found no evidence offered for the claim that the money reaches terrorists. The statement gives none.",
+    "Background that is on the record. PBS reports that a week earlier the administration tried to remove more than 4,000 Somali refugees, and that a federal judge blocked that for now. An earlier story here covers it: a judge in Boston paused the plan through 8 January. PBS also reports that Trump has repeatedly cited benefits fraud cases involving some Somali individuals to describe the whole community, and that Somalis call that unfair. Search results I saw put Somalia's yearly remittances at about 1.7 billion dollars, around 15 percent of its economy. I did not open the page behind that figure."
+  ],
+  "why": "It is a presidential announcement with a clear target, and it lands on top of a fight over Somali refugees that is already in court. People who back the administration read it as a response to fraud. People who oppose it read it as aimed at a whole community.",
+  "next": "Whether an order is signed, what law it cites, and whether anyone sues.",
+  "posts": [
+    {
+      "id": "2137234060124504459",
+      "role": "official"
+    },
+    {
+      "id": "2137258230795645393",
+      "role": "voice"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PBS News: Trump targets Somali remittances in new national security move",
+      "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move"
+    },
+    {
+      "label": "MPR News: Trump administration plan to deport thousands of Somali refugees halted by judge",
+      "url": "https://www.mprnews.org/story/2026/12/23/trump-administration-plan-to-deport-thousands-of-somali-refugees-halted-by-judge"
+    }
+  ]
+}

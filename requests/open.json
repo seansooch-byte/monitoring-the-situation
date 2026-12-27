@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-12-27T18:15:00Z",
+  "updated_at": "2026-12-27T21:55:00Z",
   "requests": [
     {
       "id": "r-2026-12-10-01",
@@ -55,6 +55,18 @@
       "kind": "search",
       "post": null,
       "ask": "Posts from the Bauchi state government, police or governor Bala Mohammed on the 26 December Government House stampede: the number of dead and injured and the cause. Also Cross River state or police posts on the Calabar crush of 25 December."
+    },
+    {
+      "id": "r-2026-12-27-01",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from the White House, Treasury or FinCEN with the text or details of the planned order banning remittances to Somalia, and reactions from Somali community groups, Minnesota officials or the Somali government."
+    },
+    {
+      "id": "r-2026-12-27-02",
+      "kind": "search",
+      "post": null,
+      "ask": "The Axios report, or posts from White House officials or members of Congress, on a White House warning that the chip export bill (Export Controls Modernization Act) makes a Chinese invasion of Taiwan inevitable; and any Trump statement on signing or vetoing it."
     }
   ]
 }

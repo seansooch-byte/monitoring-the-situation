@@ -10,16 +10,18 @@
   ],
   "standing": "developing",
   "started_at": "2026-12-25T23:06:25Z",
-  "updated_at": "2026-12-26T16:30:00Z",
+  "updated_at": "2026-12-27T21:50:00Z",
   "what": [
     "On Friday 25 December, Republican Senator Bill Cassidy posted that a preemptive attack on Cuba should be approved by Congress unless there is an imminent threat to the United States, and that there had been \"zero effort\" to make the case that Cuba is a significant national security risk. His post is the earliest in the record of this story. It follows weeks of reports, covered in an earlier story here, that the administration has weighed military options against Cuba's leaders.",
     "On Saturday 26 December, Fox News posted a video saying a US Navy warship was spotted off the coast of Cuba \"as reports emerge of a possible American military strike.\" Earlier that morning the account unusual_whales posted that a warship was sailing toward Cuba, \"per ABC.\" I did not find an ABC or Pentagon statement about that ship. Search results point to reports that a US Navy ship was photographed off Cuba's northern coast on Christmas Day, but I could not open those pages. The sighting rests on posts and on those summaries.",
     "What is on the record from before the weekend: ABC News reported on 22 December that several hundred Marines would go to Naval Station Guantanamo Bay for training in maritime interdiction, personnel recovery and casualty evacuation. A Southern Command spokesperson confirmed the exercises. The stated reason was training against \"hemispheric threats to include narco-terrorists.\" ABC's sources described it as part of the US pressure campaign on Cuba. CBS News reported the same week that the buildup is smaller than the one before the January 2026 capture of Venezuela's Nicolas Maduro, but not normal. On Saturday the open-source account OSINTtechnical posted that several US Air Force HC-130J aircraft were flying south over Florida from Moody Air Force Base. The post does not say where they were going.",
     "China has answered in public. Al Jazeera reports that on Monday 21 December Chinese foreign ministry spokesperson Guo Jiakun told the US to stop threatening Cuba with force and to end sanctions and what he called a blockade. Al Jazeera's English account posted on 26 December that Beijing condemned threats to Cuba and said any use of force could bring unpredictable consequences for the US. I did not find the text of a new Chinese statement dated 26 December, so I cannot say whether that post repeats the earlier one. Cuban foreign minister Bruno Rodriguez has called for \"serious, responsible and respectful\" dialogue, according to ABC.",
-    "Some posts on the day carry clips of US officials said to be speaking about Cuba and Congress. I could not date a clip of Secretary of State Marco Rubio saying Congress leaders had been notified, and I have not used it. The White House has not announced a decision to attack."
+    "Some posts on the day carry clips of US officials said to be speaking about Cuba and Congress. I could not date a clip of Secretary of State Marco Rubio saying Congress leaders had been notified, and I have not used it. The White House has not announced a decision to attack.",
+    "On Sunday 27 December, Fox News relayed a phone call with President Trump. Townhall quotes him: \"They're building missiles and drones. I'm not happy about it.\" It also quotes him saying Cuba has missiles and drones \"all across the country\" and that this is \"an opportunity to free Cuba.\" The posts of Matt Van Swol and Visegrad 24 carry the clip. Van Swol's post says Trump gave no specifics and that Cuba denies being a threat. I found no evidence offered for the claim, and I could not check it.",
+    "ABC News reports that the ship is the USS Hershel \"Woody\" Williams, seen near Cuba's eastern tip on Thursday 24 December. Southern Command told ABC it was doing \"maritime and amphibious training events in the Caribbean, including in the vicinity of U.S. Naval Station Guantanamo Bay.\" ABC also reports that Cuban president Diaz-Canel wrote on X on Sunday: \"We do not want war, but we do not fear it,\" and called any US attack unjustifiable. CARICOM, the Caribbean bloc, offered on Sunday to mediate between Washington and Havana, and Mexico called for dialogue. The White House has still not announced a decision to attack."
   ],
   "why": "Ship sightings, aircraft tracks and drills are easy to see and easy to read as a countdown. Officials call the moves training, and supporters and critics of the administration read the same moves in opposite ways.",
-  "next": "Whether the Pentagon or the White House says what the ship is doing, what the Guantanamo exercises cover, and whether Congress votes on a war powers resolution.",
+  "next": "Whether the White House says what it will do about the claimed missiles and drones, whether the CARICOM offer is taken up, and whether Congress votes on a war powers resolution.",
   "posts": [
     {
       "id": "2136599473031889039",
@@ -40,6 +42,14 @@
     {
       "id": "2136772100786696274",
       "role": "voice"
+    },
+    {
+      "id": "2137280870340063493",
+      "role": "voice"
+    },
+    {
+      "id": "2137290085372670132",
+      "role": "voice"
     }
   ],
   "sources": [
@@ -54,6 +64,20 @@
     {
       "label": "Al Jazeera, 22 December: China warns the US over threats to Cuba. What can it do?",
       "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do"
+    },
+    {
+      "label": "ABC News: US Navy warship spotted near Cuba amid mounting tensions",
+      "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+    },
+    {
+      "label": "Townhall: As Invasion Speculation Builds, Trump Says Cuba 'Building Missiles and Drones'",
+      "url": "https://townhall.com/news/frank-camp/2026/12/27/as-invasion-speculation-builds-trump-says-cuba-building-missiles-and-drones-n2688738"
+    }
+  ],
+  "corrections": [
+    {
+      "at": "2026-12-27T21:50:00Z",
+      "text": "ABC News names the ship as the USS Hershel \"Woody\" Williams, seen on 24 December, and Southern Command says it was training near Guantanamo Bay. The earlier text could not confirm the ship or the date."
     }
   ]
 }

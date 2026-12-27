@@ -1,0 +1,36 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-27-chip-export-bill-veto-decision-taiwan-warning",
+  "title": "A chip export bill passed Congress unanimously; Trump has until 1 January to sign or veto it",
+  "dek": "The bill would restrict sales of advanced AI chips to China. Trump has said it could cause a trade war. A viral post says the White House told Congress it makes an attack on Taiwan inevitable. I could not confirm that.",
+  "desks": [
+    "politics",
+    "ai"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-27T20:04:00Z",
+  "updated_at": "2026-12-27T21:45:00Z",
+  "what": [
+    "Congress passed the Export Controls Modernization Act this week. Stock Analysis reports the Senate approved it without objection and the House passed it 331 to 0. Reports describe it as blocking sales of advanced AI chips to China, limiting exports of chipmaking tools, and pressing allies to match US limits. Stock Analysis reports that its MATCH Act provisions do not apply until late 2027, after negotiations and waivers.",
+    "On Wednesday 23 December, WJLA reports, Trump said in a text that the bill would \"likely cause a large-scale trade war, and worse\", and wrote that \"The chip market is crashing!\" Asked whether he would sign it, he said \"We'll see. Looking at it now.\" Earlier, in a Wall Street Journal interview, he said it could \"drive these stocks down very substantially.\" Stock Analysis reports that the bill reached him on 23 December, that he has until 1 January 2027 to act, and that Democrats, who take control of Congress on 3 January, have signaled they would override a veto. It also reports that China is weighing retaliation, including limits on rare earth exports.",
+    "On Sunday 27 December the account Polymarket posted: \"BREAKING: White House warns Congress that the chip export bill makes a Chinese invasion of Taiwan 'inevitable.'\" It credits Axios. I did not find that Axios report, and the news pages I opened do not mention a Taiwan warning. The claim rests on that post and on a search summary that said Trump had linked the curbs to a possible Chinese attack on Taiwan, which I could not trace to a page. Treat it as unconfirmed."
+  ],
+  "why": "The vote was unanimous, yet the president is hinting at a veto, and the bill touches chips, trade with China and Taiwan at once. A deadline a few days away keeps it moving.",
+  "next": "Whether Trump signs or vetoes by 1 January, and whether Congress acts on an override after 3 January.",
+  "posts": [
+    {
+      "id": "2137278342835609882",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Stock Analysis: Trump calls unanimous chip export bill a trade war risk, with veto decision due by January 1",
+      "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+    },
+    {
+      "label": "WJLA: Chip export restrictions could trigger trade war and rattle stocks, Trump warns",
+      "url": "https://wjla.com/news/nation-world/chip-export-restrictions-could-trigger-trade-war-and-rattle-stocks-trump-warns-congress-president"
+    }
+  ]
+}

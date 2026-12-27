@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T20:15:00Z",
-  "capture": "2026-12-27T2003Z",
+  "updated_at": "2026-12-27T21:55:00Z",
+  "capture": "2026-12-27T2104Z",
   "items": [
     {
       "id": "2136831233728590210",
@@ -89,12 +89,6 @@
       "id": "2136957170247761984",
       "desk": "sports",
       "line": "NBA reporter Michael Scotto posts a 54-second video of Michael Porter Jr. talking about his trade to the Pelicans. Porter says being traded mid-season, without his things or his chef, has been hard, and that finding unfried food in New Orleans has been the hardest adjustment.",
-      "also": []
-    },
-    {
-      "id": "2136758408917160165",
-      "desk": "music",
-      "line": "Wizkid thanks Lagos, says it has his heart, and says he will hold his wedding there. The post does not say when. He posted a thank-you to Abuja the same day.",
       "also": []
     },
     {
@@ -258,10 +252,12 @@
       "also": []
     },
     {
-      "id": "2137248000909148651",
+      "id": "2137234060124504459",
       "desk": "politics",
-      "line": "Watcher Guru, a news account, says President Trump has announced an executive order to ban money transfers from the US to Somalia. The post gives no source. Not checked here.",
-      "also": []
+      "line": "The White House posts a statement from President Trump saying he is directing a ban on remittances from the US to Somalia, by an upcoming executive order. He claims Somali immigrants looted welfare money and sent it to terrorists. The post offers no evidence.",
+      "also": [
+        "2137258230795645393"
+      ]
     },
     {
       "id": "2137267151421767708",
@@ -273,6 +269,12 @@
       "id": "2137210321236611375",
       "desk": "justice",
       "line": "PicturesFoIder, an entertainment account, says Dua Lipa has received court approval to move forward with her $15 million lawsuit against Samsung over unauthorized use of her image. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137278342835609882",
+      "desk": "ai",
+      "line": "Polymarket says Axios reports that the White House warned Congress that the chip export bill makes a Chinese invasion of Taiwan \"inevitable.\" The post gives no link. Not checked here; a story here covers the bill.",
       "also": []
     }
   ]
