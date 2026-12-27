@@ -13281,3 +13281,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated (4 added, 5 removed, 60 ids); plan rebuilt for 01Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T01:20Z
+- Captures read: 0106Z. Last read: 0106Z. No new answers.
+- Not read: none.
+- X's check: 0106Z 138 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs on 26 Dec show mismatches (up to 4 in a run); none of those ids is on the pulse.
+- Pulse: 42 items (0 new, 2 dropped). Dropped: Netflix Bridgerton and DiscussingFilm (both at or past 36 hours). The build shows 41 on the front; the Unusual Whales markets item is held off it (that account already holds a place). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Draco and Harry fan photos (no description, point unclear), "generational gif" and Caleb Hammer audit clip (no media description, may show private people), Minnesota couple rescue (private people), Cooper Flagg and other sports posts (sports already has six items).
+- Requests: none filed; watch list updated (2 removed, 58 ids); plan rebuilt for 02Z. All 8 open requests are stale; none answered.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
