@@ -13380,3 +13380,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list rebuilt (43 ids); plan rebuilt for 10Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T10:20Z
+- Captures read: 1007Z. Last read: 1007Z. No new answers.
+- Not read: none.
+- X's check: 1007Z 28 confirmed, 0 missing, 1 mismatched (2137114605638107250, official_jo1, not on the pulse), 0 withheld.
+- Pulse: 35 items (0 new, 0 dropped). Nothing first seen in 1007Z is among the largest posts that may be shown (largest new one, a Doom casting meme, is under 600k views). Items at the 36-hour edge go next pass. The build shows 34 (Unusual Whales held off the front). Quiet: medicine, ideas.
+- Added: none. Updated: none (pulse pass).
+- Left out: earlier exclusions stand; Harry Potter Britain scene post (loaded question, point unclear, earlier Harry Potter posts left out for the same reason).
+- Requests: none filed; watch list already covers the pulse, plan unchanged. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
