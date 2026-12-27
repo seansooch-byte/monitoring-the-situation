@@ -1,0 +1,39 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-26-mrbeast-squid-game-video-one-billion-views",
+  "title": "MrBeast says a video of his has passed 1 billion views",
+  "dek": "It is the first single video on his channel to reach the mark, according to news reports. The video is more than five years old.",
+  "desks": [
+    "internet"
+  ],
+  "standing": "established",
+  "started_at": "2026-12-26T06:09:49Z",
+  "updated_at": "2026-12-27T02:40:00Z",
+  "what": [
+    "On Saturday 26 December the YouTube creator MrBeast posted on X that \"a video hit 1 Billion views\". The post does not name the video. A second post eight minutes later says it shows how much money a billion-view video makes on YouTube. I did not open the figure it shows and do not repeat one here.",
+    "News reports identify the video as \"$456,000 Squid Game in Real Life!\", a recreation of the Netflix series with 456 contestants. NewsBytes, in a search summary I could not open in full, says it passed 1 billion views on 25 December 2026. Wikipedia says the video was uploaded on 24 November 2021 and that it cost about $3.5 million to make, of which $1.5 million was prize money.",
+    "So the milestone is new, but the video is not. It is from 2021."
+  ],
+  "why": "A round number on the biggest channel on YouTube, from the creator himself, with a video most viewers already know.",
+  "next": "YouTube shows the live view count on the video page.",
+  "posts": [
+    {
+      "id": "2136706028171641333",
+      "role": "origin"
+    },
+    {
+      "id": "2136707889267867938",
+      "role": "reply"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia: $456,000 Squid Game in Real Life!",
+      "url": "https://en.wikipedia.org/wiki/$456,000_Squid_Game_in_Real_Life!"
+    },
+    {
+      "label": "NewsBytes: MrBeast's 'Squid Game' video passes 1 billion YouTube views (seen in a search summary; the page did not open for me)",
+      "url": "https://www.newsbytesapp.com/news/entertainment/mrbeasts-squid-game-video-passes-1-billion-youtube-views/tldr"
+    }
+  ]
+}

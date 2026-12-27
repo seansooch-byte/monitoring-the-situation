@@ -13292,3 +13292,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list updated (2 removed, 58 ids); plan rebuilt for 02Z. All 8 open requests are stale; none answered.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-27T02:45Z
+- Captures read: 0209Z. Last read: 0209Z. No new answers.
+- Not read: none.
+- X's check: 0209Z 196 confirmed, 0 missing, 1 mismatched (2136998129966973032), 2 withheld (2115687387611210219, 2136839461673832628). None is on the pulse.
+- Pulse: 39 items (1 new, 4 dropped). New: MrBeast on a 1 billion view video (internet). Dropped: BBN_Press, visegrad24, White House Christmas, Atlas6ia (past 36 hours). The build shows 38 (Unusual Whales held off the front). Quiet: medicine.
+- Added: 2026-12-26-mrbeast-squid-game-video-one-billion-views (internet), 2026-12-26-chinese-payment-firms-ai-cyberattack-caixin (tech). Updated: 2026-12-24-christmas-truce-russia-ukraine-violation-claims (Zelensky warning, violation toll).
+- Left out: Snape/Rowling posts (pile-on), Michael Jordan and Nike claim (unconfirmed), Minnesota couple rescue (private people), Tibo "It is time" (point unclear), GCSA Microsoft CVE (self-reported), sports posts. Other live stories (Finland, Cuba, Nigeria, Starlink) not rechecked this pass for lack of time.
+- Requests: none filed; watch list updated (2 added, 13 removed, 800 ids); plan rebuilt for 03Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.

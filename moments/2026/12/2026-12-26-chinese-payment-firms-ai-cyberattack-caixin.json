@@ -1,0 +1,32 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-26-chinese-payment-firms-ai-cyberattack-caixin",
+  "title": "More than 50 Chinese payment firms hit by AI-assisted attacks, Caixin reports",
+  "dek": "Attackers got into company systems and sent false transfer orders to banks. The total loss is not known.",
+  "desks": [
+    "tech"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-26T15:52:04Z",
+  "updated_at": "2026-12-27T02:40:00Z",
+  "what": [
+    "On Saturday 26 December the news aggregator Watcher Guru posted that over 50 Chinese payment firms had been hit by an AI cyberattack and that hackers stole millions of yuan.",
+    "Security Affairs, in a report dated 27 December, says Caixin published the original report on 26 December. It says the latest wave came on the evening of Thursday 24 December. It says the attackers used flaws in business software from the Chinese vendors Kingdee and Yonyou to get into internal networks, changed system code, and used links between the firms and their banks to send false transfer orders. I have not seen the Caixin article itself.",
+    "The loss is not established. Security Affairs says one company lost \"several million yuan\" and that the total across the firms is unknown. I found no statement from the Chinese government or from the firms.",
+    "Security Affairs ties the case to a wider pattern. It cites the security firm Group-IB, which counted AI-driven intrusions at 54 financial organisations worldwide between August and early December 2026. It also names an AI penetration-testing tool called ARTEX as linked to breaches at South Korean banks, not to these firms."
+  ],
+  "why": "Attacks on money systems, and AI doing part of the work, are two things readers watch. The post gave a count and a loss in one line.",
+  "next": "Caixin, the firms or the Chinese authorities giving a total loss or naming the method.",
+  "posts": [
+    {
+      "id": "2136852555804348517",
+      "role": "origin"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Security Affairs: AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms (reports Caixin)",
+      "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+    }
+  ]
+}
