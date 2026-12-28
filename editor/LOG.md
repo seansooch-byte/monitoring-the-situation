@@ -13556,3 +13556,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-28-01 (Anthropic's own word on Umber Finch, who the addyosmani account is). Watch list now 70 ids; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T03:40Z
+- Captures read: 0308Z. Last read: 0308Z. Notes line for 0308Z read; one answer (r-2026-12-28-01: not_found, no Anthropic or addyosmani post found).
+- Not read: none.
+- X's check: 0308Z 111 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430), 3 withheld; 2309Z 1 missing (2137320620908023818). None is on the pulse.
+- Pulse: 39 items in the file (38 on the build; elonmusk's second post held off the front page), 4 new, 7 dropped for age (Watcher Guru, Global Box Office, Zelensky, Gimenez, josh1862, El-Sayed, NoLimitGains). New: Harry Potter GIF (entertainment), Chad Fisher on the Jets (sports), Eric Daugherty on Milei and Cuba (world), thirtyy33 on Sean Elliott and Towns (sports). Oldest item about 34 hours. Quiet: none.
+- Added: none. Updated: none (pulse pass).
+- Left out: Cordova Mall brawl post (teens, possibly minors); ml_e11 Brazil off-duty officer video (Arabic, unchecked claim); Toluwase_x, pmgalance, awclody videos (no description, point unclear); Underdog NFL Glazer post and NFL game clips (aggregator, small); WinterSpirited (crude); M_Bohemond and ignatius_VT (opinion threads).
+- Requests: none filed; r-2026-12-28-01 answered not_found, so no further ask. Watch list now 52 ids; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.

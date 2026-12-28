@@ -1,23 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T02:40:00Z",
-  "capture": "2026-12-28T0201Z",
+  "updated_at": "2026-12-28T03:35:00Z",
+  "capture": "2026-12-28T0308Z",
   "items": [
-    {
-      "id": "2136852555804348517",
-      "desk": "tech",
-      "line": "Watcher Guru says more than 50 Chinese payment firms were hit by an AI-driven cyberattack and that hackers stole millions of yuan. The post names no source. Not checked here."
-    },
     {
       "id": "2136876251067437344",
       "desk": "disaster",
       "line": "Nigeria's president, Bola Tinubu, says he is deeply saddened by the stampedes in Calabar on Friday and in Bauchi on Saturday, and asks that both be investigated. News reports put the deaths at dozens.",
-      "also": []
-    },
-    {
-      "id": "2136848321318961370",
-      "desk": "entertainment",
-      "line": "Global Box Office, an aggregator, says \"Avengers: Doomsday\" took $38.6M on its second Friday in the US, a 79% fall from opening day, and calls it one of the worst such drops in Marvel history. Not checked here.",
       "also": []
     },
     {
@@ -63,12 +52,6 @@
       "also": []
     },
     {
-      "id": "2136855413773742233",
-      "desk": "world",
-      "line": "Rep. Carlos A. Gimenez says Cuba's government is a listed State Sponsor of Terrorism that threatens US national security, and that people who suggest otherwise are repeating the regime's talking points. The post carries an image. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2136883522476626117",
       "desk": "sports",
       "line": "Journalist David Ornstein reports for The Athletic that Bayern Munich have made preliminary enquiries about Marcus Rashford. He says it is early and complex, that Bayern favour a loan, that Manchester United are opposed and that a permanent deal would need a suitable replacement.",
@@ -81,27 +64,9 @@
       "also": []
     },
     {
-      "id": "2136851035834740953",
-      "desk": "sports",
-      "line": "The account josh1862 posts a 23-second video and calls it a goal of the season contender, tagged #Notts. The post does not say which match or when it was played. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2136872368786026704",
       "desk": "music",
       "line": "PopBase, an entertainment news account, says Doja Cat surprise released a new mixtape called \"GIRLJUNK\". The post links to it on Spotify.",
-      "also": []
-    },
-    {
-      "id": "2136847813128462594",
-      "desk": "politics",
-      "line": "Abdul El-Sayed, a US politician, says President Trump appears to be setting up some kind of military action in Cuba, and says US sanctions are shutting down Cuban hospitals. The claims are his own. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136850235167212012",
-      "desk": "life",
-      "line": "NoLimitGains asks readers to name something that raised their quality of life a great deal for less than $1,000.",
       "also": []
     },
     {
@@ -158,12 +123,6 @@
       "id": "2137066034675036414",
       "desk": "internet",
       "line": "The account konemuted says streamer xQc has built an office where he can see what each AI agent is working on for his vibe-coded games. The post is a 41-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136862026303422757",
-      "desk": "defense",
-      "line": "The account mattvanswol says the US Air Force moved large refuelling planes into Florida within 24 hours, and gives a timeline of US military moves near Cuba since 3 December, shown in a 48-second animation it says it made. Not checked here.",
       "also": []
     },
     {
@@ -259,6 +218,26 @@
       "also": [
         "2137276318526148657"
       ]
+    },
+    {
+      "id": "2137172980455366912",
+      "desk": "entertainment",
+      "line": "EvanAboutCinema posts a GIF captioned \"Harry Potter 2001 vs 2026\". The post gives no description of what the GIF compares."
+    },
+    {
+      "id": "2137288658848002349",
+      "desk": "sports",
+      "line": "Chad Fisher, a sports creator, posts a 12-second video and says the Jets faked a point while up 31-0 on the Patriots. Not checked here."
+    },
+    {
+      "id": "2137315515739623454",
+      "desk": "world",
+      "line": "Eric Daugherty, a US commentator, says Argentina's president Javier Milei declared Argentina \"fully prepared to support\" the liberation of Cuba, and posts a video. Not checked here."
+    },
+    {
+      "id": "2137332527140323518",
+      "desk": "sports",
+      "line": "The account thirtyy33 posts a 36-second video of Sean Elliott criticising Karl-Anthony Towns for what he calls reckless closeouts on Victor Wembanyama. It is Elliott's opinion, not a ruling."
     }
   ]
 }
