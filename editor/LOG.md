@@ -13600,3 +13600,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now 56 ids (added the Maldives post); plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: same four old-story warnings (withheld or missing posts in the 2026-10-31, 2026-11-03, 2026-11-08 and 2026-11-27 stories). The starting message had no instructions beyond the contract.
+
+## 2026-12-28T07:20Z
+- Captures read: 0704Z. Last read: 0704Z. Notes line for 0704Z read; no answers.
+- Not read: none.
+- X's check: 0704Z 55 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None of these is on the pulse.
+- Pulse: 37 items in the file (36 on the build; elonmusk's second post held off the front page), 0 new, 0 dropped. Oldest item about 35 hours (FMobberleyX), leaves next pass. Quiet: medicine, disaster, defense.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing in 0704Z was large enough to compete (largest 0704Z post under 600k views, below the smallest item on the page); MarioNawfal Claude Desktop scanner post (small, ai desk full, for the next story pass).
+- Requests: none filed. Watch list unchanged (covers the pulse); plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
