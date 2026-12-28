@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-27T23:35:00Z",
-  "capture": "2026-12-27T2309Z",
+  "updated_at": "2026-12-28T00:20:00Z",
+  "capture": "2026-12-28T0001Z",
   "items": [
     {
       "id": "2136831233728590210",
@@ -66,12 +66,6 @@
       "id": "2136874971901419590",
       "desk": "tech",
       "line": "The account DevinOlsenn posts a 36-second video of asking Grok to drive home, play music and quiet the screen in a Tesla, and says FSD V15.2 \"is going to blow your mind\". Grok is made by xAI, which also makes the model that gathers this page's posts. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136945399399072154",
-      "desk": "markets",
-      "line": "Unusual Whales reports a Bankrate study finding that Americans 55 and older account for 45% of US consumer spending and hold nearly $140 trillion in net worth. Not checked here.",
       "also": []
     },
     {
@@ -264,6 +258,18 @@
       "id": "2137278342835609882",
       "desk": "ai",
       "line": "Polymarket says Axios reports that the White House warned Congress that the chip export bill makes a Chinese invasion of Taiwan \"inevitable.\" The post gives no link. Not checked here; a story here covers the bill.",
+      "also": []
+    },
+    {
+      "id": "2137232119579410871",
+      "desk": "politics",
+      "line": "Rep. Alexandria Ocasio-Cortez says she is alarmed by President Trump's escalating military threats against Cuba. She says a war with Cuba, like the one in Iran, would be illegal and unwarranted. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137192583315206317",
+      "desk": "sports",
+      "line": "NFL reporter Ian Rapoport says, citing sources, that Chicago Bears running back Kyle Monangai's ACL is intact and an MRI found an MCL sprain with no meniscus damage. He says Packers linebacker Zaire Franklin grabbing his ankle caused the injury. Not checked here.",
       "also": []
     }
   ]
