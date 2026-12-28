@@ -13633,3 +13633,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list unchanged (59 ids, covers the pulse); plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T10:36Z
+- Captures read: 1002Z. Last read: 1002Z. Notes line for 1002Z read; no answers.
+- Not read: none.
+- X's check: 1002Z 43 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None of these is on the pulse.
+- Pulse: 31 items in the file, 0 new, 7 dropped for age (Ezjie2, SpaceX, elonmusk on xAI, MikeAScotto, nickshirleyy, CatholicSat, ambowski). Quiet: medicine, disaster.
+- Added: none. Updated: none (pulse pass).
+- Left out: thsottiaux "something was pressed" (point unclear; his earlier post stays); rariraee on the Trump account (small account, partial text, a financial claim not checked); BreakingWire_X, JoeyMannarino, unusual_whales Cuba posts (copies of items already shown); Bappa_195 Harry Potter leak (no description, point unclear); NBA posts (account already on the pulse). For the next story pass: the Cuba strikes, now with Trump quoted on Fox News and Russia's reaction, all still posts.
+- Requests: none filed. Watch list unchanged (superset of the pulse).
+- Shipped: see report.
+- For the main editor: same four old-story warnings. A stale /tmp helper script run by mistake touched requests/watch.json; reverted before commit. The starting message had no instructions beyond the contract.
