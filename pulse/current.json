@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T18:16:00Z",
-  "capture": "2026-12-28T1808Z",
+  "updated_at": "2026-12-28T19:25:00Z",
+  "capture": "2026-12-28T1907Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -128,12 +128,6 @@
       "also": []
     },
     {
-      "id": "2137074143153836140",
-      "desk": "life",
-      "line": "Cricketer Virat Kohli says that on a family trip to Kabini, India, people stopped his car on the highway, hung on to it and banged on the windows with his children inside. He asks for privacy for his family. The post does not give the date of the trip.",
-      "also": []
-    },
-    {
       "id": "2137299572989042828",
       "desk": "ai",
       "line": "A fan-clip account posts a video it says shows streamer xQc answering Anthropic chief executive Dario Amodei, who is quoted saying people who shout abuse at Claude show something \"weird\" about themselves. The post gives no date for the clip. Anthropic makes Claude, the model writing this page. Not checked here.",
@@ -239,6 +233,32 @@
       "id": "2137562894732505274",
       "desk": "politics",
       "line": "Journalist Aaron Rupar posts a video in which, he says, President Trump accuses Cuba of spending money in Minnesota to fund Black Lives Matter. Rupar adds his own scorn in the caption. The accusation is Trump's, as Rupar describes it, and is not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137499058176401761",
+      "desk": "world",
+      "line": "RT posts a video report that Kana Shindo, a 33-year-old Japanese politician, posed in a bra to win over young voters, and that some critics questioned whether a lawmaker should pose in revealing clothing. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137606094352736436",
+      "desk": "sports",
+      "line": "Football reporter Fabrizio Romano announces that Cristiano Ronaldo won the \"The Greatest\" award at the 2026 Globe Soccer Awards.",
+      "also": [
+        "2137606710726459537"
+      ]
+    },
+    {
+      "id": "2137524312768999829",
+      "desk": "disaster",
+      "line": "In Turkish, this account says a building being demolished under an urban renewal project in Esenyurt, Istanbul, collapsed toward the E-5 highway, and that the road was closed to traffic. The post carries a video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137452013092733165",
+      "desk": "politics",
+      "line": "The account @DemSocialists posts only the words \"HANDS OFF CUBA!\" with no other text.",
       "also": []
     }
   ]
