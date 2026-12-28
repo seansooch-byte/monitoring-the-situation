@@ -13765,3 +13765,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the seven new ids; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T22:40Z
+- Captures read: 2206Z. Last read: 2206Z. Notes line for 2206Z read; no answers.
+- Not read: none.
+- X's check: 2206Z 176 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier runs unchanged. None of the logged mismatches is on the pulse.
+- Pulse: 54 items in the file (3 new: Elon Musk on a Starship payload forecast (science), GTA 6 Updates on a "Reduce Vignetting" clip (gaming), ScreenTime on a taken-down AI Demon Slayer film (ai); 2 dropped as older than 36 hours: 2137125948659237308, 2137126343028482302). The build holds 4 off the front page (elonmusk, whitehouse, popbase, spectatorindex). The NASA spacewalk item passes 36 hours around 23:00Z. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: KamiArosa ATM theft clip (private people); BillMelugin ICE arrest claim (unchecked, names a person); unusual_whales Claude Desktop check claim (involves Anthropic, unchecked); Romano's other Globe Soccer posts (account already on the pulse); teslaeurope "Rolling out soon" (point unclear); cutebabeb and ratboyz3d (point unclear).
+- Requests: none filed. Watch list now includes the three new ids and drops the two aged ones; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

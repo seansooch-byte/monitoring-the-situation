@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T21:30:00Z",
-  "capture": "2026-12-28T2102Z",
+  "updated_at": "2026-12-28T22:40:00Z",
+  "capture": "2026-12-28T2206Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -25,12 +25,6 @@
       "id": "2137141555320287367",
       "desk": "science",
       "line": "NASA is streaming a spacewalk live. It says two astronauts, @astro_anil and @Astro_Kutryk, will go outside the space station to restore functionality to one of its external cooling loops.",
-      "also": []
-    },
-    {
-      "id": "2137125948659237308",
-      "desk": "music",
-      "line": "OnThinIce, a fan account, says Frank Ocean has posted a new song on Instagram and shares a 5-minute-52-second video. Not checked here.",
       "also": []
     },
     {
@@ -167,12 +161,6 @@
       "id": "2137235363030851994",
       "desk": "ai",
       "line": "Kevin Xu says he asked \"Opus 5.6\" to predict 2027 after 7 hours of thinking, and posts a 59-second video he says holds the answer. Opus is a Claude model, made by Anthropic, the company behind the model writing this page. The post does not say what it predicted.",
-      "also": []
-    },
-    {
-      "id": "2137126343028482302",
-      "desk": "sports",
-      "line": "Sky Sports Premier League posts a 55-second video of Jamie Carragher saying what he would change if he were Arsenal manager. The post does not give his answer.",
       "also": []
     },
     {
@@ -313,6 +301,24 @@
       "id": "2137635489427730882",
       "desk": "world",
       "line": "Nick Shirley, a video journalist, posts a 4-minute video in which he says he asks people in Cuba about US intervention. The post does not say where or when it was filmed.",
+      "also": []
+    },
+    {
+      "id": "2137586762100748749",
+      "desk": "science",
+      "line": "Elon Musk, whose company SpaceX builds Starship, says that in about three or four years Starship will deliver more payload to orbit in a day than the rest of Earth does in a year. The post quotes another post. This is his forecast. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137573109993488539",
+      "desk": "gaming",
+      "line": "GTA 6 Updates, a fan news account, posts a 29-second video it calls a first look at a \"Reduce Vignetting\" setting in GTA 6, crediting the clip to @nima02l. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137560320931471372",
+      "desk": "ai",
+      "line": "ScreenTime, a media account, says Sony Music Entertainment Japan has taken down a 103-minute AI-generated Demon Slayer fan film, and that fans were angry that it drew on real artists' work. Not checked here.",
       "also": []
     }
   ]
