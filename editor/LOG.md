@@ -13666,3 +13666,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now 68 ids (added the four new pulse ids); plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: board #2245 says the 11Z ship was blocked by a .scratch folder; it is not in this working copy now, so shipping was attempted.
+
+## 2026-12-28T13:40Z
+- Captures read: 1307Z. Last read: 1307Z. Notes line for 1307Z read; no answers.
+- Not read: none.
+- X's check: 1307Z 135 confirmed, 0 missing, 1 mismatched, 0 withheld. Earlier runs: 1208Z 2 mismatched (2137330412229734681, 2137503907513557061); 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None of these is on the pulse. The 1307Z mismatch id was not printed by the tool.
+- Pulse: 40 items (5 new, 1 dropped for age: Breaking911 mall response, written 01:04Z on the 27th). New: White House statement on the Cuba strike (defense); Kevin Xu on Opus 5.6 (ai; line names Anthropic); Sky Sports on Carragher (sports); Rahul Shivshankar on Ramaswamy in Varanasi (politics); Dexerto on GTA 6 hospitals (gaming). The build holds the older White House remittances item off the front page (one account, one place); it stays on the politics desk. Quiet: medicine, disaster.
+- Added: none. Updated: none (pulse pass).
+- Left out: Sierra_rak, x7i4n cold shower, Avengers fan clip, silkashipmans (point unclear or small); Spectator Index "US attacks Cuba" (account already on pulse, Cuba already covered four ways); Mike P FSD post (the post never names the product); Satya Nadella link-only post; Cernovich and AmericanDebunk research-fraud claims (unchecked claims); libsoftiktok booster seat law (unchecked); Ethel Cain and Lana Del Rey (music already has three). For the next story pass: the Cuba strike now has the White House statement on the pulse, still posts only.
+- Requests: none filed. Watch list now includes the five new pulse ids; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

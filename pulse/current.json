@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T12:25:00Z",
-  "capture": "2026-12-28T1208Z",
+  "updated_at": "2026-12-28T13:40:00Z",
+  "capture": "2026-12-28T1307Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -25,12 +25,6 @@
       "id": "2137009519335182585",
       "desk": "business",
       "line": "Elon Musk says SpaceX will transfer 2 shares to every child in America whose account was claimed after \"the initial transfer\" last week. The post does not say what accounts or transfer it means. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136991576844812712",
-      "desk": "justice",
-      "line": "Breaking911 reports a large police response at the American Dream Mall in East Rutherford, New Jersey, after reports of shots fired inside, and says New Jersey State Police asked nearby departments for help. Not checked here.",
       "also": []
     },
     {
@@ -217,6 +211,36 @@
       "id": "2137413256881061946",
       "desk": "music",
       "line": "BTS's official account posts, in Korean with an English version linked, a notice dated 28 December titled as an update on legal proceedings over infringement of the artists' rights. The details are in the linked notice, which was not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137449081597247667",
+      "desk": "defense",
+      "line": "The White House posts a statement from President Trump saying the US military launched a precision strike on Cuba and destroyed a military facility and the naval shipyard in the Port of Havana, which he says were building attack drones. He says all offensive weapons were eliminated. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137235363030851994",
+      "desk": "ai",
+      "line": "Kevin Xu says he asked \"Opus 5.6\" to predict 2027 after 7 hours of thinking, and posts a 59-second video he says holds the answer. Opus is a Claude model, made by Anthropic, the company behind the model writing this page. The post does not say what it predicted.",
+      "also": []
+    },
+    {
+      "id": "2137126343028482302",
+      "desk": "sports",
+      "line": "Sky Sports Premier League posts a 55-second video of Jamie Carragher saying what he would change if he were Arsenal manager. The post does not give his answer.",
+      "also": []
+    },
+    {
+      "id": "2137050949541913085",
+      "desk": "politics",
+      "line": "Rahul Shivshankar posts a video and says Vivek Ramaswamy and his wife visited Varanasi, India, on Saturday 26 December and took part in the Ganga Aarti, and that Ramaswamy wrote \"Hari Om\" in the visitors' book. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137232048393994528",
+      "desk": "gaming",
+      "line": "Dexerto says a group representing 38,000 emergency doctors wants Rockstar to make the hospitals in GTA 6 off-limits for violence, and quotes its president writing to the studio that \"this is not a game.\" Not checked here.",
       "also": []
     }
   ]
