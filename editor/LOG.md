@@ -13699,3 +13699,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the two new pulse ids; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T16:50Z
+- Captures read: 1603Z. Last read: 1603Z. Notes line for 1603Z read; no answers.
+- Not read: none.
+- X's check: 1603Z 237 confirmed, 0 missing, 1 mismatched (id not printed), 2 withheld. Earlier runs: 1307Z 1 mismatched; 1208Z 2 mismatched (2137330412229734681, 2137503907513557061); 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None is on the pulse.
+- Pulse: 45 items in the file (3 new: von der Leyen on Cuba, Soulja Boy video game post, Rep. Gimenez on Cuba). The build leaves off 4 items older than 36 hours (2137028909870858703, 2137032230476333092, 2137034758945448033, 2137028200370692315); I did not remove them from the file. Quiet: medicine, disaster.
+- Added: none. Updated: 2026-12-28-us-strikes-havana-shipyard-drones (international reactions, correction line added).
+- Left out: Mexico land operations (Polymarket post; searches found only January coverage, not confirmed); Globe Soccer Awards 2026 (searches returned only the 2025 ceremony); Kittydog allegations (a person accused by posts); Radcliffe stunt double (old story, unchecked); Anthropic spyware posts (the 12-26 story covers it; no new facts checked); oil below $80 and stock fall (market posts, no source found).
+- Requests: none filed. Watch list now includes the three new pulse ids; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

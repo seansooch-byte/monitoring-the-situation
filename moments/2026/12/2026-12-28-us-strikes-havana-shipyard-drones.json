@@ -10,13 +10,20 @@
   ],
   "standing": "developing",
   "started_at": "2026-12-28T07:23:19Z",
-  "updated_at": "2026-12-28T11:15:00Z",
+  "updated_at": "2026-12-28T16:40:00Z",
+  "corrections": [
+    {
+      "at": "2026-12-28T16:40:00Z",
+      "text": "Added international reactions. No earlier fact changed."
+    }
+  ],
   "what": [
     "In the early hours of Monday 28 December, President Trump announced that the US military had carried out a \"precision strike\" on Cuba. Fox News and NBC News report that he said it destroyed a military facility and naval shipyard in the Port of Havana, and that it began at about 2 a.m. Eastern. NBC reports that Trump directed it from Mar-a-Lago in Florida.",
     "Defense Secretary Pete Hegseth said the strikes at the shipyard destroyed \"offensive weapons\", specifically \"air and sea attack drones\", that he said threatened the United States. He said Cuba had been covertly procuring, assembling, storing and testing them. Fox News reports that four warehouses were targeted and that F-35 jets fired weapons from outside Cuban airspace. Fox also reports that Trump told it 32 precision-guided bombs were dropped and that \"every bomb hit its target\", and that he said \"we flew right over the island\". Those two descriptions of the flight do not match, and I could not tell which is right. The drone program, the number of bombs and the damage are all the US side's account. I found no independent check of them.",
     "Cuban officials called the strike an \"unjustified act of aggression\" that breaks international law, according to NBC News. Fox News reports that President Diaz-Canel played down the damage, saying one person was hurt and a small fire was put out. I found no other casualty figure.",
     "Trump warned that a \"much more powerful and severe attack\" would follow if Cuba makes any offensive move against the US. Fox News reports that Secretary of State Marco Rubio called the strike \"targeted and successful\".",
     "Reaction in Washington split along lines that cut across parties. Fox News reports that Republican Senator Mike Lee questioned whether the strike was necessary and why Congress had not authorized it, and that Democratic Senator Ruben Gallego called it a \"stupid war\". NBC reports that Representatives Maria Elvira Salazar, Carlos Gimenez and Mario Diaz-Balart, all Florida Republicans, praised it. It follows the build-up covered in an earlier story here, in which US Marines were sent to Guantanamo Bay and a US warship was reported off Cuba.",
+    "Outside the US the reaction was mostly critical. Al Jazeera reports that Brazil condemned the attack \"in the strongest terms\", Russia called it \"unprovoked aggression\", and Mexican President Claudia Sheinbaum asked for an end to it and respect for Cuban sovereignty. China's foreign ministry called it a \"serious violation of international law\" and urged the US to stop its military operations, blockade and sanctions. Colombia's president backed the strikes. Al Jazeera reports that the UK, France, Germany, Italy, Belgium and Spain voiced concern about international law and asked for restraint. European Commission President Ursula von der Leyen said the EU was monitoring the situation and called for maximum restraint. None of these governments has been shown to have independent information on what was hit.",
     "Posts on X also carry videos and claims that I could not check: crowds said to be celebrating in Havana streets, smoke over the city, and a report that Russia has condemned the strike. None of that is used here."
   ],
   "why": "It is the step the weeks of build-up were read as pointing to, and it came with a claim, about drones, that outsiders cannot yet test. Where a reader stands on the Trump administration and on Cuba's government decides which part of the same announcement they hear first.",
@@ -54,9 +61,21 @@
     {
       "id": "2137450062330433749",
       "role": "voice"
+    },
+    {
+      "id": "2137568952087728273",
+      "role": "official"
     }
   ],
   "sources": [
+    {
+      "label": "Al Jazeera: World reacts to US military attack on Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+    },
+    {
+      "label": "China Foreign Ministry: Spokesperson's remarks on the US strike on Cuba",
+      "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261228_12087549.html"
+    },
     {
       "label": "NBC News live updates: U.S. launches 'precision' strike against Cuba, Trump says",
       "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
