@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T17:40:00Z",
-  "capture": "2026-12-28T1700Z",
+  "updated_at": "2026-12-28T18:16:00Z",
+  "capture": "2026-12-28T1808Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -31,12 +31,6 @@
       "id": "2137125948659237308",
       "desk": "music",
       "line": "OnThinIce, a fan account, says Frank Ocean has posted a new song on Instagram and shares a 5-minute-52-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137066034675036414",
-      "desk": "internet",
-      "line": "The account konemuted says streamer xQc has built an office where he can see what each AI agent is working on for his vibe-coded games. The post is a 41-second video. Not checked here.",
       "also": []
     },
     {
@@ -239,6 +233,12 @@
       "id": "2137279120920944834",
       "desk": "tech",
       "line": "Doja Cat says she was phished by a fake Square Enix link and apologises to the company, saying it was not its fault. The post does not say what she lost. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137562894732505274",
+      "desk": "politics",
+      "line": "Journalist Aaron Rupar posts a video in which, he says, President Trump accuses Cuba of spending money in Minnesota to fund Black Lives Matter. Rupar adds his own scorn in the caption. The accusation is Trump's, as Rupar describes it, and is not checked here.",
       "also": []
     }
   ]

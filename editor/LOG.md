@@ -13721,3 +13721,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the three new pulse ids; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T18:20Z
+- Captures read: 1808Z. Last read: 1808Z. Notes line for 1808Z read; no answers.
+- Not read: none.
+- X's check: 1808Z 208 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier runs unchanged. None of the logged mismatches is on the pulse.
+- Pulse: 41 items in the file (1 new: Aaron Rupar's clip of Trump on Cuba and Black Lives Matter (politics); 1 dropped as older than 36 hours: 2137066034675036414). The build holds 2 off the front page (whitehouse, spectatorindex). imVkohli's item passes 36 hours at 18:32Z on the 28th; the next pass drops it. Quiet: medicine, disaster.
+- Added: none. Updated: none (pulse pass).
+- Left out: PopBase Ethel Cain post (account already on the pulse; alleged leak unchecked); NewsWire_US copy of the Trump clip; addyosmani Claude Desktop test (the 12-26 story covers it); safier airline post (unchecked account of an incident, may involve private people); TedPillows Cuba question (opinion); x7i4n, Sierra_rak, silkashipmans (point unclear); DiscussingFilm Doom (unconfirmed rumour).
+- Requests: none filed. Watch list now includes the new pulse id; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
