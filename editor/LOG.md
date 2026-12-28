@@ -13644,3 +13644,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list unchanged (superset of the pulse).
 - Shipped: see report.
 - For the main editor: same four old-story warnings. A stale /tmp helper script run by mistake touched requests/watch.json; reverted before commit. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T11:15Z
+- Captures read: 1107Z. Last read: 1107Z. Notes line for 1107Z read; no answers.
+- Not read: none.
+- X's check: 1107Z 36 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None of these is on the pulse.
+- Pulse: 32 items (2 new, 1 dropped for age: Jurrisco on gaming). New: Virat Kohli on the highway incident (life); xQc and Dario Amodei clip (ai; the line names Anthropic and says it is not checked). Quiet: medicine, disaster.
+- Added: 2026-12-28-us-strikes-havana-shipyard-drones (world). Updated: 2026-12-25-us-warship-off-cuba-guantanamo-drills-china-warns (pointer to the strike, correction added).
+- Left out: Russia condemnation, Havana celebration clips and smoke videos (posts only, not checked); mining and "Epstein war" posts (rumour); cold shower video, Avengers fan clip, Black Coffee and Jake Paul clip (point unclear or small); Elon "grok" post (account already on the pulse). Only NBC and Fox could be opened for the strike story; NPR and NewsNation did not load. Other desks quiet, so no other new stories.
+- Requests: added r-2026-12-28-01 (Cuban side and shipyard images). Watch list now includes the six new ids; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The scratch folder .scratch/ I made in the repo needed approval to delete; it is left untracked and not committed.

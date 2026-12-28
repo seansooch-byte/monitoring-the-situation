@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-12-28T02:45:00Z",
+  "updated_at": "2026-12-28T11:15:00Z",
   "requests": [
     {
       "id": "r-2026-12-10-01",
@@ -73,6 +73,12 @@
       "kind": "search",
       "post": null,
       "ask": "Posts from Anthropic official accounts or staff about the Claude Desktop Umber Finch device-check module, and whether the account addyosmani is a Claude/Anthropic staffer or another person of that name. Also posts showing the raw test output the developers say they captured."
+    },
+    {
+      "id": "r-2026-12-28-01",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from Cuban officials, Diaz-Canel, the Cuban foreign ministry, or independent reporters in Havana on the 28 December US strike: damage, casualties, and any images of the Havana shipyard from before and after."
     }
   ]
 }

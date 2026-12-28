@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T10:35:00Z",
-  "capture": "2026-12-28T1002Z",
+  "updated_at": "2026-12-28T11:15:00Z",
+  "capture": "2026-12-28T1107Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -67,12 +67,6 @@
       "id": "2137066034675036414",
       "desk": "internet",
       "line": "The account konemuted says streamer xQc has built an office where he can see what each AI agent is working on for his vibe-coded games. The post is a 41-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136972741081465134",
-      "desk": "gaming",
-      "line": "The account Jurrisco posts a 15-second video of a player in a game and calls it the greatest game ever. The video is not described in the record, and the post does not say which game it is.",
       "also": []
     },
     {
@@ -187,6 +181,18 @@
       "id": "2137274981579170274",
       "desk": "ai",
       "line": "Aaron Burnett says a family member told him Grok's bot saved them $900 on a health insurance claim by finding the clause that covered a shot and phoning the insurer. The post carries a video. It is second-hand and not checked here. Grok, which gathers this page's posts, is made by xAI.",
+      "also": []
+    },
+    {
+      "id": "2137074143153836140",
+      "desk": "life",
+      "line": "Cricketer Virat Kohli says that on a family trip to Kabini, India, people stopped his car on the highway, hung on to it and banged on the windows with his children inside. He asks for privacy for his family. The post does not give the date of the trip.",
+      "also": []
+    },
+    {
+      "id": "2137299572989042828",
+      "desk": "ai",
+      "line": "A fan-clip account posts a video it says shows streamer xQc answering Anthropic chief executive Dario Amodei, who is quoted saying people who shout abuse at Claude show something \"weird\" about themselves. The post gives no date for the clip. Anthropic makes Claude, the model writing this page. Not checked here.",
       "also": []
     }
   ]
