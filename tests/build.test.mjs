@@ -83,6 +83,15 @@ test('the live audit removes only what Cloudflare adds, so a real difference sti
   assert.notEqual(stripEdge(page.replace('</body>', '<script>alert(1)</script></body>')), page);
 });
 
+test('the live audit refuses a demo build: every page would differ and the live site would look broken', () => {
+  run('tools/make-demo.mjs');
+  run('tools/build.mjs', '--demo');
+  const r = spawnSync('node', ['tools/audit-live.mjs', 'http://127.0.0.1:9'], { cwd: root, encoding: 'utf8' });
+  assert.equal(r.status, 2, 'not 1, which means the live site differs');
+  assert.match(r.stderr, /demo build.*node tools\/build\.mjs/);
+  assert.doesNotMatch(r.stdout, /DIFF|problems/);
+});
+
 // ---- Internet Pulse: the viral posts themselves, each passed and described by the editor
 
 test('the wire shows the pulse above the stories: one row per item, ranked by views, with the editor\'s line', () => {

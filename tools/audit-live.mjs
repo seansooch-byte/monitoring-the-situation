@@ -5,7 +5,7 @@
 //
 // Cloudflare adds two scripts to every HTML page on this zone (its bot check and its analytics
 // beacon). They are removed before comparing; anything else that differs is a real difference.
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -22,6 +22,11 @@ function files(dir, base = '') {
 }
 
 if (process.argv[1] && process.argv[1].endsWith('audit-live.mjs')) {
+  // npm test leaves dist/ holding the invented site. Comparing that with what is live says nothing about what is live.
+  if (existsSync(join(DIST, 'DEMO'))) {
+    console.error('not compared: dist/ holds a demo build (npm test leaves one). Run node tools/build.mjs, then this again.');
+    process.exit(2);
+  }
   let diff = 0, n = 0;
   for (const rel of files(DIST).filter((f) => f !== '_headers')) {
     const url = `${HOST}/${rel.replace(/(^|\/)index\.html$/, '$1')}?audit=${Date.now()}`;
