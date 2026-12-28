@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T03:35:00Z",
-  "capture": "2026-12-28T0308Z",
+  "updated_at": "2026-12-28T04:55:00Z",
+  "capture": "2026-12-28T0409Z",
   "items": [
     {
       "id": "2136876251067437344",
@@ -16,9 +16,21 @@
       "also": []
     },
     {
-      "id": "2136862250333852063",
+      "id": "2137190515296682470",
       "desk": "world",
-      "line": "Ukraine's president, Volodymyr Zelensky, says Russia attacked Ukraine before the Christmas ceasefire and again right after it, and that Russia is negating diplomacy and trying to demean America's efforts. The post carries a video. Not checked here.",
+      "line": "Reuters reports that supporters of Benjamin Netanyahu, whom it calls the former Israeli prime minister, clashed with police and blocked a main highway after he told a rally that protests would continue until Israel's new government falls. The post carries a video and a Reuters link.",
+      "also": []
+    },
+    {
+      "id": "2137301499357401094",
+      "desk": "markets",
+      "line": "The Spectator Index, an aggregator account, says President Trump called the US Federal Reserve \"our country's biggest and most dangerous enemy\" and accused it of \"destroying our wealth\". The post names no place or date for the remark. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137283649468846143",
+      "desk": "tech",
+      "line": "Springer Nature, the publisher, says it is still investigating a cybersecurity incident it found on 24 December, that its systems and platforms remain offline as a precaution, and that access should begin to return in the coming week. It says there is no evidence research records were affected.",
       "also": []
     },
     {
