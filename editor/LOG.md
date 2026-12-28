@@ -13710,3 +13710,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the three new pulse ids; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T17:45Z
+- Captures read: 1700Z. Last read: 1700Z. Notes line for 1700Z read; no answers.
+- Not read: none.
+- X's check: 1700Z 129 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (1603Z 1 mismatched, id not printed; 1307Z, 1208Z, 0059Z, 0606Z, 2309Z as logged before). None is on the pulse.
+- Pulse: 41 items in the file (3 new: Spectator Index "US attacks Cuba" (world), Sen. Mike Lee on the strikes (politics), Doja Cat phishing post (tech); 7 dropped as older than 36 hours: 2137047522111820074, 2137034758945448033, 2137032230476333092, 2137028200370692315, 2137028909870858703, 2137045488360669344, 2137050949541913085). The build holds 2 off the front page (whitehouse, spectatorindex). Quiet: medicine, disaster.
+- Added: none. Updated: none (pulse pass).
+- Left out: Globe Soccer Awards and Ross Brawn posts (unchecked); Hegseth "Greater North America" (aggregator, claim unchecked); Unusual Whales "8 countries" count (unchecked); Golub Holmes post (point unclear); TheNetDaily airport clip (likely a private person); Kremlin aide (small); Sony takedown of AI fan film (unchecked).
+- Requests: none filed. Watch list now includes the three new pulse ids; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

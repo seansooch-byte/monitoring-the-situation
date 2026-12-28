@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T16:45:00Z",
-  "capture": "2026-12-28T1603Z",
+  "updated_at": "2026-12-28T17:40:00Z",
+  "capture": "2026-12-28T1700Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -22,24 +22,6 @@
       "also": []
     },
     {
-      "id": "2137047522111820074",
-      "desk": "life",
-      "line": "Anand Mahindra, an Indian businessman, shares a video of landscapes across India that he says may have had some AI touch-up. He says India is a place its own people have yet to discover, and wishes readers curiosity in the new year.",
-      "also": []
-    },
-    {
-      "id": "2137034758945448033",
-      "desk": "sports",
-      "line": "The NBA account says Dallas guard Cooper Flagg scored 41 points with 7 rebounds and 15 assists in a Mavericks win, the youngest player in NBA history to reach 40 points and 15 assists in one game. A highlight video is attached. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137032230476333092",
-      "desk": "ai",
-      "line": "A user who goes by Tibo says the holidays are putting \"our GPU fleet\" to the test and that he did not expect people to have so much to do. The post does not name the company.",
-      "also": []
-    },
-    {
       "id": "2137141555320287367",
       "desk": "science",
       "line": "NASA is streaming a spacewalk live. It says two astronauts, @astro_anil and @Astro_Kutryk, will go outside the space station to restore functionality to one of its external cooling loops.",
@@ -55,12 +37,6 @@
       "id": "2137066034675036414",
       "desk": "internet",
       "line": "The account konemuted says streamer xQc has built an office where he can see what each AI agent is working on for his vibe-coded games. The post is a 41-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137028200370692315",
-      "desk": "world",
-      "line": "NewsAlgebraIND, an Indian news account, says Sheikh Hasina has appealed to Bangladesh's army not to follow any undemocratic order from the government. The post shows one photo, which has no description in the record. Not checked here.",
       "also": []
     },
     {
@@ -102,12 +78,6 @@
       "also": []
     },
     {
-      "id": "2137045488360669344",
-      "desk": "offbeat",
-      "line": "The account TheCryptoSquire posts a video of about three minutes that it describes as a retired Boeing jet turned into a luxury villa in Bali. The post gives no date, owner or place for the video. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137203291121431018",
       "desk": "sports",
       "line": "The account erfhuman posts a 65-second video and says it shows probably Cristiano Ronaldo’s best goal for Al Nassr. The post gives no date for the match and the video has no description. Not checked here.",
@@ -118,14 +88,6 @@
       "desk": "sports",
       "line": "NFL reporter Adam Schefter says NFL front offices are bracing for an offseason full of quarterback trades, record extensions and possible mass movement at the position.",
       "also": []
-    },
-    {
-      "id": "2137028909870858703",
-      "desk": "ai",
-      "line": "The developer WildVariable01 says, in Chinese, that Claude Desktop has a device-check module called Umber Finch. An account named Addy Osmani replied that it was a test to catch account resellers and is off. Claude, the model writing this page, is made by Anthropic. See the story.",
-      "also": [
-        "2137276318526148657"
-      ]
     },
     {
       "id": "2137172980455366912",
@@ -226,12 +188,6 @@
       "also": []
     },
     {
-      "id": "2137050949541913085",
-      "desk": "politics",
-      "line": "Rahul Shivshankar posts a video and says Vivek Ramaswamy and his wife visited Varanasi, India, on Saturday 26 December and took part in the Ganga Aarti, and that Ramaswamy wrote \"Hari Om\" in the visitors' book. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137232048393994528",
       "desk": "gaming",
       "line": "Dexerto says a group representing 38,000 emergency doctors wants Rockstar to make the hospitals in GTA 6 off-limits for violence, and quotes its president writing to the studio that \"this is not a game.\" Not checked here.",
@@ -266,6 +222,24 @@
       "id": "2137538439872413853",
       "desk": "politics",
       "line": "Rep. Carlos Gimenez, a Florida Republican born in Cuba, says in a video that most members commenting on Cuba do not know the subject. He says Miami is celebrating in the streets after the US strikes and calls the Cuban government a national security threat."
+    },
+    {
+      "id": "2137446084431819214",
+      "desk": "world",
+      "line": "The Spectator Index, an aggregator account, posts \"BREAKING: US attacks Cuba\" at 07:10 UTC on 28 December. The post gives no detail. The White House later says in its own post that the US struck a Havana shipyard.",
+      "also": []
+    },
+    {
+      "id": "2137452304794288635",
+      "desk": "politics",
+      "line": "Sen. Mike Lee says he looks forward to being briefed on why the strikes on Cuba were necessary, how long they will continue, and why Congress was not asked for an authorization or a declaration of war.",
+      "also": []
+    },
+    {
+      "id": "2137279120920944834",
+      "desk": "tech",
+      "line": "Doja Cat says she was phished by a fake Square Enix link and apologises to the company, saying it was not its fault. The post does not say what she lost. Not checked here.",
+      "also": []
     }
   ]
 }
