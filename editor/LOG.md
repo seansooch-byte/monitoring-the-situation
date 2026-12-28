@@ -13523,3 +13523,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list unchanged (58 ids); plan rebuilt for 00Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-28T00:20Z
+- Captures read: 0001Z. Last read: 0001Z. No new answers.
+- Not read: none.
+- X's check: 0001Z 239 confirmed, 0 missing, 0 mismatched, 2 withheld: 1745241613906157934 (roo_kiwipotato), 2137310903368552627 (mosaffari98). Neither is on the pulse.
+- Pulse: 44 items in the file (43 on the build; elonmusk's second post held off the front page), 2 new, 1 dropped. New: RepAOC on Cuba (politics), RapSheet on the Bears injury report (sports). Dropped: Unusual Whales (smallest item). Oldest item about 34 hours. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Virat Kohli's family trip post (may show his children); Pastor Bolaji video post (sexual allegation about a named person, nothing outside X); kevinxu "Opus 5.6" prediction (involves Anthropic, nothing to add beyond the post); earlier exclusions stand.
+- Requests: none filed; two ids added to the watch list (60); plan rebuilt for 01Z. 8 open requests stale.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract. I committed the pulse before writing this entry, so the log went in a second commit.
