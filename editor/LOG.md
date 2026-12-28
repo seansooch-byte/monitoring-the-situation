@@ -13578,3 +13578,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now 55 ids; plan rebuilt for 05Z.
 - Shipped: yes, commit a5cb7ddf, live audit clean (log entry committed after the ship, no site change).
 - For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T05:10Z
+- Captures read: 0503Z. Last read: 0503Z. Notes line for 0503Z read; no answers.
+- Not read: none.
+- X's check: 0503Z 113 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 2309Z 1 missing (2137320620908023818). None is on the pulse.
+- Pulse: 38 items in the file (37 on the build; elonmusk's second post held off the front page), 0 new, 3 dropped for age (officialABAT on Nigeria, DevinOlsenn, PopBase). Oldest item about 35 hours. Quiet: disaster, medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: ZacksJerryRig Tesla apology video (undescribed, leaves the window within the hour); Vivek Ramaswamy Varanasi visit post (aggregator, one source); Avengers clip (90-follower account, point unclear); Mia Khalifa and Chris Long posts (insults); Black Coffee and Jake Paul clip (gossip); Kohli family post (children).
+- Requests: none filed. Watch list unchanged (55 ids, covers the pulse); plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.

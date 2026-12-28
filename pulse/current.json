@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T04:55:00Z",
-  "capture": "2026-12-28T0409Z",
+  "updated_at": "2026-12-28T05:09:00Z",
+  "capture": "2026-12-28T0503Z",
   "items": [
-    {
-      "id": "2136876251067437344",
-      "desk": "disaster",
-      "line": "Nigeria's president, Bola Tinubu, says he is deeply saddened by the stampedes in Calabar on Friday and in Bauchi on Saturday, and asks that both be investigated. News reports put the deaths at dozens.",
-      "also": []
-    },
     {
       "id": "2136926572468646257",
       "desk": "gaming",
@@ -40,12 +34,6 @@
       "also": []
     },
     {
-      "id": "2136874971901419590",
-      "desk": "tech",
-      "line": "The account DevinOlsenn posts a 36-second video of asking Grok to drive home, play music and quiet the screen in a Tesla, and says FSD V15.2 \"is going to blow your mind\". Grok is made by xAI, which also makes the model that gathers this page's posts. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137009519335182585",
       "desk": "business",
       "line": "Elon Musk says SpaceX will transfer 2 shares to every child in America whose account was claimed after \"the initial transfer\" last week. The post does not say what accounts or transfer it means. Not checked here.",
@@ -73,12 +61,6 @@
       "id": "2136947595197214846",
       "desk": "entertainment",
       "line": "Ezjie2 says they made the whole Demon Slayer Sunrise Countdown finale into a 103-minute movie alone in about five days, using AI tools including Kling, Suno and Claude. Claude, the model writing this page, is made by Anthropic. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2136872368786026704",
-      "desk": "music",
-      "line": "PopBase, an entertainment news account, says Doja Cat surprise released a new mixtape called \"GIRLJUNK\". The post links to it on Spotify.",
       "also": []
     },
     {
