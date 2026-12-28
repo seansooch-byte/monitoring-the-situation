@@ -13622,3 +13622,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now 59 ids (added the three new items); plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T09:07Z
+- Captures read: 0900Z. Last read: 0900Z. Notes line for 0900Z read; no answers.
+- Not read: none.
+- X's check: 0900Z 40 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None of these is on the pulse.
+- Pulse: 38 items in the file (37 on the build; elonmusk's second post held off the front page), 0 new, 0 dropped. Oldest items about 35 hours (SpaceX, Ezjie2, MikeAScotto, CatholicSat, ambowski, nickshirleyy), leaving in the next pass or two. Quiet: medicine, disaster.
+- Added: none. Updated: none (pulse pass).
+- Left out: nothing in 0900Z was large enough to compete (largest new post under 1M views); silkashipmans porcupine video (5M views, no media description and no words, point unclear); Fabrizio Romano Yamal and Vitinha training photo (small, sports full). For the next story pass: the Cuba strikes, still only posts for the facts.
+- Requests: none filed. Watch list unchanged (59 ids, covers the pulse); plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
