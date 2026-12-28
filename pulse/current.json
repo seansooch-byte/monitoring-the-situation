@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T07:20:00Z",
-  "capture": "2026-12-28T0704Z",
+  "updated_at": "2026-12-28T08:45:00Z",
+  "capture": "2026-12-28T0809Z",
   "items": [
-    {
-      "id": "2136926572468646257",
-      "desk": "gaming",
-      "line": "Synth Potato, a gaming account, says many modern games hold the player's hand too much, and that watching the average GTA 6 stream shows why. The post carries a video that is not described in the record.",
-      "also": []
-    },
     {
       "id": "2137190515296682470",
       "desk": "world",
@@ -61,12 +55,6 @@
       "id": "2136960820886307027",
       "desk": "politics",
       "line": "Nick Shirley, an independent video creator, marks a year since his video on Minnesota daycares. He lists results he credits to it, including closures, criminal charges and new anti-fraud bills, and says it changed his life. None of these claims is checked here.",
-      "also": []
-    },
-    {
-      "id": "2136917562654892412",
-      "desk": "ideas",
-      "line": "FMobberleyX says Egyptologist Zahi Hawass told an audience in Norway that he cannot say what was found behind doors inside the Great Pyramid, and is saving it for a Netflix show in February. The post is a 20-second clip. Not checked here.",
       "also": []
     },
     {
@@ -223,6 +211,24 @@
       "id": "2137160176478371893",
       "desk": "world",
       "line": "The President’s Office of the Maldives, a government account, posts in Dhivehi. It says the chief government spokesperson, Mohamed Hussain Shareef, resigned from that post on Sunday and was appointed Ambassador at Large. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137452257545207871",
+      "desk": "defense",
+      "line": "Defense Secretary Pete Hegseth says tonight's U.S. strikes at a naval shipyard in Havana destroyed air and sea attack drones that threatened the United States, and that Cuba had been secretly buying, assembling and testing them. The post is cut off in the record. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137449300518941097",
+      "desk": "world",
+      "line": "Pop Base, an entertainment news account, says Donald Trump has announced that the United States has launched a strike against Cuba. The post carries two photos that are not described in the record. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137274981579170274",
+      "desk": "ai",
+      "line": "Aaron Burnett says a family member told him Grok's bot saved them $900 on a health insurance claim by finding the clause that covered a shot and phoning the insurer. The post carries a video. It is second-hand and not checked here. Grok, which gathers this page's posts, is made by xAI.",
       "also": []
     }
   ]
