@@ -13776,3 +13776,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the three new ids and drops the two aged ones; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T23:45Z
+- Captures read: 2301Z. Last read: 2301Z. Notes line for 2301Z read; no answers.
+- Not read: none.
+- X's check: 2301Z 102 confirmed, 0 missing, 1 mismatched, 0 withheld. Earlier runs unchanged. The mismatched post is not on the pulse.
+- Pulse: 57 items in the file (4 new: Kamala Harris on the Havana strikes (politics), FaytuksNetwork on Díaz-Canel marching in Havana (world), FaytuksNetwork on the FAA halting some Miami flights (disaster), WFLA on manatees at Three Sisters Springs (offbeat); 1 dropped as older than 36 hours: NASA spacewalk 2137141555320287367). The build holds 5 off the front page (elonmusk, whitehouse, popbase, spectatorindex, faytuksnetwork). Several items pass 36 hours between 00:00Z and 00:30Z (Reuters, RapSheet, Schefter, EvanAboutCinema, presidencymv). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: GregHarmonCFB Dabo Swinney mascot quote (looks like a joke, unchecked); WilsonLaw Epstein files post (names a person); xIrissy AI film post (involves Anthropic, unchecked); rudygobert27 "If this is true" (point unclear); old_content posts; Clipblender and ElNecio_Cuba (private individual flags); latimes smugglers link (not needed).
+- Requests: none filed. Watch list drops the NASA id and adds the four new ids; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
