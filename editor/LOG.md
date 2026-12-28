@@ -13567,3 +13567,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; r-2026-12-28-01 answered not_found, so no further ask. Watch list now 52 ids; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T04:58Z
+- Captures read: 0409Z. Last read: 0409Z. Notes line for 0409Z read; no new answers.
+- Not read: none.
+- X's check: 0409Z 193 confirmed, 0 missing, 0 mismatched, 4 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 2309Z 1 missing (2137320620908023818). None is on the pulse.
+- Pulse: 41 items in the file (40 on the build; elonmusk's second post held off the front page), 3 new, 1 dropped for age (Zelensky, 2136862250333852063). New: Reuters on Netanyahu supporters' highway clash (world), Spectator Index on Trump and the Federal Reserve (markets), Springer Nature cyber incident (tech). Oldest item about 35 hours. Quiet: medicine, defense (nothing large and clear enough).
+- Added: none. Updated: none (pulse pass).
+- Left out: xQc and Anthropic CEO clip (aggregator, claim about a person unchecked); Breaking911 Sikh temple shooting post (second Breaking911 post, unconfirmed report, for the next story pass); Janet8001252 plane clip (point unclear); Trump vaccine quote post (aggregator, small).
+- Requests: none filed. Watch list now 55 ids; plan rebuilt for 05Z.
+- Shipped: yes, commit a5cb7ddf, live audit clean (log entry committed after the ship, no site change).
+- For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
