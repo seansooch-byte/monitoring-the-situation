@@ -13589,3 +13589,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list unchanged (55 ids, covers the pulse); plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T06:22Z
+- Captures read: 0606Z. Last read: 0606Z. Notes line for 0606Z read; no answers.
+- Not read: none.
+- X's check: 0606Z 44 confirmed, 0 missing, 1 mismatched, 0 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 2309Z 1 missing (2137320620908023818). None of these is on the pulse.
+- Pulse: 37 items in the file (36 on the build; elonmusk's second post held off the front page), 1 new, 2 dropped for age (Ornstein on Bayern, GadSaad on Grok Bot). New: the Maldives President's Office on its chief spokesperson's resignation and new post (world, Dhivehi; the line says it is not checked). Oldest item about 35 hours. Quiet: medicine, disaster, defense.
+- Added: none. Updated: none (pulse pass).
+- Left out: x7i4n cold shower video (point unclear); Sierra_rak Elon clip (point unclear); aaronburnett Grok Bot insurance anecdote (second-hand, unchecked, ai desk full); GossipMillNaija pastor video (accusation about private people); imVkohli family post (children); philarekt Apple Music promo (ad); Avengers Doomsday post (small account, point unclear).
+- Requests: none filed. Watch list now 56 ids (added the Maldives post); plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: same four old-story warnings (withheld or missing posts in the 2026-10-31, 2026-11-03, 2026-11-08 and 2026-11-27 stories). The starting message had no instructions beyond the contract.
