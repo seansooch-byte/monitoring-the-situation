@@ -13611,3 +13611,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list unchanged (covers the pulse); plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T08:45Z
+- Captures read: 0809Z. Last read: 0809Z. Notes line for 0809Z read; no answers.
+- Not read: none.
+- X's check: 0809Z 53 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None of these is on the pulse.
+- Pulse: 38 items in the file (37 on the build; elonmusk's second post held off the front page), 3 new, 2 dropped for age (FMobberleyX on Hawass, SynthPotato on GTA 6). New: Hegseth on the Havana strikes (defense), Pop Base on Trump's announcement of a strike on Cuba (world), Aaron Burnett's second-hand Grok bot anecdote (ai; the line names xAI and says it is not checked). Quiet: medicine, disaster.
+- Added: none. Updated: none (pulse pass).
+- Left out: Rubio "targeted and successful" (Spectator Index, small, same news); BRICS News and EdKrassen Cuba posts (aggregator, opinion); outsiderFM_ post (insult about a named person); ryaahstatum, 1of1eden, Mihonarium, SuperMariossss (point unclear); mjfree Trump golf club post (unchecked rumour). For the next story pass: the Cuba strikes. Claims rest only on Hegseth's post and posts relaying Trump and Rubio; needs sources outside X.
+- Requests: none filed. Watch list now 59 ids (added the three new items); plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.
