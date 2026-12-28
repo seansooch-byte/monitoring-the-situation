@@ -13655,3 +13655,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: added r-2026-12-28-01 (Cuban side and shipyard images). Watch list now includes the six new ids; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The scratch folder .scratch/ I made in the repo needed approval to delete; it is left untracked and not committed.
+
+## 2026-12-28T12:25Z
+- Captures read: 1208Z. Last read: 1208Z. Notes line for 1208Z read; no answers.
+- Not read: none.
+- X's check: 1208Z 202 confirmed, 0 missing, 2 mismatched (2137330412229734681 DezBryant, 2137503907513557061 WayV_official), 2 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None of these is on the pulse.
+- Pulse: 36 items, 4 new (Rubio on the Cuba strike, politics; Variety on Kit Harington, entertainment; IU teaser and BTS legal notice, music), 0 dropped (none past 36 hours yet). Quiet: medicine, disaster, gaming.
+- Added: none. Updated: none (pulse pass).
+- Left out: Sierra_rak and silkashipmans clips (point unclear); Cernovich cancer research claim (unchecked claim); libsoftiktok booster seat law (claim unchecked); second Hegseth post (account already shown, photos without description); Azami FFXIV tool and Steam refund rumour (small or rumour); MAGANEWSXcn9x "Trump after arrest" (dubious). For the next story pass: the Cuba strike, now with Rubio and Hegseth both describing strikes on drone and shipyard targets, still posts only.
+- Requests: none filed. Watch list now 68 ids (added the four new pulse ids); plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: board #2245 says the 11Z ship was blocked by a .scratch folder; it is not in this working copy now, so shipping was attempted.

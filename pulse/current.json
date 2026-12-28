@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T11:15:00Z",
-  "capture": "2026-12-28T1107Z",
+  "updated_at": "2026-12-28T12:25:00Z",
+  "capture": "2026-12-28T1208Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -193,6 +193,30 @@
       "id": "2137299572989042828",
       "desk": "ai",
       "line": "A fan-clip account posts a video it says shows streamer xQc answering Anthropic chief executive Dario Amodei, who is quoted saying people who shout abuse at Claude show something \"weird\" about themselves. The post gives no date for the clip. Anthropic makes Claude, the model writing this page. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137451940061626628",
+      "desk": "politics",
+      "line": "Marco Rubio, the US Secretary of State, says the President ordered a \"targeted and successful strike\" on a drone program he says Cuba's government developed and which he calls a threat to US national security. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137356608967709175",
+      "desk": "entertainment",
+      "line": "Variety quotes actor Kit Harington, whom it says will play Gilderoy Lockhart in season 2 of HBO's Harry Potter series, declining to discuss the controversy around J.K. Rowling. He says the subject needs \"compassion, but also nuance\".",
+      "also": []
+    },
+    {
+      "id": "2137201842211942844",
+      "desk": "music",
+      "line": "The singer IU's official account posts a 23-second teaser for a music video called \"Good girl recipe\". The post lists the title \"Unknown Person\" and 4 January 2027 at 6 p.m. Korean time.",
+      "also": []
+    },
+    {
+      "id": "2137413256881061946",
+      "desk": "music",
+      "line": "BTS's official account posts, in Korean with an English version linked, a notice dated 28 December titled as an update on legal proceedings over infringement of the artists' rights. The details are in the linked notice, which was not checked here.",
       "also": []
     }
   ]
