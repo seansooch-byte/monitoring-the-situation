@@ -13732,3 +13732,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the new pulse id; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T19:30Z
+- Captures read: 1907Z. Last read: 1907Z. Notes line for 1907Z read; no answers.
+- Not read: none.
+- X's check: 1907Z 117 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier runs unchanged. None of the logged mismatches is on the pulse.
+- Pulse: 44 items in the file (4 new: RT on a Japanese politician's bra video (world), Fabrizio Romano on Ronaldo's Globe Soccer award with his speech post attached (sports), Esenyurt building collapse during demolition, Turkish post (disaster), DemSocialists "Hands off Cuba" (politics); 1 dropped as older than 36 hours: 2137074143153836140). The build holds 2 off the front page (whitehouse, spectatorindex). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: recompdev Tequila release (point unclear); AmiriKing LA influencer clip (likely a private person); Record_Portugal and AlNassrTribune Ronaldo copies (event already on pulse); xx_howdy books (private person); whalewitch_ and Hasan Piker clips (opinion, quote unchecked); bourscheid Senate claim (unchecked); Disney+ Muppets subscriber (private person); Sony AI film (unchecked).
+- Requests: none filed. Watch list now includes the five new ids and drops the aged one; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
