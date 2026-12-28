@@ -13743,3 +13743,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the five new ids and drops the aged one; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T20:15Z
+- Captures read: 2000Z. Last read: 2000Z. Notes line for 2000Z read; no answers.
+- Not read: none.
+- X's check: 2000Z 192 confirmed, 0 missing, 0 mismatched, 2 withheld. Earlier runs unchanged. None of the logged mismatches is on the pulse.
+- Pulse: 48 items in the file (4 new: Kaitlan Collins quoting Trump on Cuba (politics), Axios video of Bill Gates on Epstein (business), Rainmaker1973 Japan bullet train earthquake clip, undated (disaster), News Central TV on the Lagos police commissioner's clarification (world); 0 dropped, none past 36 hours; SkySportsPL and OnThinlce pass 36 hours around 22:30Z). The build holds 2 off the front page (whitehouse, spectatorindex). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: Neutral_OC ER nurse video (shows a nurse in a waiting room, claim unchecked); hddndoors game studio clip (speaker unknown); LunarResearcher free manga links (promotion); WarMonitor3 Putin call (unchecked); Dialoguealways, _k_pn, alithasimp, GloTripod, tessiesbestie (point unclear); HarrisonKrank (joke with a street address); Romano's other Globe Soccer posts (account already on the pulse); OpenAIDevs (ai desk already full); unusual_whales UN claim (unchecked).
+- Requests: none filed. Watch list now includes the four new ids; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

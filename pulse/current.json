@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T19:25:00Z",
-  "capture": "2026-12-28T1907Z",
+  "updated_at": "2026-12-28T20:15:00Z",
+  "capture": "2026-12-28T2000Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -259,6 +259,30 @@
       "id": "2137452013092733165",
       "desk": "politics",
       "line": "The account @DemSocialists posts only the words \"HANDS OFF CUBA!\" with no other text.",
+      "also": []
+    },
+    {
+      "id": "2137569173647892669",
+      "desk": "politics",
+      "line": "Kaitlan Collins posts a quote from President Trump: \"We had a very strong indication that, based upon fact, that something would have happened at some point.\" The post does not say what he was asked. Fox News posts the same remark as part of his comments on the overnight US strikes on Cuba. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137587570838053009",
+      "desk": "business",
+      "line": "Axios posts a video of Bill Gates at its AI+ Summit. Gates says it was a mistake even to spend time in Jeffrey Epstein's orbit, and that he never met anyone and was never involved in any of Epstein's negative activity. Those are his own statements.",
+      "also": []
+    },
+    {
+      "id": "2137469099638948050",
+      "desk": "disaster",
+      "line": "Rainmaker1973 posts a video, credited to MechanismFoundry, of what it calls earthquake detention on Japan's bullet trains. The post gives no date or place for the footage. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137518620951421161",
+      "desk": "world",
+      "line": "News Central TV reports that Lagos State Police Commissioner Tijani Fatai says a video circulating online is misleadingly captioned, and that he never told voters to leave their phones at home when going to polling units for the 2027 presidential election.",
       "also": []
     }
   ]
