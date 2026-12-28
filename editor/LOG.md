@@ -13754,3 +13754,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the four new ids; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T21:30Z
+- Captures read: 2102Z. Last read: 2102Z. Notes line for 2102Z read; one answer (r-2026-12-28-01, Cuba).
+- Not read: none.
+- X's check: 2102Z 128 confirmed, 0 missing, 1 mismatched (2137551132096704950), 0 withheld. Earlier runs unchanged. The mismatched post is not on the pulse or in a story.
+- Pulse: 53 items in the file (5 new: Shara Bullet and Giga Chikadze press conference brawl (sports), Ro Khanna on impeachment (politics), Jim Jordan on a communist regime near the US (politics), PopBase on the Harry Potter series premiere viewers (entertainment), Nick Shirley asking Cubans about US intervention (world); 0 dropped). The build holds 3 off the front page (whitehouse, spectatorindex, popbase). Quiet: medicine.
+- Added: none. Updated: 2026-12-28-us-strikes-havana-shipyard-drones (CBS interview, Cuban march, two unconfirmed claims noted; correction added).
+- Left out: MorseReport Public Law 87-733 post and MikeNellis NYT drones post as story facts (could not confirm outside X); mamamag AmFest clip (private people likely); Seagate SSD YouTuber story (private person); life-desk posts (private people). No new stories: no other topic reached a source I could confirm this pass.
+- Requests: none filed. Watch list now includes the seven new ids; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

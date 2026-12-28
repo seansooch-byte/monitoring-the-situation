@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T20:15:00Z",
-  "capture": "2026-12-28T2000Z",
+  "updated_at": "2026-12-28T21:30:00Z",
+  "capture": "2026-12-28T2102Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -283,6 +283,36 @@
       "id": "2137518620951421161",
       "desk": "world",
       "line": "News Central TV reports that Lagos State Police Commissioner Tijani Fatai says a video circulating online is misleadingly captioned, and that he never told voters to leave their phones at home when going to polling units for the 2027 presidential election.",
+      "also": []
+    },
+    {
+      "id": "2137623508436066654",
+      "desk": "sports",
+      "line": "HappyPunch posts a 52-second video it says shows UFC fighter Shara Bullet hitting Giga Chikadze during a brawl at a grappling press conference, with Arman Tsarukyan trying to break it up. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137550556205850845",
+      "desk": "politics",
+      "line": "Rep. Ro Khanna, a Democrat, says Democrats should impeach President Trump first after being sworn in on January 3, over what he calls illegal and immoral military strikes. The post does not name the strikes; it follows the US strike on Cuba announced the same day.",
+      "also": []
+    },
+    {
+      "id": "2137574572991857094",
+      "desk": "politics",
+      "line": "Rep. Jim Jordan, a Republican, says a communist regime 90 miles from the United States cannot be allowed to have weapons that threaten the country. The post does not name Cuba or the strike.",
+      "also": []
+    },
+    {
+      "id": "2137644069073592505",
+      "desk": "entertainment",
+      "line": "PopBase says the Harry Potter series premiere drew 46.8 million crossplatform global viewers in its first three days, a record for HBO and HBO Max, and cites Variety for a surge in new subscribers. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137635489427730882",
+      "desk": "world",
+      "line": "Nick Shirley, a video journalist, posts a 4-minute video in which he says he asks people in Cuba about US intervention. The post does not say where or when it was filmed.",
       "also": []
     }
   ]
