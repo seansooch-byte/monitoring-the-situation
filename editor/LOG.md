@@ -13677,3 +13677,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the five new pulse ids; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T14:20Z
+- Captures read: 1400Z. Last read: 1400Z. Notes line for 1400Z read; no answers.
+- Not read: none.
+- X's check: 1400Z 196 confirmed, 0 missing, 0 mismatched, 5 withheld. Earlier runs: 1307Z 1 mismatched (id not printed); 1208Z 2 mismatched (2137330412229734681, 2137503907513557061); 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None of these is on the pulse.
+- Pulse: 40 items (1 new, 1 dropped). New: Elon Musk on Grok @Bot (ai; the line names xAI). Dropped: Elon Musk SpaceX shares post (written 02:15Z on the 27th, at the 36 hour edge; his Grok post is his largest and takes the account's place). The build holds the older White House item off the front page. Quiet: medicine, disaster.
+- Added: none. Updated: none (pulse pass).
+- Left out: Sierra_rak, cold shower, Avengers fan clip, silkashipmans, suchnerve clip (point unclear or small); second Spectator Index and thsottiaux posts (accounts already on the pulse); Hegseth link-only post; zanneirr post (flagged private individual); Cernovich research claim and libsoftiktok booster seat law (unchecked claims); MAGANEWSXcn9x "Trump after arrest" (dubious).
+- Requests: none filed. Watch list now includes the new pulse id; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T13:40:00Z",
-  "capture": "2026-12-28T1307Z",
+  "updated_at": "2026-12-28T14:20:00Z",
+  "capture": "2026-12-28T1400Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -19,12 +19,6 @@
       "id": "2137283649468846143",
       "desk": "tech",
       "line": "Springer Nature, the publisher, says it is still investigating a cybersecurity incident it found on 24 December, that its systems and platforms remain offline as a precaution, and that access should begin to return in the coming week. It says there is no evidence research records were affected.",
-      "also": []
-    },
-    {
-      "id": "2137009519335182585",
-      "desk": "business",
-      "line": "Elon Musk says SpaceX will transfer 2 shares to every child in America whose account was claimed after \"the initial transfer\" last week. The post does not say what accounts or transfer it means. Not checked here.",
       "also": []
     },
     {
@@ -242,6 +236,11 @@
       "desk": "gaming",
       "line": "Dexerto says a group representing 38,000 emergency doctors wants Rockstar to make the hospitals in GTA 6 off-limits for violence, and quotes its president writing to the studio that \"this is not a game.\" Not checked here.",
       "also": []
+    },
+    {
+      "id": "2137416651914317937",
+      "desk": "ai",
+      "line": "Elon Musk, who owns xAI, says to give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot. It quotes Aaron Burnett's post about the same bot. Grok, which gathers this page's posts, is made by xAI."
     }
   ]
 }
