@@ -13545,3 +13545,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; two ids added and one removed on the watch list (62); plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
+
+## 2026-12-28T02:45Z
+- Captures read: 0201Z. Last read: 0201Z. Notes line for 0201Z read; no new answers.
+- Not read: none.
+- X's check: 0201Z 197 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier runs: 0059Z 2 mismatched (2137190262145429804, 2137211198453977430), 3 withheld; 2309Z 1 missing (2137320620908023818). None is on the pulse.
+- Pulse: 42 items in the file (41 on the build; elonmusk's second post held off the front page), 4 new, 7 dropped for age (GCSA, Shah Rukh Khan, chetaslua, Romano on Villa, Massie, Al Jazeera English, LeadingReport). New: erfhuman Ronaldo goal and Schefter (sports), Clooney Vatican speech (entertainment), WildVariable01 on Claude Desktop (ai). Oldest item about 35 hours.
+- Added: 2026-12-26-claude-desktop-umber-finch-device-check (ai; developing; sources are two secondary write-ups, no Anthropic page found). Updated: 2026-12-27-chip-export-bill-veto-decision-taiwan-warning (Rogin's post on a reported Taiwan text, unconfirmed).
+- Left out: Kohli family post (children); Maldives presidency spokesperson post (Dhivehi, not sure of its words); Black Coffee and Jake Paul clip (gossip); Chris Long on Trump (insult); Bank of Israel governor resignation and Beirut explosions (small, no source opened). Fewer stories than the cap: the pass went on sourcing one.
+- Requests: added r-2026-12-28-01 (Anthropic's own word on Umber Finch, who the addyosmani account is). Watch list now 70 ids; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: same four old-story warnings. The starting message had no instructions beyond the contract.

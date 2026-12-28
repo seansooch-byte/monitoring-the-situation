@@ -1,6 +1,6 @@
 {
   "schema": "mts.requests/1",
-  "updated_at": "2026-12-27T21:55:00Z",
+  "updated_at": "2026-12-28T02:45:00Z",
   "requests": [
     {
       "id": "r-2026-12-10-01",
@@ -67,6 +67,12 @@
       "kind": "search",
       "post": null,
       "ask": "The Axios report, or posts from White House officials or members of Congress, on a White House warning that the chip export bill (Export Controls Modernization Act) makes a Chinese invasion of Taiwan inevitable; and any Trump statement on signing or vetoing it."
+    },
+    {
+      "id": "r-2026-12-28-01",
+      "kind": "search",
+      "post": null,
+      "ask": "Posts from Anthropic official accounts or staff about the Claude Desktop Umber Finch device-check module, and whether the account addyosmani is a Claude/Anthropic staffer or another person of that name. Also posts showing the raw test output the developers say they captured."
     }
   ]
 }
