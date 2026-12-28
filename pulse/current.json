@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T00:20:00Z",
-  "capture": "2026-12-28T0001Z",
+  "updated_at": "2026-12-28T01:15:00Z",
+  "capture": "2026-12-28T0059Z",
   "items": [
     {
       "id": "2136831233728590210",
@@ -255,12 +255,6 @@
       "also": []
     },
     {
-      "id": "2137278342835609882",
-      "desk": "ai",
-      "line": "Polymarket says Axios reports that the White House warned Congress that the chip export bill makes a Chinese invasion of Taiwan \"inevitable.\" The post gives no link. Not checked here; a story here covers the bill.",
-      "also": []
-    },
-    {
       "id": "2137232119579410871",
       "desk": "politics",
       "line": "Rep. Alexandria Ocasio-Cortez says she is alarmed by President Trump's escalating military threats against Cuba. She says a war with Cuba, like the one in Iran, would be illegal and unwarranted. Not checked here.",
@@ -270,6 +264,18 @@
       "id": "2137192583315206317",
       "desk": "sports",
       "line": "NFL reporter Ian Rapoport says, citing sources, that Chicago Bears running back Kyle Monangai's ACL is intact and an MRI found an MCL sprain with no meniscus damage. He says Packers linebacker Zaire Franklin grabbing his ankle caused the injury. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137317927066165531",
+      "desk": "world",
+      "line": "Nayib Bukele, whose account X marks as a government account, posts that much of what people have been taught to believe is a lie and that the veil is finally lifting. The post does not say what he means.",
+      "also": []
+    },
+    {
+      "id": "2137045488360669344",
+      "desk": "offbeat",
+      "line": "The account TheCryptoSquire posts a video of about three minutes that it describes as a retired Boeing jet turned into a luxury villa in Bali. The post gives no date, owner or place for the video. Not checked here.",
       "also": []
     }
   ]

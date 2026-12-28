@@ -13534,3 +13534,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; two ids added to the watch list (60); plan rebuilt for 01Z. 8 open requests stale.
 - Shipped: see report.
 - For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract. I committed the pulse before writing this entry, so the log went in a second commit.
+
+## 2026-12-28T01:15Z
+- Captures read: 0059Z. Last read: 0059Z. No new answers.
+- Not read: none.
+- X's check: 0059Z 134 confirmed, 0 missing, 2 mismatched, 3 withheld. Mismatched: 2137190262145429804 (TrumpDailyPosts), 2137211198453977430 (ktaehbrasil). Withheld: 2042612692968468603 (mysticislander), 2131374052636016766 (boo_AAXXtoki), 2132258974024241360 (MkozOpen). None is on the pulse.
+- Pulse: 45 items in the file (44 on the build; elonmusk's second post held off the front page), 2 new, 1 dropped. New: Nayib Bukele (world), TheCryptoSquire's Bali villa video (offbeat). Dropped: Polymarket (smallest item). Oldest item about 35 hours. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: suchnerve video (largest new post, no description, may show a private person); MAGANEWSXcn9x "Trump speaks after arrest" (aggregator, nothing confirms an arrest); Usmilitary__x Cuba "insiders" post (rumour); horaxiao and deardeerdoll (personal posts by private people); NinersShowYoo and CornThicket (crude language); earlier exclusions stand.
+- Requests: none filed; two ids added and one removed on the watch list (62); plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: the build still warns that four old stories cite posts X withholds or cannot find (same four). The starting message had no instructions beyond the contract.
