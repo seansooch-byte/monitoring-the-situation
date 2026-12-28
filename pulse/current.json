@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T14:20:00Z",
-  "capture": "2026-12-28T1400Z",
+  "updated_at": "2026-12-28T15:10:00Z",
+  "capture": "2026-12-28T1459Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -241,6 +241,16 @@
       "id": "2137416651914317937",
       "desk": "ai",
       "line": "Elon Musk, who owns xAI, says to give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot. It quotes Aaron Burnett's post about the same bot. Grok, which gathers this page's posts, is made by xAI."
+    },
+    {
+      "id": "2137513826819965213",
+      "desk": "world",
+      "line": "Emmanuel Macron, whose account X marks as a government account, says in French that the US military action against Cuba broke international law. He says France regrets it, asks the government in Havana to answer the Cuban people's wish for freedom, and wants the US to show restraint. Not checked here."
+    },
+    {
+      "id": "2137536135387635733",
+      "desk": "politics",
+      "line": "Sen. Chuck Schumer says President Trump attacked a neighboring country without presenting evidence, and that neither he nor Congress was consulted. He adds that from January 3 Trump will face a different Senate. The post gives no detail of the strikes."
     }
   ]
 }

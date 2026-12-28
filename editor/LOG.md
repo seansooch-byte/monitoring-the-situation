@@ -13688,3 +13688,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list now includes the new pulse id; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-28T15:10Z
+- Captures read: 1459Z. Last read: 1459Z. Notes line for 1459Z read; no answers.
+- Not read: none.
+- X's check: 1459Z 101 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs: 1307Z 1 mismatched (id not printed); 1208Z 2 mismatched (2137330412229734681, 2137503907513557061); 0059Z 2 mismatched (2137190262145429804, 2137211198453977430); 0606Z 1 mismatched; 2309Z 1 missing (2137320620908023818). None of these is on the pulse.
+- Pulse: 42 items (2 new, 0 dropped; the oldest item was written 03:30Z on the 27th, inside 36 hours). New: Macron on the Cuba strike (world, in French); Schumer on the Cuba strike (politics). The build holds the older White House item off the front page. Quiet: medicine, disaster.
+- Added: none. Updated: none (pulse pass).
+- Left out: Vance "Nick" fraud post (quotes a post not in the record, claim unchecked); billietisms Cuba post (private person's grief post); jimmieX07 Rutte "ultimatum" (dubious); Fabrizio Romano Valencia deal (sports already full); second posts from Spectator Index, Elon Musk, thsottiaux (accounts already shown); x7i4n, Sierra_rak, silkashipmans, suchnerve (point unclear); zanneirr (flagged private individual); libsoftiktok and Mike P posts (unchecked). For the next story pass: Macron, Schumer and Massie are now on record on the Cuba strike; the 2026-12-28 Havana story could take a reactions line.
+- Requests: none filed. Watch list now includes the two new pulse ids; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
