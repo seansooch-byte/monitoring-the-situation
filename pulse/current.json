@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T22:40:00Z",
-  "capture": "2026-12-28T2206Z",
+  "updated_at": "2026-12-28T23:45:00Z",
+  "capture": "2026-12-28T2301Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -19,12 +19,6 @@
       "id": "2137283649468846143",
       "desk": "tech",
       "line": "Springer Nature, the publisher, says it is still investigating a cybersecurity incident it found on 24 December, that its systems and platforms remain offline as a precaution, and that access should begin to return in the coming week. It says there is no evidence research records were affected.",
-      "also": []
-    },
-    {
-      "id": "2137141555320287367",
-      "desk": "science",
-      "line": "NASA is streaming a spacewalk live. It says two astronauts, @astro_anil and @Astro_Kutryk, will go outside the space station to restore functionality to one of its external cooling loops.",
       "also": []
     },
     {
@@ -319,6 +313,30 @@
       "id": "2137560320931471372",
       "desk": "ai",
       "line": "ScreenTime, a media account, says Sony Music Entertainment Japan has taken down a 103-minute AI-generated Demon Slayer fan film, and that fans were angry that it drew on real artists' work. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137648137355534842",
+      "desk": "politics",
+      "line": "Former Vice President Kamala Harris says she condemns what she calls reckless and illegal US military strikes in Havana, and says Democrats must work to prevent further escalation when the new Congress convenes in January. The post makes claims about the strikes and their motives that are her own.",
+      "also": []
+    },
+    {
+      "id": "2137643344008302995",
+      "desk": "world",
+      "line": "FaytuksNetwork posts an 11-second video it says shows Cuban President Miguel Díaz-Canel marching with his wife, Lis Cuesta, in Havana to protest the US strikes. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137674518940533155",
+      "desk": "disaster",
+      "line": "FaytuksNetwork says the FAA has halted some flights bound for Miami International Airport until 6 pm ET, citing the loss of a runway \"due to security event\". The post gives no further detail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137621189774172481",
+      "desk": "offbeat",
+      "line": "WFLA, a Florida TV station, says hundreds of manatees gathered at Three Sisters Springs in Crystal River on Monday morning to seek refuge from the cold. The post carries a 31-second video.",
       "also": []
     }
   ]
