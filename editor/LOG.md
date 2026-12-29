@@ -13842,3 +13842,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the unavailable id; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T06:50Z
+- Captures read: 0606Z. Last read: 0606Z. Notes line for 0606Z read; no answers.
+- Not read: none.
+- X's check: 0606Z 45 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 42 items in the file (0 new, 2 dropped as about 35 hours old: 2137267151421767708 ai, 2137274981579170274 ai). All other items were live in the 0606Z readings. The build holds 4 off the front page (elonmusk, popbase, spectatorindex, faytuksnetwork). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: addyosmani post on the Claude apps fingerprinting check (involves Anthropic, small, ai desk full; note for the next story pass); elonmusk "Best year ever" (account already on the pulse); FCBarcelona Globe Soccer post (sports covered); old_content posts (archerintherye, dykemedla, HaasF1Team).
+- Requests: none filed. Watch list drops the two ids; plan rebuilt for 07Z.
+- Shipped: yes, commit f68bd04d, live audit clean.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
