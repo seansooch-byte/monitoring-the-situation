@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T03:13:00Z",
-  "capture": "2026-12-29T0306Z",
+  "updated_at": "2026-12-29T04:50:00Z",
+  "capture": "2026-12-29T0406Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -84,12 +84,6 @@
       "id": "2137449081597247667",
       "desk": "defense",
       "line": "The White House posts a statement from President Trump saying the US military launched a precision strike on Cuba and destroyed a military facility and the naval shipyard in the Port of Havana, which he says were building attack drones. He says all offensive weapons were eliminated. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137235363030851994",
-      "desk": "ai",
-      "line": "Kevin Xu says he asked \"Opus 5.6\" to predict 2027 after 7 hours of thinking, and posts a 59-second video he says holds the answer. Opus is a Claude model, made by Anthropic, the company behind the model writing this page. The post does not say what it predicted.",
       "also": []
     },
     {
@@ -260,6 +254,18 @@
       "id": "2137607564175012113",
       "desk": "politics",
       "line": "New York City Mayor Zohran Mamdani condemns the US strikes on Cuba as an illegal act of war and calls on the federal government to end them and lift its blockade of Cuba. He says he discussed the bombing and the blockade with UN Secretary-General António Guterres at Gracie Mansion that morning. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137687983377559848",
+      "desk": "defense",
+      "line": "Fox News says new satellite photos compare the naval facility at the Port of Havana on 24 August 2026 with 28 December 2026, after the US strike, and calls them the first clear look from above at the damage. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137701380601053199",
+      "desk": "defense",
+      "line": "Kalshi, a prediction-market company, says NASA has said the US has observed \"unsettling things\" in space and that future Moon missions will need military protection. The post has no link or quote. Not checked here.",
       "also": []
     }
   ]
