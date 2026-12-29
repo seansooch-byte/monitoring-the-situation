@@ -13787,3 +13787,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the NASA id and adds the four new ids; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T00:20Z
+- Captures read: 0005Z. Last read: 0005Z. Notes line for 0005Z read; no answers.
+- Not read: none.
+- X's check: 0005Z 176 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged. None of the logged mismatches is on the pulse.
+- Pulse: 55 items in the file (1 new: Polymarket on Trump's Mexico remarks (politics); 3 dropped as 35 hours or older: presidencymv 2137160176478371893, Schefter 2137168629879722324, EvanAboutCinema 2137172980455366912). The build holds 5 off the front page (elonmusk, whitehouse, popbase, spectatorindex, faytuksnetwork). Reuters, RapSheet, erfhuman and IU pass 36 hours between 00:50Z and 01:30Z. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: NewsWire_US Trump/BLM headline (Rupar's video of the same claim is already on the pulse); Sierra_rak, I_am_Him_____, silkashipmans (point unclear without a media description); erisknows Radcliffe documentary post (names a stunt double, a private person); AmiriKing influencer clip (private person); atrupar C-SPAN caller (private person); addyosmani Claude Desktop test claim (involves Anthropic, unchecked).
+- Requests: none filed. Watch list drops three ids and adds the Polymarket id; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

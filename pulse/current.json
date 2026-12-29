@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-28T23:45:00Z",
-  "capture": "2026-12-28T2301Z",
+  "updated_at": "2026-12-29T00:20:00Z",
+  "capture": "2026-12-29T0005Z",
   "items": [
     {
       "id": "2137190515296682470",
@@ -66,17 +66,6 @@
       "also": []
     },
     {
-      "id": "2137168629879722324",
-      "desk": "sports",
-      "line": "NFL reporter Adam Schefter says NFL front offices are bracing for an offseason full of quarterback trades, record extensions and possible mass movement at the position.",
-      "also": []
-    },
-    {
-      "id": "2137172980455366912",
-      "desk": "entertainment",
-      "line": "EvanAboutCinema posts a GIF captioned \"Harry Potter 2001 vs 2026\". The post gives no description of what the GIF compares."
-    },
-    {
       "id": "2137288658848002349",
       "desk": "sports",
       "line": "Chad Fisher, a sports creator, posts a 12-second video and says the Jets faked a point while up 31-0 on the Patriots. Not checked here."
@@ -90,12 +79,6 @@
       "id": "2137332527140323518",
       "desk": "sports",
       "line": "The account thirtyy33 posts a 36-second video of Sean Elliott criticising Karl-Anthony Towns for what he calls reckless closeouts on Victor Wembanyama. It is Elliott's opinion, not a ruling."
-    },
-    {
-      "id": "2137160176478371893",
-      "desk": "world",
-      "line": "The President’s Office of the Maldives, a government account, posts in Dhivehi. It says the chief government spokesperson, Mohamed Hussain Shareef, resigned from that post on Sunday and was appointed Ambassador at Large. Not checked here.",
-      "also": []
     },
     {
       "id": "2137452257545207871",
@@ -337,6 +320,12 @@
       "id": "2137621189774172481",
       "desk": "offbeat",
       "line": "WFLA, a Florida TV station, says hundreds of manatees gathered at Three Sisters Springs in Crystal River on Monday morning to seek refuge from the cold. The post carries a 31-second video.",
+      "also": []
+    },
+    {
+      "id": "2137570202812309721",
+      "desk": "politics",
+      "line": "Polymarket, a prediction-market company, says President Trump declares Mexico is \"totally controlled by the cartels\" and reveals the US will begin land operations against drug trafficking. The post carries a video. Not checked here.",
       "also": []
     }
   ]
