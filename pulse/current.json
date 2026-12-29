@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T09:35:00Z",
-  "capture": "2026-12-29T0908Z",
+  "updated_at": "2026-12-29T10:40:00Z",
+  "capture": "2026-12-29T1000Z",
   "items": [
     {
       "id": "2137494292885373140",
       "desk": "politics",
       "line": "Representative Thomas Massie quotes the White House's post about the strikes on Cuba. He says Congress did not authorize this, that no imminent threat existed, and that the White House statement suggests the goal is regime change. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137317927066165531",
-      "desk": "world",
-      "line": "Nayib Bukele, whose account X marks as a government account, posts that much of what people have been taught to believe is a lie and that the veil is finally lifting. The post does not say what he means.",
       "also": []
     },
     {
@@ -70,11 +64,6 @@
       "id": "2137568952087728273",
       "desk": "world",
       "line": "European Commission President Ursula von der Leyen says the EU is monitoring Cuba after the US strikes and calls for maximum restraint, de-escalation and respect for international law. She also notes the Cuban government's \"decades of repression\" and says the EU is in contact with European citizens in Cuba."
-    },
-    {
-      "id": "2137317192798704010",
-      "desk": "gaming",
-      "line": "Rapper Soulja Boy posts a 27-second video with the words \"Video Game coming soon\". The post gives no title, studio or date. Not checked here."
     },
     {
       "id": "2137538439872413853",
@@ -239,6 +228,12 @@
       "id": "2137564230530236793",
       "desk": "internet",
       "line": "A Portuguese-language post. The poster says whoever first thought of flashing high beams to warn of something dangerous ahead is a genius. The 35-second video shows a car's front camera view of a suburban road.",
+      "also": []
+    },
+    {
+      "id": "2137694340617257270",
+      "desk": "defense",
+      "line": "Palmer Luckey says the New York Times and its experts are wrong about the drones Trump showed from Cuba. He says they could reach the United States and that the orange hobby-style drone could be rigged to carry a warhead over 200 miles. Not checked here.",
       "also": []
     }
   ]
