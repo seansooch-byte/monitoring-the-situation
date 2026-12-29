@@ -13864,3 +13864,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops two ids and adds four; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T08:10Z
+- Captures read: 0800Z. Last read: 0800Z. Notes line for 0800Z read; no answers.
+- Not read: none.
+- X's check: 0800Z 20 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 42 items in the file (0 new, 1 dropped: 2137283649468846143 tech, Springer Nature, at about 36 hours). The 0800Z posts are all small, so none was added. The build holds 3 off the front page (elonmusk, popbase, spectatorindex). Quiet: medicine, tech.
+- Added: none. Updated: none (pulse pass).
+- Left out: NewsWire_US Cuba/BLM post (aggregator copy of the atrupar clip already on the pulse); erisknows Radcliffe stunt double thread (names a non-public person with a disability and money claims; not checked); LunarResearcher (promotion); betao_creme (withheld by X); old_content post (TheProofofPeace cat).
+- Requests: none filed. Watch list unchanged: the Springer post is cited by a live story (2026-12-27-springer-nature-cyber-incident-nature-offline).
+- Shipped: yes, see report for commit.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
