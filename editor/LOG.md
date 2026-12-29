@@ -13853,3 +13853,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the two ids; plan rebuilt for 07Z.
 - Shipped: yes, commit f68bd04d, live audit clean.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T07:30Z
+- Captures read: 0700Z. Last read: 0700Z. Notes line for 0700Z read; no answers.
+- Not read: none.
+- X's check: 0700Z 55 confirmed, 0 missing, 1 mismatched (2137722771459449265, BEFIRSTofficial), 3 withheld (1446519101795356672 kelis, 2137550566754492637 betao_creme, 2137617825841713392 HustleRap_). None is on the pulse.
+- Pulse: 43 items in the file (3 new: OSINTdefender on the Miami ground stop, replacing the FaytuksNetwork post on the same advisory; a gorilla reaction meme (internet); Rapoport on the Gibbs injury with the Lions post attached. 2 dropped: DojaCat at about 35 hours, and the FaytuksNetwork Miami post). The build holds 3 off the front page (elonmusk, popbase, spectatorindex). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: betao_creme couple video (withheld by X, likely private people); MarvelStudios (promotion); Mrtemco_ "December Dump" (likely private person); HustleRap_ (withheld); CalltoActivism, ruffydfire (politics full); NFL and NFLMemes posts (sports full); old_content posts (ChloeBailey, BiigBvngz, killingsteve_, kelis, themoderngentx).
+- Requests: none filed. Watch list drops two ids and adds four; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

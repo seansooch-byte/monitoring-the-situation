@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T06:50:00Z",
-  "capture": "2026-12-29T0606Z",
+  "updated_at": "2026-12-29T07:25:00Z",
+  "capture": "2026-12-29T0700Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -111,12 +111,6 @@
       "also": []
     },
     {
-      "id": "2137279120920944834",
-      "desk": "tech",
-      "line": "Doja Cat says she was phished by a fake Square Enix link and apologises to the company, saying it was not its fault. The post does not say what she lost. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137562894732505274",
       "desk": "politics",
       "line": "Journalist Aaron Rupar posts a video in which, he says, President Trump accuses Cuba of spending money in Minnesota to fund Black Lives Matter. Rupar adds his own scorn in the caption. The accusation is Trump's, as Rupar describes it, and is not checked here.",
@@ -209,12 +203,6 @@
       "also": []
     },
     {
-      "id": "2137674518940533155",
-      "desk": "disaster",
-      "line": "FaytuksNetwork says the FAA has halted some flights bound for Miami International Airport until 6 pm ET, citing the loss of a runway \"due to security event\". The post gives no further detail. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137621189774172481",
       "desk": "offbeat",
       "line": "WFLA, a Florida TV station, says hundreds of manatees gathered at Three Sisters Springs in Crystal River on Monday morning to seek refuge from the cold. The post carries a 31-second video.",
@@ -249,6 +237,26 @@
       "desk": "defense",
       "line": "Kalshi, a prediction-market company, says NASA has said the US has observed \"unsettling things\" in space and that future Moon missions will need military protection. The post has no link or quote. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2137675949671944312",
+      "desk": "disaster",
+      "line": "OSINTdefender, an account that tracks conflicts and incidents, says an FAA advisory shows a ground stop at Miami International Airport for a \"security incident\", with the loss of Runway 27. It says it is unclear what happened. The post is a screenshot of the advisory. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137687790628561335",
+      "desk": "internet",
+      "line": "A reaction-video account posts an 18-second clip of a gorilla sitting upright in an indoor enclosure, captioned as a reaction meme about pondering life-altering decisions.",
+      "also": []
+    },
+    {
+      "id": "2137777456098795738",
+      "desk": "sports",
+      "line": "NFL reporter Ian Rapoport says Jahmyr Gibbs has a hip contusion, in a 12-second clip of a Lions press conference. The Lions post the same clip, saying their coach has an update on Gibbs. Not checked here.",
+      "also": [
+        "2137777155178164697"
+      ]
     }
   ]
 }
