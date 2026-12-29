@@ -13919,3 +13919,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the Variety id and adds the Jumanji id; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T14:45Z
+- Captures read: 1408Z. Last read: 1408Z. Notes line for 1408Z read; no answers.
+- Not read: none.
+- X's check: 1408Z 169 confirmed, 0 missing, 2 mismatched, 0 withheld. None of the mismatched or withheld ids is on the pulse.
+- Pulse: 45 items in the file (6 new: NewsWire_US Trump and Cuba headline, politics; Shump Street on Shumpert and Durant, sports; OpenAI Developers iPhone apps in Codex, ai; SpaceX Flight 16 catch, science; growthrapidly "Claude simulated 2027", ai; Jeb2Jeb22 launch-mass share clip, science. 4 dropped for size: Jumanji final shot, Faytuks Cuba clip, Schumer, gorilla clip). The build holds 2 off the front page (elonmusk, popbase). Quiet: medicine, justice. The BTS item reaches 36 hours at about 16:20Z and goes next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: elonmusk "not parody" and a second WhiteHouse post (accounts already on the pulse); Not_the_Bee migrant lawsuit; AmiriKing, golub, kokoaxfkd, currentiyke clips (point unclear from words and media description); thsottiaux (speaker not identified in the post); betao_creme (withheld by X); Playback_HQ, PapageorgioWV, hyeinnq, siyahsancakx, argenbino (private individual flags); LunarResearcher, Ryanhlx (promotion). For the story pass: Trump's claim that Cuba funded Black Lives Matter in Minnesota (aggregator post, unconfirmed outside X); growthrapidly "Claude simulated 2027" claim.
+- Requests: none filed. Watch list adds six pulse ids and drops four; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
