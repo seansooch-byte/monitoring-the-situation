@@ -13963,3 +13963,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the two dropped ids and adds the Schefter id; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T18:20Z
+- Captures read: 1808Z. Last read: 1808Z. Notes line for 1808Z read; no answers.
+- Not read: none.
+- X's check: 1808Z 172 confirmed, 0 missing, 0 mismatched, 0 withheld by X. Earlier mismatches and withheld ids unchanged; none is on the pulse.
+- Pulse: 46 items in the file (3 new: ILLIT "It's Me" fan post (music, Japanese), BTS Jakarta official photos (music), Dexerto on PlayStation privacy policy and AI training (gaming); 0 dropped, none yet past 36 hours; the oldest, at about 35 hours, go next pass). The build shows 45 and holds 1 off the front page (popbase). Quiet: medicine, justice, markets.
+- Added: none. Updated: none (pulse pass).
+- Left out: Not_the_Bee migrant lawsuit headline and Musk's quote of it (a claim about a real person, unchecked); golub clip (point unclear); Rep. Himes thread on Cuba (politics already full, one for the story pass); Olamide and Falz death posts (unconfirmed); Polymarket "Anthropic admits Claude Desktop collected data" (unchecked and involves Anthropic, for the story pass); PapageorgioWV, siyahsancakx, Playback_HQ, argenbino, AryaSpills, realMAG1775, AndreR4117 (private individual flags); LunarResearcher, Ryanhlx (promotion); MorseReport and rybar_america claims (unconfirmed).
+- Requests: none filed. Watch list adds the three new ids; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

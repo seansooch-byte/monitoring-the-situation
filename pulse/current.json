@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T17:35:00Z",
-  "capture": "2026-12-29T1708Z",
+  "updated_at": "2026-12-29T18:20:00Z",
+  "capture": "2026-12-29T1808Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -255,6 +255,24 @@
       "id": "2137947910205829129",
       "desk": "sports",
       "line": "NFL reporter Adam Schefter says Giants quarterback JJ McCarthy has a fractured thumb that will sideline him and could require surgery, citing sources at ESPN and NFL Network. He says McCarthy is out Sunday and likely beyond, and that Jameis Winston will start against the Cowboys. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137519734132465738",
+      "desk": "music",
+      "line": "A Japanese-language post from a fan account, with a 2-minute video of the K-pop group ILLIT performing \"It's Me\". The poster says a member, Moka, is back and that they saw the five-member version live for the first time. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137950987377836255",
+      "desk": "music",
+      "line": "BTS's official account posts four photos from its Jakarta show on 29 December, part of the \"Arirang\" world tour. One shows a stadium crowd under a screen reading \"HAPPY BIRTHDAY\". The post is in Korean and hashtags.",
+      "also": []
+    },
+    {
+      "id": "2137926709152203221",
+      "desk": "gaming",
+      "line": "Dexerto, a gaming news outlet, says PlayStation has changed its privacy policy to let Sony use players' personal information to train AI models, and that there is no dedicated way to opt out. A screenshot shows a privacy policy update notice. Not checked here.",
       "also": []
     }
   ]
