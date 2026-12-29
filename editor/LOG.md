@@ -13809,3 +13809,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the Reuters id and adds the Massie id; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T02:35Z
+- Captures read: 0208Z. Last read: 0208Z. Notes line for 0208Z read; no answers.
+- Not read: none.
+- X's check: 0005Z 176, 0100Z 110, 0208Z 173 confirmed; 0 missing, 0 mismatched, 0 withheld in all three.
+- Pulse: 45 items in the file (2 new: NASA on the Artemis Accords (science), an "explain your X username" prompt (internet); 12 dropped: four at or near 36 hours, eight to bring the file back toward the 25 to 45 range). The build holds 4 off the front page (elonmusk, popbase, spectatorindex, faytuksnetwork). Quiet: medicine.
+- Added: 2026-12-27-springer-nature-cyber-incident-nature-offline (tech). Updated: none. I found no new confirmed facts on the Havana story this pass; the web results I got were dated earlier in the year and I did not use them.
+- Left out: Atrupar Cuba weapons clip (Rupar already on the pulse); KamiArosa ATM clip (private people); viral_backup Wizkid clip (no media description); HormuzReport and Rabbi Jeff Cuba claims (unchecked); Globe Soccer Awards posts (Romano already on the pulse).
+- Requests: none filed. Watch list rebuilt to the pulse plus story-cited ids; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

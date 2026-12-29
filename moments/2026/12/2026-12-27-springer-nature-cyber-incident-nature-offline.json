@@ -1,0 +1,33 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-27-springer-nature-cyber-incident-nature-offline",
+  "title": "Nature and other Springer Nature sites stay offline after a cybersecurity incident",
+  "dek": "Many of the world's best-known science journals, and the system authors use to submit papers, have been unreachable since Christmas Eve. The publisher has not said what happened.",
+  "desks": [
+    "tech",
+    "science"
+  ],
+  "standing": "developing",
+  "started_at": "2026-12-27T20:25:05Z",
+  "updated_at": "2026-12-29T02:35:00Z",
+  "what": [
+    "Springer Nature, the science publisher, says it found a cybersecurity incident on Thursday 24 December and took systems offline. In a post on X on Sunday 27 December it said the investigation continues, that systems and platforms remain offline as a precaution, and that phased access should begin to return in the coming week. It said there is no evidence that research records were affected.",
+    "The Next Web reports that, as of Monday 28 December, Nature, SpringerLink, BMC and Snapp, the submission system used by more than 1,000 journals, could not be reached. It reports that the company's statement of 25 December said there was no evidence that customer data had been affected.",
+    "The company has not said what kind of incident it was. The Next Web reports that no attacker has been named and that ransomware has not been mentioned. The company has also not said whether unpublished manuscripts and peer reviews are safe, and it has not given a date for restoring access.",
+    "The Next Web reports a sample check of the effect on readers. Of 400 randomly chosen 2025 papers, 182 could be found elsewhere and 203 had no other copy it could find. For Springer journals the figure was 46 of 238. Links that use a paper's permanent DOI also lead to the offline sites. I did not repeat that sample."
+  ],
+  "why": "Researchers and libraries rely on these sites to read and submit papers over the holidays, and the publisher has said little about what went wrong.",
+  "next": "Whether access returns in the week the publisher named, whether it says what kind of incident this was, and whether it says anything about unpublished manuscripts.",
+  "posts": [
+    {
+      "id": "2137283649468846143",
+      "role": "official"
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Next Web: Nature's website is down as publisher probes a cybersecurity incident",
+      "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+    }
+  ]
+}

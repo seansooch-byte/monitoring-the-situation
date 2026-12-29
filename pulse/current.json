@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T01:15:00Z",
-  "capture": "2026-12-29T0100Z",
+  "updated_at": "2026-12-29T02:30:00Z",
+  "capture": "2026-12-29T0208Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -22,23 +22,9 @@
       "also": []
     },
     {
-      "id": "2137234060124504459",
-      "desk": "politics",
-      "line": "The White House posts a statement from President Trump saying he is directing a ban on remittances from the US to Somalia, by an upcoming executive order. He claims Somali immigrants looted welfare money and sent it to terrorists. The post offers no evidence.",
-      "also": [
-        "2137258230795645393"
-      ]
-    },
-    {
       "id": "2137267151421767708",
       "desk": "ai",
       "line": "Senator Bernie Sanders says OpenAI chief executive Sam Altman has stockpiled guns, gold, antibiotics and gas masks and is adding $1.4 million of solar power, generators, water tanks and propane to his home. He asks why billionaires are preparing for doomsday. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137210321236611375",
-      "desk": "justice",
-      "line": "PicturesFoIder, an entertainment account, says Dua Lipa has received court approval to move forward with her $15 million lawsuit against Samsung over unauthorized use of her image. Not checked here.",
       "also": []
     },
     {
@@ -48,37 +34,15 @@
       "also": []
     },
     {
-      "id": "2137192583315206317",
-      "desk": "sports",
-      "line": "NFL reporter Ian Rapoport says, citing sources, that Chicago Bears running back Kyle Monangai's ACL is intact and an MRI found an MCL sprain with no meniscus damage. He says Packers linebacker Zaire Franklin grabbing his ankle caused the injury. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137317927066165531",
       "desk": "world",
       "line": "Nayib Bukele, whose account X marks as a government account, posts that much of what people have been taught to believe is a lie and that the veil is finally lifting. The post does not say what he means.",
       "also": []
     },
     {
-      "id": "2137203291121431018",
-      "desk": "sports",
-      "line": "The account erfhuman posts a 65-second video and says it shows probably Cristiano Ronaldo’s best goal for Al Nassr. The post gives no date for the match and the video has no description. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137288658848002349",
       "desk": "sports",
       "line": "Chad Fisher, a sports creator, posts a 12-second video and says the Jets faked a point while up 31-0 on the Patriots. Not checked here."
-    },
-    {
-      "id": "2137315515739623454",
-      "desk": "world",
-      "line": "Eric Daugherty, a US commentator, says Argentina's president Javier Milei declared Argentina \"fully prepared to support\" the liberation of Cuba, and posts a video. Not checked here."
-    },
-    {
-      "id": "2137332527140323518",
-      "desk": "sports",
-      "line": "The account thirtyy33 posts a 36-second video of Sean Elliott criticising Karl-Anthony Towns for what he calls reckless closeouts on Victor Wembanyama. It is Elliott's opinion, not a ruling."
     },
     {
       "id": "2137452257545207871",
@@ -114,12 +78,6 @@
       "id": "2137356608967709175",
       "desk": "entertainment",
       "line": "Variety quotes actor Kit Harington, whom it says will play Gilderoy Lockhart in season 2 of HBO's Harry Potter series, declining to discuss the controversy around J.K. Rowling. He says the subject needs \"compassion, but also nuance\".",
-      "also": []
-    },
-    {
-      "id": "2137201842211942844",
-      "desk": "music",
-      "line": "The singer IU's official account posts a 23-second teaser for a music video called \"Good girl recipe\". The post lists the title \"Unknown Person\" and 4 January 2027 at 6 p.m. Korean time.",
       "also": []
     },
     {
@@ -183,12 +141,6 @@
       "also": []
     },
     {
-      "id": "2137452304794288635",
-      "desk": "politics",
-      "line": "Sen. Mike Lee says he looks forward to being briefed on why the strikes on Cuba were necessary, how long they will continue, and why Congress was not asked for an authorization or a declaration of war.",
-      "also": []
-    },
-    {
       "id": "2137279120920944834",
       "desk": "tech",
       "line": "Doja Cat says she was phished by a fake Square Enix link and apologises to the company, saying it was not its fault. The post does not say what she lost. Not checked here.",
@@ -239,33 +191,9 @@
       "also": []
     },
     {
-      "id": "2137469099638948050",
-      "desk": "disaster",
-      "line": "Rainmaker1973 posts a video, credited to MechanismFoundry, of what it calls earthquake detention on Japan's bullet trains. The post gives no date or place for the footage. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137518620951421161",
-      "desk": "world",
-      "line": "News Central TV reports that Lagos State Police Commissioner Tijani Fatai says a video circulating online is misleadingly captioned, and that he never told voters to leave their phones at home when going to polling units for the 2027 presidential election.",
-      "also": []
-    },
-    {
       "id": "2137623508436066654",
       "desk": "sports",
       "line": "HappyPunch posts a 52-second video it says shows UFC fighter Shara Bullet hitting Giga Chikadze during a brawl at a grappling press conference, with Arman Tsarukyan trying to break it up. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137550556205850845",
-      "desk": "politics",
-      "line": "Rep. Ro Khanna, a Democrat, says Democrats should impeach President Trump first after being sworn in on January 3, over what he calls illegal and immoral military strikes. The post does not name the strikes; it follows the US strike on Cuba announced the same day.",
-      "also": []
-    },
-    {
-      "id": "2137574572991857094",
-      "desk": "politics",
-      "line": "Rep. Jim Jordan, a Republican, says a communist regime 90 miles from the United States cannot be allowed to have weapons that threaten the country. The post does not name Cuba or the strike.",
       "also": []
     },
     {
@@ -326,6 +254,18 @@
       "id": "2137570202812309721",
       "desk": "politics",
       "line": "Polymarket, a prediction-market company, says President Trump declares Mexico is \"totally controlled by the cartels\" and reveals the US will begin land operations against drug trafficking. The post carries a video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137656001654395317",
+      "desk": "science",
+      "line": "NASA says 40 percent of the world's nations have signed the Artemis Accords and that signatories are helping it build the \"NASAMoonBase\". The post carries a 129-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137361138220404989",
+      "desk": "internet",
+      "line": "A user posts the prompt \"explain your X username\", asking people to say where their handle comes from. It is a conversation starter with no news claim.",
       "also": []
     }
   ]
