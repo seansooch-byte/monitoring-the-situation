@@ -13875,3 +13875,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list unchanged: the Springer post is cited by a live story (2026-12-27-springer-nature-cyber-incident-nature-offline).
 - Shipped: yes, see report for commit.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T09:40Z
+- Captures read: 0908Z. Last read: 0908Z. Notes line for 0908Z read; no answers.
+- Not read: none.
+- X's check: 0908Z 56 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier, 0700Z still has 1 mismatched (2137722771459449265, BEFIRSTofficial) and 3 withheld (1446519101795356672, 2137550566754492637, 2137617825841713392); none is on the pulse.
+- Pulse: 40 items in the file (1 new: cronicaalvinegr, a Portuguese-language video post, internet; 3 dropped at about 36 hours: ChadFisher sports, xQc_dailyy ai, spectatorindex markets). The build holds 2 off the front page (elonmusk, popbase). Quiet: medicine, tech.
+- Added: none. Updated: none (pulse pass).
+- Left out: siyahsancakx, esinakooo, Solphendukaa, MarioNawfal India post, BlackoutLeaksHQ rodeo (private individual flags); KaiCenat, HumansNoContext (old_content); DanBilzerian, mark_slapinski (politics full, claims unchecked); ClaraJuneqnor, aznnorth, Faatima_pti, DanielJonesAus, shitpost_2077 (point not clear from the words, or small).
+- Requests: none filed. Watch list drops three ids and adds one; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
