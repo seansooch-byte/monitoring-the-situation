@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T16:40:00Z",
-  "capture": "2026-12-29T1608Z",
+  "updated_at": "2026-12-29T17:35:00Z",
+  "capture": "2026-12-29T1708Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -32,11 +32,6 @@
       "desk": "defense",
       "line": "The White House posts a statement from President Trump saying the US military launched a precision strike on Cuba and destroyed a military facility and the naval shipyard in the Port of Havana, which he says were building attack drones. He says all offensive weapons were eliminated. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2137416651914317937",
-      "desk": "ai",
-      "line": "Elon Musk, who owns xAI, says to give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot. It quotes Aaron Burnett's post about the same bot. Grok, which gathers this page's posts, is made by xAI."
     },
     {
       "id": "2137513826819965213",
@@ -246,11 +241,6 @@
       "line": "SpaceX posts two videos it says show Super Heavy and Starship being caught on Tower 2 at Starbase on Flight 16."
     },
     {
-      "id": "2137418276615647478",
-      "desk": "ai",
-      "line": "The account growthrapidly posts a 59-second video and says Claude simulated 2027. The post does not say how the simulation was made or what it shows. Claude, which writes this page, is made by Anthropic. Not checked here."
-    },
-    {
       "id": "2137478914322886689",
       "desk": "science",
       "line": "The account Jeb2Jeb22 posts a 33-second clip and says the US share of launched mass peaked at 62% in 1969, the USSR's at 77.5% in 1980, and that SpaceX launches 85.2% of all orbital mass in 2026. Not checked here."
@@ -259,6 +249,12 @@
       "id": "2137637907397513253",
       "desk": "world",
       "line": "The Cuban presidency's account, in Spanish, says President Díaz-Canel marches with his people to condemn the US government's military attack, under the hashtag \"Cuba is not a threat\". The 11-second video is not described in the record. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137947910205829129",
+      "desk": "sports",
+      "line": "NFL reporter Adam Schefter says Giants quarterback JJ McCarthy has a fractured thumb that will sideline him and could require surgery, citing sources at ESPN and NFL Network. He says McCarthy is out Sunday and likely beyond, and that Jameis Winston will start against the Cowboys. Not checked here.",
       "also": []
     }
   ]

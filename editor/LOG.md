@@ -13952,3 +13952,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the BTS id; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T17:40Z
+- Captures read: 1708Z. Last read: 1708Z. Notes line for 1708Z read; no answers.
+- Not read: none.
+- X's check: 1708Z 110 confirmed, 0 missing, 1 mismatched (2137745422571733430, zettaiBL_noBL, not on the pulse), 0 withheld by X. Earlier mismatches and withheld ids unchanged; none is on the pulse.
+- Pulse: 43 items in the file (1 new: Adam Schefter on Giants QB JJ McCarthy's fractured thumb (sports); 2 dropped, both past 36 hours: Elon Musk's Grok @Bot post and growthrapidly's Claude 2027 video). Quiet: medicine, disaster.
+- Added: none. Updated: none (pulse pass).
+- Left out: DevRitual gun video (shows private people, point unclear); StreamersEra and darklotusblooms podcast clip (one is a March post, the other a copy); MarcoFoster_ Hasan Piker clip on Cuba (a repost of a streamer's clip, unchecked); Phil_Lewis_ Polymarket bets report (unchecked, for the story pass); RippleXrpie bank outage post (unchecked claim); NotNatSox and lumospascal (private individual flags); second and third posts from Schefter, RapSheet and Fabrizio Romano (same accounts).
+- Requests: none filed. Watch list drops the two dropped ids and adds the Schefter id; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
