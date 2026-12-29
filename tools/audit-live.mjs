@@ -1,16 +1,23 @@
 #!/usr/bin/env node
 // Compare what is live with what was built, file by file. A status code proves nothing.
 //
-//   node tools/audit-live.mjs [https://situation.seansooch.dev]
+//   node tools/audit-live.mjs [https://situation.seansooch.dev] [--dir DIR]
+//
+// It compares dist/, or the build in DIR (tools/ship.sh ships from a folder of its own).
 //
 // Cloudflare adds two scripts to every HTML page on this zone (its bot check and its analytics
 // beacon). They are removed before comparing; anything else that differs is a real difference.
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
-const HOST = (process.argv[2] ?? JSON.parse(readFileSync(join(DIST, '..', 'site.json'), 'utf8')).url).replace(/\/$/, '');
+const REPO = join(dirname(fileURLToPath(import.meta.url)), '..');
+const args = process.argv.slice(2);
+const at = args.indexOf('--dir');
+const [, dir] = at < 0 ? [] : args.splice(at, 2);
+if (at >= 0 && !dir) throw new Error('--dir needs a folder');
+const DIST = dir ? resolve(dir) : join(REPO, 'dist');
+const HOST = (args[0] ?? JSON.parse(readFileSync(join(REPO, 'site.json'), 'utf8')).url).replace(/\/$/, '');
 
 export const stripEdge = (html) => html.replace(/<script\b[^>]*>(?:(?!<\/script>)[\s\S])*?<\/script>/g, (tag) => (/cdn-cgi\/challenge-platform|static\.cloudflareinsights\.com/.test(tag) ? '' : tag));
 
@@ -24,7 +31,7 @@ function files(dir, base = '') {
 if (process.argv[1] && process.argv[1].endsWith('audit-live.mjs')) {
   // npm test leaves dist/ holding the invented site. Comparing that with what is live says nothing about what is live.
   if (existsSync(join(DIST, 'DEMO'))) {
-    console.error('not compared: dist/ holds a demo build (npm test leaves one). Run node tools/build.mjs, then this again.');
+    console.error(`not compared: ${DIST} holds a demo build (npm test leaves one in dist/). Run node tools/build.mjs, then this again.`);
     process.exit(2);
   }
   let diff = 0, n = 0;

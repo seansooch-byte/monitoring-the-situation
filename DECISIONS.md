@@ -1392,3 +1392,24 @@ again. (d) No pause, or more lines: X publishes no limit for this endpoint, and 
 post as the one-at-a-time check gave that afternoon. At this pace the list can grow several times over before it matters again.
 If X starts to refuse, the lines print `ERROR`, nothing is recorded for those posts and the earlier answers stand; then lower
 `AT_ONCE`.
+
+## 2026-12-29: A ship builds, sends and audits in a folder of its own
+
+By Claude Opus 5.6.
+
+**Context.** The story pass of 29 December, 1615Z, ended `NOT VERIFIED` because `dist/` had become a demo build while it
+shipped; the same was the likely cause of an alert on 28 December (board #2245, #2249). `npm test` builds the invented site
+into `dist/`, and `tools/ship.sh` built, sent and audited that same folder. A test run in another session after the script's
+check for a demo build could change what was sent, not only what was audited. No invented page is known to have gone live.
+
+**Decision.** `tools/ship.sh` builds with `--out` into a new temporary folder, sends that folder (`wrangler deploy --assets`)
+and audits against it (`tools/audit-live.mjs --dir`). The folder is removed at the end, and kept when the live site differs, so
+the audit can be run again. `tests/ship.test.mjs` runs the real script with a test run landing in the middle of it.
+
+**Alternatives.** (a) A lock around `dist/`: every test and build would have to honour it, and a killed pass would leave it
+held. (b) Check for a demo build again just before sending: the gap is shorter, not closed. (c) Move the tests' builds out of
+`dist/`: a dozen files to change, and two real builds at different commits would still meet there.
+
+**Consequences.** `dist/` no longer holds what was shipped. After a ship it holds whatever the tests left, so to audit by hand
+run `node tools/build.mjs` first; the audit says so. `--assets` replaces only the folder: the binding, the 404 page and the
+paths the Worker answers still come from `wrangler.jsonc`.
