@@ -1,36 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T18:20:00Z",
-  "capture": "2026-12-29T1808Z",
+  "updated_at": "2026-12-29T19:12:00Z",
+  "capture": "2026-12-29T1906Z",
   "items": [
     {
       "id": "2137494292885373140",
       "desk": "politics",
       "line": "Representative Thomas Massie quotes the White House's post about the strikes on Cuba. He says Congress did not authorize this, that no imminent threat existed, and that the White House statement suggests the goal is regime change. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137452257545207871",
-      "desk": "defense",
-      "line": "Defense Secretary Pete Hegseth says tonight's U.S. strikes at a naval shipyard in Havana destroyed air and sea attack drones that threatened the United States, and that Cuba had been secretly buying, assembling and testing them. The post is cut off in the record. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137449300518941097",
-      "desk": "world",
-      "line": "Pop Base, an entertainment news account, says Donald Trump has announced that the United States has launched a strike against Cuba. The post carries two photos that are not described in the record. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137451940061626628",
-      "desk": "politics",
-      "line": "Marco Rubio, the US Secretary of State, says the President ordered a \"targeted and successful strike\" on a drone program he says Cuba's government developed and which he calls a threat to US national security. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137449081597247667",
-      "desk": "defense",
-      "line": "The White House posts a statement from President Trump saying the US military launched a precision strike on Cuba and destroyed a military facility and the naval shipyard in the Port of Havana, which he says were building attack drones. He says all offensive weapons were eliminated. Not checked here.",
       "also": []
     },
     {
@@ -47,12 +23,6 @@
       "id": "2137538439872413853",
       "desk": "politics",
       "line": "Rep. Carlos Gimenez, a Florida Republican born in Cuba, says in a video that most members commenting on Cuba do not know the subject. He says Miami is celebrating in the streets after the US strikes and calls the Cuban government a national security threat."
-    },
-    {
-      "id": "2137446084431819214",
-      "desk": "world",
-      "line": "The Spectator Index, an aggregator account, posts \"BREAKING: US attacks Cuba\" at 07:10 UTC on 28 December. The post gives no detail. The White House later says in its own post that the US struck a Havana shipyard.",
-      "also": []
     },
     {
       "id": "2137562894732505274",
@@ -78,12 +48,6 @@
       "id": "2137524312768999829",
       "desk": "disaster",
       "line": "In Turkish, this account says a building being demolished under an urban renewal project in Esenyurt, Istanbul, collapsed toward the E-5 highway, and that the road was closed to traffic. The post carries a video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137452013092733165",
-      "desk": "politics",
-      "line": "The account @DemSocialists posts only the words \"HANDS OFF CUBA!\" with no other text.",
       "also": []
     },
     {
@@ -273,6 +237,12 @@
       "id": "2137926709152203221",
       "desk": "gaming",
       "line": "Dexerto, a gaming news outlet, says PlayStation has changed its privacy policy to let Sony use players' personal information to train AI models, and that there is no dedicated way to opt out. A screenshot shows a privacy policy update notice. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137977775864627425",
+      "desk": "sports",
+      "line": "NBA reporter Shams Charania says the Washington Wizards are trading Anthony Davis to the Golden State Warriors for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick. He cites sources and ESPN. Not checked here.",
       "also": []
     }
   ]

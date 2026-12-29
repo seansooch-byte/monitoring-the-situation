@@ -13974,3 +13974,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the three new ids; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T19:15Z
+- Captures read: 1906Z. Last read: 1906Z. Notes line for 1906Z read; no answers.
+- Not read: none.
+- X's check: 1906Z 124 confirmed, 0 missing, 1 mismatched, 1 withheld by X. None is on the pulse.
+- Pulse: 41 items in the file (1 new: Shams Charania on the Anthony Davis trade to the Warriors (sports); 6 dropped at the 36 hour edge: Hegseth, PopBase on Cuba, Rubio, the White House, spectatorindex, DemSocialists). Quiet: medicine, justice, markets.
+- Added: none. Updated: none (pulse pass).
+- Left out: betao_creme, kokoaxfkd, AmiriKing, currentiyke (point unclear or unchecked); PapageorgioWV, siyahsancakx, Playback_HQ (private individual flags); Not_the_Bee, MorseReport, rybar_america, GlobalUpdates24 (unchecked claims); LunarResearcher, Ryanhlx (promotion); mamitassssa (private person, medical question); second posts from accounts already shown.
+- Requests: none filed. Watch list drops the six dropped ids and adds the Shams id; plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
