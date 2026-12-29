@@ -13897,3 +13897,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T12:45Z
+- Captures read: 1200Z. Last read: 1200Z. Notes line for 1200Z read; no answers.
+- Not read: none.
+- X's check: 1200Z 145 confirmed, 0 missing, 1 mismatched, 1 withheld (neither is on the pulse). 0700Z still has 1 mismatched (2137722771459449265) and 3 withheld; none is on the pulse.
+- Pulse: 43 items in the file (2 new: DiscussingFilm Windows XP wallpaper, tech; bilibili 2023 gala dance clip, entertainment. 0 dropped; the Variety item reaches 36 hours at about 13:10Z and goes next pass). The build holds 2 off the front page (elonmusk, popbase). Quiet: medicine, justice.
+- Added: none. Updated: none (pulse pass).
+- Left out: Not_the_Bee migrant lawsuit and the elonmusk quote of it (claim about a person, unconfirmed outside X; for the story pass); coinbureau claim about an Anthropic module (unconfirmed, Anthropic involved; for the story pass); Playback_HQ, dspkemo, Iam_sistabibi, sidhant, siyahsancakx (private individual flags); Ryanhlx and LunarResearcher (promotion); guterres (world desk already full of Cuba posts); old_content posts.
+- Requests: none filed. Watch list adds four pulse ids; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T11:20:00Z",
-  "capture": "2026-12-29T1103Z",
+  "updated_at": "2026-12-29T12:40:00Z",
+  "capture": "2026-12-29T1200Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -246,6 +246,18 @@
       "id": "2137664284205392180",
       "desk": "medicine",
       "line": "Neuralink, a brain-implant company, says its first participant, Noland, describes using the implant for the first time and how it has changed his life. The post carries a 67-second video. The claim comes from the company and is not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137552530716676199",
+      "desk": "tech",
+      "line": "DiscussingFilm, a film news account, says Microsoft has reimagined the Windows XP wallpaper for Windows 11. The post carries one photo. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137742619514175900",
+      "desk": "entertainment",
+      "line": "The bilibili account posts, in Chinese, a six-minute dance clip from the Dream of the Red Chamber that it says is from its 2023 New Year gala, and invites viewers to this year's gala on 31 December.",
       "also": []
     }
   ]
