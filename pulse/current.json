@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T12:40:00Z",
-  "capture": "2026-12-29T1200Z",
+  "updated_at": "2026-12-29T13:35:00Z",
+  "capture": "2026-12-29T1300Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -25,12 +25,6 @@
       "id": "2137451940061626628",
       "desk": "politics",
       "line": "Marco Rubio, the US Secretary of State, says the President ordered a \"targeted and successful strike\" on a drone program he says Cuba's government developed and which he calls a threat to US national security. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137356608967709175",
-      "desk": "entertainment",
-      "line": "Variety quotes actor Kit Harington, whom it says will play Gilderoy Lockhart in season 2 of HBO's Harry Potter series, declining to discuss the controversy around J.K. Rowling. He says the subject needs \"compassion, but also nuance\".",
       "also": []
     },
     {
@@ -258,6 +252,12 @@
       "id": "2137742619514175900",
       "desk": "entertainment",
       "line": "The bilibili account posts, in Chinese, a six-minute dance clip from the Dream of the Red Chamber that it says is from its 2023 New Year gala, and invites viewers to this year's gala on 31 December.",
+      "also": []
+    },
+    {
+      "id": "2137706518812266551",
+      "desk": "entertainment",
+      "line": "The Hollywood Handle, an entertainment aggregator, says the final shot of \"Jumanji: Open World\" seemingly uses generative AI. The photo shows four people and a giraffe behind an open manhole. Not checked here.",
       "also": []
     }
   ]

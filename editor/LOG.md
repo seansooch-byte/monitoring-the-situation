@@ -13908,3 +13908,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds four pulse ids; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T13:35Z
+- Captures read: 1300Z. Last read: 1300Z. Notes line for 1300Z read; no answers.
+- Not read: none.
+- X's check: 1300Z 86 confirmed, 0 missing, 1 mismatched (2137888667972821220, iamsrk, not on the pulse), 0 withheld. Earlier mismatches and withheld ids are unchanged; none is on the pulse.
+- Pulse: 43 items in the file (1 new: Hollywood Handle on the Jumanji final shot, entertainment; 1 dropped: Variety Harington item, past 36 hours). The build holds 2 off the front page (elonmusk, popbase). Quiet: medicine, justice.
+- Added: none. Updated: none (pulse pass).
+- Left out: PapageorgioWV clip (private individual flag); VicMensa Cuba video and TheWildRoster film clip (point unclear from words and media description); Romano Dorgu post (same account already on pulse); PopBase Vatican puppy (same account already held off); azeezibrahim3 (claim about a private employer); old_content posts.
+- Requests: none filed. Watch list drops the Variety id and adds the Jumanji id; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
