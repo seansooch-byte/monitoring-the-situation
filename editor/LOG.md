@@ -13985,3 +13985,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the six dropped ids and adds the Shams id; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T20:25Z
+- Captures read: 2004Z. Last read: 2004Z. Notes line for 2004Z read; no answers.
+- Not read: none.
+- X's check: 2004Z 179 confirmed, 0 missing, 1 mismatched, 0 withheld by X. None is on the pulse.
+- Pulse: 44 items in the file (3 new: Wall St Engine on Google's report of a Gemini code theft (ai); Kobeissi Letter on young workers' stock share (markets); 60 Minutes report on an EV barred from the US (business); 0 dropped, none past 36 hours yet; Massie, at about 34 hours, goes next pass). Quiet: medicine, justice.
+- Added: none. Updated: none (pulse pass).
+- Left out: DiscussingFilm Doomsday commentary (second post from an account already shown); MarvelRivals (promotion); DavidWolfe statins poll (medical advice); Traffic247_NP crash and urfavsnakexx (private individual flags); betao_creme, kokoaxfkd, AmiriKing, currentiyke, Not_the_Bee, MorseReport, rybar_america, GlobalUpdates24 (unchecked or point unclear, as before). For the story pass: Google's 8-K on the Gemini code theft; zerohedge and addyosmani posts on Anthropic's Claude app fingerprinting check (involve Anthropic, unchecked).
+- Requests: none filed. Watch list adds the three new ids and the 8-K post in `also`; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
