@@ -13930,3 +13930,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds six pulse ids and drops four; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T15:45Z
+- Captures read: 1509Z. Last read: 1509Z. Notes line for 1509Z read; no answers.
+- Not read: none.
+- X's check: 1509Z 104 confirmed, 0 missing, 0 mismatched, 1 withheld by X (not on the pulse). Earlier mismatches and withheld ids are unchanged; none is on the pulse.
+- Pulse: 45 items in the file (1 new: PresidenciaCuba march against the US strike, world; 1 dropped: Fox News Havana satellite photos, defense, small and already well covered). The build holds 2 off the front page (elonmusk, popbase) as before. Quiet: medicine, justice. The BTS item reaches 36 hours at about 17:00Z and goes next pass.
+- Added: none. Updated: none (pulse pass).
+- Left out: addyosmani "we're sorry" Claude apps fingerprinting post (speaker and company not identified in the post; for the story pass, it involves Anthropic's Claude apps and is unchecked); Bessent on Trump Accounts (politics already full, one for the story pass); MorseReport Public Law 87-733 claim (unchecked); rybar_america and SpiffyMMA claims (unconfirmed); Fabrizio Romano second and third posts (same account); betao_creme (withheld by X); AmiriKing, kokoaxfkd, currentiyke clips (point unclear); private individual flags (PapageorgioWV, Playback_HQ, hyeinnq, siyahsancakx, argenbino, AryaSpills); LunarResearcher, Ryanhlx (promotion).
+- Requests: none filed. Watch list drops the Fox News id and adds the PresidenciaCuba id; plan rebuilt for 16Z. Nine older requests are stale in the planner and left as they were.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

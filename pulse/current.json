@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T14:45:00Z",
-  "capture": "2026-12-29T1408Z",
+  "updated_at": "2026-12-29T15:45:00Z",
+  "capture": "2026-12-29T1509Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -176,12 +176,6 @@
       "also": []
     },
     {
-      "id": "2137687983377559848",
-      "desk": "defense",
-      "line": "Fox News says new satellite photos compare the naval facility at the Port of Havana on 24 August 2026 with 28 December 2026, after the US strike, and calls them the first clear look from above at the damage. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137701380601053199",
       "desk": "defense",
       "line": "Kalshi, a prediction-market company, says NASA has said the US has observed \"unsettling things\" in space and that future Moon missions will need military protection. The post has no link or quote. Not checked here.",
@@ -266,6 +260,12 @@
       "id": "2137478914322886689",
       "desk": "science",
       "line": "The account Jeb2Jeb22 posts a 33-second clip and says the US share of launched mass peaked at 62% in 1969, the USSR's at 77.5% in 1980, and that SpaceX launches 85.2% of all orbital mass in 2026. Not checked here."
+    },
+    {
+      "id": "2137637907397513253",
+      "desk": "world",
+      "line": "The Cuban presidency's account, in Spanish, says President Díaz-Canel marches with his people to condemn the US government's military attack, under the hashtag \"Cuba is not a threat\". The 11-second video is not described in the record. Not checked here.",
+      "also": []
     }
   ]
 }
