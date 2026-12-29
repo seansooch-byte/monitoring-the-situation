@@ -13996,3 +13996,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the three new ids and the 8-K post in `also`; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T21:35Z
+- Captures read: 2102Z. Last read: 2102Z. Notes line for 2102Z read; no answers.
+- Not read: none.
+- X's check: 2102Z 106 confirmed, 0 missing, 1 mismatched, 0 withheld by X. None is on the pulse or in a new story.
+- Pulse: 44 items (1 new: MySportsUpdate on the Pro Football Hall of Fame finalists (sports); 1 dropped at the 36 hour edge: Jeb2Jeb22).
+- Added: 2026-12-29-google-gemini-code-theft-8k (ai). Updated: 2026-12-28-us-strikes-havana-shipyard-drones (Channel 14 report of an Israeli assessment on the strike's purpose).
+- Left out: Draymond Green trade statement and the Anthony Davis trade (sports, not researched this pass); Suki Ewers death post (unconfirmed outside X); zerohedge and addyosmani posts on Claude app fingerprinting (covered by the 2026-12-26 story, not updated); Jim_Njue_ (private individual flag).
+- Requests: none filed. Watch list adds the Gemini, Channel 14 relay and HOF ids; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

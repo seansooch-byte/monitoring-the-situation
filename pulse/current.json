@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T20:22:00Z",
-  "capture": "2026-12-29T2004Z",
+  "updated_at": "2026-12-29T21:35:00Z",
+  "capture": "2026-12-29T2102Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -205,11 +205,6 @@
       "line": "SpaceX posts two videos it says show Super Heavy and Starship being caught on Tower 2 at Starbase on Flight 16."
     },
     {
-      "id": "2137478914322886689",
-      "desk": "science",
-      "line": "The account Jeb2Jeb22 posts a 33-second clip and says the US share of launched mass peaked at 62% in 1969, the USSR's at 77.5% in 1980, and that SpaceX launches 85.2% of all orbital mass in 2026. Not checked here."
-    },
-    {
       "id": "2137637907397513253",
       "desk": "world",
       "line": "The Cuban presidency's account, in Spanish, says President Díaz-Canel marches with his people to condemn the US government's military attack, under the hashtag \"Cuba is not a threat\". The 11-second video is not described in the record. Not checked here.",
@@ -263,6 +258,12 @@
       "id": "2137537079706108158",
       "desk": "business",
       "line": "The CBS programme 60 Minutes posts its full report from China on one of the world's most popular electric cars, which it says is unavailable in the United States because of tariffs and restrictions. The video is about 12 minutes long.",
+      "also": []
+    },
+    {
+      "id": "2137959172238958790",
+      "desk": "sports",
+      "line": "MySportsUpdate, a sports news account, lists the player finalists for the Pro Football Hall of Fame Class of 2027, including Ken Anderson, Ben Roethlisberger and Adrian Peterson. Not checked here.",
       "also": []
     }
   ]
