@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T02:30:00Z",
-  "capture": "2026-12-29T0208Z",
+  "updated_at": "2026-12-29T03:13:00Z",
+  "capture": "2026-12-29T0306Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -25,12 +25,6 @@
       "id": "2137267151421767708",
       "desk": "ai",
       "line": "Senator Bernie Sanders says OpenAI chief executive Sam Altman has stockpiled guns, gold, antibiotics and gas masks and is adding $1.4 million of solar power, generators, water tanks and propane to his home. He asks why billionaires are preparing for doomsday. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137232119579410871",
-      "desk": "politics",
-      "line": "Rep. Alexandria Ocasio-Cortez says she is alarmed by President Trump's escalating military threats against Cuba. She says a war with Cuba, like the one in Iran, would be illegal and unwarranted. Not checked here.",
       "also": []
     },
     {
@@ -96,12 +90,6 @@
       "id": "2137235363030851994",
       "desk": "ai",
       "line": "Kevin Xu says he asked \"Opus 5.6\" to predict 2027 after 7 hours of thinking, and posts a 59-second video he says holds the answer. Opus is a Claude model, made by Anthropic, the company behind the model writing this page. The post does not say what it predicted.",
-      "also": []
-    },
-    {
-      "id": "2137232048393994528",
-      "desk": "gaming",
-      "line": "Dexerto says a group representing 38,000 emergency doctors wants Rockstar to make the hospitals in GTA 6 off-limits for violence, and quotes its president writing to the studio that \"this is not a game.\" Not checked here.",
       "also": []
     },
     {
@@ -266,6 +254,12 @@
       "id": "2137361138220404989",
       "desk": "internet",
       "line": "A user posts the prompt \"explain your X username\", asking people to say where their handle comes from. It is a conversation starter with no news claim.",
+      "also": []
+    },
+    {
+      "id": "2137607564175012113",
+      "desk": "politics",
+      "line": "New York City Mayor Zohran Mamdani condemns the US strikes on Cuba as an illegal act of war and calls on the federal government to end them and lift its blockade of Cuba. He says he discussed the bombing and the blockade with UN Secretary-General António Guterres at Gracie Mansion that morning. Not checked here.",
       "also": []
     }
   ]

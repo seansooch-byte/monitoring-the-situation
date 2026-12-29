@@ -13820,3 +13820,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list rebuilt to the pulse plus story-cited ids; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T03:20Z
+- Captures read: 0306Z. Last read: 0306Z. Notes line for 0306Z read; no answers.
+- Not read: none.
+- X's check: 0100Z 110, 0208Z 173, 0306Z 107 confirmed; 0 missing, 0 mismatched, 0 withheld in all three.
+- Pulse: 44 items in the file (1 new: NYC Mayor Mamdani on the strikes on Cuba (politics); 2 dropped as nearly 36 hours old: Dexerto gaming, RepAOC politics). The build holds 4 off the front page (elonmusk, popbase, spectatorindex, faytuksnetwork). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: AmiriKing foreign-influencer clip (likely a private person); LunarResearcher manga list (promotion); kokoaxfkd (no text); rybar_america F-35 claim (unchecked); NewsWire_US (copy of a post already on the pulse); safier flight account (private people); Fabrizio Romano Ronaldo posts (Romano already on the pulse).
+- Requests: none filed. Watch list drops two ids and adds the Mamdani id; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
