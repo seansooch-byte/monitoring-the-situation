@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T10:40:00Z",
-  "capture": "2026-12-29T1000Z",
+  "updated_at": "2026-12-29T11:20:00Z",
+  "capture": "2026-12-29T1103Z",
   "items": [
     {
       "id": "2137494292885373140",
@@ -234,6 +234,18 @@
       "id": "2137694340617257270",
       "desk": "defense",
       "line": "Palmer Luckey says the New York Times and its experts are wrong about the drones Trump showed from Cuba. He says they could reach the United States and that the orange hobby-style drone could be rigged to carry a warhead over 200 miles. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137692628632359249",
+      "desk": "offbeat",
+      "line": "ABC News says a conservationist filmed a quokka, which he calls a \"furry gremlin\", breaking into his tent on Rottnest Island in Australia on Christmas. The post carries a 39-second video.",
+      "also": []
+    },
+    {
+      "id": "2137664284205392180",
+      "desk": "medicine",
+      "line": "Neuralink, a brain-implant company, says its first participant, Noland, describes using the implant for the first time and how it has changed his life. The post carries a 67-second video. The claim comes from the company and is not checked here.",
       "also": []
     }
   ]

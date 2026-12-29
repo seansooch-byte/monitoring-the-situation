@@ -13886,3 +13886,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops three ids and adds one; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T11:20Z
+- Captures read: 1000Z, 1103Z. Last read: 1103Z. Notes line for 1103Z read; no answers.
+- Not read: none.
+- X's check: 1103Z 42 confirmed, 0 missing, 0 mismatched, 0 withheld. 0700Z still has 1 mismatched (2137722771459449265) and 3 withheld (1446519101795356672, 2137550566754492637, 2137617825841713392); none is on the pulse.
+- Pulse: 41 items in the file (2 new: ABC quokka video, offbeat; Neuralink participant video, medicine. 0 dropped, none past 36 hours yet). The build holds 2 off the front page (elonmusk, popbase).
+- Added: none. Updated: none. The Havana story (2026-12-28-us-strikes-havana-shipyard-drones) was checked; a web search found nothing newer than its sources.
+- Left out: ImMeme0 Times Square clip and mazemoore MSNOW post (partisan clips, unchecked); nathaniel27985 and RadioGenoa Popeyes (private individual flags); old_content posts (honest30bgfan_, jacknjellify); Romano PSG post (same account already on pulse); Engineering67 dome clip (building not named).
+- Requests: none filed.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
