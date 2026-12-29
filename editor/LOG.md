@@ -13798,3 +13798,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops three ids and adds the Polymarket id; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T01:15Z
+- Captures read: 0100Z. Last read: 0100Z. Notes line for 0100Z read; no answers.
+- Not read: none.
+- X's check: 0100Z 110 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged. None of the logged mismatches is on the pulse.
+- Pulse: 55 items in the file (1 new: Thomas Massie on the strikes on Cuba (politics); 1 dropped as 35 hours old: Reuters 2137190515296682470). The build holds 5 off the front page (elonmusk, whitehouse, popbase, spectatorindex, faytuksnetwork). RapSheet passes 36 hours around 01:50Z. The file is over the 25 to 45 range the contract names; it has run at 54 to 57 for several passes. Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: MorseReport "Public Law 87-733" legal claim (unchecked); shumpstreetpod Shumpert/Durant clip (podcast promotion); OpenAIDevs Codex post (desk already full); PeteThamel USC player (college student); KariDaniels Tesla post and alithasimp Apple Music post (point unclear); earlier left-outs unchanged.
+- Requests: none filed. Watch list drops the Reuters id and adds the Massie id; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
