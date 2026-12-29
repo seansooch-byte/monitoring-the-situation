@@ -13941,3 +13941,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the Fox News id and adds the PresidenciaCuba id; plan rebuilt for 16Z. Nine older requests are stale in the planner and left as they were.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T16:40Z
+- Captures read: 1608Z. Last read: 1608Z. Notes line for 1608Z read; no answers.
+- Not read: none.
+- X's check: 1608Z 174 confirmed, 0 missing, 0 mismatched, 3 withheld by X (none on the pulse). Earlier mismatches and withheld ids unchanged.
+- Pulse: 44 items in the file (0 new, 1 dropped: BTS legal notice, reaching 36 hours). The build shows 42 and holds 2 off the front page (elonmusk, popbase).
+- Added: none. Updated: none. The Cuba story was checked against an NBC live-blog fetch whose summary named new items (analyst doubts about the drones, a House war powers resolution, a break in diplomatic relations). I could not read it as a primary page, so none of it is written in; for the next pass to confirm.
+- Left out: SpaceX Lunarlink FCC filing (cb_doge, SawyerMerritt) and Google Gemini code theft (WatcherGuru): searches found no confirmation of either, so no story. Andy Burnham on Cuba (speaker's role and the "we" unclear from the post). MaximusDomMaxx, CubaArmyspoof, joseph02482 and similar clips (point unclear or unconfirmed).
+- Requests: none filed. Watch list drops the BTS id; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
