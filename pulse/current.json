@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T22:15:00Z",
-  "capture": "2026-12-29T2200Z",
+  "updated_at": "2026-12-29T23:15:00Z",
+  "capture": "2026-12-29T2301Z",
   "items": [
-    {
-      "id": "2137494292885373140",
-      "desk": "politics",
-      "line": "Representative Thomas Massie quotes the White House's post about the strikes on Cuba. He says Congress did not authorize this, that no imminent threat existed, and that the White House statement suggests the goal is regime change. Not checked here.",
-      "also": []
-    },
     {
       "id": "2137513826819965213",
       "desk": "world",
@@ -28,12 +22,6 @@
       "id": "2137562894732505274",
       "desk": "politics",
       "line": "Journalist Aaron Rupar posts a video in which, he says, President Trump accuses Cuba of spending money in Minnesota to fund Black Lives Matter. Rupar adds his own scorn in the caption. The accusation is Trump's, as Rupar describes it, and is not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137499058176401761",
-      "desk": "world",
-      "line": "RT posts a video report that Kana Shindo, a 33-year-old Japanese politician, posed in a bra to win over young voters, and that some critics questioned whether a lawmaker should pose in revealing clothing. Not checked here.",
       "also": []
     },
     {
@@ -139,14 +127,6 @@
       "desk": "disaster",
       "line": "OSINTdefender, an account that tracks conflicts and incidents, says an FAA advisory shows a ground stop at Miami International Airport for a \"security incident\", with the loss of Runway 27. It says it is unclear what happened. The post is a screenshot of the advisory. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2137777456098795738",
-      "desk": "sports",
-      "line": "NFL reporter Ian Rapoport says Jahmyr Gibbs has a hip contusion, in a 12-second clip of a Lions press conference. The Lions post the same clip, saying their coach has an update on Gibbs. Not checked here.",
-      "also": [
-        "2137777155178164697"
-      ]
     },
     {
       "id": "2137564230530236793",
@@ -264,6 +244,20 @@
       "id": "2137959172238958790",
       "desk": "sports",
       "line": "MySportsUpdate, a sports news account, lists the player finalists for the Pro Football Hall of Fame Class of 2027, including Ken Anderson, Ben Roethlisberger and Adrian Peterson. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138028529694478400",
+      "desk": "sports",
+      "line": "NFL reporter Ian Rapoport posts two pages of a memo he says Commissioner Roger Goodell sent to clubs after the Chargers-Dolphins game. The pages are dated 29 December 2026 and headed \"The Strength and Integrity of Our Game\". Adam Schefter reports the memo praises teams' efforts in week 16. Not checked here.",
+      "also": [
+        "2138028893613256972"
+      ]
+    },
+    {
+      "id": "2137957814572343507",
+      "desk": "entertainment",
+      "line": "Tom Cruise posts a 106-second video of himself seated in a dimly lit room, with the caption \"Digger. Everywhere.\" The post does not say what Digger is. Not checked here.",
       "also": []
     }
   ]

@@ -14018,3 +14018,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list and plan unchanged.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T23:15Z
+- Captures read: 2301Z. Last read: 2301Z. Notes line for 2301Z read; no answers.
+- Not read: none.
+- X's check: 2301Z 112 confirmed, 0 missing, 0 mismatched, 0 withheld by X.
+- Pulse: 43 items (2 new: TomCruise "Digger. Everywhere." (entertainment); RapSheet Goodell memo replaces his Gibbs item, with Schefter's memo post in `also`; 3 dropped: RT_com and RepThomasMassie at the 36 hour edge, RapSheet Gibbs).
+- Added: none. Updated: none.
+- Left out: nosyww Jubilee clip (people in it unidentified, point unclear from the post); Complex friend-group clip (private individuals); TheDunkCentral Terance Mann post (private_individual flag); Acquired_Savant USS Maine post (unconfirmed claim); godspeed_aflame and hollowandholy (not newsworthy).
+- Requests: none filed. Watch list adds the three new ids; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
