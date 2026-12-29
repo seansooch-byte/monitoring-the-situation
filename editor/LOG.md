@@ -13831,3 +13831,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops two ids and adds the Mamdani id; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-29T05:35Z
+- Captures read: 0406Z (no earlier log line found for it here), 0500Z. Last read: 0500Z. Notes lines for both read; no answers.
+- Not read: none.
+- X's check: 0406Z 126 confirmed, 0 missing, 1 mismatched, 0 withheld; 0500Z 110 confirmed, 1 missing (2137551681705615527, bonesxbruises), 1 mismatched (2137539379065450949, mazzel_official), 1 withheld (1392170603986235394, Momotexx). None is on the pulse.
+- Pulse: 44 items in the file (0 new, 1 dropped: 2137361138220404989, internet, unavailable at the 0500Z reading). No item is yet past 36 hours (oldest about 34). The build holds 4 off the front page (elonmusk, popbase, spectatorindex, faytuksnetwork). Quiet: medicine.
+- Added: none. Updated: none (pulse pass).
+- Left out: TheWittyWasim Cuba group-chat joke (comic retelling; world already has many Cuba items); AdamSchefter playoff scenario (sports already has four items); Kalshi Trump-Mexico post (Kalshi already on the pulse); cslivr, okmonkeycry, olivedyau, Fw_lagacy, bonesxbruises (flagged private individual).
+- Requests: none filed. Watch list drops the unavailable id; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
