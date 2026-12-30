@@ -1,17 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T00:20:00Z",
-  "capture": "2026-12-30T0000Z",
+  "updated_at": "2026-12-30T01:15:00Z",
+  "capture": "2026-12-30T0102Z",
   "items": [
     {
       "id": "2137568952087728273",
       "desk": "world",
       "line": "European Commission President Ursula von der Leyen says the EU is monitoring Cuba after the US strikes and calls for maximum restraint, de-escalation and respect for international law. She also notes the Cuban government's \"decades of repression\" and says the EU is in contact with European citizens in Cuba."
-    },
-    {
-      "id": "2137538439872413853",
-      "desk": "politics",
-      "line": "Rep. Carlos Gimenez, a Florida Republican born in Cuba, says in a video that most members commenting on Cuba do not know the subject. He says Miami is celebrating in the streets after the US strikes and calls the Cuban government a national security threat."
     },
     {
       "id": "2137562894732505274",
@@ -218,12 +213,6 @@
       "also": []
     },
     {
-      "id": "2137537079706108158",
-      "desk": "business",
-      "line": "The CBS programme 60 Minutes posts its full report from China on one of the world's most popular electric cars, which it says is unavailable in the United States because of tariffs and restrictions. The video is about 12 minutes long.",
-      "also": []
-    },
-    {
       "id": "2137959172238958790",
       "desk": "sports",
       "line": "MySportsUpdate, a sports news account, lists the player finalists for the Pro Football Hall of Fame Class of 2027, including Ken Anderson, Ben Roethlisberger and Adrian Peterson. Not checked here.",
@@ -266,6 +255,26 @@
       "desk": "defense",
       "line": "Acyn posts a clip of CNN's Kaitlan Collins saying two sources who described Cuba's drone program to CNN called the administration's claim that it threatened the US homeland \"bullshit\". The words are the sources' as Collins relays them, not checked here.",
       "also": []
+    },
+    {
+      "id": "2137934124732305752",
+      "desk": "life",
+      "line": "The US State Department travel account posts a security alert for Brazil. It says Rio de Janeiro will hold its New Year's Eve celebrations on 31 December 2026, cites local government and media reports of 2.5 million people expected on Copacabana Beach, and reminds US citizens to use caution in large crowds."
+    },
+    {
+      "id": "2138029114162569668",
+      "desk": "world",
+      "line": "Reporter Erin Banco posts a scoop saying President Trump received information last year from Israeli intelligence indicating that Iran had delivered drones to Cuba, which could use them to attack the US, including Mar-a-Lago. The post names no source. Not checked here."
+    },
+    {
+      "id": "2137953930420101410",
+      "desk": "markets",
+      "line": "An anti-Trump account says the US recorded its largest monthly goods trade deficit on record, $162.7 billion in November, and blames the president's tariffs. The figure and the blame are the account's claims. Not checked here."
+    },
+    {
+      "id": "2137895626788503748",
+      "desk": "entertainment",
+      "line": "A film account says a scene from the 2020 film Sputnik is smarter than viewers think. It says a psychiatrist calms a parasite creature by keeping her own heart rate flat. This is a reading of a film scene, not news."
     }
   ]
 }

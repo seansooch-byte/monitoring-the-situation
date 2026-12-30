@@ -14040,3 +14040,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the four new ids; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-30T01:15Z
+- Captures read: 0102Z. Last read: 0102Z. Notes line for 0102Z read; no answers.
+- Not read: none.
+- X's check: 0102Z 99 confirmed, 0 missing, 0 mismatched, 0 withheld by X.
+- Pulse: 46 items (4 new: TravelGov Rio New Year alert (life); ErinBanco Iran drones in Cuba scoop (world); RpsAgainstTrump trade deficit claim (markets); ChopLyfCrew Sputnik scene (entertainment); 2 dropped at the 36 hour edge: 60Minutes, RepCarlos). The Kalshi item (defense) is marked unavailable by X; left in the file, the build handles it.
+- Added: none. Updated: none.
+- Left out: ShamsCharania Anthony Davis trade and RapSheet Cardinals GM post (account already holds a place); BYUFlorida Pop-Tarts mascot clips (minor sports item); JUST_4AREASON florist joke (obscene lettering); ConflictTR Kiriakou anecdote (unconfirmed claim about an unnamed person); bosunatiklama (point unclear from a short non-English post); akafaceUS plane clip (private_individual and old_content flags).
+- Requests: none filed. Watch list adds the four new ids; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
