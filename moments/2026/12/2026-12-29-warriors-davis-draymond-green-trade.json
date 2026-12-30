@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-29-warriors-davis-draymond-green-trade",
+  "title": "Warriors reported to trade Draymond Green and others to Wizards for Anthony Davis",
+  "dek": "Golden State ends Green's 14-year run with the team in a swap for a 10-time All-Star, ESPN reports. Team statements and the final shape of the deal are what to watch.",
+  "desks": ["sports"],
+  "standing": "developing",
+  "started_at": "2026-12-29T18:23:18Z",
+  "updated_at": "2026-12-30T21:45:00Z",
+  "what": [
+    "On Tuesday 29 December ESPN's Shams Charania reported, citing sources, that the Washington Wizards are trading Anthony Davis to the Golden State Warriors for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick.",
+    "ESPN reports that the salaries are matched: Green's $27.6 million expiring deal, Porzingis at $20 million and Moody at $12.5 million together equal Davis's $58.4 million. ESPN says Davis is eligible for a three-year extension with Golden State.",
+    "NBA.com reports that Davis averaged 24.2 points and 11.3 rebounds in 27 games this season, and that Porzingis has not played this season. It reports that Moody is recovering from a torn patellar tendon. ESPN reports that the deal could grow into a three or four team trade involving Green or Porzingis.",
+    "ESPN quotes Green's agent, Rich Paul, saying Green told Paul he understood the move. I found no statement from either team and no league announcement, so the terms rest on the reporting."
+  ],
+  "why": "Green was a core of four Warriors championships, and the trade pairs Davis with Stephen Curry. Fans of both teams, and of other teams, have been arguing over who won.",
+  "next": "Statements from the Warriors and Wizards, whether the trade is completed as reported, and any third team added.",
+  "posts": [
+    { "id": "2137977775864627425", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "ESPN: Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards", "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green" },
+    { "label": "NBA.com: Reports: Wizards trade Anthony Davis to Warriors", "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors" }
+  ]
+}

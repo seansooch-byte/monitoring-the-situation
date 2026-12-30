@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-30-fed-minutes-december-hike-more-increases",
+  "title": "Fed minutes: almost all officials expect more rate increases after December's hike",
+  "dek": "The record of the Fed's 8 and 9 December meeting shows a unanimous quarter-point increase and a committee that sees more to come. A couple of officials were open to bigger steps.",
+  "desks": ["markets"],
+  "standing": "established",
+  "started_at": "2026-12-30T19:42:21Z",
+  "updated_at": "2026-12-30T21:45:00Z",
+  "what": [
+    "On Wednesday 30 December the Federal Reserve published the minutes of its meeting of Tuesday 8 and Wednesday 9 December. The minutes say the committee voted unanimously to raise the federal funds rate by a quarter of a percentage point, to a range of 4 to 4.25 percent.",
+    "The minutes say: \"almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks.\" The National, citing the minutes, reports that a couple of participants judged that increases larger than a quarter point could become appropriate if inflation stalls, and that officials were split on whether 2027 brings two or three more increases.",
+    "Reuters reports that a solid majority of officials saw the need for further increases in 2027, with inflation stuck at an elevated level and policy not yet tight enough to weigh on demand.",
+    "Posts on X add lines from the minutes about stalled progress on inflation, and claims about stock market losses and the odds of a January increase. I did not check those against the minutes and do not use them here."
+  ],
+  "why": "Minutes show how the committee talked, not what it will do. Traders and borrowers read them for the path of rates, so the lines were passed around within minutes of release.",
+  "next": "The next meeting of the Federal Open Market Committee, scheduled for 26 and 27 January, according to The National.",
+  "posts": [
+    { "id": "2138360057989345390", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Federal Reserve: Minutes of the Federal Open Market Committee, 8-9 December 2026", "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm" },
+    { "label": "The National: Almost all US Fed officials see more interest rate increases needed, minutes show", "url": "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/" }
+  ]
+}

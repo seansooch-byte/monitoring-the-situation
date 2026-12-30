@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-29-shield-of-the-americas-cuba-declaration-mar-a-lago",
+  "title": "Trump and Shield of the Americas leaders sign a joint declaration on Cuba at Mar-a-Lago",
+  "dek": "The declaration follows Monday's US strike on Havana. It backs US security concerns about Cuban drones and missiles and calls on Cuba not to escalate. Brazil and Mexico had criticized the strike.",
+  "desks": ["world", "politics"],
+  "standing": "developing",
+  "started_at": "2026-12-30T01:55:23Z",
+  "updated_at": "2026-12-30T21:45:00Z",
+  "what": [
+    "On the evening of Tuesday 29 December President Trump hosted leaders of the Shield of the Americas countries for dinner at Mar-a-Lago in Florida. The White House posted that Trump and the Shield nations signed a joint declaration on Cuba.",
+    "The White House post quotes it: \"We, the Heads of State and Government of the countries participating in the Shield of the Americas, recognize the security concerns expressed by the United States\". Al Jazeera reports that the declaration refers to reported drone and missile development in Cuba and calls on \"the Cuban regime to refrain from escalating violence\". Al Jazeera reports that 14 countries signed, and that the Trump administration did not confirm the list of signatories.",
+    "The drone and missile claim is the US side's account of what the Monday 28 December strike hit, and it has not been independently confirmed. The earlier story here on the strike has the detail.",
+    "Al Jazeera reports that Brazil and Mexico joined Canada in a joint rebuke of the strike. They are not among the signers it lists."
+  ],
+  "why": "It shows which governments in the region will put their names beside the US position one day after the strike, and it gives the White House regional backing to point to.",
+  "next": "A confirmed list of signatories, and any response from Cuba.",
+  "posts": [
+    { "id": "2138091547283636570", "role": "origin" },
+    { "id": "2138141595257946189", "role": "official" }
+  ],
+  "sources": [
+    { "label": "Al Jazeera: Which countries support US aggression towards Cuba, and why?", "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why" }
+  ]
+}

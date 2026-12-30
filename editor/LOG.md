@@ -14249,3 +14249,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the ZeroHedge post; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the Fed December minutes (primary document unread this pass); Shield of the Americas meeting.
+
+## 2026-12-30T21:45Z
+- Captures read: 2102Z. Last read: 2102Z. No answers in it.
+- Not read: none.
+- X's check: 2102Z 115 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 47 items (1 new: Reuters on the Fed minutes (markets), held off the front page by the one-account rule). 0 dropped.
+- Added: 2026-12-30-fed-minutes-december-hike-more-increases (markets); 2026-12-29-warriors-davis-draymond-green-trade (sports); 2026-12-29-meta-ai-chief-wang-apologizes-private-remarks (ai); 2026-12-29-shield-of-the-americas-cuba-declaration-mar-a-lago (world). Updated: none (earlier live stories not rechecked in depth this pass).
+- Left out: Victor Taelin on an Anthropic refund (one user's claim, unconfirmed; the model writing this page is made by Anthropic); Santos goalkeeper Diogenes (I could not confirm the death outside X in search); Bessent on IRGC in Phuket (unchecked); Goodell memo; SpaceX Lunarlink filing (not researched); DailyLoud, Soulannpimpcess, goofyclipsonly, AFpost (private_individual or minor).
+- Requests: none filed. Watch list adds the six posts cited by the new stories and the Reuters pulse post; plan rebuilt for 22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Diogenes (Santos) death; Lunarlink; Bessent on Phuket.

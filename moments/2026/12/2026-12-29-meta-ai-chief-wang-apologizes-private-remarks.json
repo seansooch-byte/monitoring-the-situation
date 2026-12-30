@@ -1,0 +1,39 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-29-meta-ai-chief-wang-apologizes-private-remarks",
+  "title": "Meta's AI chief Alexandr Wang apologizes for remarks at a private founders event",
+  "dek": "The New York Times reported audio of Wang using a slur and calling humans stupid. Wang says the Times took the words out of context. The event's host says the talk was meant to provoke.",
+  "desks": ["ai", "tech"],
+  "standing": "established",
+  "started_at": "2026-12-29T21:56:01Z",
+  "updated_at": "2026-12-30T21:45:00Z",
+  "what": [
+    "On Tuesday 29 December the New York Times reported audio of Alexandr Wang, Meta's Chief AI Officer, speaking at a private event for startup founders in the summer of 2025. NBC News reports the Times quoted Wang saying humans are \"so stupid\" and that AI will be better at building businesses than humans. The Times quote also contains a slur for people with intellectual disabilities, which I do not repeat.",
+    "Wang posted an apology on X the same day. The post says Wang apologizes for language used at a private event last summer, that it was \"totally dumb and wrong\" and \"on me\". It says Wang was asked to explore provocative scenarios about AI's future, and that the Times used excerpts \"clearly taken out of context\".",
+    "A representative of Greenoaks, the venture firm that hosted the event, said it was disappointing that a deliberately provocative conversation was framed as Wang's actual worldview. The representative said someone illegally recorded the off-the-record talk. The post shares a statement from the firm's founder, Neil Mehta, who interviewed Wang and says the questions were deliberately provocative.",
+    "NBC reports that Meta did not comment itself and pointed to Wang's statement and to Mehta's. I did not hear the audio and did not read the full Times article, so what the full recording shows is not checked here."
+  ],
+  "why": "A leader of one of the large AI labs said these things in private, and the clip reached the public. Readers weigh the words, the claim of context, and the fact that the talk was recorded without consent.",
+  "worlds": [
+    {
+      "name": "Critics of Wang",
+      "sees": "The person running Meta's AI work used a slur and called people stupid, and the apology came only after the Times published.",
+      "post": "2138041488231879045"
+    },
+    {
+      "name": "Wang and the event's host",
+      "sees": "A provocation staged in a closed room to make founders think, then lifted out of context and published from an illegal recording.",
+      "post": "2138031310996382004"
+    }
+  ],
+  "common": "Established by the reports and by Wang's own post: Wang spoke at the private event, used offensive language there, and has apologized for it. Not established: the full context of the recording, which I did not hear, and whether the host's account of a staged provocation matches it. The recording's illegality is the host's claim.",
+  "next": "Any statement from Meta itself, and publication of more of the recording.",
+  "posts": [
+    { "id": "2138031310996382004", "role": "voice" },
+    { "id": "2138041488231879045", "role": "official" }
+  ],
+  "sources": [
+    { "label": "NBC News: Meta's AI chief apologizes for using a slur and calling humans 'stupid'", "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047" },
+    { "label": "Euronews: Meta's AI chief apologises for offensive remarks at private event", "url": "https://www.euronews.com/2026/12/30/metas-ai-chief-apologises-for-offensive-remarks-at-private-event" }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T20:30:00Z",
-  "capture": "2026-12-30T2005Z",
+  "updated_at": "2026-12-30T21:45:00Z",
+  "capture": "2026-12-30T2102Z",
   "items": [
     {
       "id": "2137947910205829129",
@@ -273,6 +273,12 @@
       "id": "2138350574596759632",
       "desk": "markets",
       "line": "ZeroHedge posts lines it attributes to the Federal Reserve: most officials said progress on lowering inflation had stalled, several said price pressures had become more widespread, and a number said cyber incidents could worsen the downside risk. The post does not name the document. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138360057989345390",
+      "desk": "markets",
+      "line": "Reuters reports that a solid majority of Federal Reserve officials at the 8 and 9 December meeting saw the need for further rate increases in 2027, according to the minutes released on 30 December. It says inflation is stuck at an elevated level.",
       "also": []
     }
   ]
