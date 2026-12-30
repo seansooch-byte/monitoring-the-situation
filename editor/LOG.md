@@ -14084,3 +14084,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds nine ids; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the Cuba/Iran drone story (Banco scoop, Trump's Iran remark, Kim and Mokhber posts); Sanders letter; Fireblocks on Anthropic's disclosure.
+
+## 2026-12-30T05:15Z
+- Captures read: 0500Z. Last read: 0500Z. Notes line for 0500Z read; no answers.
+- Not read: none.
+- X's check: 0500Z 116 confirmed, 0 missing, 1 mismatched (2138117207531847761, UK_MTO), 1 withheld by X (1603427682804547585, LDRverses; neither on the pulse).
+- Pulse: 45 items (2 new: theeSuperVegeta GTA 6 statue video (gaming); Alexandr Wang apology (ai). 2 dropped: Axios Gates clip (36 hour edge); ANI Pinaka (cut to stay at 45)). Reuters and PopBase second items are held off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: winternet and WestsideLAGuy Anthropic date posts (private_individual); addyosmani Claude apps apology (speaker and company unclear); thsottiaux Codex reset posts (point unclear); StanRobSports Draymond statement (small account, sports full); RabbiJeffx Shapiro/Fuentes (characterisation); Loneriw Olamide death claim (unconfirmed claim about a named person); wonyoungsway, inkfycreates (private_individual); ShashiTharoor (text not read in full).
+- Requests: none filed. Watch list adds two ids; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Wang apology and the NYT piece; GTA 6 statue clip origin.
