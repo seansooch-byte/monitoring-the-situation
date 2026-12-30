@@ -14216,3 +14216,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the three and the quoted GIF, drops two; plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Homan on removing Cuban nationals to Africa; the RSF offensive in Gedaref (Miliband statement).
+
+## 2026-12-30T18:30Z
+- Captures read: 1800Z. Last read: 1800Z. No answers in it.
+- Not read: none.
+- X's check: 1800Z 184 confirmed, 0 missing, 0 mismatched, 3 withheld (none on the pulse). Earlier runs this day: mismatches in 1102Z (1) and 1359Z (2), the grabber's record.
+- Pulse: 45 items (6 new: theeSuperVegeta GTA 6 statue video (gaming); Netflix on the extended Spider-Man cut, replacing IGN's copy (entertainment); Pope Leo XIV on Cuba (world); Acyn's Fox News clip on Cuba (politics); Elon Musk on researchers and engineers (science); COVID19_disease on the WHO pandemic warning (medicine). 6 dropped as small or duplicated: IGN Spider-Man, IGN Game of Thrones mod, Osint613 on Trump and Iran, jukan05 on Oracle and Broadcom, Eric Daugherty's Miller clip, Nate Silver). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: ESPN Brasil on Santos goalkeeper Diogenes (names a dead infant and family members); Elon on the NYT (insults, rests on a story not checked); Bill Madden on Schumer and El-Sayed (claim about named people, unchecked); Olamide death post (looks like a rumour, unchecked); Marvel Avengers promo (entertainment already full); private_individual and minor posts (DailyLoud, Soulannpimpcess, goofyclipsonly, nypost on the Oregon shooting, AFpost on a newborn).
+- Requests: none filed. Watch list updated for the pulse; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Pope Leo XIV on Cuba; the WHO pandemic warning (date of the remark unchecked).

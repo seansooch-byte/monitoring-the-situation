@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T17:14:00Z",
-  "capture": "2026-12-30T1705Z",
+  "updated_at": "2026-12-30T18:30:00Z",
+  "capture": "2026-12-30T1800Z",
   "items": [
     {
       "id": "2137947910205829129",
@@ -112,19 +112,9 @@
       "line": "Eric Daugherty, a political commentator, posts a clip he says shows Trinidad and Tobago Prime Minister Kamla Persad-Bissessar, beside President Trump, criticising people who talk about sovereignty in Cuba. She says crime in her country fell 49 percent in a year; that figure is hers and has not been checked here."
     },
     {
-      "id": "2138110011939475786",
-      "desk": "world",
-      "line": "Open Source Intel, a news aggregator, quotes President Trump as saying Iran may have supplied weapons to Cuba: \"We're looking into where that came from. Could have been Iran.\" The post gives no date or setting for the remark."
-    },
-    {
       "id": "2138102797329432996",
       "desk": "medicine",
       "line": "Reuters reports that the US CDC has recorded a 23rd measles-related death in 2026. The post carries a link and no further detail."
-    },
-    {
-      "id": "2138105654510547385",
-      "desk": "business",
-      "line": "Jukan, a tech-industry account, relays a report it attributes to The Information: Oracle will borrow $16 billion from Broadcom to buy OpenAI chips, and could own them outright while OpenAI leases them. Not checked here."
     },
     {
       "id": "2138041488231879045",
@@ -187,36 +177,14 @@
       "also": []
     },
     {
-      "id": "2138198421685125130",
-      "desk": "gaming",
-      "line": "IGN, a games outlet, says a dispute in the Mount and Blade community led Warner Bros. to shut down a popular Game of Thrones mod. The post links to IGN's own report, which has not been checked here."
-    },
-    {
       "id": "2137996954751906172",
       "desk": "business",
       "line": "The account dropsdotgg posts a 47-second clip it says shows the CEO of Kering, the group that owns Gucci and Saint Laurent, describing VIP customers as \"crazy people\" who are milked like cows. The post gives no date or setting for the remarks. Not checked here."
     },
     {
-      "id": "2138072406665081037",
-      "desk": "politics",
-      "line": "Eric Daugherty, a political commentator, posts a clip of White House Chief of Staff Stephen Miller on Cuba. Miller says a communist government 90 miles away must not be allowed to develop attack drones, and that President Trump had the courage to act. Daugherty praises the speech."
-    },
-    {
       "id": "2138208741476434201",
       "desk": "defense",
       "line": "The Open Source Intel account quotes a statement it attributes to Iran's army spokesperson, who calls the US naval blockade illegal and says Iranian Navy surveillance and control operations will expand from the eastern Strait of Hormuz to a wider area. The quoted text is cut off in the capture. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138077867267223563",
-      "desk": "entertainment",
-      "line": "IGN says the extended version of Spider-Man: Brand New Day, with extra scenes including an Avengers: Doomsday promo, is now on Netflix.",
-      "also": []
-    },
-    {
-      "id": "2138103751609360892",
-      "desk": "politics",
-      "line": "Nate Silver posts a poll result he says shows 58% to 27% opposition to the Cuba strikes, 44% strongly opposed, and links a Washington Post document. He adds the usual caution about quick-turnaround polls. The poll itself was not opened here. Not checked here.",
       "also": []
     },
     {
@@ -264,6 +232,42 @@
       "also": [
         "2137931120893411767"
       ]
+    },
+    {
+      "id": "2137933124587659270",
+      "desk": "gaming",
+      "line": "theeSuperVegeta, a gaming account, posts a 74-second video titled \"Never Take Money From This Statue In GTA 6..\". The preview shows a man walking toward a large statue beside a Swamp Land screen. The post does not say where the footage comes from. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137926616164585513",
+      "desk": "entertainment",
+      "line": "Netflix says the extended version of Spider-Man: Brand New Day is now playing on Netflix in the US. The post carries a 34-second video.",
+      "also": []
+    },
+    {
+      "id": "2138236154541654415",
+      "desk": "world",
+      "line": "Pope Leo XIV says he is following the news from Cuba with deep concern. He urges the authorities of the United States and Cuba to engage in dialogue to avert any action that could worsen the conditions of the Cuban people, and calls for an end to all forms of violence.",
+      "also": []
+    },
+    {
+      "id": "2138034649503068398",
+      "desk": "politics",
+      "line": "Acyn, a political clip account, posts a 52-second Fox News clip in which a speaker named White says the US could strike Cuba \"because we can\" and that it is \"our hemisphere\". An on-screen caption reads \"Cuban American fires into pro-Cuba DSA protesters\". Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138183686206173687",
+      "desk": "science",
+      "line": "Elon Musk, replying to a post not shown here, says he works with hundreds of PhDs every week and objects to dividing companies into researchers and engineers. He says SpaceX does more relevant research than all aerospace academic labs combined. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137903428001300759",
+      "desk": "medicine",
+      "line": "COVID19_disease, an account that posts COVID news, says the head of the World Health Organization warns that the next pandemic could strike at any time and urges countries to prepare. The post carries a link and a photo of Tedros Adhanom Ghebreyesus. Not checked here.",
+      "also": []
     }
   ]
 }
