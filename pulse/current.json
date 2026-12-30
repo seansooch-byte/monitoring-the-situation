@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T11:45:00Z",
-  "capture": "2026-12-30T1102Z",
+  "updated_at": "2026-12-30T12:15:00Z",
+  "capture": "2026-12-30T1200Z",
   "items": [
     {
       "id": "2137742619514175900",
@@ -240,6 +240,24 @@
       "id": "2138072406665081037",
       "desk": "politics",
       "line": "Eric Daugherty, a political commentator, posts a clip of White House Chief of Staff Stephen Miller on Cuba. Miller says a communist government 90 miles away must not be allowed to develop attack drones, and that President Trump had the courage to act. Daugherty praises the speech."
+    },
+    {
+      "id": "2138208741476434201",
+      "desk": "defense",
+      "line": "The Open Source Intel account quotes a statement it attributes to Iran's army spokesperson, who calls the US naval blockade illegal and says Iranian Navy surveillance and control operations will expand from the eastern Strait of Hormuz to a wider area. The quoted text is cut off in the capture. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138077867267223563",
+      "desk": "entertainment",
+      "line": "IGN says the extended version of Spider-Man: Brand New Day, with extra scenes including an Avengers: Doomsday promo, is now on Netflix.",
+      "also": []
+    },
+    {
+      "id": "2138228846663012473",
+      "desk": "tech",
+      "line": "Cointelegraph, a crypto news outlet, says Bittensor has halted block production amid a suspected exploit, after 229,000 TAO worth $39 million left five accounts. Not checked here.",
+      "also": []
     }
   ]
 }

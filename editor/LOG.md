@@ -14161,3 +14161,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the two story posts and the pulse changes; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Next story pass: USA Today on the Cuba talks; Anthropic refund dispute; Reuters on Venezuelan oil fields.
+
+## 2026-12-30T12:15Z
+- Captures read: 1200Z. Last read: 1200Z. No answers in it.
+- Not read: none.
+- X's check: 1200Z 31 confirmed, 0 missing, 0 mismatched, 1 withheld by X.
+- Pulse: 45 items (3 new: Osint613 on the Iranian army statement about the US blockade (defense); IGN on the Spider-Man: Brand New Day extended cut (entertainment); Cointelegraph on the Bittensor halt (tech). 0 dropped). The build holds 8 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: yabaleftonline on a manhunt for a named singer after a Lagos concert (unconfirmed claim about a real person); visegrad24 honor killing and Gaza aid posts, libsoftiktok hospital post (private_individual); AmericanDebunk U Penn claim, AshCrypto, KimDotcom posts (unchecked or point unclear); BlazeBinges and TouchlineX (entertainment and sports already full).
+- Requests: none filed. Watch list adds the three new ids; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Iran's navy and the US blockade; Bittensor exploit.
