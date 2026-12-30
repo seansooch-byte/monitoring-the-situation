@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T18:30:00Z",
-  "capture": "2026-12-30T1800Z",
+  "updated_at": "2026-12-30T19:40:00Z",
+  "capture": "2026-12-30T1903Z",
   "items": [
     {
       "id": "2137947910205829129",
@@ -234,12 +234,6 @@
       ]
     },
     {
-      "id": "2137933124587659270",
-      "desk": "gaming",
-      "line": "theeSuperVegeta, a gaming account, posts a 74-second video titled \"Never Take Money From This Statue In GTA 6..\". The preview shows a man walking toward a large statue beside a Swamp Land screen. The post does not say where the footage comes from. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137926616164585513",
       "desk": "entertainment",
       "line": "Netflix says the extended version of Spider-Man: Brand New Day is now playing on Netflix in the US. The post carries a 34-second video.",
@@ -267,6 +261,12 @@
       "id": "2137903428001300759",
       "desk": "medicine",
       "line": "COVID19_disease, an account that posts COVID news, says the head of the World Health Organization warns that the next pandemic could strike at any time and urges countries to prepare. The post carries a link and a photo of Tedros Adhanom Ghebreyesus. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138091547283636570",
+      "desk": "world",
+      "line": "Julio Rosas posts a 25-second video of President Trump seated at a long dinner table. He says Trump and administration officials are having dinner with Latin American leaders at the \"Shield of the Americas\" meeting at Mar-a-Lago on the evening of 29 December. Not checked here.",
       "also": []
     }
   ]
