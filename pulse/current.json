@@ -1,16 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T05:15:00Z",
-  "capture": "2026-12-30T0500Z",
+  "updated_at": "2026-12-30T06:30:00Z",
+  "capture": "2026-12-30T0608Z",
   "items": [
-    {
-      "id": "2137606094352736436",
-      "desk": "sports",
-      "line": "Football reporter Fabrizio Romano announces that Cristiano Ronaldo won the \"The Greatest\" award at the 2026 Globe Soccer Awards.",
-      "also": [
-        "2137606710726459537"
-      ]
-    },
     {
       "id": "2137623508436066654",
       "desk": "sports",
@@ -30,12 +22,6 @@
       "also": []
     },
     {
-      "id": "2137586762100748749",
-      "desk": "science",
-      "line": "Elon Musk, whose company SpaceX builds Starship, says that in about three or four years Starship will deliver more payload to orbit in a day than the rest of Earth does in a year. The post quotes another post. This is his forecast. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137648137355534842",
       "desk": "politics",
       "line": "Former Vice President Kamala Harris says she condemns what she calls reckless and illegal US military strikes in Havana, and says Democrats must work to prevent further escalation when the new Congress convenes in January. The post makes claims about the strikes and their motives that are her own.",
@@ -45,12 +31,6 @@
       "id": "2137656001654395317",
       "desk": "science",
       "line": "NASA says 40 percent of the world's nations have signed the Artemis Accords and that signatories are helping it build the \"NASAMoonBase\". The post carries a 129-second video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137607564175012113",
-      "desk": "politics",
-      "line": "New York City Mayor Zohran Mamdani condemns the US strikes on Cuba as an illegal act of war and calls on the federal government to end them and lift its blockade of Cuba. He says he discussed the bombing and the blockade with UN Secretary-General António Guterres at Gracie Mansion that morning. Not checked here.",
       "also": []
     },
     {
@@ -260,6 +240,18 @@
       "id": "2138041488231879045",
       "desk": "ai",
       "line": "Alexandr Wang, who calls himself Meta's Chief AI Officer, apologises for language he used at a private event last summer. He says the New York Times took excerpts out of context. The post does not say what the words were. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138141595257946189",
+      "desk": "world",
+      "line": "The White House says President Trump and leaders of the Shield of the Americas nations signed a joint declaration on Cuba on Tuesday night. It quotes the text as saying the signatories \"recognize the security concerns expressed by the United States\". The post is cut off there. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138123925825470818",
+      "desk": "ai",
+      "line": "The news account Watcher Guru says Microsoft's AI chief executive predicts a \"serious loss of control\" over AI in 2027 and that a major disaster will force world leaders to pause AI development. The post links no source for the remark. Not checked here.",
       "also": []
     }
   ]

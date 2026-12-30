@@ -14095,3 +14095,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds two ids; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Wang apology and the NYT piece; GTA 6 statue clip origin.
+
+## 2026-12-30T06:30Z
+- Captures read: 0608Z. Last read: 0608Z. Notes line for 0608Z read; no answers.
+- Not read: none.
+- X's check: 0608Z 46 confirmed, 0 missing, 0 mismatched, 0 withheld by X.
+- Pulse: 44 items (2 new: The White House joint declaration on Cuba (world); Watcher Guru on the Microsoft AI chief's prediction (ai; held off the front page by the one-account rule). 3 dropped at the 36 hour edge: FabrizioRomano, elonmusk Starship, NYCMayor).
+- Added: none. Updated: none.
+- Left out: AbdulElSayed (opinion); Reuters France/UK at UN (account holds a place); kameritom burning-figure clip (graphic, Portuguese); themagaking, mjfree, visegrad24 (private_individual); brhodes, AmericanEthical, Acyn (opinion or unchecked polling claim); BJolly10, EllieSelden Grok Bot posts (small, anecdotes).
+- Requests: none filed. Watch list adds two ids, drops three; plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: White House Shield of the Americas declaration on Cuba; Microsoft AI chief remark (origin not found).
