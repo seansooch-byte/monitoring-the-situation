@@ -1,13 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-29T23:15:00Z",
-  "capture": "2026-12-29T2301Z",
+  "updated_at": "2026-12-30T00:20:00Z",
+  "capture": "2026-12-30T0000Z",
   "items": [
-    {
-      "id": "2137513826819965213",
-      "desk": "world",
-      "line": "Emmanuel Macron, whose account X marks as a government account, says in French that the US military action against Cuba broke international law. He says France regrets it, asks the government in Havana to answer the Cuban people's wish for freedom, and wants the US to show restraint. Not checked here."
-    },
     {
       "id": "2137568952087728273",
       "desk": "world",
@@ -31,12 +26,6 @@
       "also": [
         "2137606710726459537"
       ]
-    },
-    {
-      "id": "2137524312768999829",
-      "desk": "disaster",
-      "line": "In Turkish, this account says a building being demolished under an urban renewal project in Esenyurt, Istanbul, collapsed toward the E-5 highway, and that the road was closed to traffic. The post carries a video. Not checked here.",
-      "also": []
     },
     {
       "id": "2137569173647892669",
@@ -197,12 +186,6 @@
       "also": []
     },
     {
-      "id": "2137519734132465738",
-      "desk": "music",
-      "line": "A Japanese-language post from a fan account, with a 2-minute video of the K-pop group ILLIT performing \"It's Me\". The poster says a member, Moka, is back and that they saw the five-member version live for the first time. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137950987377836255",
       "desk": "music",
       "line": "BTS's official account posts four photos from its Jakarta show on 29 December, part of the \"Arirang\" world tour. One shows a stadium crowd under a screen reading \"HAPPY BIRTHDAY\". The post is in Korean and hashtags.",
@@ -258,6 +241,30 @@
       "id": "2137957814572343507",
       "desk": "entertainment",
       "line": "Tom Cruise posts a 106-second video of himself seated in a dimly lit room, with the caption \"Digger. Everywhere.\" The post does not say what Digger is. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138031303832355108",
+      "desk": "world",
+      "line": "The market-news account unusual_whales says an Israeli security source claims, per Israel's Channel 14, that the US strike on Cuba aimed to stop an Iranian plot to assassinate President Trump at Mar-a-Lago. The post names no source that can be checked. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137963699952353735",
+      "desk": "world",
+      "line": "CBS News reports that Benjamin Netanyahu, whom it calls Israel's opposition leader, is refusing to leave the prime minister's residence in Jerusalem, citing security work on his private home. It says Prime Minister Gadi Eisenkot is staying in a hotel. The post cites his office and an unnamed person. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137929513023537259",
+      "desk": "world",
+      "line": "The account Gerashchenko_en quotes President Zelenskyy as saying that Putin will lose the war the moment Ukraine's sky is closed, because the ground fighting is almost frozen. The post does not say when or where he spoke. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137732045464084559",
+      "desk": "defense",
+      "line": "Acyn posts a clip of CNN's Kaitlan Collins saying two sources who described Cuba's drone program to CNN called the administration's claim that it threatened the US homeland \"bullshit\". The words are the sources' as Collins relays them, not checked here.",
       "also": []
     }
   ]

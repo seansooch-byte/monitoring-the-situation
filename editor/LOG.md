@@ -14029,3 +14029,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the three new ids; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-30T00:20Z
+- Captures read: 0000Z. Last read: 0000Z. Notes line for 0000Z read; no answers.
+- Not read: none.
+- X's check: 0000Z 67 confirmed, 0 missing, 0 mismatched, 0 withheld by X.
+- Pulse: 44 items (4 new: unusual_whales Cuba plot claim (world); CBS News Netanyahu residence (world); Gerashchenko_en Zelenskyy (world); Acyn Collins on Cuba drone sources (defense); 3 dropped at the 36 hour edge: EmmanuelMacron, bosunatiklama, sorehatigauy).
+- Added: none. Updated: none.
+- Left out: FabrizioRomano Santos goalkeeper post (private_individual flag); elonmusk Moon internet post (account already holds a place); asiafrmtheraq (point unclear); Variety Seth Rogen/Oates (sexual quote, minor news); RabbiJeffx fighter jets claim (unconfirmed, aggregator); unusual_whales second and third posts (account already holds a place).
+- Requests: none filed. Watch list adds the four new ids; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
