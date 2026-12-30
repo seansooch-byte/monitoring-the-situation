@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T08:25:00Z",
-  "capture": "2026-12-30T0805Z",
+  "updated_at": "2026-12-30T09:25:00Z",
+  "capture": "2026-12-30T0908Z",
   "items": [
-    {
-      "id": "2137648137355534842",
-      "desk": "politics",
-      "line": "Former Vice President Kamala Harris says she condemns what she calls reckless and illegal US military strikes in Havana, and says Democrats must work to prevent further escalation when the new Congress convenes in January. The post makes claims about the strikes and their motives that are her own.",
-      "also": []
-    },
-    {
-      "id": "2137656001654395317",
-      "desk": "science",
-      "line": "NASA says 40 percent of the world's nations have signed the Artemis Accords and that signatories are helping it build the \"NASAMoonBase\". The post carries a 129-second video. Not checked here.",
-      "also": []
-    },
     {
       "id": "2137675949671944312",
       "desk": "disaster",
@@ -243,6 +231,18 @@
       "id": "2138165689475354668",
       "desk": "disaster",
       "line": "Reuters says a US Air Force spokesperson reported that two F-16 fighter jets collided on the tarmac at Tucson International Airport and that both pilots escaped without apparent injuries. The post carries a 21-second video.",
+      "also": []
+    },
+    {
+      "id": "2138187332054597797",
+      "desk": "sports",
+      "line": "Football journalist Fabrizio Romano quotes Liverpool midfielder Alexis Mac Allister, who told DSports that a new contract at Liverpool would be lovely, and that if the club decides against it he will thank them and keep competing. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138191157406376366",
+      "desk": "music",
+      "line": "Billboard reports that Suki Ewers, a founding member of Mazzy Star, the band behind \"Fade Into You\", has died at 66. The post links to Billboard's obituary. Not checked here.",
       "also": []
     }
   ]

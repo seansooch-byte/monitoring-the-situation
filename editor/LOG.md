@@ -14128,3 +14128,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds three ids, drops two; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Tucson F-16 collision (KVOA and Air Force); Schumer placing Fetterman on Senate Foreign Relations.
+
+## 2026-12-30T09:30Z
+- Captures read: 0908Z. Last read: 0908Z. No answers in it.
+- Not read: none.
+- X's check: 0908Z 46 confirmed, 0 missing, 0 mismatched, 1 withheld by X.
+- Pulse: 42 items (2 new: Fabrizio Romano on Mac Allister and Liverpool (sports); Billboard on the death of Suki Ewers of Mazzy Star (music). 2 dropped at the 36 hour edge: Kamala Harris on the Cuba strikes; NASA Artemis Accords). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: LynneBP_294 steak video (old_content, point unclear); diretodomiolo, KeepArmsFree, MarioNawfal ice cream and parenting clips (private_individual); HormuzLetter on a USA Today Cuba report (second-hand summary); Reuters Venezuela oil fields post (world desk already full); fandom and meme posts (point unclear); BradyHeflin13 (minor).
+- Requests: none filed. Watch list adds two ids, drops two; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: USA Today report on the Cuba demands; Reuters on Venezuelan oil fields and Trump associates.
