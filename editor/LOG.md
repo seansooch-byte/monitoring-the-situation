@@ -14260,3 +14260,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the six posts cited by the new stories and the Reuters pulse post; plan rebuilt for 22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Diogenes (Santos) death; Lunarlink; Bessent on Phuket.
+
+## 2026-12-30T22:30Z
+- Captures read: 2208Z. Last read: 2208Z. No answers in it.
+- Not read: none.
+- X's check: 2208Z 152 confirmed, 0 missing, 1 mismatched, 0 withheld. The mismatch is the grabber's record (see the verified record for its id; marklhspace 2138054420730663399 and Complex 2138062863164198927 are mismatched there).
+- Pulse: 47 items (1 new: Fabrizio Romano on the death of Santos goalkeeper Diógenes (sports), replacing his smaller Mac Allister item; 1 dropped). All other items live and inside 36 hours. The build holds 5 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: theeSuperVegeta GTA 6 video (unavailable on X since 1903Z); ESPN Brasil on Diógenes (names the player's family, including a minor); Mustafa Suleyman (link-only); Elon posts (account already holds its place); LeBron clips (insults, unchecked); Tucker Carlson on Iran (unchecked); RealKirubi1 healing session, DailyLoud, Soulannpimpcess, goofyclipsonly, AFpost (private people or minors).
+- Requests: none filed. Watch list adds the Romano post and drops the Mac Allister one; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. One npm test run showed 1 failure that did not repeat on two reruns (316 pass). For the next story pass: confirm the Diógenes death outside X; Lunarlink; Bessent on Phuket.
