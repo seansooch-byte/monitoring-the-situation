@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-30-trump-putin-call-new-ukraine-talks-uae",
+  "title": "Trump and Putin speak by phone; new Ukraine talks planned in the UAE in January",
+  "dek": "The call is the latest in a series between the two presidents. Each side has described it in its own words, and Ukraine had not yet commented.",
+  "desks": ["world"],
+  "standing": "developing",
+  "started_at": "2026-12-30T15:23:21Z",
+  "updated_at": "2026-12-30T16:50:00Z",
+  "what": [
+    "On Wednesday 30 December, US President Donald Trump said he had just spoken to Russian President Vladimir Putin about the war between Russia and Ukraine. In the words carried by a post, Trump said he got \"a strong feeling Putin would like to end the war.\"",
+    "Meduza reports that the Kremlin said a new round of peace talks will be held in Abu Dhabi in January, with US representatives taking part, and that the two presidents agreed to it. Meduza reports that Putin's aide Yuri Ushakov said the Russian side had started the call, although Trump announced it first on social media. Meduza notes that Ukraine had not yet commented.",
+    "Meduza says an earlier round of talks was held in Abu Dhabi, that territorial questions were not settled there, and that it led to a prisoner exchange in December. Other outlets I found give different prisoner figures for this call, and I could not confirm them, so I give none. I did not open the Trump post or a Kremlin transcript. The wording of Trump's remark comes from a post that quotes him."
+  ],
+  "why": "A call between the two leaders is the main route by which news about the war's diplomacy arrives, and the dates of the talks matter to everyone watching it.",
+  "next": "Ukraine's response, and a date and delegations for the January talks.",
+  "posts": [
+    { "id": "2138294879050768478", "role": "origin" },
+    { "id": "2138295263190257992", "role": "voice" }
+  ],
+  "sources": [
+    { "label": "Meduza: Kremlin announces new round of Ukraine peace talks in January after Putin calls Trump", "url": "https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump" }
+  ]
+}
