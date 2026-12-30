@@ -14117,3 +14117,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the new pulse ids, drops five; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the NBC reporter exchange with Trump (date and outlet unconfirmed); Fetterman on Senate Foreign Relations.
+
+## 2026-12-30T08:25Z
+- Captures read: 0805Z. Last read: 0805Z. Notes line for 0805Z read; no answers.
+- Not read: none.
+- X's check: 0805Z 61 confirmed, 0 missing, 1 mismatched (id in the tool output, not on the pulse), 0 withheld by X.
+- Pulse: 42 items (3 new: Benioff unfollowing everyone but Musk (internet); PopBase on the Pope's puppy (offbeat); Reuters on the Tucson F-16 collision (disaster). 2 dropped at the 36 hour edge: PopBase and Variety Harry Potter premiere). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: Ryanhlx free-streaming post (pirate sites); ThisIsJay216 dog clip (slur); aznnorth and MarioNawfal Cuba attack videos (unverified, no source); mr_margin_ YoungBoy invoice (reads as fiction); Monica121a, magafan1776, SprinterReport, Crashman_X (unchecked or partisan claims); mustafasuleyman (link only, no text); elonmusk quote posts (quoted post not in capture); PapageorgioWV, Playback_HQ, KeenhearingYo, talk2anuradha (private_individual).
+- Requests: none filed. Watch list adds three ids, drops two; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Tucson F-16 collision (KVOA and Air Force); Schumer placing Fetterman on Senate Foreign Relations.

@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T07:45:00Z",
-  "capture": "2026-12-30T0700Z",
+  "updated_at": "2026-12-30T08:25:00Z",
+  "capture": "2026-12-30T0805Z",
   "items": [
-    {
-      "id": "2137644069073592505",
-      "desk": "entertainment",
-      "line": "PopBase says the Harry Potter series premiere drew 46.8 million crossplatform global viewers in its first three days, a record for HBO and HBO Max, and cites Variety for a surge in new subscribers. Not checked here.",
-      "also": []
-    },
     {
       "id": "2137648137355534842",
       "desk": "politics",
@@ -158,11 +152,6 @@
       ]
     },
     {
-      "id": "2137641360081760549",
-      "desk": "entertainment",
-      "line": "Variety reports that HBO's \"Harry Potter\" series debuted to a record 46.8M global viewers in its first three days, and quotes HBO chief Casey Bloys saying the response exceeded the network's highest expectations. Not checked here against HBO."
-    },
-    {
       "id": "2138080104404181370",
       "desk": "politics",
       "line": "Aaron Rupar, a political journalist, posts a clip in which President Trump says Panama bought the Panama Canal for $1 and made \"perhaps the greatest real estate deal in history.\" A Panamanian representative answers that this is not true and that the Canal is Panamanian. Not checked here."
@@ -236,6 +225,24 @@
       "id": "2137983804740673957",
       "desk": "politics",
       "line": "Mark Bland posts a 16-second clip of President Trump at a White House podium, captioned as a reporter calling him \"a very stupid president\". Other posts say the reporter is from NBC. The post gives no date for the clip. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2137733459829575789",
+      "desk": "internet",
+      "line": "Salesforce chief executive Marc Benioff says he programmed an agent to unfollow everyone on X except Elon Musk, after 17 years on the site, because he wants a simpler feed. The post is from 29 December.",
+      "also": []
+    },
+    {
+      "id": "2137872876879466842",
+      "desk": "offbeat",
+      "line": "PopBase says a six-month-old Chow Chow puppy named Max, anonymously gifted to Pope Leo XIV, has been welcomed into the Vatican. It quotes a Vatican press release saying members of the Pope's household may keep and raise the puppy. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138165689475354668",
+      "desk": "disaster",
+      "line": "Reuters says a US Air Force spokesperson reported that two F-16 fighter jets collided on the tarmac at Tucson International Airport and that both pilots escaped without apparent injuries. The post carries a 21-second video.",
       "also": []
     }
   ]
