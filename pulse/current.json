@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T02:30:00Z",
-  "capture": "2026-12-30T0204Z",
+  "updated_at": "2026-12-30T03:25:00Z",
+  "capture": "2026-12-30T0307Z",
   "items": [
     {
       "id": "2137568952087728273",
       "desk": "world",
       "line": "European Commission President Ursula von der Leyen says the EU is monitoring Cuba after the US strikes and calls for maximum restraint, de-escalation and respect for international law. She also notes the Cuban government's \"decades of repression\" and says the EU is in contact with European citizens in Cuba."
-    },
-    {
-      "id": "2137562894732505274",
-      "desk": "politics",
-      "line": "Journalist Aaron Rupar posts a video in which, he says, President Trump accuses Cuba of spending money in Minnesota to fund Black Lives Matter. Rupar adds his own scorn in the caption. The accusation is Trump's, as Rupar describes it, and is not checked here.",
-      "also": []
     },
     {
       "id": "2137606094352736436",
@@ -65,21 +59,9 @@
       "also": []
     },
     {
-      "id": "2137560320931471372",
-      "desk": "ai",
-      "line": "ScreenTime, a media account, says Sony Music Entertainment Japan has taken down a 103-minute AI-generated Demon Slayer fan film, and that fans were angry that it drew on real artists' work. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137648137355534842",
       "desk": "politics",
       "line": "Former Vice President Kamala Harris says she condemns what she calls reckless and illegal US military strikes in Havana, and says Democrats must work to prevent further escalation when the new Congress convenes in January. The post makes claims about the strikes and their motives that are her own.",
-      "also": []
-    },
-    {
-      "id": "2137621189774172481",
-      "desk": "offbeat",
-      "line": "WFLA, a Florida TV station, says hundreds of manatees gathered at Three Sisters Springs in Crystal River on Monday morning to seek refuge from the cold. The post carries a 31-second video.",
       "also": []
     },
     {
@@ -101,21 +83,9 @@
       "also": []
     },
     {
-      "id": "2137701380601053199",
-      "desk": "defense",
-      "line": "Kalshi, a prediction-market company, says NASA has said the US has observed \"unsettling things\" in space and that future Moon missions will need military protection. The post has no link or quote. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137675949671944312",
       "desk": "disaster",
       "line": "OSINTdefender, an account that tracks conflicts and incidents, says an FAA advisory shows a ground stop at Miami International Airport for a \"security incident\", with the loss of Runway 27. It says it is unclear what happened. The post is a screenshot of the advisory. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137564230530236793",
-      "desk": "internet",
-      "line": "A Portuguese-language post. The poster says whoever first thought of flashing high beams to warn of something dangerous ahead is a genius. The 35-second video shows a car's front camera view of a suburban road.",
       "also": []
     },
     {
@@ -141,11 +111,6 @@
       "desk": "entertainment",
       "line": "The bilibili account posts, in Chinese, a six-minute dance clip from the Dream of the Red Chamber that it says is from its 2023 New Year gala, and invites viewers to this year's gala on 31 December.",
       "also": []
-    },
-    {
-      "id": "2137567848427929712",
-      "desk": "politics",
-      "line": "NewsWire_US, a news aggregator, posts a video under the headline \"Trump accuses Cuba of funding Black Lives Matter in Minnesota\". The post does not say when or where Trump said it. Not checked here."
     },
     {
       "id": "2137626799509299331",
@@ -279,12 +244,32 @@
       "id": "2138068379009491227",
       "desk": "tech",
       "line": "Tech reviewer MKBHD posts a video, nearly eight minutes long, on what he calls the state of the third privately owned Cybercab. Elon Musk, whose company Tesla makes the Cybercab, had replied to MKBHD: \"Hope you're enjoying your new Cybercab.\" What the video shows is not described in the capture.",
-      "also": ["2137966594945094081"]
+      "also": [
+        "2137966594945094081"
+      ]
     },
     {
       "id": "2137895626788503748",
       "desk": "entertainment",
       "line": "A film account says a scene from the 2020 film Sputnik is smarter than viewers think. It says a psychiatrist calms a parasite creature by keeping her own heart rate flat. This is a reading of a film scene, not news."
+    },
+    {
+      "id": "2138077616456491023",
+      "desk": "music",
+      "line": "SM Entertainment, in Korean, says its contracts and 18 June 2023 agreement with Baekhyun, Chen and Xiumin end on 7 January 2027. It says that from 8 January 2027 the three are no longer EXO members and may not use the EXO name, logo or related content, and that it will keep supporting EXO."
+    },
+    {
+      "id": "2137685709834027024",
+      "desk": "politics",
+      "line": "Treasury Secretary Scott Bessent says Elon Musk and SpaceX pledged two SpaceX shares to every claimed Trump Account, that the first round went into over nine million accounts, and that two shares will go into four million newly claimed accounts on Wednesday 30 December. Not checked here.",
+      "also": [
+        "2137694661947044157"
+      ]
+    },
+    {
+      "id": "2137641360081760549",
+      "desk": "entertainment",
+      "line": "Variety reports that HBO's \"Harry Potter\" series debuted to a record 46.8M global viewers in its first three days, and quotes HBO chief Casey Bloys saying the response exceeded the network's highest expectations. Not checked here against HBO."
     }
   ]
 }

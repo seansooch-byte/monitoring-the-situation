@@ -14062,3 +14062,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds six ids; plan rebuilt for 03Z. 11 stale requests left for the planner.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Axios and Taipei Times returned 403, so Axios content is second-hand.
+
+## 2026-12-30T03:25Z
+- Captures read: 0307Z. Last read: 0307Z. Notes line for 0307Z read; no answers. (The grabber notes a partial run: X rejected one viral.global quote query.)
+- Not read: none.
+- X's check: 0307Z 124 confirmed, 0 missing, 0 mismatched, 0 withheld by X. The 0204Z mismatch (2138054420730663399) stands as logged.
+- Pulse: 45 items (3 new: SMTOWNGLOBAL EXO contract statement (music, origin of the story already live); SecScottBessent Trump Accounts with Musk's quote post in `also` (politics); Variety HBO Harry Potter premiere (entertainment); 6 dropped: atrupar, NewsWire_US, cronicaalvinegr, screentime (36 hour edge), Kalshi (unavailable at X), WFLA (cut to stay at 45)).
+- Added: none. Updated: none.
+- Left out: elonmusk "not parody" and Not_the_Bee lawsuit post (unconfirmed claim about an unnamed man); currentiyke film shooting clip (violent scene); PapageorgioWV, Playback_HQ, argenbino (private_individual); DevRitual and GeekBarLuvr2 gun clips (people shown, point unclear); AmiriKing influencer clip (no media description); MorseReport Public Law 87-733 post (claims Trump used it to bypass Congress; for the next story pass with the Cuba story); MarioNawfal Cuba flight claim (conflicts with the live story, aggregator); paulpierce34 (no context in the post); SceneinCinema, Ryanhlx, alithasimp, Netflix, MarvelStudios (little content or promotion).
+- Requests: none filed. Watch list adds four ids; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
