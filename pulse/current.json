@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T19:40:00Z",
-  "capture": "2026-12-30T1903Z",
+  "updated_at": "2026-12-30T20:30:00Z",
+  "capture": "2026-12-30T2005Z",
   "items": [
     {
       "id": "2137947910205829129",
@@ -267,6 +267,12 @@
       "id": "2138091547283636570",
       "desk": "world",
       "line": "Julio Rosas posts a 25-second video of President Trump seated at a long dinner table. He says Trump and administration officials are having dinner with Latin American leaders at the \"Shield of the Americas\" meeting at Mar-a-Lago on the evening of 29 December. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138350574596759632",
+      "desk": "markets",
+      "line": "ZeroHedge posts lines it attributes to the Federal Reserve: most officials said progress on lowering inflation had stalled, several said price pressures had become more widespread, and a number said cyber incidents could worsen the downside risk. The post does not name the document. Not checked here.",
       "also": []
     }
   ]

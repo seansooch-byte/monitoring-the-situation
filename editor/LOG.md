@@ -14238,3 +14238,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the Rosas post, drops the unavailable one; plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: SpaceX Lunarlink FCC filing; the Shield of the Americas meeting.
+
+## 2026-12-30T20:30Z
+- Captures read: 2005Z. Last read: 2005Z. No answers in it.
+- Not read: none.
+- X's check: 2005Z 61 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs this day: mismatches in 0805Z (1), 1008Z (1), 1102Z (1), 1359Z (2) and 1903Z (1), the grabber's record.
+- Pulse: 46 items (1 new: ZeroHedge on the Fed minutes lines (markets). 0 dropped; all earlier items still inside 36 hours and live). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: PopBase on Heeseung leaving ENHYPEN (written in March, older than 36 hours); Elon posts on Dan O'Dowd and Tesla (account already holds its place); WatcherGuru Fed posts (account already on the markets desk); AbdulElSayed on a named detained man (claim about a person, unchecked); Mustafa Suleyman (link-only); Diogenes posts, DailyLoud, Soulannpimpcess, goofyclipsonly, AFpost (private_individual or minor).
+- Requests: none filed. Watch list adds the ZeroHedge post; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the Fed December minutes (primary document unread this pass); Shield of the Americas meeting.
