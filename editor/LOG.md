@@ -14073,3 +14073,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds four ids; plan rebuilt for 04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-30T04:15Z
+- Captures read: 0400Z. Last read: 0400Z. Notes line for 0400Z read; no answers.
+- Not read: none.
+- X's check: 0400Z 42 confirmed, 0 missing, 0 mismatched, 0 withheld by X.
+- Pulse: 45 items (9 new: Rupar Trump on the Panama Canal (politics); Watcher Guru judge blocks Coinbase and Kalshi stock perps (markets); Daugherty Trinidad PM on Cuba (world); Osint613 Trump on Iran and Cuba weapons (world); Cointelegraph Fireblocks CEO on Anthropic's disclosure (ai); Curran Sanders letter to AI CEOs (ai); Reuters CDC measles death (medicine; held off the front page by the one-account rule); Jukan Oracle/Broadcom financing (business); ANI Pinaka test (defense). 9 dropped: von der Leyen, Collins, GTA 6 Updates, Polymarket (36 hour edge); Neuralink, Gerashchenko, Wall St Engine, Kobeissi, MySportsUpdate (cut to stay at 45)).
+- Added: none. Updated: none.
+- Left out: bennyjohnson Cuban woman clip and GuntherEagleman Dallas officer post (private individuals); EricLDaugh daycare clip (private_individual flag); WarClandestine Cuba drone plot claim and BullTheory Huang affair claim (unconfirmed claims about named people); MarioNawfal tornado clip (family shown) and Bukele posts (aggregator); Reuters Kim on Cuba (account holds a place); SportsCenter Oubre clip (sports already full); KariLake, MeidasTouch, mehdirhasan (opinion, politics full); 21Shares, Naver/Dunamu, Herzog, tanker near Jizan (small or account already placed).
+- Requests: none filed. Watch list adds nine ids; plan rebuilt for 05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the Cuba/Iran drone story (Banco scoop, Trump's Iran remark, Kim and Mokhber posts); Sanders letter; Fireblocks on Anthropic's disclosure.

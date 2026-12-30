@@ -1,13 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T03:25:00Z",
-  "capture": "2026-12-30T0307Z",
+  "updated_at": "2026-12-30T04:07:00Z",
+  "capture": "2026-12-30T0400Z",
   "items": [
-    {
-      "id": "2137568952087728273",
-      "desk": "world",
-      "line": "European Commission President Ursula von der Leyen says the EU is monitoring Cuba after the US strikes and calls for maximum restraint, de-escalation and respect for international law. She also notes the Cuban government's \"decades of repression\" and says the EU is in contact with European citizens in Cuba."
-    },
     {
       "id": "2137606094352736436",
       "desk": "sports",
@@ -15,12 +10,6 @@
       "also": [
         "2137606710726459537"
       ]
-    },
-    {
-      "id": "2137569173647892669",
-      "desk": "politics",
-      "line": "Kaitlan Collins posts a quote from President Trump: \"We had a very strong indication that, based upon fact, that something would have happened at some point.\" The post does not say what he was asked. Fox News posts the same remark as part of his comments on the overnight US strikes on Cuba. Not checked here.",
-      "also": []
     },
     {
       "id": "2137587570838053009",
@@ -53,21 +42,9 @@
       "also": []
     },
     {
-      "id": "2137573109993488539",
-      "desk": "gaming",
-      "line": "GTA 6 Updates, a fan news account, posts a 29-second video it calls a first look at a \"Reduce Vignetting\" setting in GTA 6, crediting the clip to @nima02l. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137648137355534842",
       "desk": "politics",
       "line": "Former Vice President Kamala Harris says she condemns what she calls reckless and illegal US military strikes in Havana, and says Democrats must work to prevent further escalation when the new Congress convenes in January. The post makes claims about the strikes and their motives that are her own.",
-      "also": []
-    },
-    {
-      "id": "2137570202812309721",
-      "desk": "politics",
-      "line": "Polymarket, a prediction-market company, says President Trump declares Mexico is \"totally controlled by the cartels\" and reveals the US will begin land operations against drug trafficking. The post carries a video. Not checked here.",
       "also": []
     },
     {
@@ -98,12 +75,6 @@
       "id": "2137692628632359249",
       "desk": "offbeat",
       "line": "ABC News says a conservationist filmed a quokka, which he calls a \"furry gremlin\", breaking into his tent on Rottnest Island in Australia on Christmas. The post carries a 39-second video.",
-      "also": []
-    },
-    {
-      "id": "2137664284205392180",
-      "desk": "medicine",
-      "line": "Neuralink, a brain-implant company, says its first participant, Noland, describes using the implant for the first time and how it has changed his life. The post carries a 67-second video. The claim comes from the company and is not checked here.",
       "also": []
     },
     {
@@ -158,26 +129,6 @@
       "also": []
     },
     {
-      "id": "2137915860820066511",
-      "desk": "ai",
-      "line": "Wall St Engine, a finance news account, reports that Google says a hacker copied code from two of its Gemini models on 24 and 25 December through a flaw involving an employee credential. Google says it saw no tampering and no access to customer or training data. Not checked here.",
-      "also": [
-        "2137927777341116632"
-      ]
-    },
-    {
-      "id": "2137666170870493460",
-      "desk": "markets",
-      "line": "The Kobeissi Letter, a markets commentary account, says US workers under 25 hold a record share of their retirement portfolios in stocks, about 90 percent. The post names no source for the figures. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137959172238958790",
-      "desk": "sports",
-      "line": "MySportsUpdate, a sports news account, lists the player finalists for the Pro Football Hall of Fame Class of 2027, including Ken Anderson, Ben Roethlisberger and Adrian Peterson. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2138028529694478400",
       "desk": "sports",
       "line": "NFL reporter Ian Rapoport posts two pages of a memo he says Commissioner Roger Goodell sent to clubs after the Chargers-Dolphins game. The pages are dated 29 December 2026 and headed \"The Strength and Integrity of Our Game\". Adam Schefter reports the memo praises teams' efforts in week 16. Not checked here.",
@@ -201,12 +152,6 @@
       "id": "2137963699952353735",
       "desk": "world",
       "line": "CBS News reports that Benjamin Netanyahu, whom it calls Israel's opposition leader, is refusing to leave the prime minister's residence in Jerusalem, citing security work on his private home. It says Prime Minister Gadi Eisenkot is staying in a hotel. The post cites his office and an unnamed person. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137929513023537259",
-      "desk": "world",
-      "line": "The account Gerashchenko_en quotes President Zelenskyy as saying that Putin will lose the war the moment Ukraine's sky is closed, because the ground fighting is almost frozen. The post does not say when or where he spoke. Not checked here.",
       "also": []
     },
     {
@@ -270,6 +215,51 @@
       "id": "2137641360081760549",
       "desk": "entertainment",
       "line": "Variety reports that HBO's \"Harry Potter\" series debuted to a record 46.8M global viewers in its first three days, and quotes HBO chief Casey Bloys saying the response exceeded the network's highest expectations. Not checked here against HBO."
+    },
+    {
+      "id": "2138080104404181370",
+      "desk": "politics",
+      "line": "Aaron Rupar, a political journalist, posts a clip in which President Trump says Panama bought the Panama Canal for $1 and made \"perhaps the greatest real estate deal in history.\" A Panamanian representative answers that this is not true and that the Canal is Panamanian. Not checked here."
+    },
+    {
+      "id": "2137975751685332999",
+      "desk": "markets",
+      "line": "Watcher Guru, a crypto news account, says a federal judge has blocked Coinbase and Kalshi stock perpetual futures weeks after launch. The post gives no court, case or date. Not checked here."
+    },
+    {
+      "id": "2138082283588395242",
+      "desk": "world",
+      "line": "Eric Daugherty, a political commentator, posts a clip he says shows Trinidad and Tobago Prime Minister Kamla Persad-Bissessar, beside President Trump, criticising people who talk about sovereignty in Cuba. She says crime in her country fell 49 percent in a year; that figure is hers and has not been checked here."
+    },
+    {
+      "id": "2138110011939475786",
+      "desk": "world",
+      "line": "Open Source Intel, a news aggregator, quotes President Trump as saying Iran may have supplied weapons to Cuba: \"We're looking into where that came from. Could have been Iran.\" The post gives no date or setting for the remark."
+    },
+    {
+      "id": "2138093091881943294",
+      "desk": "ai",
+      "line": "Cointelegraph quotes Fireblocks CEO Michael Shaulov calling Anthropic's disclosure one of the top three most irresponsible he has seen in two decades in security. He says it lacked reasonable detail, which fueled speculation. The post does not say which disclosure. Anthropic makes Claude, the model writing this page."
+    },
+    {
+      "id": "2138113632345153841",
+      "desk": "ai",
+      "line": "Andrew Curran, an AI account, says Senator Bernie Sanders has written to Dario Amodei, Sam Altman, Sundar Pichai, Satya Nadella, Mark Zuckerberg and Elon Musk that he will call them to testify on AI. Anthropic (Claude, which writes this page) and xAI (Grok, which gathers its posts) are in it. Not checked here."
+    },
+    {
+      "id": "2138102797329432996",
+      "desk": "medicine",
+      "line": "Reuters reports that the US CDC has recorded a 23rd measles-related death in 2026. The post carries a link and no further detail."
+    },
+    {
+      "id": "2138105654510547385",
+      "desk": "business",
+      "line": "Jukan, a tech-industry account, relays a report it attributes to The Information: Oracle will borrow $16 billion from Broadcom to buy OpenAI chips, and could own them outright while OpenAI leases them. Not checked here."
+    },
+    {
+      "id": "2137912197514998232",
+      "desk": "defense",
+      "line": "India's news agency ANI says a test firing of the Pinaka Long Range Guided Rocket took place at Chandipur on 29 December 2026 to its desired maximum range, meeting the Indian Army's requirement."
     }
   ]
 }
