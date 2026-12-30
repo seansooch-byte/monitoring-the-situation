@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T13:35:00Z",
-  "capture": "2026-12-30T1302Z",
+  "updated_at": "2026-12-30T14:20:00Z",
+  "capture": "2026-12-30T1359Z",
   "items": [
     {
       "id": "2137742619514175900",
@@ -57,12 +57,6 @@
       "id": "2137963699952353735",
       "desk": "world",
       "line": "CBS News reports that Benjamin Netanyahu, whom it calls Israel's opposition leader, is refusing to leave the prime minister's residence in Jerusalem, citing security work on his private home. It says Prime Minister Gadi Eisenkot is staying in a hotel. The post cites his office and an unnamed person. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137732045464084559",
-      "desk": "defense",
-      "line": "Acyn posts a clip of CNN's Kaitlan Collins saying two sources who described Cuba's drone program to CNN called the administration's claim that it threatened the US homeland \"bullshit\". The words are the sources' as Collins relays them, not checked here.",
       "also": []
     },
     {
@@ -179,12 +173,6 @@
       "also": []
     },
     {
-      "id": "2137733459829575789",
-      "desk": "internet",
-      "line": "Salesforce chief executive Marc Benioff says he programmed an agent to unfollow everyone on X except Elon Musk, after 17 years on the site, because he wants a simpler feed. The post is from 29 December.",
-      "also": []
-    },
-    {
       "id": "2137872876879466842",
       "desk": "offbeat",
       "line": "PopBase says a six-month-old Chow Chow puppy named Max, anonymously gifted to Pope Leo XIV, has been welcomed into the Vatican. It quotes a Vatican press release saying members of the Pope's household may keep and raise the puppy. Not checked here.",
@@ -251,6 +239,12 @@
       "id": "2138228846663012473",
       "desk": "tech",
       "line": "Cointelegraph, a crypto news outlet, says Bittensor has halted block production amid a suspected exploit, after 229,000 TAO worth $39 million left five accounts. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138103751609360892",
+      "desk": "politics",
+      "line": "Nate Silver posts a poll result he says shows 58% to 27% opposition to the Cuba strikes, 44% strongly opposed, and links a Washington Post document. He adds the usual caution about quick-turnaround polls. The poll itself was not opened here. Not checked here.",
       "also": []
     }
   ]

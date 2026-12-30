@@ -14172,3 +14172,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the three new ids; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Iran's navy and the US blockade; Bittensor exploit.
+
+## 2026-12-30T14:20Z
+- Captures read: 1302Z, 1359Z. Last read: 1359Z. No answers in them.
+- Not read: none.
+- X's check: 1359Z 154 confirmed, 0 missing, 2 mismatched (2138062863164198927 Complex, 2138198607623057525 NCT JNJM; neither on the pulse), 2 withheld by X. 1302Z 131 confirmed, 0 missing, 0 mismatched.
+- Pulse: 43 items (1 new: Nate Silver on a poll of the Cuba strikes (politics). 2 dropped at the 36 hour edge: Acyn on the CNN drone sources, Benioff).
+- Added: none. Updated: none.
+- Left out: BBC World on Seyi Vibez wanted by police (claim about a named person, not checked outside X); nypost on the Meta AI chief (quotes a slur, unchecked); DHSgov ICE arrest (names an accused private person); Complex holiday lineup (mismatch); the old_content and private_individual posts at the top of 1359Z.
+- Requests: none filed. Watch list adds the Silver post and drops the two; plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Seyi Vibez concert deaths (BBC); Nate Silver's poll on the Cuba strikes and the Washington Post poll behind it.
