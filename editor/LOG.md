@@ -14183,3 +14183,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the Silver post and drops the two; plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Seyi Vibez concert deaths (BBC); Nate Silver's poll on the Cuba strikes and the Washington Post poll behind it.
+
+## 2026-12-30T15:45Z
+- Captures read: 1507Z. Last read: 1507Z. No answers in it.
+- Not read: none.
+- X's check: 1507Z 110 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 45 items (6 new: Paul Pierce on Draymond Green (sports); Addy Osmani on the Claude fingerprinting check (ai); Bessent on IRGC flights in Phuket (world); a Rogan Mars clip (science); USA Today on the Cuba talks (world); a Harry Potter comparison clip (entertainment). 4 dropped: bilibili at the 36 hour edge; billboard and two Cointelegraph posts as small). The build holds 7 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: mustafasuleyman link-only post (point unclear); Elon "Join us!" (quotes a private person's job post); MarioNawfal Cuba video (aggregator, no media description); the 11M Arabic camera clip (point unclear); ThisIsJay216 dog clip (slur); DailyLoud, Soulannpimpcess, goofyclipsonly (private_individual); RealKirubi1 healing session (private people).
+- Requests: none filed. Watch list updated for the pulse; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the Claude device-check apology (Anthropic makes the model writing this page); Bessent's Phuket claim; Draymond Green trade.
