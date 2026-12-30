@@ -14051,3 +14051,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the four new ids; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-30T02:30Z
+- Captures read: 0204Z. Last read: 0204Z. Notes line for 0204Z read; no answers.
+- Not read: none.
+- X's check: 0204Z 178 confirmed, 0 missing, 1 mismatched (2138054420730663399, marklhspace: X says "@spacexsi", the record says "@spacexai"), 0 withheld by X.
+- Pulse: 47 items (3 new: Reuters on Lai's "Taiwan is Taiwan" (world); PopBase EXO departures (music; held off the front page by the one-account rule, shows on its desk); MKBHD Cybercab video with Musk's reply in `also` (tech); 1 dropped at the 36 hour edge: DiscussingFilm Windows XP wallpaper).
+- Added: 2026-12-29-exo-baekhyun-chen-xiumin-leave-group (music). Updated: 2026-12-27-chip-export-bill-veto-decision-taiwan-warning (Axios report on the White House text now found through a summary, plus Trump's and Lai's statements; correction added; world desk added).
+- Left out: NewsWire Schumer/Fetterman Foreign Relations post (no confirming source found); Erin Banco's Cuba drones scoop is on the pulse but not corroborated, for the next pass with the Cuba story; Mustafa Suleyman post (link only, no text); Cowboy Bebop re-release and WhiteHouse quote (minor); Elon Musk "Join us!" (account holds a place).
+- Requests: none filed. Watch list adds six ids; plan rebuilt for 03Z. 11 stale requests left for the planner.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Axios and Taipei Times returned 403, so Axios content is second-hand.

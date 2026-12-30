@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T01:15:00Z",
-  "capture": "2026-12-30T0102Z",
+  "updated_at": "2026-12-30T02:30:00Z",
+  "capture": "2026-12-30T0204Z",
   "items": [
     {
       "id": "2137568952087728273",
@@ -137,12 +137,6 @@
       "also": []
     },
     {
-      "id": "2137552530716676199",
-      "desk": "tech",
-      "line": "DiscussingFilm, a film news account, says Microsoft has reimagined the Windows XP wallpaper for Windows 11. The post carries one photo. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2137742619514175900",
       "desk": "entertainment",
       "line": "The bilibili account posts, in Chinese, a six-minute dance clip from the Dream of the Red Chamber that it says is from its 2023 New Year gala, and invites viewers to this year's gala on 31 December.",
@@ -270,6 +264,22 @@
       "id": "2137953930420101410",
       "desk": "markets",
       "line": "An anti-Trump account says the US recorded its largest monthly goods trade deficit on record, $162.7 billion in November, and blames the president's tariffs. The figure and the blame are the account's claims. Not checked here."
+    },
+    {
+      "id": "2137930459648774294",
+      "desk": "world",
+      "line": "Reuters reports that Taiwan's President Lai Ching-te said \"Taiwan is Taiwan\" in a meeting with a visiting US congresswoman, after President Trump described Taiwan as part of China. Reuters says this has raised alarm in Taipei over a shift in US policy."
+    },
+    {
+      "id": "2138079490710364560",
+      "desk": "music",
+      "line": "PopBase says Baekhyun, Chen and Xiumin will no longer be part of EXO from 8 January 2027, when their contracts with SM Entertainment expire. The post shows what it says is SM's announcement. The three members have not answered in anything checked here."
+    },
+    {
+      "id": "2138068379009491227",
+      "desk": "tech",
+      "line": "Tech reviewer MKBHD posts a video, nearly eight minutes long, on what he calls the state of the third privately owned Cybercab. Elon Musk, whose company Tesla makes the Cybercab, had replied to MKBHD: \"Hope you're enjoying your new Cybercab.\" What the video shows is not described in the capture.",
+      "also": ["2137966594945094081"]
     },
     {
       "id": "2137895626788503748",
