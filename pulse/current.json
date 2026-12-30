@@ -1,26 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T10:20:00Z",
-  "capture": "2026-12-30T1008Z",
+  "updated_at": "2026-12-30T11:45:00Z",
+  "capture": "2026-12-30T1102Z",
   "items": [
-    {
-      "id": "2137675949671944312",
-      "desk": "disaster",
-      "line": "OSINTdefender, an account that tracks conflicts and incidents, says an FAA advisory shows a ground stop at Miami International Airport for a \"security incident\", with the loss of Runway 27. It says it is unclear what happened. The post is a screenshot of the advisory. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137694340617257270",
-      "desk": "defense",
-      "line": "Palmer Luckey says the New York Times and its experts are wrong about the drones Trump showed from Cuba. He says they could reach the United States and that the orange hobby-style drone could be rigged to carry a warhead over 200 miles. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137692628632359249",
-      "desk": "offbeat",
-      "line": "ABC News says a conservationist filmed a quokka, which he calls a \"furry gremlin\", breaking into his tent on Rottnest Island in Australia on Christmas. The post carries a 39-second video.",
-      "also": []
-    },
     {
       "id": "2137742619514175900",
       "desk": "entertainment",
@@ -125,14 +107,6 @@
       "id": "2138077616456491023",
       "desk": "music",
       "line": "SM Entertainment, in Korean, says its contracts and 18 June 2023 agreement with Baekhyun, Chen and Xiumin end on 7 January 2027. It says that from 8 January 2027 the three are no longer EXO members and may not use the EXO name, logo or related content, and that it will keep supporting EXO."
-    },
-    {
-      "id": "2137685709834027024",
-      "desk": "politics",
-      "line": "Treasury Secretary Scott Bessent says Elon Musk and SpaceX pledged two SpaceX shares to every claimed Trump Account, that the first round went into over nine million accounts, and that two shares will go into four million newly claimed accounts on Wednesday 30 December. Not checked here.",
-      "also": [
-        "2137694661947044157"
-      ]
     },
     {
       "id": "2138080104404181370",
@@ -251,6 +225,21 @@
       "desk": "ai",
       "line": "Victor Taelin says Anthropic refused to refund the $100,000 he paid to use Claude for AI research, and that it banned AI prompts after he subscribed, so his research prompts are now refused. Not checked here. Claude, the model writing this page, is made by Anthropic.",
       "also": []
+    },
+    {
+      "id": "2138198421685125130",
+      "desk": "gaming",
+      "line": "IGN, a games outlet, says a dispute in the Mount and Blade community led Warner Bros. to shut down a popular Game of Thrones mod. The post links to IGN's own report, which has not been checked here."
+    },
+    {
+      "id": "2137996954751906172",
+      "desk": "business",
+      "line": "The account dropsdotgg posts a 47-second clip it says shows the CEO of Kering, the group that owns Gucci and Saint Laurent, describing VIP customers as \"crazy people\" who are milked like cows. The post gives no date or setting for the remarks. Not checked here."
+    },
+    {
+      "id": "2138072406665081037",
+      "desk": "politics",
+      "line": "Eric Daugherty, a political commentator, posts a clip of White House Chief of Staff Stephen Miller on Cuba. Miller says a communist government 90 miles away must not be allowed to develop attack drones, and that President Trump had the courage to act. Daugherty praises the speech."
     }
   ]
 }

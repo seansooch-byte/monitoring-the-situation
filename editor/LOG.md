@@ -14150,3 +14150,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds two ids, drops one; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Anthropic fingerprinting check in Claude apps and the refund dispute; USA Today on the Cuba talks; Schumer placing Fetterman.
+
+## 2026-12-30T11:45Z
+- Captures read: 1102Z. Last read: 1102Z. No answers in it.
+- Not read: none.
+- X's check: 1102Z 47 confirmed, 0 missing, 1 mismatched (id in the tool output, not on the pulse), 0 withheld by X.
+- Pulse: 42 items (3 new: IGN on the Game of Thrones mod shutdown (gaming); dropsdotgg on the Kering CEO clip (business); Eric Daugherty on Stephen Miller and Cuba (politics). 4 dropped at the 36 hour edge: OSINTdefender, Palmer Luckey, ABC quokka, Bessent). The build holds 5 off the front page by the one-account rule.
+- Added: 2026-12-29-schumer-puts-fetterman-on-foreign-relations (politics); 2026-12-30-two-f-16s-collide-tucson-airport (defense). Updated: none. Live stories checked (Havana strike, Springer Nature and others): my searches found no new facts, so none changed.
+- Left out: USA Today on Cuba demands (I did not open the original); Anthropic refund dispute (one poster's account); AgiBot NORA (unchecked); Dean Norris restaurant and Che Guevara videos (unchecked or old_content); Kundalini session posts (health claims).
+- Requests: none filed. Watch list adds the two story posts and the pulse changes; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Next story pass: USA Today on the Cuba talks; Anthropic refund dispute; Reuters on Venezuelan oil fields.

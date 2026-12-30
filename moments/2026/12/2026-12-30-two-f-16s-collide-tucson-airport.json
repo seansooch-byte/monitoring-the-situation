@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-30-two-f-16s-collide-tucson-airport",
+  "title": "Two F-16 jets collide while taxiing at Tucson airport; both pilots escape",
+  "dek": "The jets belong to an Arizona Air National Guard unit that trains pilots. The FAA says a controller's stop order preceded the crash and it will investigate.",
+  "desks": ["defense", "disaster"],
+  "standing": "developing",
+  "started_at": "2026-12-30T06:50:00Z",
+  "updated_at": "2026-12-30T11:45:00Z",
+  "what": [
+    "At about 1 p.m. local time on Tuesday 29 December, two F-16 fighter jets collided on the ground at Tucson International Airport in Arizona. Al Jazeera reports that fires broke out on both aircraft and that emergency crews put them out.",
+    "The Federal Aviation Administration said: \"An air traffic controller instructed the lead F-16 to stop for another aircraft and the trailing F-16 struck its tail.\" Al Jazeera reports that the FAA will investigate and may post a preliminary report as early as Wednesday 30 December.",
+    "Reuters, citing a US Air Force spokesperson, reports that both pilots escaped without apparent injuries. Air & Space Forces Magazine reports that Arizona National Guard and 162nd Wing spokespeople said the pilots were being medically evaluated. Both jets were assigned to the 162nd Wing of the Arizona Air National Guard, a pilot training unit based at Morris Air National Guard Base, beside the airport.",
+    "I found no official statement on the damage or on whether the airport has fully reopened. Al Jazeera reports that Southwest Airlines warned of possible delays or cancellations at Tucson."
+  ],
+  "why": "Fighter jets collided on the taxiway of a civilian airport, and Reuters posted a 21-second video. Cause and blame are the open question.",
+  "next": "The FAA's preliminary report and any Air Force or Air National Guard statement on the damage.",
+  "posts": [
+    { "id": "2138165689475354668", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Al Jazeera: Two F-16 fighter jets collide on tarmac at US airport in Arizona", "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona" },
+    { "label": "Air & Space Forces Magazine: Two F-16s Collide on Ground at Arizona Training Base", "url": "https://www.airandspaceforces.com/two-f-16-involved-in-fiery-ground-collision-arizona-training-base/" }
+  ]
+}

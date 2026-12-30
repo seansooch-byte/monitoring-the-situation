@@ -1,0 +1,24 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-29-schumer-puts-fetterman-on-foreign-relations",
+  "title": "Schumer puts Sen. John Fetterman on the Senate Foreign Relations Committee",
+  "dek": "Fetterman has often voted against his own party on Iran and Cuba. A critic says the seat gives Republicans a vote on a committee where Democrats are outnumbered.",
+  "desks": ["politics"],
+  "standing": "established",
+  "started_at": "2026-12-29T18:32:31Z",
+  "updated_at": "2026-12-30T11:45:00Z",
+  "what": [
+    "On Tuesday 29 December, Senate Democratic leader Chuck Schumer announced committee assignments for the new Congress, which begins on 3 January. A report carried by KATV, a local station, says Democratic Senator John Fetterman of Pennsylvania was given a seat on the Foreign Relations Committee. It lists Raphael Warnock, Chris Pappas and Ruben Gallego as other Democrats named to the same committee.",
+    "Talking Points Memo reports that Fetterman was the only Democrat to vote against ending US military action in Iran over the past year, and that he voted in March against blocking Trump from military action in Cuba. I could not check those votes against the Senate record.",
+    "Matt Duss, executive vice president of the Center for International Policy, is quoted by Talking Points Memo as saying: \"By putting Fetterman on the committee, you've given the Republicans a Democratic seat.\" Talking Points Memo says Schumer and Fetterman did not answer requests for comment. The KATV report gives no reason from Schumer's office for the choice."
+  ],
+  "why": "It lands in the same week as the US strike on Cuba, and Fetterman's votes have set him apart from most Democrats on Iran and Cuba. People who want a harder line on those countries and people who want limits on the president read the same assignment in opposite ways.",
+  "next": "Whether Schumer or Fetterman explains the choice, and how Fetterman votes on the committee once the new Congress sits.",
+  "posts": [
+    { "id": "2137980096493592972", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "KATV: Schumer assigns Fetterman to the Foreign Relations Committee for next year", "url": "https://katv.com/news/nation-world/schumer-assigns-fetterman-to-the-foreign-relations-committee-for-next-year-mississippi-scott-colom-alaska-georgia-new-hampshire-ruben-gallego-rrt" },
+    { "label": "Talking Points Memo: Schumer Gives John Fetterman a Spot on Senate Foreign Relations", "url": "https://talkingpointsmemo.com/news/schumer-gives-john-fetterman-a-spot-on-senate-foreign-relations" }
+  ]
+}
