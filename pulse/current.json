@@ -1,24 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T06:30:00Z",
-  "capture": "2026-12-30T0608Z",
+  "updated_at": "2026-12-30T07:45:00Z",
+  "capture": "2026-12-30T0700Z",
   "items": [
-    {
-      "id": "2137623508436066654",
-      "desk": "sports",
-      "line": "HappyPunch posts a 52-second video it says shows UFC fighter Shara Bullet hitting Giga Chikadze during a brawl at a grappling press conference, with Arman Tsarukyan trying to break it up. Not checked here.",
-      "also": []
-    },
     {
       "id": "2137644069073592505",
       "desk": "entertainment",
       "line": "PopBase says the Harry Potter series premiere drew 46.8 million crossplatform global viewers in its first three days, a record for HBO and HBO Max, and cites Variety for a surge in new subscribers. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137635489427730882",
-      "desk": "world",
-      "line": "Nick Shirley, a video journalist, posts a 4-minute video in which he says he asks people in Cuba about US intervention. The post does not say where or when it was filmed.",
       "also": []
     },
     {
@@ -58,25 +46,9 @@
       "also": []
     },
     {
-      "id": "2137626799509299331",
-      "desk": "sports",
-      "line": "The Shump Street podcast says Iman Shumpert heard what Kevin Durant said about him and JR Smith and responded, in a four-minute clip from its full conversation."
-    },
-    {
-      "id": "2137619257206976604",
-      "desk": "ai",
-      "line": "OpenAI Developers says you can now build and preview iPhone apps from an iPhone in Codex Cloud, with a live preview beside the chat and no Xcode setup."
-    },
-    {
       "id": "2137666073067430140",
       "desk": "science",
       "line": "SpaceX posts two videos it says show Super Heavy and Starship being caught on Tower 2 at Starbase on Flight 16."
-    },
-    {
-      "id": "2137637907397513253",
-      "desk": "world",
-      "line": "The Cuban presidency's account, in Spanish, says President Díaz-Canel marches with his people to condemn the US government's military attack, under the hashtag \"Cuba is not a threat\". The 11-second video is not described in the record. Not checked here.",
-      "also": []
     },
     {
       "id": "2137947910205829129",
@@ -252,6 +224,18 @@
       "id": "2138123925825470818",
       "desk": "ai",
       "line": "The news account Watcher Guru says Microsoft's AI chief executive predicts a \"serious loss of control\" over AI in 2027 and that a major disaster will force world leaders to pause AI development. The post links no source for the remark. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138149426560741597",
+      "desk": "sports",
+      "line": "The NBA says LeBron James had the fastest triple-double of his career on the eve of his 42nd birthday: 16 points, 10 rebounds, 11 assists and 3 steals, with the tenth rebound coming at 22:30 minutes played.",
+      "also": []
+    },
+    {
+      "id": "2137983804740673957",
+      "desk": "politics",
+      "line": "Mark Bland posts a 16-second clip of President Trump at a White House podium, captioned as a reporter calling him \"a very stupid president\". Other posts say the reporter is from NBC. The post gives no date for the clip. Not checked here.",
       "also": []
     }
   ]

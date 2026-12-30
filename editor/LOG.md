@@ -14106,3 +14106,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds two ids, drops three; plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: White House Shield of the Americas declaration on Cuba; Microsoft AI chief remark (origin not found).
+
+## 2026-12-30T07:45Z
+- Captures read: 0700Z. Last read: 0700Z. Notes line for 0700Z read; no answers.
+- Not read: none.
+- X's check: 0700Z 65 confirmed, 0 missing, 0 mismatched, 0 withheld by X.
+- Pulse: 41 items (2 new: NBA on LeBron James's triple-double (sports); Mark Bland's Trump press clip (politics). 5 dropped at the 36 hour edge: HappyPunch, Shump Street, OpenAIDevs, Nick Shirley, PresidenciaCuba). The build holds 3 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: paulpierce34 on Money23Green (point unclear without context); PapageorgioWV boat video and Playback_HQ fire (private_individual); auhgt1 stream clip (Arabic, point unclear); Ryanhlx free-streaming post (steers readers to pirate sites); LauraLoomer dog post (trivial).
+- Requests: none filed. Watch list adds the new pulse ids, drops five; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the NBC reporter exchange with Trump (date and outlet unconfirmed); Fetterman on Senate Foreign Relations.
