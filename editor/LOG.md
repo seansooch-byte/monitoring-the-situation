@@ -14139,3 +14139,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds two ids, drops two; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: USA Today report on the Cuba demands; Reuters on Venezuelan oil fields and Trump associates.
+
+## 2026-12-30T10:20Z
+- Captures read: 1008Z. Last read: 1008Z. No answers in it.
+- Not read: none.
+- X's check: 1008Z 51 confirmed, 0 missing, 1 mismatched (id in the tool output, not on the pulse), 0 withheld by X.
+- Pulse: 43 items (2 new: NewsWire_US on Fetterman and Senate Foreign Relations (politics); Victor Taelin on the Anthropic refund dispute (ai). 1 dropped at the 36 hour edge: SpaceX). The build holds 4 off the front page by the one-account rule. Quiet: science, ideas.
+- Added: none. Updated: none.
+- Left out: Ryanhlx (pirate streaming); ThisIsJay216 (slur); PapageorgioWV, diretodomiolo, KeepArmsFree, TheDunkCentral Terance Mann post, winternet, JoonesNorma (private_individual); Loneriw on Olamide (death claim, nothing confirms it); singularity_bly maths claim and Holden_Culotta Mars photos (unchecked claims); addyosmani apology (does not say which company "we" is); elonmusk posts (quoted post or point unclear); mustafasuleyman (link only).
+- Requests: none filed. Watch list adds two ids, drops one; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Anthropic fingerprinting check in Claude apps and the refund dispute; USA Today on the Cuba talks; Schumer placing Fetterman.
