@@ -14271,3 +14271,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the Romano post and drops the Mac Allister one; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. One npm test run showed 1 failure that did not repeat on two reruns (316 pass). For the next story pass: confirm the Diógenes death outside X; Lunarlink; Bessent on Phuket.
+
+## 2026-12-30T23:20Z
+- Captures read: 2305Z. Last read: 2305Z. No answers in it.
+- Not read: none.
+- X's check: 2305Z 111 confirmed, 0 missing, 0 mismatched, 0 withheld. The earlier 2208Z mismatch (1) is the grabber's record.
+- Pulse: 47 items (1 new: cyanopsis on the chess name joke (offbeat); 1 dropped: the smaller Reuters Fed minutes post, held off the front page and covered by the live Fed story). All other items inside 36 hours.
+- Added: none. Updated: none.
+- Left out: Variety on the gay bar threats (unchecked); Mr_JAGs Lagos line-up (promotion); ESPN on the Kucherov suspension (unchecked, sports desk full); Mike_wg4L, atensnut, Shondalewis1110, mmoklaaa, Mappy6984, TMZ Hobby Lobby (private_individual).
+- Requests: none filed. Watch list adds the cyanopsis post; plan rebuilt for 00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. An npm test run concurrent with the build showed 8 failures; the rerun alone passed (316). For the next story pass: Kucherov suspension; Diógenes death outside X; Lunarlink.
