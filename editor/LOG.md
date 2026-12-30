@@ -14205,3 +14205,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the three story posts, drops one; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Both new stories rest on secondary sources (Meduza; Investing.com summarising the NYT); a later pass should find the NYT text and a Kremlin readout. Prisoner swap figures conflict across outlets.
+
+## 2026-12-30T17:20Z
+- Captures read: 1705Z. Last read: 1705Z. No answers in it.
+- Not read: none.
+- X's check: 1705Z 110 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 45 items (3 new: Ed Miliband on the RSF offensive into Sudan (world); Rainmaker1973 cockpit landing video (offbeat); FunmiUnusual on Quidditch, quoted GIF in also (ideas). 2 dropped: Addy Osmani at the 36 hour edge; Andrew Curran as the smallest, to keep to 45). The build holds 7 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: Everton photo and the l4pablo reply (point unclear); Pochettino (Romano already shown); Homan clip (atrupar already shown); GTA 6 relationship leak (rumour account, unchecked); Brenda Song podcast (small account relaying, unchecked); PlayStation Plus list (not among the largest on its desk); private_individual posts (malcolmknowsx, HoneyXBabe00, parti_king, OgbajiIfeanyi).
+- Requests: none filed. Watch list adds the three and the quoted GIF, drops two; plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Homan on removing Cuban nationals to Africa; the RSF offensive in Gedaref (Miliband statement).
