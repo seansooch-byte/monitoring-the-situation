@@ -14337,3 +14337,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the five new posts and drops the four dropped; plan rebuilt for 05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 beta claim (Musk now says it himself); Tucker Carlson's Iran claims; CIA assessment of Cuban drones per CNN.
+
+## 2026-12-31T05:30Z
+- Captures read: 0502Z. Last read: 0502Z. No answers in it.
+- Not read: none.
+- X's check: 0502Z 122 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). No missing or mismatched ids this pass.
+- Pulse: 44 items (2 new: DiscussingFilm on an Avengers: Doomsday "DOOM MODE" showing (entertainment); PopBase on a Pirates of the Caribbean reboot (entertainment); 2 dropped: CBS News (35.9 hours, leaves now), Tom Cruise "Digger" (36.3 hours)). The build holds 5 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: Tucker Carlson on Iran (unchecked claims about named officials); Polymarket on Trump and Alice Huang (private person); Clavicular looksmaxing post (unclear point); Pedro Pascal quote (not among the largest); elonmusk NYT post (insults, second Musk post).
+- Requests: none filed. Watch list drops the two dropped posts and adds the two new ones; plan rebuilt for 06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Tucker Carlson's Iran claims; CIA assessment of Cuban drones; Pirates of the Caribbean casting claim (check trade press).

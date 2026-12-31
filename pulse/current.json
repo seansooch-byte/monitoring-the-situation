@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T04:40:00Z",
-  "capture": "2026-12-31T0408Z",
+  "updated_at": "2026-12-31T05:30:00Z",
+  "capture": "2026-12-31T0502Z",
   "items": [
     {
       "id": "2137977775864627425",
@@ -18,21 +18,9 @@
       ]
     },
     {
-      "id": "2137957814572343507",
-      "desk": "entertainment",
-      "line": "Tom Cruise posts a 106-second video of himself seated in a dimly lit room, with the caption \"Digger. Everywhere.\" The post does not say what Digger is. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2138031303832355108",
       "desk": "world",
       "line": "The market-news account unusual_whales says an Israeli security source claims, per Israel's Channel 14, that the US strike on Cuba aimed to stop an Iranian plot to assassinate President Trump at Mar-a-Lago. The post names no source that can be checked. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137963699952353735",
-      "desk": "world",
-      "line": "CBS News reports that Benjamin Netanyahu, whom it calls Israel's opposition leader, is refusing to leave the prime minister's residence in Jerusalem, citing security work on his private home. It says Prime Minister Gadi Eisenkot is staying in a hotel. The post cites his office and an unnamed person. Not checked here.",
       "also": []
     },
     {
@@ -266,6 +254,18 @@
       "id": "2138440381725319215",
       "desk": "ai",
       "line": "Elon Musk says a new Grok model beats all publicly released frontier models on some Tesla and SpaceX engineering benchmarks, that it makes sense to call it Grok 5, and that select users have beta access. xAI makes Grok and the model gathering this page's posts. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138344789565169700",
+      "desk": "entertainment",
+      "line": "The film account DiscussingFilm says a \"DOOM MODE\" way to watch 'Avengers: Doomsday' will launch on 1 January, a 4DX showing with stronger effects each time Doctor Doom is on screen. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138340090384355706",
+      "desk": "entertainment",
+      "line": "The pop-culture account PopBase says Margot Robbie has been cast as the lead in a reboot of 'Pirates of the Caribbean' and that Johnny Depp is in talks to return as Jack Sparrow for a small appearance. It links a source it does not name in the text. Not checked here.",
       "also": []
     }
   ]
