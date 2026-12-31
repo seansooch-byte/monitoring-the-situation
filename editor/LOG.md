@@ -14414,3 +14414,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the dropped posts and adds the two story origins; plan rebuilt for 12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: re-check Cuba declaration signatories, Trump-Putin call, Tucson F-16s, Draymond trade; Cuban prison claim; Iran strike and oil; Nick Park knighthood; Supersonic Legalization Act.
+
+## 2026-12-31T12:30Z
+- Captures read: 1206Z. Last read: 1206Z. No answers in it.
+- Not read: none.
+- X's check: 1206Z 40 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 31 items (1 new: PopCrave on X's New Year like animation (internet); 2 dropped at the 36 hour edge: MKBHD Cybercab video with its attached post, VictorTaelin Anthropic refund claim). The build holds 3 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: nothing new beyond earlier passes (SayakaNeon, thsottiaux, WikifirstPost, viral_video321, private_individual and minor flags, second Musk posts, NathanJRobinson Cuban prison); TuckerCarlson Iran post (unconfirmed claims about named people); ESPNBrasil goalkeeper death (sensitive, not English); LeBron floor posts (mocking, sports has places).
+- Requests: none filed. Watch list drops the three dropped posts and adds PopCrave; plan rebuilt for 13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Cuban prison claim; Iran strike decision; Supersonic Legalization Act; Nick Park knighthood.
