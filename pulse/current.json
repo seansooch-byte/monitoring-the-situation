@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-30T23:20:00Z",
-  "capture": "2026-12-30T2305Z",
+  "updated_at": "2026-12-31T00:20:00Z",
+  "capture": "2026-12-31T0004Z",
   "items": [
     {
       "id": "2137947910205829129",
@@ -147,12 +147,6 @@
       "also": []
     },
     {
-      "id": "2137872876879466842",
-      "desk": "offbeat",
-      "line": "PopBase says a six-month-old Chow Chow puppy named Max, anonymously gifted to Pope Leo XIV, has been welcomed into the Vatican. It quotes a Vatican press release saying members of the Pope's household may keep and raise the puppy. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2138165689475354668",
       "desk": "disaster",
       "line": "Reuters says a US Air Force spokesperson reported that two F-16 fighter jets collided on the tarmac at Tucson International Airport and that both pilots escaped without apparent injuries. The post carries a 21-second video.",
@@ -185,12 +179,6 @@
       "id": "2138208741476434201",
       "desk": "defense",
       "line": "The Open Source Intel account quotes a statement it attributes to Iran's army spokesperson, who calls the US naval blockade illegal and says Iranian Navy surveillance and control operations will expand from the eastern Strait of Hormuz to a wider area. The quoted text is cut off in the capture. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137890453873926420",
-      "desk": "entertainment",
-      "line": "A small account posts a 50-second side-by-side video of Harry's reaction to Dudley showing off his new Smeltings uniform, labelled \"movie\" and \"series\". The post does not say which series or when it was made.",
       "also": []
     },
     {
@@ -279,6 +267,12 @@
       "id": "2138260759797022930",
       "desk": "offbeat",
       "line": "User cyanopsis jokes that a player named \"seen a move ahead\" is leading a chess World Championship, a play on the name of Iranian grandmaster Sina Movahhed, whose profile page the photo shows. The post ends \"well done Hideo Kojima\". Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138409964192608633",
+      "desk": "tech",
+      "line": "WatcherGuru, an account that posts breaking news, says the US National Security Agency has warned that AI puts widely used encryption at risk and urged companies to speed up security upgrades. The post links no source. Not checked here.",
       "also": []
     }
   ]

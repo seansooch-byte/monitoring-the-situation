@@ -14282,3 +14282,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the cyanopsis post; plan rebuilt for 00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. An npm test run concurrent with the build showed 8 failures; the rerun alone passed (316). For the next story pass: Kucherov suspension; Diógenes death outside X; Lunarlink.
+
+## 2026-12-31T00:20Z
+- Captures read: 0004Z. Last read: 0004Z. No answers in it.
+- Not read: none.
+- X's check: 0004Z 57 confirmed, 1 missing, 0 mismatched, 0 withheld. Missing: 2138418354515800521 (Kalshi); the grabber's record.
+- Pulse: 46 items (1 new: WatcherGuru on the NSA warning about AI and encryption (tech); 2 dropped: PopBase Chow Chow puppy and the small Harry Potter side-by-side, at or near 36 hours). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: Collin Rugg on Mozambique (CBS claim unchecked); Opta on Arsenal; WatcherGuru on the Italian cyberattack (second post from the account); Fox on the Mar-a-Lago declaration (covered by a live story); Kalshi post (missing on X).
+- Requests: none filed. Watch list adds the NSA post and drops the two dropped posts; plan rebuilt for 01Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: NSA encryption warning; Mozambique church attack (CBS); Italian shared-provider cyberattack.
