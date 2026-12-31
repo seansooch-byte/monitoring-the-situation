@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T00:20:00Z",
-  "capture": "2026-12-31T0004Z",
+  "updated_at": "2026-12-31T01:25:00Z",
+  "capture": "2026-12-31T0107Z",
   "items": [
     {
       "id": "2137947910205829129",
@@ -64,16 +64,6 @@
       "line": "Reporter Erin Banco posts a scoop saying President Trump received information last year from Israeli intelligence indicating that Iran had delivered drones to Cuba, which could use them to attack the US, including Mar-a-Lago. The post names no source. Not checked here."
     },
     {
-      "id": "2137953930420101410",
-      "desk": "markets",
-      "line": "An anti-Trump account says the US recorded its largest monthly goods trade deficit on record, $162.7 billion in November, and blames the president's tariffs. The figure and the blame are the account's claims. Not checked here."
-    },
-    {
-      "id": "2137930459648774294",
-      "desk": "world",
-      "line": "Reuters reports that Taiwan's President Lai Ching-te said \"Taiwan is Taiwan\" in a meeting with a visiting US congresswoman, after President Trump described Taiwan as part of China. Reuters says this has raised alarm in Taipei over a shift in US policy."
-    },
-    {
       "id": "2138079490710364560",
       "desk": "music",
       "line": "PopBase says Baekhyun, Chen and Xiumin will no longer be part of EXO from 8 January 2027, when their contracts with SM Entertainment expire. The post shows what it says is SM's announcement. The three members have not answered in anything checked here."
@@ -85,11 +75,6 @@
       "also": [
         "2137966594945094081"
       ]
-    },
-    {
-      "id": "2137895626788503748",
-      "desk": "entertainment",
-      "line": "A film account says a scene from the 2020 film Sputnik is smarter than viewers think. It says a psychiatrist calms a parasite creature by keeping her own heart rate flat. This is a reading of a film scene, not news."
     },
     {
       "id": "2138077616456491023",
@@ -105,11 +90,6 @@
       "id": "2137975751685332999",
       "desk": "markets",
       "line": "Watcher Guru, a crypto news account, says a federal judge has blocked Coinbase and Kalshi stock perpetual futures weeks after launch. The post gives no court, case or date. Not checked here."
-    },
-    {
-      "id": "2138082283588395242",
-      "desk": "world",
-      "line": "Eric Daugherty, a political commentator, posts a clip he says shows Trinidad and Tobago Prime Minister Kamla Persad-Bissessar, beside President Trump, criticising people who talk about sovereignty in Cuba. She says crime in her country fell 49 percent in a year; that figure is hers and has not been checked here."
     },
     {
       "id": "2138102797329432996",
@@ -273,6 +253,24 @@
       "id": "2138409964192608633",
       "desk": "tech",
       "line": "WatcherGuru, an account that posts breaking news, says the US National Security Agency has warned that AI puts widely used encryption at risk and urged companies to speed up security upgrades. The post links no source. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138168142635340096",
+      "desk": "gaming",
+      "line": "The account gtasix_ says Rockstar Games has quietly changed the relationship system in GTA 6, and lists changes such as fewer points for many activities and points decaying after 3 in-game hours instead of 6. It credits @TexFunz2 for the findings. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138129198975688774",
+      "desk": "life",
+      "line": "Shakhzod posts a map of Europe titled \"the rudest thing you can do in Europe\", with a flag and a short phrase over each country. The capture does not give the phrases, so the map is described and not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138284469836738749",
+      "desk": "justice",
+      "line": "The account Europa says Suffolk Police have issued Section 34 dispersal orders across the county ahead of planned Gen Z \"Mog Off\" events. Its video shows a crowd of young people on a city street; the post gives no date for the video. Not checked here.",
       "also": []
     }
   ]

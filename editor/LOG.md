@@ -14293,3 +14293,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the NSA post and drops the two dropped posts; plan rebuilt for 01Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: NSA encryption warning; Mozambique church attack (CBS); Italian shared-provider cyberattack.
+
+## 2026-12-31T01:25Z
+- Captures read: 0107Z. Last read: 0107Z. No answers in it.
+- Not read: none.
+- X's check: 0107Z 116 confirmed, 0 missing, 0 mismatched, 4 withheld (none on the pulse).
+- Pulse: 45 items (3 new: gtasix_ on the GTA 6 relationship system (gaming); Shakhzod's Europe map (life); Europa on Suffolk dispersal orders (justice); 4 dropped: the Sputnik film post (past 36 hours), and three small world and markets posts (Reuters on Lai, EricLDaugh, RpsAgainstTrump) to make room). The build holds 3 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: mustafasuleyman (link only, no words or media to read); viral_video321 cat eye clip (pet care, not English); RealKirubi1 healing session (unchecked health claims); DailyLoud, Soulannpimpcess, goofyclipsonly, AFpost, diretodomiolo, winternet (private individual or minor flags); mackenzieeeyy (no media description); marklhspace, Complex (mismatch on X); TMZ on Deshae Frost.
+- Requests: none filed. Watch list adds the three new posts and drops the four dropped ones; plan rebuilt for 02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Suffolk "Mog Off" dispersal orders; GTA 6 relationship-system claim; Lai "Taiwan is Taiwan".
