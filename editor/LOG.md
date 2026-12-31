@@ -14315,3 +14315,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the two new posts and drops the four dropped; plan rebuilt for 03Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Comey claim (check docket); Grok 5 beta claim; Dario's "this week's attacks" and whether they tie to the NYT distillation story; Cuba "torture prison" posts.
+
+## 2026-12-31T03:20Z
+- Captures read: 0304Z. Last read: 0304Z. No answers in it.
+- Not read: none.
+- X's check: 0304Z 108 confirmed, 0 missing, 0 mismatched, 1 withheld (not on the pulse). Earlier today: 0004Z had 1 missing; 2208Z and 1903Z (Dec 30) 1 mismatched each; none on the pulse.
+- Pulse: 43 items (0 new, 0 dropped; capture id and time refreshed). The oldest item is 34.8 hours old and leaves at the next pass. The build holds 3 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: TuckerCarlson on Iran strikes (serious unchecked claims about named officials and a staffer; nothing found to confirm them); ESPNBrasil on the Santos goalkeeper's death (names a dead infant and family members; not English); elonmusk NYT and Dan O'Dowd posts (second Musk posts, insults).
+- Requests: none filed. Watch list unchanged; plan rebuilt for 04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Tucker Carlson's Iran and Hegseth claims (check against reporting); Santos goalkeeper boating accident (Búzios authorities).
