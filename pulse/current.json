@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T20:25:00Z",
-  "capture": "2026-12-31T2008Z",
+  "updated_at": "2026-12-31T21:50:00Z",
+  "capture": "2026-12-31T2105Z",
   "items": [
     {
       "id": "2138251996243128399",
@@ -227,6 +227,26 @@
       "desk": "offbeat",
       "line": "TreuerKanzler posts a 95-second point-of-view video titled \"Rushing lidl firework\", showing a crowd inside a store entrance behind a row of shopping carts. The post does not say where or when it was filmed.",
       "also": []
+    },
+    {
+      "id": "2138666849218802026",
+      "desk": "world",
+      "line": "CNN reports, citing sources, that Israel's new prime minister Gadi Eisenkot is living in a hotel while his predecessor Benjamin Netanyahu remains in the Jerusalem apartment used as the temporary official residence. The post carries a video of a speech and a link to CNN's article.",
+      "also": []
+    },
+    {
+      "id": "2138633585846366299",
+      "desk": "world",
+      "line": "The account named Seyed Abbas Araghchi, the name of Iran's foreign minister, says Iran's armed forces are \"locked and loaded\" and that any aggression will get a prompt and decisive response. He says any US threat is a threat to the whole region. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138687991082053846",
+      "desk": "sports",
+      "line": "NFL reporter Dov Kleiman passes on a report from The Athletic's Jonathan Jones that the Atlanta Falcons plan to release defensive end James Pearce Jr. The story that followed is covered in a published story here.",
+      "also": [
+        "2138724579157876787"
+      ]
     }
   ]
 }

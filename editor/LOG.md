@@ -14513,3 +14513,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the dropped post and adds the two new ones; plan rebuilt for 21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the items in the 18:50Z entry.
+
+## 2026-12-31T21:50Z
+- Captures read: 2105Z. Last read: 2105Z. No answers in it.
+- Not read: none.
+- X's check: 2105Z 101 confirmed, 0 missing, 1 mismatched, 1 withheld. Neither is on the pulse or cited by a story (ids in the verify output for that run). Earlier runs unchanged.
+- Pulse: 42 items (3 new: CNN on Eisenkot's hotel (world), Araghchi "locked and loaded" post (world), Kleiman on Falcons releasing Pearce (sports); 0 dropped, the oldest item is from 09:41Z on 30 December). The build may hold back second posts from accounts already on the front.
+- Added: 2026-12-31-eisenkot-hotel-netanyahu-stays-in-residence (world), 2026-12-31-falcons-release-james-pearce-jr-fight-za-darius-smith (sports). Updated: 2026-12-28-us-strikes-havana-shipyard-drones (Reuters on the plant's stoves, correction added).
+- Left out: Strasbourg Cathedral flight video (I found no reporting on it, only older unrelated incidents); US tankers and Iran post (conflicting reports, no confirmable source this pass); Stephen Miller treason post (claim about named people, not confirmed); Rickea Jackson stalking post (stalking claim about a real person, not confirmed outside X); posts flagged private_individual or minor.
+- Requests: none filed. Watch list adds seven new cited and pulse posts; plan rebuilt.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Iran escalation (Ynet vs Axios on a Trump decision, tanker moves), WSJ Ukrainian special forces in Sudan, Optimus Gen 3, Strasbourg Cathedral if reporting appears.

@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-31-eisenkot-hotel-netanyahu-stays-in-residence",
+  "title": "Israel's new prime minister is in a hotel because Netanyahu has not left the official residence",
+  "dek": "CNN, citing sources, reports a housing standoff between Israel's new prime minister and his predecessor. Netanyahu's office blames delays in security work, not him.",
+  "desks": ["world", "politics"],
+  "standing": "developing",
+  "started_at": "2026-12-31T16:01:26Z",
+  "updated_at": "2026-12-31T21:40:00Z",
+  "what": [
+    "On Thursday 31 December CNN reported, citing sources, that Israel's new prime minister, Gadi Eisenkot, is living in a Jerusalem hotel. It says his predecessor, Benjamin Netanyahu, is still in the Jerusalem apartment being used as the temporary official residence.",
+    "CBS News reported on Wednesday 30 December that Netanyahu has told Eisenkot he will not move out until security work on his private home in Jerusalem is finished. CBS says he had committed to leave by 10 January and has given no completion date for the work.",
+    "Netanyahu's office told CBS the fortification is delayed \"due to processes within the Prime Minister's Office that are not dependent on the Netanyahu family\". CBS reports that an adviser described the place as a small student apartment and not a palace. The Times of Israel and Ynet reported earlier in December that Eisenkot would stay in a hotel after taking office because the traditional prime ministerial residence has been under renovation since 2021.",
+    "I could not confirm from an official source when either man will move. The deadline of 10 January and the reasons for the delay are as reported by CBS and the sources it and CNN cite."
+  ],
+  "why": "It is a small, concrete picture of the handover after Eisenkot replaced Netanyahu, and it fits readers' existing views of both men.",
+  "next": "Whether Netanyahu leaves by the 10 January date reported by CBS.",
+  "posts": [
+    { "id": "2138666849218802026", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "CBS News: Netanyahu refusing to leave prime minister's residence, Eisenkot in hotel (30 December)", "url": "https://cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot" },
+    { "label": "Times of Israel: Eisenkot to live in Jerusalem hotel as residence remains under renovation", "url": "https://www.timesofisrael.com/eisenkot-to-live-in-jerusalem-hotel-amid-ongoing-renovation-of-pms-residence-reports/" },
+    { "label": "Ynet: Eisenkot to live in Jerusalem hotel", "url": "https://www.ynetnews.com/article/bkphbcdgmx" }
+  ]
+}
