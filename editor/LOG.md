@@ -14458,3 +14458,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the two new posts; plan rebuilt for 16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: UK tobacco age law from 1 January 2027 (check); Cuban prison claim; Iran strike decision; Kashmir avalanche; Bellamy Sift Science claim.
+
+## 2026-12-31T16:50Z
+- Captures read: 1604Z. Last read: 1604Z. No answers in it.
+- Not read: none.
+- X's check: 1604Z 55 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (1502Z: 3 mismatched, ids in the 15:12Z entry).
+- Pulse: 37 items (1 new: Polymarket NASA bill signing (science); 1 dropped at the 36 hour edge: Shakhzod Europe map).
+- Added: 2026-12-31-nasa-authorization-act-moon-outpost-signed (science, developing: passage confirmed by Senate Commerce, the signing date rests on the post and one secondary article). Updated: none.
+- Left out: US seizes $475M Iran-linked crypto (WatcherGuru, Cointelegraph, scottmelker; my search found no DOJ or Treasury release for it, so nothing outside X); France Titres cyberattack, Crypto.com breach, Bither shutdown (not researched); EricLDaugh posts on named private or unconfirmed matters; earlier leaves still apply. Kashmir avalanche, Cuban prison claim, Iran strike decision, UK tobacco law and Bellamy Sift Science were not researched this pass and stay for the next.
+- Requests: none filed. Watch list drops the Shakhzod post and adds the NASA post; plan rebuilt for 17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: $475M Iran crypto (look for a DOJ release); Kashmir avalanche; Cuban prison claim; Iran strike decision; UK tobacco law; Bellamy Sift Science claim; whether the NASA bill signing is on whitehouse.gov or congress.gov.

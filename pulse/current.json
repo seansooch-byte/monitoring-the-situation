@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T15:12:00Z",
-  "capture": "2026-12-31T1502Z",
+  "updated_at": "2026-12-31T16:50:00Z",
+  "capture": "2026-12-31T1604Z",
   "items": [
     {
       "id": "2138141595257946189",
@@ -79,12 +79,6 @@
       "id": "2138168142635340096",
       "desk": "gaming",
       "line": "The account gtasix_ says Rockstar Games has quietly changed the relationship system in GTA 6, and lists changes such as fewer points for many activities and points decaying after 3 in-game hours instead of 6. It credits @TexFunz2 for the findings. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138129198975688774",
-      "desk": "life",
-      "line": "Shakhzod posts a map of Europe titled \"the rudest thing you can do in Europe\", with a flag and a short phrase over each country. The capture does not give the phrases, so the map is described and not checked here.",
       "also": []
     },
     {
@@ -217,6 +211,11 @@
       "id": "2138609246615093506",
       "desk": "world",
       "line": "Politics UK, an aggregator account, says that from 1 January anyone in the UK born on or after 1 January 2009 will never be able to buy tobacco, and that adults face fines of up to £5,000 for buying on their behalf. Not checked here."
+    },
+    {
+      "id": "2138658983195906100",
+      "desk": "science",
+      "line": "Polymarket, a prediction-market account, says President Trump has signed a NASA bill authorizing a permanent US base on the Moon. A story on this page sets out what the bill says and what is not confirmed."
     }
   ]
 }

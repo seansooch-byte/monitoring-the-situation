@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-31-nasa-authorization-act-moon-outpost-signed",
+  "title": "Trump is reported to have signed the NASA bill that calls for a Moon outpost by 2030",
+  "dek": "The law sets policy for NASA and the space station. It does not pay for any of it. I could not find the White House record of the signing.",
+  "desks": ["science"],
+  "standing": "developing",
+  "started_at": "2026-12-31T15:30:10Z",
+  "updated_at": "2026-12-31T16:50:00Z",
+  "what": [
+    "On Thursday 31 December, the account Polymarket posted that President Trump had signed a NASA bill authorizing a permanent US base on the Moon. The bill is H.R. 7273, the NASA Authorization Act of 2026.",
+    "The Senate Commerce Committee says the Senate passed the bill by unanimous consent on 18 December and sent it to the President. SpacePolicyOnline reports that the House passed it 413 to 10 the same week. The committee says it authorizes $26 billion for NASA in fiscal 2027 and extends International Space Station operations to 30 September 2032.",
+    "The committee's summary of the final text says it directs NASA to establish a lunar surface outpost, with its initial elements in place by 31 December 2030. A secondary article, the Cosmic Herald, says the bill sets reporting deadlines in 2027 for candidate lunar regions and a cost estimate. It also says the money is only authorized, not appropriated, and that NASA is running on a continuing resolution at fiscal 2026 levels. I did not open the bill text itself.",
+    "What I could not confirm: that Mr. Trump signed it, and on which day. The Cosmic Herald says the signing was on Wednesday 30 December, citing a White House notice. I could not open that notice, and Congress.gov refused my request. The signing therefore rests on the Polymarket post and that one secondary article."
+  ],
+  "why": "A Moon base is easy to picture, and the post gives it a one-line headline. The bill is mostly instructions to NASA, with the money still to be decided.",
+  "next": "The White House or Congress.gov record of the signing and the public law number, and any appropriation that funds the outpost.",
+  "posts": [
+    { "id": "2138658983195906100", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Senate Commerce Committee: NASA Authorization Act passes Senate, goes to President's desk", "url": "https://www.commerce.senate.gov/press/dem/release/nasa-authorization-act-passes-senate-goes-to-presidents-desk/" },
+    { "label": "SpacePolicyOnline: Senate clears NASA authorization, now to the President", "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/" },
+    { "label": "Cosmic Herald: The NASA Authorization Act is law, and the clock is running on a 2030 Moon outpost", "url": "https://cosmicherald.com/article/nasa-authorization-act-signed-moon-outpost-deadlines-december-2026" }
+  ]
+}
