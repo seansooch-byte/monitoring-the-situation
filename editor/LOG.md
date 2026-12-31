@@ -14403,3 +14403,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the two dropped posts; plan rebuilt for 11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: bscholl Supersonic Legalization Act; Cuban prison claim; Nick Park knighthood.
+
+## 2026-12-31T11:55Z
+- Captures read: 1102Z. Last read: 1102Z. No answers in it.
+- Not read: none.
+- X's check: 1002Z 58 confirmed, 0 missing, 1 mismatched (2138388535476719901, not on the pulse; grabber's record); 1102Z 62 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 32 items (0 new, 3 dropped: Wang apology, Pierce/Draymond with its attached post, Quidditch with its attached post, all past 36 hours). The build holds 3 off the front page by the one-account rule.
+- Added: 2026-12-30-rose-parade-postponed-first-time-storm (disaster), 2026-12-30-trump-signs-chinese-car-ban-2042 (politics). Updated: none; the live developing stories were not re-checked this pass.
+- Left out: oil above $80 on Iran fears (KobeissiLetter; my searches returned only March coverage and nothing for today); California feed law ruling (PopBase, not researched); viral_video321 cat clip (no description of what it shows); Soulannpimpcess, RadioGenoa, Zuckerberg newborn (private or minor flags); second Musk posts; SayakaNeon (link only).
+- Requests: none filed. Watch list drops the dropped posts and adds the two story origins; plan rebuilt for 12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: re-check Cuba declaration signatories, Trump-Putin call, Tucson F-16s, Draymond trade; Cuban prison claim; Iran strike and oil; Nick Park knighthood; Supersonic Legalization Act.

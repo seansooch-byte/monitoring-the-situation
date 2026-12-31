@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-30-trump-signs-chinese-car-ban-2042",
+  "title": "Trump signs a law banning Chinese cars from the US through at least 2042",
+  "dek": "Congress passed the ban on 17 December. It covers the import, sale and manufacture of Chinese-linked passenger vehicles and their software. China's foreign ministry objected.",
+  "desks": ["politics", "business"],
+  "standing": "established",
+  "started_at": "2026-12-31T04:46:57Z",
+  "updated_at": "2026-12-31T11:50:00Z",
+  "what": [
+    "CNBC and ABC Australia reported on Thursday 31 December that President Trump had signed the legislation. Their accounts differ on the day of signing, so I give no day. The post that began spreading was written at 04:46 UTC on 31 December.",
+    "The law bans the import, sale and manufacture of passenger vehicles from Chinese automakers, and Chinese-linked vehicle hardware and software, through at least 2042. Heavy-duty trucks and buses are covered through 2032. Coverage of the 17 December House vote says the ownership threshold is 25 percent Chinese ownership until 2029 and 20 percent after. CNBC reports that the Commerce Department can extend the ban indefinitely, and that a change to the minority-ownership threshold exempted Mercedes-Benz.",
+    "Republican Senator Bernie Moreno, a co-author, said: \"The era of selling out American industry for cheap Chinese goods is officially over.\" The Alliance for Automotive Innovation, an industry group, backed the law. Critics quoted by ABC Australia said it shuts out low-cost electric vehicles. Chinese Foreign Ministry spokesperson Mao Ning said, as CNBC reports, that the US had violated the laws of a market economy and that China would safeguard its legitimate rights and interests.",
+    "I did not open the bill text or a White House release. The details above come from news reports."
+  ],
+  "why": "Coverage of the House vote called it the most significant US auto legislation in decades. It touches trade with China, electric vehicle prices and the car industry at once.",
+  "next": "The text on Congress.gov and any Commerce Department rules on how the ban is applied.",
+  "posts": [
+    { "id": "2138497112543494573", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "CNBC: Trump signs legislation to ban Chinese cars through at least 2042", "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html" },
+    { "label": "ABC Australia: Trump signs law banning Chinese cars until at least 2042", "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260" },
+    { "label": "Al Jazeera: US House votes to approve Chinese car ban, sends to Trump", "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump" }
+  ]
+}

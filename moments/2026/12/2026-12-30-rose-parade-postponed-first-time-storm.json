@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-30-rose-parade-postponed-first-time-storm",
+  "title": "Pasadena postpones the Rose Parade for the first time because of weather",
+  "dek": "A strong Pacific storm is due over Southern California on New Year's Day. The parade moves to Saturday 2 January. The Rose Bowl game is still set for Friday.",
+  "desks": ["disaster"],
+  "standing": "developing",
+  "started_at": "2026-12-31T02:20:09Z",
+  "updated_at": "2026-12-31T11:50:00Z",
+  "what": [
+    "ABC News reported late on Wednesday 30 December, Pacific time, that the Rose Parade in Pasadena, California, was being postponed as a winter storm approached with heavy rain and flooding. The parade is normally held on 1 January.",
+    "ABC7 Los Angeles reports that Pasadena Mayor Victor Gordo said that, unless circumstances change, the 138th parade will be held on Saturday 2 January at 8 a.m. It also reports that the Rose Bowl game, a college football quarterfinal, remains scheduled for 5 p.m. on Friday 1 January. ABC7 reports that this is the first time the parade has been moved for weather. It says the parade was cancelled four times before: three times in the Second World War and once for COVID-19.",
+    "ABC7 quotes the National Weather Service as forecasting that some areas could get 6 to 8 inches of rain by the end of the week, with the heaviest rain during the original start time. It lists road flooding and mud and debris flows as possible. Fox Weather had reported on 29 December that Pasadena was under a Flood Watch from Wednesday through Friday night.",
+    "I could not find a formal confirmation of the new date from the Tournament of Roses in the sources I opened. The date rests on the mayor's statement as reported by ABC7."
+  ],
+  "why": "The parade is a fixed point of 1 January and has a rain-or-shine reputation, so moving it is unusual in itself. The storm is also the larger story for people in Southern California.",
+  "next": "A formal announcement from the Pasadena Tournament of Roses on the Saturday date, and National Weather Service updates for Pasadena.",
+  "posts": [
+    { "id": "2138460167037767910", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "ABC7 Los Angeles: 138th Rose Parade will be held Saturday after postponement for severe weather, mayor says", "url": "https://abc7.com/post/138th-rose-parade-will-not-take-place-new-years-day-planned-due-storm-bowl-going-forward-scheduled/20208780/" },
+    { "label": "ABC News: Rose Parade postponed as California faces storms bringing life-threatening flooding", "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888" },
+    { "label": "Fox Weather: Annual Rose Bowl and parade face treacherous weather as powerful storm looms", "url": "https://www.foxweather.com/weather-news/annual-rose-bowl-high-rowi-event-playoff-game-2027" }
+  ]
+}

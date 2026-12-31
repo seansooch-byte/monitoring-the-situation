@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T10:15:00Z",
-  "capture": "2026-12-31T1002Z",
+  "updated_at": "2026-12-31T11:55:00Z",
+  "capture": "2026-12-31T1102Z",
   "items": [
     {
       "id": "2138079490710364560",
@@ -30,12 +30,6 @@
       "id": "2138102797329432996",
       "desk": "medicine",
       "line": "Reuters reports that the US CDC has recorded a 23rd measles-related death in 2026. The post carries a link and no further detail."
-    },
-    {
-      "id": "2138041488231879045",
-      "desk": "ai",
-      "line": "Alexandr Wang, who calls himself Meta's Chief AI Officer, apologises for language he used at a private event last summer. He says the New York Times took excerpts out of context. The post does not say what the words were. Not checked here.",
-      "also": []
     },
     {
       "id": "2138141595257946189",
@@ -74,14 +68,6 @@
       "also": []
     },
     {
-      "id": "2138037795453301184",
-      "desk": "sports",
-      "line": "Paul Pierce posts a laughing message to Draymond Green's account saying \"they didn't love u like that\". The attached post, from a small account, says Green released a statement after a trade to the Washington Wizards, and its graphic ends \"This is a business, apparently. Message received.\" Not checked here.",
-      "also": [
-        "2137981860093284450"
-      ]
-    },
-    {
       "id": "2138221275244007481",
       "desk": "world",
       "line": "Ed Miliband, a UK politician, posts a statement saying he is deeply concerned by an RSF offensive into Sudan’s Gedaref State from Ethiopian territory. It says the UK called at a private UN Security Council meeting on Monday for an immediate halt. Not checked here.",
@@ -92,14 +78,6 @@
       "desk": "offbeat",
       "line": "Rainmaker1973, a science and curiosities account, posts a 56-second video it says was recorded in the cockpit of a Boeing 737 at the moment of a zero-visibility landing. The post gives no date, airline or airport. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2138045453417558449",
-      "desk": "ideas",
-      "line": "FunmiUnusual argues that Quidditch, the sport in Harry Potter, is the worst-designed sport in fiction, because catching the golden ball ends the game and is worth 150 points against 10 for a goal. It quotes a GIF captioned \"Quidditch game\".",
-      "also": [
-        "2137931120893411767"
-      ]
     },
     {
       "id": "2138236154541654415",
