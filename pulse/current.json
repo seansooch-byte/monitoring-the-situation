@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T16:50:00Z",
-  "capture": "2026-12-31T1604Z",
+  "updated_at": "2026-12-31T17:20:00Z",
+  "capture": "2026-12-31T1701Z",
   "items": [
-    {
-      "id": "2138141595257946189",
-      "desk": "world",
-      "line": "The White House says President Trump and leaders of the Shield of the Americas nations signed a joint declaration on Cuba on Tuesday night. It quotes the text as saying the signatories \"recognize the security concerns expressed by the United States\". The post is cut off there. Not checked here.",
-      "also": []
-    },
     {
       "id": "2138149426560741597",
       "desk": "sports",
@@ -216,6 +210,30 @@
       "id": "2138658983195906100",
       "desk": "science",
       "line": "Polymarket, a prediction-market account, says President Trump has signed a NASA bill authorizing a permanent US base on the Moon. A story on this page sets out what the bill says and what is not confirmed."
+    },
+    {
+      "id": "2138488687654748540",
+      "desk": "ai",
+      "line": "The account thsottiaux apologises, saying the team shipped too many products in December, including GPT-6.3 Astra. It says a person there turned off a rate limit, that it had already scheduled another reset, and that people will see an update tomorrow. The post does not name the company.",
+      "also": []
+    },
+    {
+      "id": "2138299828149100834",
+      "desk": "world",
+      "line": "Argentine President Javier Milei posts, in Spanish, a photo of himself, Donald Trump and Nayib Bukele seated together. He says it is for his political opponents on the left, whom he says have not cried enough yet.",
+      "also": []
+    },
+    {
+      "id": "2138327597641601030",
+      "desk": "business",
+      "line": "Elon Musk, who owns X, posts that the New York Times is the worst newspaper on Earth and deserves \"negative credibility\". The post gives no example or reason. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138415609712902348",
+      "desk": "justice",
+      "line": "Commentator Nathan J. Robinson posts that the US has discovered a prison on the eastern end of Cuba where inmates are held for decades without charge. He gives no source in the post. Not checked here.",
+      "also": []
     }
   ]
 }

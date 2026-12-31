@@ -14469,3 +14469,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the Shakhzod post and adds the NASA post; plan rebuilt for 17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: $475M Iran crypto (look for a DOJ release); Kashmir avalanche; Cuban prison claim; Iran strike decision; UK tobacco law; Bellamy Sift Science claim; whether the NASA bill signing is on whitehouse.gov or congress.gov.
+
+## 2026-12-31T17:20Z
+- Captures read: 1701Z. Last read: 1701Z. No answers in it.
+- Not read: none.
+- X's check: 1701Z 110 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (1502Z: 3 mismatched, ids in the 15:12Z entry).
+- Pulse: 40 items (4 new: thsottiaux apology on rate limits (ai), Milei photo with Trump and Bukele (world), Musk on the New York Times (business), Nathan J. Robinson on a Cuba prison claim (justice); 1 dropped at the 36 hour edge: White House Shield of the Americas declaration). The build holds back 5 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: SayakaNeon post (no text or media description, point cannot be worked out); the cat eye, lizard and Lidl firework videos; posts flagged private_individual or minor; the Clavicular photo set (young man not shown to be a public figure); the Tucker Carlson Iran post (stays for the story pass).
+- Requests: none filed. Watch list adds the four new posts and keeps the White House post (cited by 2026-12-29-shield-of-the-americas-cuba-declaration-mar-a-lago); plan rebuilt for 18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: thsottiaux rate-limit apology (find the company's own statement); the Cuba prison claim; Musk's New York Times posts and the Tesla deal he mentions; plus the items listed in the 16:50Z entry.
