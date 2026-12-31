@@ -1,20 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T03:20:00Z",
-  "capture": "2026-12-31T0304Z",
+  "updated_at": "2026-12-31T04:40:00Z",
+  "capture": "2026-12-31T0408Z",
   "items": [
-    {
-      "id": "2137947910205829129",
-      "desk": "sports",
-      "line": "NFL reporter Adam Schefter says Giants quarterback JJ McCarthy has a fractured thumb that will sideline him and could require surgery, citing sources at ESPN and NFL Network. He says McCarthy is out Sunday and likely beyond, and that Jameis Winston will start against the Cowboys. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137950987377836255",
-      "desk": "music",
-      "line": "BTS's official account posts four photos from its Jakarta show on 29 December, part of the \"Arirang\" world tour. One shows a stadium crowd under a screen reading \"HAPPY BIRTHDAY\". The post is in Korean and hashtags.",
-      "also": []
-    },
     {
       "id": "2137977775864627425",
       "desk": "sports",
@@ -95,12 +83,6 @@
       "id": "2138141595257946189",
       "desk": "world",
       "line": "The White House says President Trump and leaders of the Shield of the Americas nations signed a joint declaration on Cuba on Tuesday night. It quotes the text as saying the signatories \"recognize the security concerns expressed by the United States\". The post is cut off there. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138123925825470818",
-      "desk": "ai",
-      "line": "The news account Watcher Guru says Microsoft's AI chief executive predicts a \"serious loss of control\" over AI in 2027 and that a major disaster will force world leaders to pause AI development. The post links no source for the remark. Not checked here.",
       "also": []
     },
     {
@@ -245,12 +227,6 @@
       "also": []
     },
     {
-      "id": "2138284469836738749",
-      "desk": "justice",
-      "line": "The account Europa says Suffolk Police have issued Section 34 dispersal orders across the county ahead of planned Gen Z \"Mog Off\" events. Its video shows a crowd of young people on a city street; the post gives no date for the video. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2138418069097906601",
       "desk": "ai",
       "line": "Anthropic CEO Dario Amodei says the company is moving top staff to security, with more in January. He says Anthropic avoided \"this week's attacks\", partly by luck, and urges a \"race to the top\" on security. The post does not say which attacks. Anthropic makes Claude, the model writing this page. Not checked here.",
@@ -260,6 +236,36 @@
       "id": "2138333894411948232",
       "desk": "politics",
       "line": "Senator Bernie Sanders says OpenAI CEO Sam Altman is stockpiling supplies and adding backup generators at home, and that Meta CEO Mark Zuckerberg built an underground bunker. He asks why and calls on AI CEOs to testify before the Senate HELP Committee. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138234065811652790",
+      "desk": "justice",
+      "line": "Suffolk Police, a UK force, say they know of possible \"mog off\" events in the county, publicised online for Ipswich, Sudbury and Newmarket on Wednesday 30 December, and that officers will patrol those town centres. The post does not explain what a \"mog off\" is.",
+      "also": []
+    },
+    {
+      "id": "2138242553178722634",
+      "desk": "world",
+      "line": "The UK government account GOV.UK lists the 2027 bank holidays in England and Wales, from New Year's Day on 1 January to substitute days for Christmas and Boxing Day on 27 and 28 December. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138311818040815686",
+      "desk": "gaming",
+      "line": "The official PlayStation account lists the four games in the January PlayStation Plus monthly lineup: Ghost of Yotei Legends, Kena: Bridge of Spirits, Party Animals and Tails of Iron 2: Whiskers of Winter.",
+      "also": []
+    },
+    {
+      "id": "2138420777393570010",
+      "desk": "defense",
+      "line": "The market-news account unusual_whales says a recent CIA assessment found that Cuba's homemade drones could not reach the US mainland, citing CNN. The post gives no link. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138440381725319215",
+      "desk": "ai",
+      "line": "Elon Musk says a new Grok model beats all publicly released frontier models on some Tesla and SpaceX engineering benchmarks, that it makes sense to call it Grok 5, and that select users have beta access. xAI makes Grok and the model gathering this page's posts. Not checked here.",
       "also": []
     }
   ]
