@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T18:50:00Z",
-  "capture": "2026-12-31T1812Z",
+  "updated_at": "2026-12-31T19:15:00Z",
+  "capture": "2026-12-31T1903Z",
   "items": [
-    {
-      "id": "2138165689475354668",
-      "desk": "disaster",
-      "line": "Reuters says a US Air Force spokesperson reported that two F-16 fighter jets collided on the tarmac at Tucson International Airport and that both pilots escaped without apparent injuries. The post carries a 21-second video.",
-      "also": []
-    },
     {
       "id": "2138251996243128399",
       "desk": "sports",
@@ -55,12 +49,6 @@
       "id": "2138409964192608633",
       "desk": "tech",
       "line": "WatcherGuru, an account that posts breaking news, says the US National Security Agency has warned that AI puts widely used encryption at risk and urged companies to speed up security upgrades. The post links no source. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138168142635340096",
-      "desk": "gaming",
-      "line": "The account gtasix_ says Rockstar Games has quietly changed the relationship system in GTA 6, and lists changes such as fewer points for many activities and points decaying after 3 in-game hours instead of 6. It credits @TexFunz2 for the findings. Not checked here.",
       "also": []
     },
     {
@@ -227,6 +215,12 @@
       "id": "2138675713834365309",
       "desk": "tech",
       "line": "Tesla says its Optimus Gen 3 robot in this 109-second video is fully autonomous, with no teleoperation, running on its cameras and on-board AI compute, and invites viewers to join its Optimus team. The video itself shows two people and a white humanoid robot on a lawn. Not checked here."
+    },
+    {
+      "id": "2138613857367081116",
+      "desk": "music",
+      "line": "The Speedy HQ fan account says streamer IShowSpeed performed alongside the K-pop group LNGSHOT at the 2026 MBC Gayo Daejejeon, a year-end music show, in South Korea. The post carries a 71-second video. Not checked here.",
+      "also": []
     }
   ]
 }

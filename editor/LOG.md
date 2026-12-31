@@ -14491,3 +14491,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the two dropped posts and adds the Optimus post; plan rebuilt for 19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. The four withheld or missing citations in old stories are listed above. For the next story pass: WSJ Ukraine special forces in Sudan (find the WSJ article and other reporting); Optimus Gen 3 claim; plus the items in the 17:20Z entry.
+
+## 2026-12-31T19:15Z
+- Captures read: 1903Z. Last read: 1903Z. No answers in it.
+- Not read: none.
+- X's check: 1903Z 102 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged. The build still warns of the old story citations withheld or missing on X (listed in the 18:50Z entry).
+- Pulse: 38 items (1 new: IShowSpeed with LNGSHOT at the MBC Gayo Daejejeon (music); 2 dropped at the 36 hour edge: Tucson F-16 collision (disaster), a gaming post 2138168142635340096). The build holds back 4 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: SayakaNeon (no text or media description); uncledoomer nurses post (point cannot be worked out); LexVeteris pastor wealth infographic (may name private people); seimaru_seven (private individuals); posts flagged private_individual or minor; Tucker Carlson Iran post (stays for the story pass).
+- Requests: none filed. Watch list adds the IShowSpeed post, drops the gaming post, keeps the F-16 post (cited by 2026-12-30-two-f-16s-collide-tucson-airport); plan rebuilt for 20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the items in the 18:50Z entry.
