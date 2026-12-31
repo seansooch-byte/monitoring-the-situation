@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T22:20:00Z",
-  "capture": "2026-12-31T2204Z",
+  "updated_at": "2026-12-31T23:20:00Z",
+  "capture": "2026-12-31T2305Z",
   "items": [
     {
       "id": "2138251996243128399",
       "desk": "sports",
       "line": "Football journalist Fabrizio Romano says police confirmed to ESPN that Santos goalkeeper Diógenes, 25, has died after a speedboat accident in Rio de Janeiro, and that his body was found today after searches. The post carries a photo of the player. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138221275244007481",
-      "desk": "world",
-      "line": "Ed Miliband, a UK politician, posts a statement saying he is deeply concerned by an RSF offensive into Sudan’s Gedaref State from Ethiopian territory. It says the UK called at a private UN Security Council meeting on Monday for an immediate halt. Not checked here.",
       "also": []
     },
     {
@@ -246,6 +240,18 @@
       "id": "2138406492332024258",
       "desk": "gaming",
       "line": "Asmongold announces a game jam for all developers, teams and tools, running 1 to 28 January, with prizes he says total over $100,000. He frames it as a challenge to make a better game than Concord, and says the link to join is in a reply. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138644767164821640",
+      "desk": "offbeat",
+      "line": "A New Year video of Chongqing, China, shot by drone according to the poster, showing a nighttime crowd beside a river facing a skyline lit in orange. The poster says the city has a population of 31.87 million and was China's wartime capital in World War II. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138737888007487986",
+      "desk": "ai",
+      "line": "The SpaceX Super Intelligence account says Grok 5 beats all other frontier models on SpaceX and Tesla engineering benchmarks and scores 60 on Artificial Analysis. A benchmark table is attached. Grok is made by xAI, whose Grok gathers this page's posts. These are the account's own claims. Not checked here.",
       "also": []
     }
   ]

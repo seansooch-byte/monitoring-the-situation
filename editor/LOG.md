@@ -14535,3 +14535,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the Asmongold post and drops the Osint613 post; plan rebuilt for 23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 release (xAI), Iran escalation, Ivory Coast troops to Haiti (Reuters).
+
+## 2026-12-31T23:20Z
+- Captures read: 2305Z. Last read: 2305Z. No answers in it.
+- Not read: none.
+- X's check: 2305Z 119 confirmed, 0 missing, 1 mismatched, 0 withheld. The mismatched post is not on the pulse or cited by a story (id in the verify output for that run). Earlier runs unchanged.
+- Pulse: 43 items (2 new: Chongqing New Year drone video (offbeat), SpaceX Super Intelligence on Grok 5 benchmarks (ai); 1 dropped at the 36 hour edge: Ed Miliband (world)). The build may hold back second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: BRICSinfo "China enters 2027" (aggregator post of a similar clip; the Chongqing post is shown instead); SayakaNeon (no text or media description); ykilst lizard post (point cannot be worked out); Fabrizio Romano JJ Gabriel (second post from an account already on the front); posts flagged private_individual or minor.
+- Requests: none filed. Watch list adds the two new posts and drops Miliband; plan rebuilt for 2027-01-01T00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 release (xAI), Iran escalation, Ivory Coast troops to Haiti.
