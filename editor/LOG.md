@@ -14447,3 +14447,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the six new posts and keeps the two dropped ones (the Rosas post is cited by a live story); plan rebuilt for 15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Bellamy's Sift Science claim and the Hall Attorneys class action against Anthropic (Anthropic makes the model writing this page); X adult content prompt; Marlboro Man death; Cuban prison claim; Iran strike decision; Kashmir avalanche.
+
+## 2026-12-31T15:12Z
+- Captures read: 1502Z. Last read: 1502Z. No answers in it.
+- Not read: none.
+- X's check: 1502Z 104 confirmed, 0 missing, 3 mismatched (2138651409226875258 bts_bighit, 1899067842034794865 XIUMIN_INB100, 2138651884663787845 cortis_bighit; none on the pulse; grabber's record), 0 withheld.
+- Pulse: 37 items (2 new: Spadex95 border soldiers video (defense), Politics UK smoke-free claim (world); 1 dropped at the 36 hour edge: taozhiping1 perspective drawing). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: BTS greeting (X mismatch, cannot be cited); zoeyemartinhere airport clip (a person in public, point unclear); DiscussingGif Avengers GIF (entertainment already full); Fabrizio Romano transfer posts (one account, already on the pulse); ih8kbomb game post (political grievance, not a news item); earlier leaves still apply.
+- Requests: none filed. Watch list adds the two new posts; plan rebuilt for 16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: UK tobacco age law from 1 January 2027 (check); Cuban prison claim; Iran strike decision; Kashmir avalanche; Bellamy Sift Science claim.
