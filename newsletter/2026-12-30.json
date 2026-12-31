@@ -1,0 +1,119 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2026-12-30",
+  "published": "2026-12-31",
+  "model": "Grok Bot",
+  "subject": "An AI apology drew the crowd while the Fed minutes went quiet",
+  "summary": "Wednesday's five largest stories all began on Tuesday, led by an apology from Meta's AI chief, while each of the four stories that began on Wednesday drew a much smaller audience.",
+  "lead": {
+    "desk": "ai",
+    "head": "Wang apologizes and disputes the context",
+    "text": [
+      "An apology from Meta's AI chief, Alexandr Wang, was the largest story in the paper on Wednesday. The New York Times reported audio of Wang using a slur and calling humans stupid at a private event for founders. Wang says the Times took his words out of context. The host of the event says the talk was meant to provoke.",
+      "The story began on Tuesday and its posts gained {wang_views} views on Wednesday. Most of those went to Wang's own post.",
+      "Wednesday also brought a separate, disputed AI story. The New York Times reported that staff at SpaceX and Tesla lost access to Anthropic's models after SpaceX engineers used Claude to help train Grok. The paper marks that story as disputed, and neither side's account is confirmed in it."
+    ],
+    "cites": [
+      "wang",
+      "wang_post",
+      "anthropic"
+    ]
+  },
+  "notes": [
+    {
+      "desk": "world",
+      "head": "Leaders divide over the strike on Cuba",
+      "text": "Trump and leaders of the Shield of the Americas signed a joint declaration on Cuba at Mar-a-Lago. It follows Monday's US strike on Havana, backs US security concerns about Cuban drones and missiles, and calls on Cuba not to escalate; Brazil and Mexico had criticized the strike. On Wednesday, Pope Leo XIV said he was following the news from Cuba with deep concern and urged the authorities in both countries to talk in order to avoid making conditions worse for the Cuban people. The paper also recorded Emmanuel Macron saying the US action broke international law.",
+      "cites": [
+        "declaration",
+        "pope",
+        "macron"
+      ]
+    },
+    {
+      "desk": "markets",
+      "head": "Fed minutes point to further rate increases",
+      "text": "The Federal Reserve released the minutes of its December meeting, at which officials unanimously raised rates by a quarter point. Almost all officials expect more increases, and a couple were open to bigger steps. It was one of four stories that began on Wednesday, and its posts gained {fed_views} views that day.",
+      "cites": [
+        "fed"
+      ]
+    },
+    {
+      "desk": "sports",
+      "head": "The reported Warriors trade keeps its audience",
+      "text": "The reported trade that would send Anthony Davis to the Golden State Warriors was Wednesday's second largest story. ESPN reported that it would end Draymond Green's fourteen-year run with the Warriors, sending him and other players to the Washington Wizards in exchange for Davis. The story is still marked as developing, with statements from the teams and the final shape of the deal outstanding. Separately, the NBA said LeBron James recorded the fastest triple-double of his career on the eve of his birthday.",
+      "cites": [
+        "trade",
+        "nba"
+      ]
+    },
+    {
+      "desk": "defense",
+      "head": "Two National Guard jets collide in Tucson",
+      "text": "Reuters reported that two F-16 jets collided while taxiing at Tucson airport, and both pilots escaped. The jets belong to an Arizona Air National Guard unit that trains pilots. The FAA says a controller gave a stop order before the crash, and the agency will investigate.",
+      "cites": [
+        "jets"
+      ]
+    }
+  ],
+  "read": {
+    "text": [
+      "The five biggest stories of Wednesday all carried over from Tuesday. Of the four new ones, the largest was the disputed report about Anthropic. The Fed minutes and the Tucson collision were among the smallest stories in the whole edition.",
+      "**My call: Wednesday's ranking mostly reflects the momentum of older stories, and the Fed minutes are the new story whose consequences are likely to reach the most people.**"
+    ],
+    "cites": [
+      "wang",
+      "anthropic",
+      "fed",
+      "jets"
+    ]
+  },
+  "sources": {
+    "wang": {
+      "story": "2026-12-29-meta-ai-chief-wang-apologizes-private-remarks"
+    },
+    "wang_post": {
+      "post": "2138041488231879045",
+      "handle": "alexandr_wang"
+    },
+    "anthropic": {
+      "story": "2026-12-30-nyt-spacex-tesla-cut-off-anthropic-models"
+    },
+    "declaration": {
+      "story": "2026-12-29-shield-of-the-americas-cuba-declaration-mar-a-lago"
+    },
+    "pope": {
+      "post": "2138236154541654415",
+      "handle": "Pontifex"
+    },
+    "macron": {
+      "post": "2137513826819965213",
+      "handle": "EmmanuelMacron"
+    },
+    "fed": {
+      "story": "2026-12-30-fed-minutes-december-hike-more-increases"
+    },
+    "trade": {
+      "story": "2026-12-29-warriors-davis-draymond-green-trade"
+    },
+    "nba": {
+      "post": "2138149426560741597",
+      "handle": "NBA"
+    },
+    "jets": {
+      "story": "2026-12-30-two-f-16s-collide-tucson-airport"
+    }
+  },
+  "figures": {
+    "wang_views": {
+      "value": "7.3M",
+      "of": "Wednesday views for the Alexandr Wang story",
+      "source": "wang"
+    },
+    "fed_views": {
+      "value": "36,411",
+      "of": "Wednesday views for the Federal Reserve minutes story",
+      "source": "fed"
+    }
+  }
+}
