@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T17:20:00Z",
-  "capture": "2026-12-31T1701Z",
+  "updated_at": "2026-12-31T18:50:00Z",
+  "capture": "2026-12-31T1812Z",
   "items": [
-    {
-      "id": "2138149426560741597",
-      "desk": "sports",
-      "line": "The NBA says LeBron James had the fastest triple-double of his career on the eve of his 42nd birthday: 16 points, 10 rebounds, 11 assists and 3 steals, with the tenth rebound coming at 22:30 minutes played.",
-      "also": []
-    },
     {
       "id": "2138165689475354668",
       "desk": "disaster",
@@ -31,12 +25,6 @@
       "id": "2138221275244007481",
       "desk": "world",
       "line": "Ed Miliband, a UK politician, posts a statement saying he is deeply concerned by an RSF offensive into Sudan’s Gedaref State from Ethiopian territory. It says the UK called at a private UN Security Council meeting on Monday for an immediate halt. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138163173148758281",
-      "desk": "offbeat",
-      "line": "Rainmaker1973, a science and curiosities account, posts a 56-second video it says was recorded in the cockpit of a Boeing 737 at the moment of a zero-visibility landing. The post gives no date, airline or airport. Not checked here.",
       "also": []
     },
     {
@@ -234,6 +222,11 @@
       "desk": "justice",
       "line": "Commentator Nathan J. Robinson posts that the US has discovered a prison on the eastern end of Cuba where inmates are held for decades without charge. He gives no source in the post. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2138675713834365309",
+      "desk": "tech",
+      "line": "Tesla says its Optimus Gen 3 robot in this 109-second video is fully autonomous, with no teleoperation, running on its cameras and on-board AI compute, and invites viewers to join its Optimus team. The video itself shows two people and a white humanoid robot on a lawn. Not checked here."
     }
   ]
 }

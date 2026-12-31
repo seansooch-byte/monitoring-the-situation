@@ -14480,3 +14480,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the four new posts and keeps the White House post (cited by 2026-12-29-shield-of-the-americas-cuba-declaration-mar-a-lago); plan rebuilt for 18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: thsottiaux rate-limit apology (find the company's own statement); the Cuba prison claim; Musk's New York Times posts and the Tesla deal he mentions; plus the items listed in the 16:50Z entry.
+
+## 2026-12-31T18:50Z
+- Captures read: 1812Z. Last read: 1812Z. No answers in it.
+- Not read: none.
+- X's check: 1812Z 157 confirmed, 0 missing, 0 mismatched, 2 withheld (neither on the pulse). Earlier runs unchanged (1303Z 2 and 1502Z 3 mismatched, ids in earlier entries). Build warns of 4 old story citations withheld or missing on X (2026-10-31-france-halloween-protests-spread, 2026-11-03-us-strike-qeshm-island, 2026-11-08-nvidia-board-probes-huang-china-spy, 2026-11-27-taliban-balkh-women-names-bibi).
+- Pulse: 39 items (1 new: Tesla Optimus Gen 3 video (tech); 2 dropped at the 36 hour edge: LeBron triple-double (sports), cockpit landing video (offbeat)). The build holds back 5 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: Fabrizio Romano's Real Madrid and Valencia posts (his account already holds a place); WSJ Ukrainian special forces in Sudan (defense has three; for the story pass); SayakaNeon (no text or media description); posts flagged private_individual or minor; the Clavicular photo set; Bijan Robinson screenshot; Tucker Carlson Iran post (stays for the story pass).
+- Requests: none filed. Watch list drops the two dropped posts and adds the Optimus post; plan rebuilt for 19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. The four withheld or missing citations in old stories are listed above. For the next story pass: WSJ Ukraine special forces in Sudan (find the WSJ article and other reporting); Optimus Gen 3 claim; plus the items in the 17:20Z entry.
