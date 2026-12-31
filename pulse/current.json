@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T19:15:00Z",
-  "capture": "2026-12-31T1903Z",
+  "updated_at": "2026-12-31T20:25:00Z",
+  "capture": "2026-12-31T2008Z",
   "items": [
     {
       "id": "2138251996243128399",
@@ -25,12 +25,6 @@
       "id": "2138236154541654415",
       "desk": "world",
       "line": "Pope Leo XIV says he is following the news from Cuba with deep concern. He urges the authorities of the United States and Cuba to engage in dialogue to avert any action that could worsen the conditions of the Cuban people, and calls for an end to all forms of violence.",
-      "also": []
-    },
-    {
-      "id": "2138183686206173687",
-      "desk": "science",
-      "line": "Elon Musk, replying to a post not shown here, says he works with hundreds of PhDs every week and objects to dividing companies into researchers and engineers. He says SpaceX does more relevant research than all aerospace academic labs combined. Not checked here.",
       "also": []
     },
     {
@@ -220,6 +214,18 @@
       "id": "2138613857367081116",
       "desk": "music",
       "line": "The Speedy HQ fan account says streamer IShowSpeed performed alongside the K-pop group LNGSHOT at the 2026 MBC Gayo Daejejeon, a year-end music show, in South Korea. The post carries a 71-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138241764289097781",
+      "desk": "offbeat",
+      "line": "Indonesian-language post, asking what is in the cat's eye, with a 37-second video of a hand holding two cotton swabs near a black cat's reddened eye, over the text \"Not every problem needs a surgical solution\". The post gives no date for the video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138233839285919987",
+      "desk": "offbeat",
+      "line": "TreuerKanzler posts a 95-second point-of-view video titled \"Rushing lidl firework\", showing a crowd inside a store entrance behind a row of shopping carts. The post does not say where or when it was filmed.",
       "also": []
     }
   ]

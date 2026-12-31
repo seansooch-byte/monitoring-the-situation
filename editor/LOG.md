@@ -14502,3 +14502,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the IShowSpeed post, drops the gaming post, keeps the F-16 post (cited by 2026-12-30-two-f-16s-collide-tucson-airport); plan rebuilt for 20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the items in the 18:50Z entry.
+
+## 2026-12-31T20:25Z
+- Captures read: 2008Z. Last read: 2008Z. No answers in it.
+- Not read: none.
+- X's check: 2008Z 64 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged. The build still warns of the four old story citations withheld or missing on X (listed in the 18:50Z entry).
+- Pulse: 39 items (2 new: black cat eye video, Indonesian (offbeat); Lidl firework POV video (offbeat); 1 dropped at the 36 hour edge: Elon Musk reply 2138183686206173687). The build holds back 3 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: SayakaNeon (no text or media description); ykilst lizard post (no media description, point cannot be worked out); seimaru_seven, 1820mybb, RadioGenoa, Kaya_Klips (private individuals); Clavicular post; Tucker Carlson Iran post (stays for the story pass).
+- Requests: none filed. Watch list drops the dropped post and adds the two new ones; plan rebuilt for 21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the items in the 18:50Z entry.
