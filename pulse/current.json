@@ -1,26 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T08:15:00Z",
-  "capture": "2026-12-31T0803Z",
+  "updated_at": "2026-12-31T09:20:00Z",
+  "capture": "2026-12-31T0907Z",
   "items": [
-    {
-      "id": "2138028529694478400",
-      "desk": "sports",
-      "line": "NFL reporter Ian Rapoport posts two pages of a memo he says Commissioner Roger Goodell sent to clubs after the Chargers-Dolphins game. The pages are dated 29 December 2026 and headed \"The Strength and Integrity of Our Game\". Adam Schefter reports the memo praises teams' efforts in week 16. Not checked here.",
-      "also": [
-        "2138028893613256972"
-      ]
-    },
     {
       "id": "2138031303832355108",
       "desk": "world",
       "line": "The market-news account unusual_whales says an Israeli security source claims, per Israel's Channel 14, that the US strike on Cuba aimed to stop an Iranian plot to assassinate President Trump at Mar-a-Lago. The post names no source that can be checked. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2138029114162569668",
-      "desk": "world",
-      "line": "Reporter Erin Banco posts a scoop saying President Trump received information last year from Israeli intelligence indicating that Iran had delivered drones to Cuba, which could use them to attack the US, including Mar-a-Lago. The post names no source. Not checked here."
     },
     {
       "id": "2138079490710364560",
@@ -99,12 +86,6 @@
       "also": [
         "2137981860093284450"
       ]
-    },
-    {
-      "id": "2138027853467820162",
-      "desk": "world",
-      "line": "US Treasury Secretary Scott Bessent says Iranian Revolutionary Guard members and their families on holiday in Phuket, Thailand were stranded after Treasury worked with Thai officials to ground their flights. He calls it part of \"Operation Economic Outcast\". Not checked here.",
-      "also": []
     },
     {
       "id": "2138221275244007481",
@@ -238,6 +219,12 @@
       "id": "2138117040275869991",
       "desk": "ideas",
       "line": "A Chinese-language post asks how to draw a sense of perspective easily. Its 60-second video shows a hand with a pencil over a forced-perspective drawing of a long hallway with an exit sign. The post says nothing more.",
+      "also": []
+    },
+    {
+      "id": "2138304763489829294",
+      "desk": "entertainment",
+      "line": "Wizarding World Direct says actor Noah Schnapp visited the sets of HBO’s \"Harry Potter and the Philosopher’s Stone\". The post carries a 126-second video of a young man in a Gryffindor-style robe. Not checked here.",
       "also": []
     }
   ]

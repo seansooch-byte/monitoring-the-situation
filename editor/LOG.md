@@ -14381,3 +14381,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the new post; plan rebuilt for 09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2026-12-31T09:20Z
+- Captures read: 0907Z. Last read: 0907Z. No answers in it.
+- Not read: none.
+- X's check: 0907Z 71 confirmed, 0 missing, 0 mismatched, 2 withheld (2055531322295337192 and one other; neither on the pulse). No missing or mismatched ids this pass.
+- Pulse: 37 items (1 new: Wizarding World Direct on Noah Schnapp at the Harry Potter set, entertainment; 3 dropped: RapSheet Goodell memo with Schefter attached, Bessent on Phuket, Erin Banco scoop, all at 35.4 hours or more). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: RadioGenoa fabric softener clip (private individual flag); WikifirstPost Clavicular photos (a named person's looks, nothing to check it against); TuckerCarlson on Iran (world already full); bscholl on the Supersonic Legalization Act (a signing claim I could not confirm outside X); SayakaNeon (link only); thsottiaux apology (ai desk full); fwmayor_ dance clip (who and what not stated); other Musk and Romano posts (second post from an account).
+- Requests: none filed. Watch list drops the four dropped posts and adds the new one; plan rebuilt for 10Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: bscholl Supersonic Legalization Act (check Congress.gov and the White House); Cuban prison claim.
