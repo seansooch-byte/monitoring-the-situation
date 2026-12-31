@@ -14304,3 +14304,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the three new posts and drops the four dropped ones; plan rebuilt for 02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Suffolk "Mog Off" dispersal orders; GTA 6 relationship-system claim; Lai "Taiwan is Taiwan".
+
+## 2026-12-31T02:50Z
+- Captures read: 0207Z. Last read: 0207Z. No answers in it.
+- Not read: none.
+- X's check: 0207Z 170 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 43 items (2 new: DarioAmodei on Anthropic's security priority (ai); BernieSanders on AI CEOs and bunkers (politics); 4 dropped: COVID19_disease WHO post, Dexerto PlayStation privacy, Netflix Spider-Man, TravelGov Rio, all at or past 36 hours). The build holds 3 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: JoshHall2024 on Comey's arrest (nothing found to confirm it; search shows only earlier indictments); NathanJRobinson on a Cuba "torture prison" (unclear, unchecked); D_Tarczynski on Trump "war on Islamic terror" (video, no description); WatcherGuru $50,000 Bitcoin (no description, second account post); Musk on Grok 5 (second Musk post; xAI is in it; searches found no confirmation of a Grok 5 beta).
+- Requests: none filed. Watch list adds the two new posts and drops the four dropped; plan rebuilt for 03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Comey claim (check docket); Grok 5 beta claim; Dario's "this week's attacks" and whether they tie to the NYT distillation story; Cuba "torture prison" posts.
