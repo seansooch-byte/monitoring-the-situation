@@ -14359,3 +14359,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list unchanged (the dropped posts are cited by stories from the last 48 hours); plan rebuilt for 07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: thsottiaux apology on rate limits (which company is not in the post); SophiaCai99 on a White House response to DSA praise of Cuba.
+
+## 2026-12-31T07:25Z
+- Captures read: 0700Z. Last read: 0700Z. No answers in it.
+- Not read: none.
+- X's check: 0700Z 65 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier run 0004Z now shows 1 missing (id not on the pulse; grabber's record).
+- Pulse: 38 items (0 new, 3 dropped: markbland Trump clip at 36.5 hours, dropsdotgg Kering clip and Holden_Culotta Mars photos at 35.4 hours or more). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: SayakaNeon (link only, point unclear); thsottiaux apology (ai desk already full); NathanJRobinson Cuban prison and SophiaCai99 White House (unconfirmed claims); PopCrave and buffys New Year animation (the platform is the subject); Nick Park knighthood (second DiscussingFilm post, not among the largest); further Romano, Schefter and NFL posts (sports already full).
+- Requests: none filed. Watch list drops the three dropped posts; plan rebuilt for 08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Nick Park knighthood (check the honours list); Cuban prison claim.
