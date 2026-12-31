@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T21:50:00Z",
-  "capture": "2026-12-31T2105Z",
+  "updated_at": "2026-12-31T22:20:00Z",
+  "capture": "2026-12-31T2204Z",
   "items": [
     {
       "id": "2138251996243128399",
       "desk": "sports",
       "line": "Football journalist Fabrizio Romano says police confirmed to ESPN that Santos goalkeeper Diógenes, 25, has died after a speedboat accident in Rio de Janeiro, and that his body was found today after searches. The post carries a photo of the player. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138208741476434201",
-      "desk": "defense",
-      "line": "The Open Source Intel account quotes a statement it attributes to Iran's army spokesperson, who calls the US naval blockade illegal and says Iranian Navy surveillance and control operations will expand from the eastern Strait of Hormuz to a wider area. The quoted text is cut off in the capture. Not checked here.",
       "also": []
     },
     {
@@ -247,6 +241,12 @@
       "also": [
         "2138724579157876787"
       ]
+    },
+    {
+      "id": "2138406492332024258",
+      "desk": "gaming",
+      "line": "Asmongold announces a game jam for all developers, teams and tools, running 1 to 28 January, with prizes he says total over $100,000. He frames it as a challenge to make a better game than Concord, and says the link to join is in a reply. Not checked here.",
+      "also": []
     }
   ]
 }

@@ -14524,3 +14524,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds seven new cited and pulse posts; plan rebuilt.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Iran escalation (Ynet vs Axios on a Trump decision, tanker moves), WSJ Ukrainian special forces in Sudan, Optimus Gen 3, Strasbourg Cathedral if reporting appears.
+
+## 2026-12-31T22:20Z
+- Captures read: 2204Z. Last read: 2204Z. No answers in it.
+- Not read: none.
+- X's check: 2204Z 174 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged.
+- Pulse: 42 items (1 new: Asmongold game jam (gaming); 1 dropped at the 36 hour edge: Osint613 post on Iran's army spokesperson (defense)). Ed Miliband (world, 10:30Z on 30 December) leaves at the next pass.
+- Added: none. Updated: none.
+- Left out: SayakaNeon (no text or media description); ChatGPT desktop app upload claim (not confirmed outside X); Melania accent post (claim about a real person, not confirmed); Grok 5 posts from Elon Musk (second post from an account already on the front; xAI is in them, for the story pass); posts flagged private_individual or minor.
+- Requests: none filed. Watch list adds the Asmongold post and drops the Osint613 post; plan rebuilt for 23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 release (xAI), Iran escalation, Ivory Coast troops to Haiti (Reuters).
