@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T07:25:00Z",
-  "capture": "2026-12-31T0700Z",
+  "updated_at": "2026-12-31T08:15:00Z",
+  "capture": "2026-12-31T0803Z",
   "items": [
     {
       "id": "2138028529694478400",
@@ -232,6 +232,12 @@
       "id": "2138340090384355706",
       "desk": "entertainment",
       "line": "The pop-culture account PopBase says Margot Robbie has been cast as the lead in a reboot of 'Pirates of the Caribbean' and that Johnny Depp is in talks to return as Jack Sparrow for a small appearance. It links a source it does not name in the text. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138117040275869991",
+      "desk": "ideas",
+      "line": "A Chinese-language post asks how to draw a sense of perspective easily. Its 60-second video shows a hand with a pencil over a forced-perspective drawing of a long hallway with an exit sign. The post says nothing more.",
       "also": []
     }
   ]

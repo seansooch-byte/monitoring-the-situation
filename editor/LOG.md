@@ -14370,3 +14370,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the three dropped posts; plan rebuilt for 08Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Nick Park knighthood (check the honours list); Cuban prison claim.
+
+## 2026-12-31T08:15Z
+- Captures read: 0803Z. Last read: 0803Z. No answers in it.
+- Not read: none.
+- X's check: 0803Z 22 confirmed, 0 missing, 0 mismatched, 0 withheld. No missing or mismatched ids this pass.
+- Pulse: 39 items (1 new: taozhiping1 drawing-perspective video, ideas; 0 dropped, none past 36 hours). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: viral_video321 cat eye clip (pet care, not English); SayakaNeon (link only); thsottiaux apology (ai desk full); Soulannpimpcess, 1820mybb, Kaya_Klips (private individual flags); AFpost (minor flag); marklhspace and Complex (X mismatch); second Musk posts.
+- Requests: none filed. Watch list adds the new post; plan rebuilt for 09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
