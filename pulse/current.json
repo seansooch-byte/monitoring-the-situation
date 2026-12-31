@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T14:40:00Z",
-  "capture": "2026-12-31T1407Z",
+  "updated_at": "2026-12-31T15:12:00Z",
+  "capture": "2026-12-31T1502Z",
   "items": [
     {
       "id": "2138141595257946189",
@@ -142,12 +142,6 @@
       "also": []
     },
     {
-      "id": "2138117040275869991",
-      "desk": "ideas",
-      "line": "A Chinese-language post asks how to draw a sense of perspective easily. Its 60-second video shows a hand with a pencil over a forced-perspective drawing of a long hallway with an exit sign. The post says nothing more.",
-      "also": []
-    },
-    {
       "id": "2138304763489829294",
       "desk": "entertainment",
       "line": "Wizarding World Direct says actor Noah Schnapp visited the sets of HBO’s \"Harry Potter and the Philosopher’s Stone\". The post carries a 126-second video of a young man in a Gryffindor-style robe. Not checked here.",
@@ -213,6 +207,16 @@
       "desk": "sports",
       "line": "CF_Budge, a college football fan of Oregon State, says the sport is harder to love now. The post lists players and coaches leaving after good or bad seasons, bowl games that do not matter and conference titles settled without a title game. It is an opinion.",
       "also": []
+    },
+    {
+      "id": "2138330474951176473",
+      "desk": "defense",
+      "line": "Spadex95, a small account, posts a 43-second video it says shows Indian and Chinese soldiers singing together at a border clash point. The post gives no date or place for the video. Not checked here."
+    },
+    {
+      "id": "2138609246615093506",
+      "desk": "world",
+      "line": "Politics UK, an aggregator account, says that from 1 January anyone in the UK born on or after 1 January 2009 will never be able to buy tobacco, and that adults face fines of up to £5,000 for buying on their behalf. Not checked here."
     }
   ]
 }
