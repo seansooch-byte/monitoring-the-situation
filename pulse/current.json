@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T05:30:00Z",
-  "capture": "2026-12-31T0502Z",
+  "updated_at": "2026-12-31T06:08:00Z",
+  "capture": "2026-12-31T0601Z",
   "items": [
-    {
-      "id": "2137977775864627425",
-      "desk": "sports",
-      "line": "NBA reporter Shams Charania says the Washington Wizards are trading Anthony Davis to the Golden State Warriors for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick. He cites sources and ESPN. Not checked here.",
-      "also": []
-    },
     {
       "id": "2138028529694478400",
       "desk": "sports",
@@ -52,11 +46,6 @@
       "line": "Aaron Rupar, a political journalist, posts a clip in which President Trump says Panama bought the Panama Canal for $1 and made \"perhaps the greatest real estate deal in history.\" A Panamanian representative answers that this is not true and that the Canal is Panamanian. Not checked here."
     },
     {
-      "id": "2137975751685332999",
-      "desk": "markets",
-      "line": "Watcher Guru, a crypto news account, says a federal judge has blocked Coinbase and Kalshi stock perpetual futures weeks after launch. The post gives no court, case or date. Not checked here."
-    },
-    {
       "id": "2138102797329432996",
       "desk": "medicine",
       "line": "Reuters reports that the US CDC has recorded a 23rd measles-related death in 2026. The post carries a link and no further detail."
@@ -95,12 +84,6 @@
       "id": "2138251996243128399",
       "desk": "sports",
       "line": "Football journalist Fabrizio Romano says police confirmed to ESPN that Santos goalkeeper Diógenes, 25, has died after a speedboat accident in Rio de Janeiro, and that his body was found today after searches. The post carries a photo of the player. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2137980096493592972",
-      "desk": "politics",
-      "line": "NewsWire_US, a news account, says Senate Democratic leader Chuck Schumer has put Sen. John Fetterman on the Senate Foreign Relations Committee. The post is a headline with a photo of two men in suits giving a thumbs up. Not checked here.",
       "also": []
     },
     {

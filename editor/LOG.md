@@ -14348,3 +14348,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the two dropped posts and adds the two new ones; plan rebuilt for 06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Tucker Carlson's Iran claims; CIA assessment of Cuban drones; Pirates of the Caribbean casting claim (check trade press).
+
+## 2026-12-31T06:15Z
+- Captures read: 0601Z. Last read: 0601Z. No answers in it.
+- Not read: none.
+- X's check: 0601Z 90 confirmed, 0 missing, 1 mismatched (2138183318986428469, Stray_Kids, a Korean teaser post; not on the pulse), 0 withheld.
+- Pulse: 41 items on 18 desks (0 new, 3 dropped: Shams Charania on the Davis trade, WatcherGuru on Microsoft, NewsWire_US on Schumer, all at 35.5 hours or more). Quiet: internet. The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: SayakaNeon (link only, point unclear); PopCrave on X's New Year like animation (the platform is the subject; not worth a place yet); NathanJRobinson on a Cuban prison and JoshHall2024 on Comey (unconfirmed claims about named people); DailyLoud and Soulannpimpcess Pokepalooza clips (private individual flags); thsottiaux apology (ai desk already has four); other Musk, DiscussingFilm and Romano posts (second post from an account).
+- Requests: none filed. Watch list unchanged (the dropped posts are cited by stories from the last 48 hours); plan rebuilt for 07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: thsottiaux apology on rate limits (which company is not in the post); SophiaCai99 on a White House response to DSA praise of Cuba.
