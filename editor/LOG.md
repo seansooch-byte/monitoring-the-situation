@@ -14392,3 +14392,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the four dropped posts and adds the new one; plan rebuilt for 10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: bscholl Supersonic Legalization Act (check Congress.gov and the White House); Cuban prison claim.
+
+## 2026-12-31T10:15Z
+- Captures read: 1002Z. Last read: 1002Z. No answers in it.
+- Not read: none.
+- X's check: 1002Z 58 confirmed, 0 missing, 1 mismatched (id not on the pulse; grabber's record), 0 withheld.
+- Pulse: 35 items (0 new, 2 dropped: unusual_whales Cuba strike claim and Acyn clip, both at 36 hours). The build holds 3 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: nothing new beyond earlier passes (SayakaNeon, thsottiaux, WikifirstPost, viral_video321, private_individual and minor flags, PopCrave and buffys animation, second Musk posts).
+- Requests: none filed. Watch list drops the two dropped posts; plan rebuilt for 11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: bscholl Supersonic Legalization Act; Cuban prison claim; Nick Park knighthood.
