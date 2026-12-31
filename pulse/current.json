@@ -1,23 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T12:30:00Z",
-  "capture": "2026-12-31T1206Z",
+  "updated_at": "2026-12-31T13:25:00Z",
+  "capture": "2026-12-31T1303Z",
   "items": [
-    {
-      "id": "2138079490710364560",
-      "desk": "music",
-      "line": "PopBase says Baekhyun, Chen and Xiumin will no longer be part of EXO from 8 January 2027, when their contracts with SM Entertainment expire. The post shows what it says is SM's announcement. The three members have not answered in anything checked here."
-    },
-    {
-      "id": "2138077616456491023",
-      "desk": "music",
-      "line": "SM Entertainment, in Korean, says its contracts and 18 June 2023 agreement with Baekhyun, Chen and Xiumin end on 7 January 2027. It says that from 8 January 2027 the three are no longer EXO members and may not use the EXO name, logo or related content, and that it will keep supporting EXO."
-    },
-    {
-      "id": "2138080104404181370",
-      "desk": "politics",
-      "line": "Aaron Rupar, a political journalist, posts a clip in which President Trump says Panama bought the Panama Canal for $1 and made \"perhaps the greatest real estate deal in history.\" A Panamanian representative answers that this is not true and that the Canal is Panamanian. Not checked here."
-    },
     {
       "id": "2138102797329432996",
       "desk": "medicine",
@@ -183,6 +168,26 @@
       "id": "2138466621232701773",
       "desk": "internet",
       "line": "PopCrave, a pop culture news account, says posts on X containing the phrase \"New Year\" have a custom \"like\" animation. The post carries two images, which the capture does not describe. Not checked here."
+    },
+    {
+      "id": "2138561491271835838",
+      "desk": "disaster",
+      "line": "BBC Breaking reports that dozens are feared dead after an avalanche hit a village in Indian-administered Kashmir, citing the region's chief minister. The post gives no figures beyond \"dozens\". Not checked here."
+    },
+    {
+      "id": "2138477894317854861",
+      "desk": "world",
+      "line": "Reuters reports that Iranian state media carried a video threatening a shooting of Donald Trump. The post gives no further detail on the video. Not checked here."
+    },
+    {
+      "id": "2138498767909191886",
+      "desk": "politics",
+      "line": "BBC Breaking reports that Trump has signed a law banning Chinese cars from the US, which it calls one of the biggest moves in the motor industry by Washington in decades."
+    },
+    {
+      "id": "2138577187142078915",
+      "desk": "life",
+      "line": "PopBase says Kiritimati (Christmas Island) has become the first place in the world to enter 2027. Not checked here."
     }
   ]
 }

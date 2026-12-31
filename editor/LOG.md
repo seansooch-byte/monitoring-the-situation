@@ -14425,3 +14425,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the three dropped posts and adds PopCrave; plan rebuilt for 13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Cuban prison claim; Iran strike decision; Supersonic Legalization Act; Nick Park knighthood.
+
+## 2026-12-31T13:25Z
+- Captures read: 1303Z. Last read: 1303Z. No answers in it.
+- Not read: none.
+- X's check: 1303Z 102 confirmed, 0 missing, 2 mismatched (2138501235280105704 mazzel_official, 2138621197911003424 pledis_17; neither on the pulse; grabber's record), 0 withheld.
+- Pulse: 32 items (4 new: BBC Breaking Kashmir avalanche (disaster), Reuters Iranian state media video (world), BBC Breaking Chinese car ban (politics), PopBase Kiritimati (life); 3 dropped at the 36 hour edge: PopBase EXO, SMTOWN EXO notice, atrupar clip). The build holds 5 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: nothing new beyond earlier passes (SayakaNeon, viral_video321, WikifirstPost, private_individual and minor flags, second Musk posts, NathanJRobinson Cuban prison, TuckerCarlson Iran post); NFL Pro Bowl graphics (sports already full); Fabrizio transfer posts (one account, already on the pulse).
+- Requests: none filed. Watch list drops the SMTOWN and atrupar posts, keeps the PopBase EXO post (cited by the live EXO story), adds the four new; plan rebuilt for 14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Kashmir avalanche; Cuban prison claim; Iran strike decision and the state media video; Supersonic Legalization Act; Nick Park knighthood.
