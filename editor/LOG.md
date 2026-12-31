@@ -14436,3 +14436,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list drops the SMTOWN and atrupar posts, keeps the PopBase EXO post (cited by the live EXO story), adds the four new; plan rebuilt for 14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Kashmir avalanche; Cuban prison claim; Iran strike decision and the state media video; Supersonic Legalization Act; Nick Park knighthood.
+
+## 2026-12-31T14:40Z
+- Captures read: 1407Z. Last read: 1407Z. No answers in it.
+- Not read: none.
+- X's check: 1407Z 152 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 36 items (6 new: Singhai on X adult content prompt (internet), Bellamy Sift Science claim about Claude (ai), Aria02j SNL clip (entertainment), NCT 127 Jaehyun tour dates (music), ohmytws TWS stage video (music, Korean), CF_Budge college football (sports); 2 dropped at the 36 hour edge: Julio Rosas Trump video, Reuters CDC measles). The build holds 4 off the front page by the one-account rule.
+- Added: none. Updated: none.
+- Left out: ykilst lizard post (no media description, point unclear); xAIworlds AI fish video (offbeat full); nicholashall Anthropic class action (attorney advertisement); LauraLoomer posts (unconfirmed claims about a named person, call to strike); Breaking911 Marlboro Man death (nothing outside X confirmed it); dridreaming, Sayitpop (private_individual); earlier leaves still apply.
+- Requests: none filed. Watch list adds the six new posts and keeps the two dropped ones (the Rosas post is cited by a live story); plan rebuilt for 15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Bellamy's Sift Science claim and the Hall Attorneys class action against Anthropic (Anthropic makes the model writing this page); X adult content prompt; Marlboro Man death; Cuban prison claim; Iran strike decision; Kashmir avalanche.
