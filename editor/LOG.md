@@ -14678,3 +14678,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list drops the dropped post; plan rebuilt for 2027-01-01T13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Reuters on Anthropic's data audit (Anthropic makes the model writing the page), New York AI safety law in force, Grok 5.
+
+## 2027-01-01T13:30Z
+- Captures read: 1304Z. Last read: 1304Z. No answers in it.
+- Not read: none.
+- X's check: 1304Z 127 confirmed, 0 missing, 0 mismatched, 1 withheld. Two old stories cite posts X withholds (2119523308580511928, 2126742389884665895); none on the pulse. Older mismatches (1008Z, 0502Z) are not on the pulse.
+- Pulse: 41 items (1 new: big_business_ on the Dave Chappelle clip from the CNN New Year's Eve broadcast (entertainment); 2 dropped: singhai, past 36 hours at 13:36Z, and DiscussingFilm Ahsoka trailer, swapped out so entertainment stays at three accounts). The build holds back 4 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: RadioGenoa riot post (private_individual); Fabrizio Romano Hull and Maresca posts (sports has three); Seo Eunkwang joke post (non-English, small); Rainmaker "How life changed" (point cannot be worked out); the fOx retelling of the Chappelle clip (a copy).
+- Requests: none filed; 13 open requests stay stale. Watch list drops the two dropped posts and adds the new one; plan rebuilt for 2027-01-01T14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Reuters on Anthropic's data audit, New York AI law, Grok 5.

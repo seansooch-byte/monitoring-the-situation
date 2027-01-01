@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T12:30:00Z",
-  "capture": "2027-01-01T1201Z",
+  "updated_at": "2027-01-01T13:27:00Z",
+  "capture": "2027-01-01T1304Z",
   "items": [
     {
       "id": "2138466621232701773",
@@ -27,12 +27,6 @@
       "id": "2138577187142078915",
       "desk": "life",
       "line": "PopBase says Kiritimati (Christmas Island) has become the first place in the world to enter 2027. Not checked here."
-    },
-    {
-      "id": "2138449207346295030",
-      "desk": "internet",
-      "line": "Mridul Singhai says consensual adult content is not being banned on X on 1 January. The post cites a California law that makes platforms ask uploaders of explicit media to confirm consent. X is part of xAI, maker of Grok, the model gathering this page's posts. Not checked here.",
-      "also": []
     },
     {
       "id": "2138458339247833340",
@@ -232,12 +226,6 @@
       "also": []
     },
     {
-      "id": "2138816776955654233",
-      "desk": "entertainment",
-      "line": "DiscussingFilm, an entertainment news account, announces that a new trailer for the second season of \"Ahsoka\" has been released. It says the season arrives on Disney+ on January 20.",
-      "also": []
-    },
-    {
       "id": "2138872078921306435",
       "desk": "entertainment",
       "line": "The account tarak9999 posts a poster with the titles \"Dragon\" and \"Luger\" and says Luger is coming on June 11, 2027. The poster reads \"worldwide release 11 June 2027\". Not checked here.",
@@ -248,6 +236,11 @@
       "desk": "gaming",
       "line": "Developer anshuc says he has released \"superdream\", an emulator that swaps modern graphics into classic Game Boy games, starting with Pokémon Emerald. He says it runs only on iOS for now and needs a legally obtained ROM. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2138880813005688846",
+      "desk": "entertainment",
+      "line": "big_business_ posts a 34-second clip of what it says is Dave Chappelle on CNN's New Year's Eve broadcast, telling host Andy Cohen he heard \"some fella took the knee\" to marry him, then joking that he thought Cohen was \"the wife\". Not checked here."
     }
   ]
 }
