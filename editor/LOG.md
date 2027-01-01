@@ -14546,3 +14546,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the two new posts and drops Miliband; plan rebuilt for 2027-01-01T00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 release (xAI), Iran escalation, Ivory Coast troops to Haiti.
+
+## 2027-01-01T00:42Z
+- Captures read: 0004Z. Last read: 0004Z. No answers in it.
+- Not read: none.
+- X's check: 0004Z 65 confirmed, 0 missing, 1 mismatched, 0 withheld. The mismatched post is the Tesla 2026 recap (2138741568387600579), not on the pulse. Earlier runs unchanged.
+- Pulse: 40 items (2 new: Lula remarks via Clash Report (world), Nick Sortor on the Communist Control Act memorandum (politics); 5 dropped at the 36 hour edge: Pope Leo on Cuba, Suffolk Police, GOV.UK bank holidays, Indonesian cat post, TreuerKanzler video). The build holds back 3 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: Tesla 2026 recap (X mismatch); unusual_whales Canada auto tariff post (second post from an account already on the front; not confirmed outside X); BRICSinfo "explosions heard in Iran" (no detail, not confirmed); PopBase and Kalshi stat posts (claims not confirmed); Grok 5 posts from Elon Musk (same account, xAI involved, for the story pass); posts flagged private_individual or minor.
+- Requests: none filed. Watch list adds two posts and drops five; plan rebuilt for 2027-01-01T01Z.
+- Shipped: see report.
+- For the main editor: grabber alert #2450 (X rate limiting, HTTP 429) noted. For the next story pass: Trump memorandum on the Communist Control Act and Cuba, Canada auto tariff to 35%, Grok 5 (xAI), Iran explosions reports.

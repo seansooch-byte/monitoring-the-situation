@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2026-12-31T23:20:00Z",
-  "capture": "2026-12-31T2305Z",
+  "updated_at": "2027-01-01T00:40:00Z",
+  "capture": "2027-01-01T0004Z",
   "items": [
     {
       "id": "2138251996243128399",
       "desk": "sports",
       "line": "Football journalist Fabrizio Romano says police confirmed to ESPN that Santos goalkeeper Diógenes, 25, has died after a speedboat accident in Rio de Janeiro, and that his body was found today after searches. The post carries a photo of the player. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138236154541654415",
-      "desk": "world",
-      "line": "Pope Leo XIV says he is following the news from Cuba with deep concern. He urges the authorities of the United States and Cuba to engage in dialogue to avert any action that could worsen the conditions of the Cuban people, and calls for an end to all forms of violence.",
       "also": []
     },
     {
@@ -43,18 +37,6 @@
       "id": "2138333894411948232",
       "desk": "politics",
       "line": "Senator Bernie Sanders says OpenAI CEO Sam Altman is stockpiling supplies and adding backup generators at home, and that Meta CEO Mark Zuckerberg built an underground bunker. He asks why and calls on AI CEOs to testify before the Senate HELP Committee. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138234065811652790",
-      "desk": "justice",
-      "line": "Suffolk Police, a UK force, say they know of possible \"mog off\" events in the county, publicised online for Ipswich, Sudbury and Newmarket on Wednesday 30 December, and that officers will patrol those town centres. The post does not explain what a \"mog off\" is.",
-      "also": []
-    },
-    {
-      "id": "2138242553178722634",
-      "desk": "world",
-      "line": "The UK government account GOV.UK lists the 2027 bank holidays in England and Wales, from New Year's Day on 1 January to substitute days for Christmas and Boxing Day on 27 and 28 December. Not checked here.",
       "also": []
     },
     {
@@ -205,18 +187,6 @@
       "also": []
     },
     {
-      "id": "2138241764289097781",
-      "desk": "offbeat",
-      "line": "Indonesian-language post, asking what is in the cat's eye, with a 37-second video of a hand holding two cotton swabs near a black cat's reddened eye, over the text \"Not every problem needs a surgical solution\". The post gives no date for the video. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138233839285919987",
-      "desk": "offbeat",
-      "line": "TreuerKanzler posts a 95-second point-of-view video titled \"Rushing lidl firework\", showing a crowd inside a store entrance behind a row of shopping carts. The post does not say where or when it was filmed.",
-      "also": []
-    },
-    {
       "id": "2138666849218802026",
       "desk": "world",
       "line": "CNN reports, citing sources, that Israel's new prime minister Gadi Eisenkot is living in a hotel while his predecessor Benjamin Netanyahu remains in the Jerusalem apartment used as the temporary official residence. The post carries a video of a speech and a link to CNN's article.",
@@ -252,6 +222,18 @@
       "id": "2138737888007487986",
       "desk": "ai",
       "line": "The SpaceX Super Intelligence account says Grok 5 beats all other frontier models on SpaceX and Tesla engineering benchmarks and scores 60 on Artificial Analysis. A benchmark table is attached. Grok is made by xAI, whose Grok gathers this page's posts. These are the account's own claims. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138522661596606673",
+      "desk": "world",
+      "line": "The Clash Report account posts remarks it attributes to Brazilian President Lula. He asks why the United States has not invested in small Caribbean and Central American countries, and says Latin American immigrants there are being expelled. No date given. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138763399253442942",
+      "desk": "politics",
+      "line": "Nick Sortor says President Trump has ordered the Justice Department to prioritize enforcing the Communist Control Act against people and groups tied to the Cuban government, and quotes a memorandum he says the White House issued. He says the full text is in his replies. Not checked here.",
       "also": []
     }
   ]
