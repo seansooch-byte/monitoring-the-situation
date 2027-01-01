@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T15:45:00Z",
-  "capture": "2027-01-01T1508Z",
+  "updated_at": "2027-01-01T16:20:00Z",
+  "capture": "2027-01-01T1600Z",
   "items": [
     {
       "id": "2138561491271835838",
@@ -45,12 +45,6 @@
       "id": "2138658983195906100",
       "desk": "science",
       "line": "Polymarket, a prediction-market account, says President Trump has signed a NASA bill authorizing a permanent US base on the Moon. A story on this page sets out what the bill says and what is not confirmed."
-    },
-    {
-      "id": "2138488687654748540",
-      "desk": "ai",
-      "line": "The account thsottiaux apologises, saying the team shipped too many products in December, including GPT-6.3 Astra. It says a person there turned off a rate limit, that it had already scheduled another reset, and that people will see an update tomorrow. The post does not name the company.",
-      "also": []
     },
     {
       "id": "2138675713834365309",

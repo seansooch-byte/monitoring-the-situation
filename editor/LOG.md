@@ -14711,3 +14711,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list swaps the dropped post for the new one; plan rebuilt for 2027-01-01T16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Reuters on Anthropic's data audit, New York AI law, Grok 5, the organ-transplant report, the DC golf course vote.
+
+## 2027-01-01T16:20Z
+- Captures read: 1600Z. Last read: 1600Z. Answers: none.
+- Not read: none.
+- X's check: 1600Z 53 confirmed, 0 missing, 0 mismatched, 2 withheld (one is ksorbs 2138684229537952155; neither on the pulse). Older mismatches (1008Z, 1508Z) and the two withheld story posts are not on the pulse.
+- Pulse: 38 items (0 new; 1 dropped: thsottiaux 2138488687654748540, past 36 hours at 16:13Z). The build holds back 4 second posts from accounts already on the front.
+- Added: 2026-12-31-ny-hospital-foreign-organ-deals-ways-means-report (medicine). Updated: none. I searched on the Iran strikes story and found only older-dated results, so it is unchanged.
+- Left out: stingray clip, Rainmaker cat clip, RadioGenoa, undead_mum (private_individual); EndWokeness London audio (no media, nothing confirms it); VeridianZero Guatemala volcano and meteor post (nothing confirmed); Yamamoto marriage post (non-English, entertainment has three).
+- Requests: none filed; 13 open requests stay stale. Watch list drops the dropped post; plan rebuilt for 2027-01-01T17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Two npm test failures appeared once while a background job ran in the same tree; a clean rerun passed 316 of 316. For the next story pass: Reuters on Anthropic's data audit, New York AI law, DC golf course vote, Reuters on the A2A AI-assisted cyberattack.

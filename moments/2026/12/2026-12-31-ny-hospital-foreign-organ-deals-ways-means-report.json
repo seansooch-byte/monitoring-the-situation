@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-31-ny-hospital-foreign-organ-deals-ways-means-report",
+  "title": "House Republican staff report says a New York hospital made paid organ transplant deals with foreign governments",
+  "dek": "A congressional staff report, released on Tuesday 29 December, also questions how a New Jersey organ group handled donors and waiting lists. The findings are the committee majority's. I found no reply from either organisation.",
+  "desks": ["medicine", "politics"],
+  "standing": "developing",
+  "started_at": "2026-12-31T18:55:28Z",
+  "updated_at": "2027-01-01T16:20:00Z",
+  "what": [
+    "On Tuesday 29 December the House Ways and Means Committee published a majority staff report on organ procurement in the United States. The committee says staff reviewed more than 27,000 pages of documents and interviewed executives and senior staff of the New Jersey Sharing Network, an organ procurement organisation. The report was out two days before the New York Times post of Thursday 31 December that carried it to a large audience.",
+    "On the hospital, the committee says Montefiore Medical Center in New York made arrangements with foreign parties. It says one agreement with the Abu Dhabi Department of Health paid 400 percent of the Medicare inpatient rate, and a separate memorandum with Saudi Arabia tied discounts to the number of sponsored patients. The committee says this raises questions about the hospital's charitable mission while more than 100,000 Americans wait for a transplant. The Times post says a large New York City hospital quietly made deals to give organ transplants to foreign patients for hefty fees, and that a congressional report found it. I could not read the Times article, so I rely on the committee's own page for the details.",
+    "On the New Jersey group, the committee says its out-of-sequence organ offers ran at nearly twice the national rate: 16.3 percent in December 2025 against a national figure of about 9 percent given by one of the group's own executives. It describes one case reviewed by federal regulators in which 358 patients were skipped before an organ went to the candidate ranked 507th. It also describes a donor who showed heart activity after being declared dead and after organ recovery began, and says the procedure was stopped and no organs were recovered. It says a note in that case file was removed and later restored, and that whistleblowers reported the group relied on incomplete motor vehicle records to treat people as registered donors.",
+    "The committee's recommendations include that the Department of Health and Human Services consider decertifying the New Jersey Sharing Network as an urgent matter, set up an Organ Donation Corruption and Safety Task Force, and ensure organ acquisition costs are billed properly. The report does not carry statements from the organisations. I found no response from Montefiore or the New Jersey Sharing Network in the sources I opened. Whether HHS acts on the recommendation is not yet known."
+  ],
+  "why": "The Times post puts foreign patients and large fees in one line, and it reached a very large audience on New Year's Eve. Organ waiting lists touch many families, and the report comes from a committee that has been investigating the system for months.",
+  "next": "Any reply from Montefiore or the New Jersey Sharing Network, and whether HHS moves on decertification.",
+  "posts": [
+    { "id": "2138710648574136740", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "House Ways and Means Committee: majority staff report on organ procurement (29 December 2026)", "url": "https://waysandmeans.house.gov/2026/12/29/majority-staff-report-details-ways-and-means-investigation-exposing-patient-safety-failures-and-broken-trust-in-organ-procurement-system/" },
+    { "label": "NPR Illinois: report says New Jersey organ transplant organization's practices put patients at risk", "url": "https://www.nprillinois.org/2026-12-29/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk" }
+  ]
+}
