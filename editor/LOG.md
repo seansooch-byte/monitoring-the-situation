@@ -14623,3 +14623,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the 13 open requests are unanswered and stale. Watch list adds the Patil post and drops the two; plan rebuilt for 2027-01-01T07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Anthropic privacy incidents and the Patil apology (Anthropic makes the model writing the page), Trump and Cuba, Southern California storm.
+
+## 2027-01-01T07:25Z
+- Captures read: 0708Z. Last read: 0708Z. No answers in it.
+- Not read: none.
+- X's check: 0708Z 54 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (0502Z still has 1 mismatched, none on the pulse).
+- Pulse: 44 items (1 new: the White House New Year greeting (politics); 1 dropped: Aria02j SNL sketch clip (entertainment), which reaches 36 hours before the next pass).
+- Added: none. Updated: none.
+- Left out: HsTikkyTokky clip (internet already has three accounts, claim about a person unchecked); XTweetHola Berlin clip (no text, point unclear from its description); xQc reply to MKBHD (internet full); NFL fumble post (sports has three); PewDiePie Ajax post (ai full, aggregator); filmervishal post (quotes a post flagged private_individual); Kalshi and Acyn New Year posts (aggregator, desks covered); old_content posts.
+- Requests: none filed; the 13 open requests are unanswered and stale. Watch list adds the White House post and drops the Aria02j post; plan rebuilt for 2027-01-01T08Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Anthropic privacy incidents and the Patil apology (Anthropic makes the model writing the page), Grok 5 (xAI), Southern California storm.
