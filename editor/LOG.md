@@ -14568,3 +14568,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the three new posts and drops two; plan rebuilt for 2027-01-01T02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 (xAI), Iran escalation, Times Square crowd on New Year's Eve, WSJ Ukraine and Sudan.
+
+## 2027-01-01T03:00Z
+- Captures read: 0206Z. Last read: 0206Z. No answers in it.
+- Not read: none.
+- X's check: 0206Z 166 confirmed, 0 missing, 3 mismatched, 0 withheld. The mismatched ids are in the grabber's run record for 0206Z; none is on the pulse or cited. Earlier runs unchanged.
+- Pulse: 42 items (1 new: The Hormuz Letter on the reported blasts in southern Iran (world); none dropped). The build holds back second posts from accounts already on the front.
+- Added: 2026-12-31-grok-5-beta-spacex-benchmarks (ai), 2026-12-31-iran-explosions-reported-us-denies-strikes (world). Updated: none (the Rose Parade story already carries the Saturday date).
+- Left out: Ivory Coast troops to Haiti, Trump memorandum on the Communist Control Act, Canada auto tariff, WSJ Ukraine in Darfur, Times Square crowd (not researched this pass); Strasbourg cathedral evacuation (non-English, names a man); Soulja Boy arrest and other posts flagged private_individual.
+- Requests: none filed. Watch list adds the eight posts cited by the two new stories; plan rebuilt.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Communist Control Act memorandum, Canada auto tariff, WSJ Ukraine and Sudan, Times Square, Iran follow-up after the 3 January Tehran visit.

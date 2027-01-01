@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T01:50:00Z",
-  "capture": "2027-01-01T0106Z",
+  "updated_at": "2027-01-01T02:55:00Z",
+  "capture": "2027-01-01T0206Z",
   "items": [
     {
       "id": "2138350574596759632",
@@ -240,6 +240,12 @@
       "id": "2138734801968312428",
       "desk": "disaster",
       "line": "The account ScooterCasterNY says people were trampled and knocked down on the evening of 31 December as a crowd rushed a gate on Sixth Avenue on the way to Times Square. It says police shut the barricades and an officer told the crowd everyone would get in. The post carries a 129-second video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138787371021901939",
+      "desk": "world",
+      "line": "The Hormuz Letter says the US struck Revolutionary Guard targets in Sirik, Qeshm Island and Bandar Abbas, \"per initial reports\", after loud blasts in southern Iran. US and Iranian officials quoted by Around Prague deny strikes. Not confirmed here.",
       "also": []
     }
   ]

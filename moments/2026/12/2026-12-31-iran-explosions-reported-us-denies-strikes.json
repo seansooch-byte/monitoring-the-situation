@@ -1,0 +1,29 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-31-iran-explosions-reported-us-denies-strikes",
+  "title": "Explosions reported in southern Iran on New Year's Eve; US and Iranian officials deny strikes",
+  "dek": "Posts said the US had attacked Iran. Officials on both sides say no, and nobody has said what the blasts were.",
+  "desks": ["world"],
+  "standing": "disputed",
+  "started_at": "2026-12-31T23:07:57Z",
+  "updated_at": "2027-01-01T02:50:00Z",
+  "what": [
+    "Late on Thursday 31 December, Eastern time, posts began saying explosions had been heard in Iran. The first one in this record, from BRICSinfo, says only that explosions were heard. Others name Bandar Abbas and Qeshm Island on the Strait of Hormuz, and some add Sirik and a fighter base near Isfahan. One account, The Hormuz Letter, says the US struck Revolutionary Guard targets, \"per initial reports\". Nick Sortor says the cause is unconfirmed.",
+    "Israel's Channel 12 reported blasts on Qeshm and in Bandar Abbas, as relayed by UNN. UNN says the US had not confirmed any involvement. Around Prague, a Czech news site, reports that senior officials at US Central Command said there were no American strikes in Iran that night. It also reports that the office of the governor of Hormozgan province denied attacks on Bandar Abbas airport, Sirik and Qeshm Island, and that sources in the Isfahan area denied strikes there.",
+    "Asked on Thursday evening whether he expects renewed strikes on Iran, President Trump said, in a clip posted by Rapid Response 47: \"Nothing imminent, but Iran is misbehaving.\" He also said he would not say in advance if strikes were planned.",
+    "I could not find a casualty count or any report that says what caused the blasts. The same report says satellite navigation was disrupted in southern Iran and Qatar. I found no confirmation of any link between that and the blasts. UNN notes the US has struck the same areas in earlier exchanges."
+  ],
+  "why": "Talk of renewed strikes on Iran was already running, and the reports named places the US has struck before, so a guess about the cause spread as a headline.",
+  "next": "A statement saying what the explosions were, and the visit to Tehran planned for Sunday 3 January by the foreign ministers of Qatar, Egypt, Turkey, Saudi Arabia and Pakistan, as UNN reports it.",
+  "posts": [
+    { "id": "2138774186751639591", "role": "origin" },
+    { "id": "2138787371021901939", "role": "voice" },
+    { "id": "2138783834489643447", "role": "voice" },
+    { "id": "2138817156938645953", "role": "official" }
+  ],
+  "sources": [
+    { "label": "UNN: Explosions rang out in Iran on New Year's Eve, reports emerged of a possible US attack", "url": "https://unn.ua/en/news/explosions-rang-out-in-iran-on-new-years-eve-reports-emerged-of-a-possible-us-attack" },
+    { "label": "Around Prague: Iran explosion reports, what we know as Iranian and US officials deny strikes", "url": "https://aroundprague.cz/en/news/world/iran-explosion-reports-what-we-know-as-iranian-and-us-officials-deny-strikes" },
+    { "label": "Times of Israel liveblog, 1 January 2027 (Trump says nothing imminent)", "url": "https://www.timesofisrael.com/liveblog-january-1-2027" }
+  ]
+}
