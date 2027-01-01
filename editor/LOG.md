@@ -14744,3 +14744,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list swaps the dropped post for the new one; plan rebuilt for 2027-01-01T19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: TMZ GloRilla charge, Reuters on Anthropic's data audit, New York AI law, the Shahed/E-3 footage date.
+
+## 2027-01-01T19:40Z
+- Captures read: 1908Z. Last read: 1908Z. Answers: none.
+- Not read: none.
+- X's check: 1908Z 111 confirmed, 0 missing, 0 mismatched, 1 withheld. Older mismatches and withheld posts are not on the pulse.
+- Pulse: 38 items, unchanged (0 new, 0 dropped). The oldest kept items are 34.5 hours old and leave at the next pass or two: BBCBreaking 2138561491271835838 and MCUPerfectGifs 2138560816206999857. Nothing in 1908Z beat the posts already shown; pulse file not rewritten.
+- Added: none. Updated: none.
+- Left out: stingray, RadioGenoa, undead_mum, MAMAplott, Awk20000, zevonera (private_individual); Yamamoto marriage post and EndWokeness London audio (as before); VeridianZero Guatemala volcano and meteor post (nothing confirmed); Carney on US auto tariffs (world already has four items; candidate for the next story pass).
+- Requests: none filed; watch list and plan unchanged.
+- Shipped: no, nothing changed on the site.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
