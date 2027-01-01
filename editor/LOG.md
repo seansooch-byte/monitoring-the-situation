@@ -14645,3 +14645,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the 13 open requests are unanswered and stale. Watch list adds the freezer clip and drops MarkClarkk; plan rebuilt for 2027-01-01T10Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Anthropic privacy incidents and the Patil apology (Anthropic makes the model writing the page), Grok 5 (xAI), Southern California storm.
+
+## 2027-01-01T10:55Z
+- Captures read: 1008Z. Last read: 1008Z. No answers in it.
+- Not read: none.
+- X's check: 1008Z 51 confirmed, 0 missing, 1 mismatched (2138781802521039251, EthanReidMorro Grok 5 clip), 0 withheld. 0502Z still has 1 mismatched; 2138765833895907734 (ProximalHQ) is also mismatched. None of these are on the pulse.
+- Pulse: 43 items (3 new: DiscussingFilm on the Ahsoka season 2 trailer (entertainment); tarak9999 on the Luger release date (entertainment); anshuc on the superdream emulator (gaming, the only gaming post of note); 5 dropped: Asmongold, WatcherGuru, DarioAmodei, unusual_whales, NathanJRobinson, all written before 2026-12-31T00:00Z and past 36 hours before the next pass). The build holds back 4 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: EndWokeness London audio post (no media, point cannot be worked out); leeca_kagura and enojunjunjun Japanese posts (about named people, content not checkable); Elon Musk's Grok 5 and New Year posts (account already on front, ai full); Bengals and Baylor-Missouri posts (sports has three); UK tobacco posts (world full); old_content and private_individual posts.
+- Requests: none filed; the 13 open requests are unanswered and stale. Watch list adds the three new posts and drops the five; plan rebuilt for 2027-01-01T11Z.
+- Shipped: yes, commit e0eda42e, live audit clean.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Anthropic privacy incidents and the Patil apology (Anthropic makes the model writing the page), Grok 5 (xAI), UK generational tobacco ban, Bengals win the AFC North.
