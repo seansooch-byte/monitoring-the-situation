@@ -1,13 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T18:40:00Z",
-  "capture": "2027-01-01T1809Z",
+  "updated_at": "2027-01-01T20:45:00Z",
+  "capture": "2027-01-01T2000Z",
   "items": [
-    {
-      "id": "2138561491271835838",
-      "desk": "disaster",
-      "line": "BBC Breaking reports that dozens are feared dead after an avalanche hit a village in Indian-administered Kashmir, citing the region's chief minister. The post gives no figures beyond \"dozens\". Not checked here."
-    },
     {
       "id": "2138751939575746665",
       "desk": "ai",
@@ -139,12 +134,6 @@
       "also": []
     },
     {
-      "id": "2138560816206999857",
-      "desk": "entertainment",
-      "line": "The account MCUPerfectGifs says that if you start 'Avengers: Endgame' at exactly 9:29:30 PM on New Year's Eve, Tony Stark snaps his fingers at midnight. The 35-second video shows a phone clock and a film on a television, with a caption from a viewer who says it worked.",
-      "also": []
-    },
-    {
       "id": "2138785559690756343",
       "desk": "defense",
       "line": "Journalist Trey Yingst says multiple US aerial refuelers landed in Tel Aviv within the last hour, and that the flights can be seen on public flight trackers. He posted on the evening of 31 December, Eastern time. Not checked here.",
@@ -226,6 +215,16 @@
       "id": "2139007185694707881",
       "desk": "defense",
       "line": "OSINTtechnical posts a 6-second clip it says shows an Iranian Shahed-136 drone hitting a US E-3 Sentry AWACS aircraft at Prince Sultan Air Base in Saudi Arabia in March of last year. The post gives no source for the footage. Not checked here."
+    },
+    {
+      "id": "2139069508056666165",
+      "desk": "sports",
+      "line": "ESPN reporter Pete Thamel says, citing sources, that the Rose Bowl college football playoff game has been moved to Saturday at 4 p.m. Eastern on ABC because conditions raised safety concerns. The post has an ESPN image of a foggy stadium. Not checked here."
+    },
+    {
+      "id": "2139082785125994801",
+      "desk": "disaster",
+      "line": "New York City Mayor Zohran Mamdani says he has been briefed on an explosion at about 11:30 a.m. on Friday 1 January in the East Village. He says first responders arrived in under five minutes and found a small box truck had exploded, blowing out windows of nearby buildings. The captured text cuts off mid-sentence."
     }
   ]
 }

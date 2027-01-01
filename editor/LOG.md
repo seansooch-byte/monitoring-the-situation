@@ -14755,3 +14755,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; watch list and plan unchanged.
 - Shipped: no, nothing changed on the site.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2027-01-01T20:45Z
+- Captures read: 2000Z. Last read: 2000Z. Answers: none.
+- Not read: none.
+- X's check: 2000Z 145 confirmed, 0 missing, 0 mismatched, 0 withheld. Older mismatches and withheld posts are not on the pulse.
+- Pulse: 38 items (2 new: PeteThamel Rose Bowl moved to Saturday (sports); NYCMayor East Village truck explosion (disaster); 2 dropped: BBCBreaking 2138561491271835838 and MCUPerfectGifs 2138560816206999857, at about 36 hours). The build shows 35 and holds back second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: darealmattjones truck-explosion video (small account, no media description) and a second ScooterCasterNY item (account already on the pulse); private_individual posts; Yamamoto marriage post, EndWokeness London audio, VeridianZero volcano and meteor post (as before).
+- Requests: none filed; 13 open requests stay stale. Watch list swaps two dropped ids for two new; plan rebuilt for 2027-01-01T21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: East Village box truck explosion (casualties unconfirmed outside X), Rose Bowl postponement, ns123abc claims on the Anthropic data incident (Anthropic makes Claude), TMZ GloRilla charge, Carney on US auto tariffs.
