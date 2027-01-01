@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T17:30:00Z",
-  "capture": "2027-01-01T1708Z",
+  "updated_at": "2027-01-01T18:40:00Z",
+  "capture": "2027-01-01T1809Z",
   "items": [
     {
       "id": "2138561491271835838",
@@ -76,12 +76,6 @@
       "id": "2138737888007487986",
       "desk": "ai",
       "line": "The SpaceX Super Intelligence account says Grok 5 beats all other frontier models on SpaceX and Tesla engineering benchmarks and scores 60 on Artificial Analysis. A benchmark table is attached. Grok is made by xAI, whose Grok gathers this page's posts. These are the account's own claims. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138522661596606673",
-      "desk": "world",
-      "line": "The Clash Report account posts remarks it attributes to Brazilian President Lula. He asks why the United States has not invested in small Caribbean and Central American countries, and says Latin American immigrants there are being expelled. No date given. Not checked here.",
       "also": []
     },
     {
@@ -227,6 +221,11 @@
       "also": [
         "2138864250902982855"
       ]
+    },
+    {
+      "id": "2139007185694707881",
+      "desk": "defense",
+      "line": "OSINTtechnical posts a 6-second clip it says shows an Iranian Shahed-136 drone hitting a US E-3 Sentry AWACS aircraft at Prince Sultan Air Base in Saudi Arabia in March of last year. The post gives no source for the footage. Not checked here."
     }
   ]
 }

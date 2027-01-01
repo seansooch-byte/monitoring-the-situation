@@ -14733,3 +14733,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list drops the two, adds the three new ids; plan rebuilt for 2027-01-01T18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2027-01-01T18:40Z
+- Captures read: 1809Z. Last read: 1809Z. Answers: none.
+- Not read: none.
+- X's check: 1809Z 167 confirmed, 0 missing, 1 mismatched, 2 withheld. Older mismatches and withheld posts are not on the pulse.
+- Pulse: 38 items (1 new: OSINTtechnical Shahed-136 clip (defense); 1 dropped: clashreport 2138522661596606673, at 36 hours). The build shows 35 on the pulse and holds back second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: TMZ on GloRilla felony charge (claim about a real person, not confirmed outside X here; justice has no item, candidate for the next story pass); stingray, RadioGenoa, undead_mum, MAMAplott (private_individual); Yamamoto marriage post and EndWokeness London audio (as before).
+- Requests: none filed; 13 open requests stay stale. Watch list swaps the dropped post for the new one; plan rebuilt for 2027-01-01T19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: TMZ GloRilla charge, Reuters on Anthropic's data audit, New York AI law, the Shahed/E-3 footage date.
