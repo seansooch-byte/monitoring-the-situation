@@ -14590,3 +14590,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the three new posts; plan rebuilt for 2027-01-01T04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 (xAI), Iran follow-up, Times Square crowd, WSJ Ukraine and Sudan.
+
+## 2027-01-01T04:20Z
+- Captures read: 0400Z. Last read: 0400Z. No answers in it.
+- Not read: none.
+- X's check: 0400Z 47 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged (0305Z had 1 mismatched and 1 withheld, none on the pulse).
+- Pulse: 45 items (4 new: ProgressBar202_ "2027 is 0% complete" (internet), New York Times on the Southern California storm (disaster), Reuters on the S&P 500 for 2026 (markets), AMAZlNGNATURE on skate eggs off Canada (science); 4 dropped: Wizarding World Direct and JMilei past 36 hours, BRICSinfo China post no longer available on X, ZeroHedge Fed lines as the oldest and smallest). The build holds back 4 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: EndWokeness London New Year audio clip (replies are mostly insults about a city's people; claim unchecked); WatcherGuru on an Anthropic audit (unconfirmed, ai desk already full, for the story pass); Kiefer Sutherland charge (real person, not confirmed outside X); Hasan Piker post (same account as the London clip); visegrad24 Strasbourg and Berlin posts, dridreaming and Sayitpop posts (flagged private_individual).
+- Requests: none filed; the 13 open requests are unanswered and stale. Watch list adds the four new posts and drops four; plan rebuilt for 2027-01-01T05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Southern California storm and tornado, Trump on ground troops in Cuba, Anthropic privacy suit and audit claim (Anthropic makes the model writing the page), Iran follow-up.

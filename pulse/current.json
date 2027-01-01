@@ -1,14 +1,8 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T03:15:00Z",
-  "capture": "2027-01-01T0305Z",
+  "updated_at": "2027-01-01T04:20:00Z",
+  "capture": "2027-01-01T0400Z",
   "items": [
-    {
-      "id": "2138350574596759632",
-      "desk": "markets",
-      "line": "ZeroHedge posts lines it attributes to the Federal Reserve: most officials said progress on lowering inflation had stalled, several said price pressures had become more widespread, and a number said cyber incidents could worsen the downside risk. The post does not name the document. Not checked here.",
-      "also": []
-    },
     {
       "id": "2138409964192608633",
       "desk": "tech",
@@ -55,12 +49,6 @@
       "id": "2138340090384355706",
       "desk": "entertainment",
       "line": "The pop-culture account PopBase says Margot Robbie has been cast as the lead in a reboot of 'Pirates of the Caribbean' and that Johnny Depp is in talks to return as Jack Sparrow for a small appearance. It links a source it does not name in the text. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138304763489829294",
-      "desk": "entertainment",
-      "line": "Wizarding World Direct says actor Noah Schnapp visited the sets of HBO’s \"Harry Potter and the Philosopher’s Stone\". The post carries a 126-second video of a young man in a Gryffindor-style robe. Not checked here.",
       "also": []
     },
     {
@@ -143,12 +131,6 @@
       "id": "2138488687654748540",
       "desk": "ai",
       "line": "The account thsottiaux apologises, saying the team shipped too many products in December, including GPT-6.3 Astra. It says a person there turned off a rate limit, that it had already scheduled another reset, and that people will see an update tomorrow. The post does not name the company.",
-      "also": []
-    },
-    {
-      "id": "2138299828149100834",
-      "desk": "world",
-      "line": "Argentine President Javier Milei posts, in Spanish, a photo of himself, Donald Trump and Nayib Bukele seated together. He says it is for his political opponents on the left, whom he says have not cried enough yet.",
       "also": []
     },
     {
@@ -249,12 +231,6 @@
       "also": []
     },
     {
-      "id": "2138691662368961000",
-      "desk": "world",
-      "line": "BRICSinfo, an account that posts news about the BRICS group of countries, says China has officially entered 2027. The 60-second video shows a night crowd holding up phones beside a river. The post does not say where it was filmed. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2138668504027214191",
       "desk": "life",
       "line": "The account travel_xx posts a 19-second video of what it calls New Year night in Hong Kong. It shows a drone light display forming a large figure above the city skyline. The post does not say which display this is. Not checked here.",
@@ -264,6 +240,30 @@
       "id": "2138396470302908899",
       "desk": "gaming",
       "line": "MarkClarkk says a jump took 98 hours, with the tag #GTA6. His video shows a motorcycle rider in a game street and the text \"98+ HOURS LATER\" and \"ATTEMPT #3\". The post does not say which game it is. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138789168884941300",
+      "desk": "internet",
+      "line": "The account ProgressBar202_ posts an image of a progress bar, mostly black with a thin gray unfilled strip at the right edge, with the caption \"2027 is 0% complete.\" It is a New Year joke posted just after midnight on 1 January, Eastern time.",
+      "also": []
+    },
+    {
+      "id": "2138802574904152450",
+      "desk": "disaster",
+      "line": "The New York Times says an intense storm system has so far brought heavy rain, mudslides and a tornado to Southern California. The post links the Times report and gives no figures. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138837665256460473",
+      "desk": "markets",
+      "line": "Reuters reports that the S&P 500 advanced for 2026 despite losses in the last four months of the year. The post links the Reuters story.",
+      "also": []
+    },
+    {
+      "id": "2138802404103795017",
+      "desk": "science",
+      "line": "The aggregator AMAZlNGNATURE says scientists found millions of skate eggs on underwater mountains off Canada, in what it calls the biggest skate nursery of its kind ever found. It names no study or researchers. Not checked here.",
       "also": []
     }
   ]
