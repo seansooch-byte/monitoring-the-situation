@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T08:45:00Z",
-  "capture": "2027-01-01T0803Z",
+  "updated_at": "2027-01-01T09:40:00Z",
+  "capture": "2027-01-01T0903Z",
   "items": [
     {
       "id": "2138409964192608633",
@@ -190,12 +190,6 @@
       "also": []
     },
     {
-      "id": "2138396470302908899",
-      "desk": "gaming",
-      "line": "MarkClarkk says a jump took 98 hours, with the tag #GTA6. His video shows a motorcycle rider in a game street and the text \"98+ HOURS LATER\" and \"ATTEMPT #3\". The post does not say which game it is. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2138789168884941300",
       "desk": "internet",
       "line": "The account ProgressBar202_ posts an image of a progress bar, mostly black with a thin gray unfilled strip at the right edge, with the caption \"2027 is 0% complete.\" It is a New Year joke posted just after midnight on 1 January, Eastern time.",
@@ -265,6 +259,12 @@
       "id": "2138887993326723170",
       "desk": "business",
       "line": "Reuters reports that a Chinese court has declared the main property unit of Evergrande bankrupt. The post gives no court, date or detail beyond the headline and links to the Reuters story.",
+      "also": []
+    },
+    {
+      "id": "2138766045829566962",
+      "desk": "offbeat",
+      "line": "Ian Kleibor, who posts about AI in Portuguese, shares a 29-second video of an open door beside a red soda display and shelves covered in ice. His caption says a man almost became \"the missing link\". The post gives no place or date for the video. Not checked here.",
       "also": []
     }
   ]
