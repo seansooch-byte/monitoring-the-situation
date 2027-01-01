@@ -14689,3 +14689,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list drops the two dropped posts and adds the new one; plan rebuilt for 2027-01-01T14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Reuters on Anthropic's data audit, New York AI law, Grok 5.
+
+## 2027-01-01T14:45Z
+- Captures read: 1400Z. Last read: 1400Z. No answers in it.
+- Not read: none.
+- X's check: 1400Z 161 confirmed, 0 missing, 0 mismatched, 0 withheld. Older mismatches (0502Z, 1008Z) and the two withheld story posts are not on the pulse.
+- Pulse: 39 items (1 new: nytimes on the hospital organ-transplant report (medicine); 3 dropped: David Bellamy 2138458339247833340 and WSJ 2138456358714237047 past 36 hours, PopCrave 2138466621232701773 at 35.7 hours). The build holds back 5 second posts from accounts already on the front, including the nytimes avalanche post now that the larger nytimes post is on the page.
+- Added: none. Updated: none.
+- Left out: xQc Grok5 review (ai has three accounts, Grok involved, small); cnnbrk DC golf course vote (politics has three); UNICEF board post (one-sided claim, nothing confirmed); ToonHive Glitch lawsuit (entertainment has three); RadioGenoa riot post (private_individual); undead_mum post (private_individual).
+- Requests: none filed; 13 open requests stay stale. Watch list drops the three, adds the new one; plan rebuilt for 2027-01-01T15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the New York hospital organ-transplant report (congressional report; source to be found), the federal commission's DC golf course vote, Reuters on Anthropic's data audit, New York AI law, Grok 5.
