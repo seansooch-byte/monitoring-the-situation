@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T22:25:00Z",
-  "capture": "2027-01-01T2203Z",
+  "updated_at": "2027-01-01T23:35:00Z",
+  "capture": "2027-01-01T2307Z",
   "items": [
     {
       "id": "2138751939575746665",
@@ -238,6 +238,16 @@
       "desk": "sports",
       "line": "HT Spor, in Turkish, says Cristiano Ronaldo's free kick went over the top and out, in a match tagged #SPL. The post has a 32-second clip and gives no date for the match.",
       "also": []
+    },
+    {
+      "id": "2139103557379088507",
+      "desk": "life",
+      "line": "Roger Stone says his 18th annual international best and worst dressed list is out, and links to it on his own style site. Not checked here."
+    },
+    {
+      "id": "2139110388381687945",
+      "desk": "music",
+      "line": "The Pop Base account says Olivia Rodrigo’s website calendar is highlighting 5 January, with two images of the singer and the calendar. The post does not say what the date is for."
     }
   ]
 }

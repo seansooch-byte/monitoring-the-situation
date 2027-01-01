@@ -14788,3 +14788,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds the two new ids; plan rebuilt for 2027-01-01T23Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Real Madrid and JJ Gabriel move (Romano), Communist Control Act order, Axios scoop on Trump and Eisenkot, Anthropic data incident claims (Anthropic makes Claude), Carney on US auto tariffs.
+
+## 2027-01-01T23:35Z
+- Captures read: 2307Z. Last read: 2307Z. Answers: none.
+- Not read: none.
+- X's check: 2307Z 122 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 42 items (2 new: Roger Stone's best and worst dressed list (life); Pop Base on Olivia Rodrigo's website calendar (music); 0 dropped, all within 36 hours; two music and world items are at about 35 hours and leave next pass).
+- Added: none. Updated: none.
+- Left out: JD Vance New Year photo and the reactions to it (the photo shows children); private_individual posts; the JetBlue/FLL posts (no post explains them); Mashhad explosion and assassination-speculation posts (unconfirmed, not researched); Yamamoto, EndWokeness, VeridianZero (as before).
+- Requests: none filed; 13 open requests stay stale. Watch list adds the two new ids; plan rebuilt for 2027-01-02T00Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: reported US and Israeli strikes on Iran with explosions in Mashhad (Axios via Pop Base; nothing confirmed outside X), Communist Control Act order on Cuba, Anthropic data incident claims (Anthropic makes Claude), Carney on US auto tariffs.
