@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T07:25:00Z",
-  "capture": "2027-01-01T0708Z",
+  "updated_at": "2027-01-01T08:45:00Z",
+  "capture": "2027-01-01T0803Z",
   "items": [
     {
       "id": "2138409964192608633",
@@ -259,6 +259,12 @@
       "id": "2138862784750231839",
       "desk": "politics",
       "line": "The White House account posts a New Year greeting, \"Happy New Year from the White House\", over a photo of Donald Trump and a woman in white embracing as they watch fireworks, under the text \"Happy New Year 2027\".",
+      "also": []
+    },
+    {
+      "id": "2138887993326723170",
+      "desk": "business",
+      "line": "Reuters reports that a Chinese court has declared the main property unit of Evergrande bankrupt. The post gives no court, date or detail beyond the headline and links to the Reuters story.",
       "also": []
     }
   ]
