@@ -1,0 +1,25 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-31-uk-generational-tobacco-ban-starts",
+  "title": "The UK's ban on selling tobacco to anyone born in 2009 or later starts on 1 January",
+  "dek": "Nobody born on or after 1 January 2009 can be sold tobacco, now or at any age. People born earlier are not affected.",
+  "desks": ["world", "medicine"],
+  "standing": "established",
+  "started_at": "2026-12-31T12:12:32Z",
+  "updated_at": "2027-01-01T11:25:00Z",
+  "what": [
+    "The Tobacco and Vapes Act received Royal Assent on 29 April 2026, according to the UK government. From 1 January 2027 the NHS says it is illegal for shops and other retailers anywhere in the UK to sell tobacco products to anyone born on or after 1 January 2009. This covers cigarettes, hand-rolling tobacco, cigars, herbal smoking products and cigarette papers.",
+    "The NHS says the rule is permanent for that group: they will never be able to buy tobacco legally, even after they turn 18. It also says adults who try to buy tobacco on their behalf are affected. People born before 1 January 2009 can still buy tobacco. Local Trading Standards officers can issue on-the-spot fines or prosecute retailers.",
+    "On Thursday 31 December the account PolitlcsUK posted a reminder that the rule starts \"tomorrow\" and said adults would face fines of up to £5,000 for buying or trying to buy for someone in that group. The NHS page I opened gives no penalty amounts, so that figure rests on the post.",
+    "The Act also restricts how vapes are marketed and packaged and gives powers to extend smoke-free rules to some outdoor places, according to the government."
+  ],
+  "why": "The change takes effect on New Year's Day and the reminder reached a very large audience. It is a rule that applies to an age group for life, which few countries have tried.",
+  "next": "How Trading Standards enforce it, and the penalty figures in the regulations.",
+  "posts": [
+    { "id": "2138609246615093506", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "GOV.UK: Tobacco and Vapes Bill becomes law", "url": "https://www.gov.uk/government/news/tobacco-and-vapes-bill-becomes-law" },
+    { "label": "NHS: The Tobacco and Vapes Act", "url": "https://www.nhs.uk/better-health/quit-smoking/tobacco-vapes-act/" }
+  ]
+}

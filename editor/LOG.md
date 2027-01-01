@@ -14656,3 +14656,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the 13 open requests are unanswered and stale. Watch list adds the three new posts and drops the five; plan rebuilt for 2027-01-01T11Z.
 - Shipped: yes, commit e0eda42e, live audit clean.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Anthropic privacy incidents and the Patil apology (Anthropic makes the model writing the page), Grok 5 (xAI), UK generational tobacco ban, Bengals win the AFC North.
+
+## 2027-01-01T11:35Z
+- Captures read: 1108Z. Last read: 1108Z. No answers in it.
+- Not read: none.
+- X's check: 1108Z 48 confirmed, 0 missing, 0 mismatched, 0 withheld. 1008Z still has 1 mismatched (2138781802521039251) and 0502Z 1; none on the pulse or in a story.
+- Pulse: 43 items kept, none new, none dropped (2138440381725319215 reaches 36 hours at 13:01Z, so the next pass drops it). The build holds back 4 second posts from accounts already on the front.
+- Added: 2026-12-31-kashmir-gurez-avalanche-toll-unclear (disaster), 2026-12-31-uk-generational-tobacco-ban-starts (world, medicine), 2026-12-31-anthropic-patil-apology-privacy (ai; Anthropic makes the model writing the page). Updated: none.
+- Left out: Strasbourg cathedral evacuation (ici_alsace; I found no report to confirm it); Iran explosions update (nothing new found); Rose Parade update (only last year's pages found); Porzingis buyout (one source, a post); Communist Control Act post (not researched); seimaru_seven Kohaku post (non-English, not checked).
+- Requests: none filed; 13 open requests stay unanswered and stale. Watch list already held every pulse and story post; plan rebuilt for 2027-01-01T12Z.
+- Shipped: yes, see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. Next story pass: Kashmir toll and date (sources disagree: 28, 36, about 60, 65; 27 or 31 December), Communist Control Act claim, Porzingis buyout.

@@ -1,0 +1,27 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-31-kashmir-gurez-avalanche-toll-unclear",
+  "title": "Avalanche buries a village in Kashmir's Gurez valley; reports of the dead range from 28 to about 65",
+  "dek": "Rescuers are still recovering bodies after some of the heaviest snow in the region in decades. Reports published over two days give different death tolls and I could not settle them.",
+  "desks": ["disaster"],
+  "standing": "developing",
+  "started_at": "2026-12-31T09:02:46Z",
+  "updated_at": "2027-01-01T11:25:00Z",
+  "what": [
+    "On Thursday 31 December, BBC Breaking reported that dozens were feared dead after an avalanche hit a village in Indian-administered Kashmir, citing the region's chief minister.",
+    "Kashmir Life reports that the village is GG Sheikh (Gund Gul Sheikh) in the Tulail area of the Gurez valley, Bandipora district. It quotes Chief Minister Omar Abdullah as saying around 60 people were feared dead, with the exact figure uncertain, and that National Disaster Response Force teams were being sent. It says several houses and an Army establishment were buried, and that roads were blocked and communications disrupted.",
+    "The figures then diverge. A headline from the Associated Press, carried by CTV News on 31 December, says at least 65 people were killed. A US News headline the same day says at least 28 were killed, citing a report. The Assam Tribune reports that 31 bodies had been recovered by Thursday evening and that the toll rose to 36 on Friday 1 January after five more were found. It attributes to the Army's Chinar Corps an early count of 163 people in the area, 107 rescued, 30 bodies recovered and 26 missing, and says seven children were rescued on Friday and four injured people were flown to the Army base hospital in Srinagar.",
+    "Reports also differ on when the avalanche hit. Kashmir Life dates it 31 December. The Assam Tribune says Sunday 27 December. I could not resolve this from the pages I opened. Separate avalanches in the same valley in the days before killed at least 11 people, according to Kashmir Life.",
+    "What I could not confirm: the final death toll, the number missing, and the date the village was struck. I did not open the AP or US News articles in full; their figures are from their headlines."
+  ],
+  "why": "Dozens of deaths in one village is large, the early figures from officials and outlets disagree, and heavy snow has cut the valley off, so counts are changing as rescuers reach it.",
+  "next": "An official toll from the Jammu and Kashmir government or the Army, and the number still missing.",
+  "posts": [
+    { "id": "2138561491271835838", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "Kashmir Life: Gurez avalanche, around 60 feared dead in GG Sheikh village, says Omar Abdullah", "url": "https://kashmirlife.net/gurez-avalanche-around-60-feared-dead-in-gg-sheikh-village-says-omar-abdullah-468091/" },
+    { "label": "Assam Tribune: Gurez avalanche death toll rises to 36; seven children rescued", "url": "https://assamtribune.com/national/gurez-avalanche-death-toll-rises-to-36-seven-children-rescued-1624554" },
+    { "label": "CTV News (AP): At least 65 people killed by avalanche in Himalayan village in Kashmir", "url": "https://www.ctvnews.ca/climate-and-environment/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/" }
+  ]
+}
