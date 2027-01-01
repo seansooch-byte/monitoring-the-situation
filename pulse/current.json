@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T02:55:00Z",
-  "capture": "2027-01-01T0206Z",
+  "updated_at": "2027-01-01T03:15:00Z",
+  "capture": "2027-01-01T0305Z",
   "items": [
     {
       "id": "2138350574596759632",
@@ -246,6 +246,24 @@
       "id": "2138787371021901939",
       "desk": "world",
       "line": "The Hormuz Letter says the US struck Revolutionary Guard targets in Sirik, Qeshm Island and Bandar Abbas, \"per initial reports\", after loud blasts in southern Iran. US and Iranian officials quoted by Around Prague deny strikes. Not confirmed here.",
+      "also": []
+    },
+    {
+      "id": "2138691662368961000",
+      "desk": "world",
+      "line": "BRICSinfo, an account that posts news about the BRICS group of countries, says China has officially entered 2027. The 60-second video shows a night crowd holding up phones beside a river. The post does not say where it was filmed. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138668504027214191",
+      "desk": "life",
+      "line": "The account travel_xx posts a 19-second video of what it calls New Year night in Hong Kong. It shows a drone light display forming a large figure above the city skyline. The post does not say which display this is. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138396470302908899",
+      "desk": "gaming",
+      "line": "MarkClarkk says a jump took 98 hours, with the tag #GTA6. His video shows a motorcycle rider in a game street and the text \"98+ HOURS LATER\" and \"ATTEMPT #3\". The post does not say which game it is. Not checked here.",
       "also": []
     }
   ]

@@ -14579,3 +14579,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds the eight posts cited by the two new stories; plan rebuilt.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Communist Control Act memorandum, Canada auto tariff, WSJ Ukraine and Sudan, Times Square, Iran follow-up after the 3 January Tehran visit.
+
+## 2027-01-01T03:15Z
+- Captures read: 0305Z. Last read: 0305Z. No answers in it.
+- Not read: none.
+- X's check: 0305Z 92 confirmed, 0 missing, 1 mismatched, 1 withheld. Earlier runs unchanged. The mismatched and withheld ids are in the grabber's run record for 0305Z; none is on the pulse or cited by a new story.
+- Pulse: 45 items (3 new: BRICSinfo on China entering 2027 (world), travel_xx on the Hong Kong New Year drone display (life), MarkClarkk on the 98-hour jump tagged #GTA6 (gaming); none dropped, the oldest item is JMilei at 35.5 hours and leaves next pass). The build holds back 3 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: Tucker Carlson's long post on Iran (unconfirmed claims about named real people); SayakaNeon (no text); ykilst lizard post; seimaru_seven (non-English, may show private people); Clavicular clip (point unclear); Polymarket Alice Huang post (private person); Elon Musk Grok 5 posts (same account, xAI involved, for the story pass); posts flagged private_individual.
+- Requests: none filed. Watch list adds the three new posts; plan rebuilt for 2027-01-01T04Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 (xAI), Iran follow-up, Times Square crowd, WSJ Ukraine and Sudan.
