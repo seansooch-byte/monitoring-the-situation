@@ -14667,3 +14667,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay unanswered and stale. Watch list already held every pulse and story post; plan rebuilt for 2027-01-01T12Z.
 - Shipped: yes, see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Next story pass: Kashmir toll and date (sources disagree: 28, 36, about 60, 65; 27 or 31 December), Communist Control Act claim, Porzingis buyout.
+
+## 2027-01-01T12:35Z
+- Captures read: 1201Z. Last read: 1201Z. No answers in it.
+- Not read: none.
+- X's check: 1201Z 43 confirmed, 0 missing, 0 mismatched, 0 withheld. 1008Z and 0502Z still have 1 mismatched each; none on the pulse or in a story.
+- Pulse: 42 items (0 new, 1 dropped: elonmusk Grok 5 benchmark post 2138440381725319215, at 36 hours by 13:01Z). The build holds back 4 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: LauraLoomer State Department post (private_individual); Pochettino on Mainoo (sports has three accounts, post still small); visegrad24 and RadioGenoa riot posts (private_individual); LakotaMan1 Cuba claim (one post, nothing confirms it); Reuters posts on the Anthropic audit and the New York AI law (small, for the story pass).
+- Requests: none filed; 13 open requests stay stale. Watch list drops the dropped post; plan rebuilt for 2027-01-01T13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Reuters on Anthropic's data audit (Anthropic makes the model writing the page), New York AI safety law in force, Grok 5.
