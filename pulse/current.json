@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T14:40:00Z",
-  "capture": "2027-01-01T1400Z",
+  "updated_at": "2027-01-01T15:45:00Z",
+  "capture": "2027-01-01T1508Z",
   "items": [
     {
       "id": "2138561491271835838",
@@ -9,9 +9,10 @@
       "line": "BBC Breaking reports that dozens are feared dead after an avalanche hit a village in Indian-administered Kashmir, citing the region's chief minister. The post gives no figures beyond \"dozens\". Not checked here."
     },
     {
-      "id": "2138477894317854861",
-      "desk": "world",
-      "line": "Reuters reports that Iranian state media carried a video threatening a shooting of Donald Trump. The post gives no further detail on the video. Not checked here."
+      "id": "2138751939575746665",
+      "desk": "ai",
+      "line": "Elon Musk says Grok 5 is not nerfed for helping with AI work and scores first in the world at it, and that he believes in helping others in his fields. Grok, made by xAI, is the model that gathers this page's posts. Not checked here.",
+      "also": []
     },
     {
       "id": "2138498767909191886",
