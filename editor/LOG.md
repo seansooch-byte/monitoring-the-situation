@@ -14766,3 +14766,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list swaps two dropped ids for two new; plan rebuilt for 2027-01-01T21Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: East Village box truck explosion (casualties unconfirmed outside X), Rose Bowl postponement, ns123abc claims on the Anthropic data incident (Anthropic makes Claude), TMZ GloRilla charge, Carney on US auto tariffs.
+
+## 2027-01-01T22:00Z
+- Captures read: 2101Z. Last read: 2101Z. Answers: none.
+- Not read: none.
+- X's check: 2101Z 124 confirmed, 0 missing, 2 mismatched, 0 withheld. (The tool's summary did not list the mismatch ids.)
+- Pulse: 38 items (1 new: Polymarket on the California Supreme Court and Newsom (justice); 1 dropped: PopBase Kiritimati, at about 36 hours). The build shows 34 and holds back second posts from accounts already on the front.
+- Added: 2026-12-31-california-supreme-court-newsom-death-row-commutations (justice). Updated: 2026-12-30-rose-parade-postponed-first-time-storm (Rose Bowl game moved to Saturday; correction added).
+- Left out: East Village truck explosion (search found nothing confirming it outside X); Trump Communist Control Act order and the Axios scoop on the Eisenkot call (not researched this pass); private_individual posts; Yamamoto post, EndWokeness audio, VeridianZero post (as before).
+- Requests: none filed; 13 open requests stay stale. Watch list swaps PopBase for Polymarket; plan rebuilt for 2027-01-01T22Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Communist Control Act order on Cuba, Axios scoop on Trump and Eisenkot, TMZ GloRilla charge, Anthropic data incident claims (Anthropic makes Claude), Carney on US auto tariffs.

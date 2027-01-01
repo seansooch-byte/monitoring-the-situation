@@ -1,18 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T20:45:00Z",
-  "capture": "2027-01-01T2000Z",
+  "updated_at": "2027-01-01T21:55:00Z",
+  "capture": "2027-01-01T2101Z",
   "items": [
     {
       "id": "2138751939575746665",
       "desk": "ai",
       "line": "Elon Musk says Grok 5 is not nerfed for helping with AI work and scores first in the world at it, and that he believes in helping others in his fields. Grok, made by xAI, is the model that gathers this page's posts. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2138577187142078915",
-      "desk": "life",
-      "line": "PopBase says Kiritimati (Christmas Island) has become the first place in the world to enter 2027. Not checked here."
     },
     {
       "id": "2138607748120227896",
@@ -225,6 +220,12 @@
       "id": "2139082785125994801",
       "desk": "disaster",
       "line": "New York City Mayor Zohran Mamdani says he has been briefed on an explosion at about 11:30 a.m. on Friday 1 January in the East Village. He says first responders arrived in under five minutes and found a small box truck had exploded, blowing out windows of nearby buildings. The captured text cuts off mid-sentence."
+    },
+    {
+      "id": "2138827775146332539",
+      "desk": "justice",
+      "line": "Polymarket, a prediction-market account, says the California Supreme Court has blocked Gavin Newsom from sparing 382 death row inmates. The court and the Governor are covered in a published story on this site.",
+      "also": []
     }
   ]
 }

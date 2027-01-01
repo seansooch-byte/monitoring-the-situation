@@ -1,0 +1,26 @@
+{
+  "schema": "mts.moment/1",
+  "id": "2026-12-31-california-supreme-court-newsom-death-row-commutations",
+  "title": "California Supreme Court falls one vote short on Newsom's death row commutations",
+  "dek": "Governor Newsom wanted to end every death sentence in the state before he leaves office. The court's answer covers 382 of the 548 people on California's death row.",
+  "desks": ["justice", "politics"],
+  "standing": "developing",
+  "started_at": "2027-01-01T02:40:53Z",
+  "updated_at": "2027-01-01T21:50:00Z",
+  "what": [
+    "Governor Gavin Newsom asked to commute all death sentences in California to life without parole. The state constitution says a governor needs a recommendation from at least four justices of the California Supreme Court to commute the sentence of a person convicted of a felony more than once. Newsom's office counts 382 of the 548 people on death row in that group, according to reports by ABC News and others.",
+    "After oral argument on Monday 15 December, the Chief Justice told Newsom by letter that three justices had voted to recommend the commutations and two had voted against. CNN's report, carried by local stations, says one justice did not take part and one seat is vacant. Newsom's office said then that the decision was not final, and the court set a deadline of noon on Friday 18 December for more legal filings.",
+    "Reports published on Thursday 31 December and Friday 1 January say the court then formally declined to recommend the commutations. ABC News reports the split was 3 to 2 again, one short of the four votes needed. Newsom's office then announced that he is commuting the remaining single-felony sentences. Outlets give that number as 166 or 167, and I could not tell which is right.",
+    "Reports say the ruling does not lift the state's pause on executions, and that Newsom's successor, Xavier Becerra, has said he will keep it. ABC News reports that no one has been executed in California since 2006."
+  ],
+  "why": "A governor and the state's highest court disagreed over a power the constitution splits between them, and the result turned on one vote. It concerns the largest death row in the country.",
+  "next": "Whether the court publishes written opinions, and the final count of sentences Newsom commutes on his own authority.",
+  "posts": [
+    { "id": "2138827775146332539", "role": "origin" }
+  ],
+  "sources": [
+    { "label": "ABC News: California Supreme Court rejects Newsom's request to commute death row sentences", "url": "https://abcnews.com/US/california-supreme-court-rejects-newsoms-request-commute-death/story?id=139298472" },
+    { "label": "CNN via KATU: California Supreme Court fails to approve Newsom's death row commutations (15 December)", "url": "https://katu.com/news/nation-world/california-supreme-court-fails-to-approve-newsoms-death-row-commutations-life-imprisonment-clemency-rob-bonta-rrt" },
+    { "label": "Al Jazeera: California Supreme Court blocks Newsom's bid to commute all death sentences", "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences" }
+  ]
+}
