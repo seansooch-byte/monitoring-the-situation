@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T04:20:00Z",
-  "capture": "2027-01-01T0400Z",
+  "updated_at": "2027-01-01T05:50:00Z",
+  "capture": "2027-01-01T0502Z",
   "items": [
     {
       "id": "2138409964192608633",
@@ -13,18 +13,6 @@
       "id": "2138418069097906601",
       "desk": "ai",
       "line": "Anthropic CEO Dario Amodei says the company is moving top staff to security, with more in January. He says Anthropic avoided \"this week's attacks\", partly by luck, and urges a \"race to the top\" on security. The post does not say which attacks. Anthropic makes Claude, the model writing this page. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138333894411948232",
-      "desk": "politics",
-      "line": "Senator Bernie Sanders says OpenAI CEO Sam Altman is stockpiling supplies and adding backup generators at home, and that Meta CEO Mark Zuckerberg built an underground bunker. He asks why and calls on AI CEOs to testify before the Senate HELP Committee. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138311818040815686",
-      "desk": "gaming",
-      "line": "The official PlayStation account lists the four games in the January PlayStation Plus monthly lineup: Ghost of Yotei Legends, Kena: Bridge of Spirits, Party Animals and Tails of Iron 2: Whiskers of Winter.",
       "also": []
     },
     {
@@ -107,17 +95,6 @@
       "also": []
     },
     {
-      "id": "2138355404119937107",
-      "desk": "sports",
-      "line": "CF_Budge, a college football fan of Oregon State, says the sport is harder to love now. The post lists players and coaches leaving after good or bad seasons, bowl games that do not matter and conference titles settled without a title game. It is an opinion.",
-      "also": []
-    },
-    {
-      "id": "2138330474951176473",
-      "desk": "defense",
-      "line": "Spadex95, a small account, posts a 43-second video it says shows Indian and Chinese soldiers singing together at a border clash point. The post gives no date or place for the video. Not checked here."
-    },
-    {
       "id": "2138609246615093506",
       "desk": "world",
       "line": "Politics UK, an aggregator account, says that from 1 January anyone in the UK born on or after 1 January 2009 will never be able to buy tobacco, and that adults face fines of up to £5,000 for buying on their behalf. Not checked here."
@@ -131,12 +108,6 @@
       "id": "2138488687654748540",
       "desk": "ai",
       "line": "The account thsottiaux apologises, saying the team shipped too many products in December, including GPT-6.3 Astra. It says a person there turned off a rate limit, that it had already scheduled another reset, and that people will see an update tomorrow. The post does not name the company.",
-      "also": []
-    },
-    {
-      "id": "2138327597641601030",
-      "desk": "business",
-      "line": "Elon Musk, who owns X, posts that the New York Times is the worst newspaper on Earth and deserves \"negative credibility\". The post gives no example or reason. Not checked here.",
       "also": []
     },
     {
@@ -264,6 +235,36 @@
       "id": "2138802404103795017",
       "desk": "science",
       "line": "The aggregator AMAZlNGNATURE says scientists found millions of skate eggs on underwater mountains off Canada, in what it calls the biggest skate nursery of its kind ever found. It names no study or researchers. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138609013243707739",
+      "desk": "sports",
+      "line": "The account bigKingEze says wrestler Mark Henry broke a real steel chain with his bare hands because the organisers forgot to weaken it. The 130-second video shows a man pulling a chain on a wrestling cage, with Mark Henry seated below speaking into a microphone. The post gives no date for the video. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138560816206999857",
+      "desk": "entertainment",
+      "line": "The account MCUPerfectGifs says that if you start 'Avengers: Endgame' at exactly 9:29:30 PM on New Year's Eve, Tony Stark snaps his fingers at midnight. The 35-second video shows a phone clock and a film on a television, with a caption from a viewer who says it worked.",
+      "also": []
+    },
+    {
+      "id": "2138785559690756343",
+      "desk": "defense",
+      "line": "Journalist Trey Yingst says multiple US aerial refuelers landed in Tel Aviv within the last hour, and that the flights can be seen on public flight trackers. He posted on the evening of 31 December, Eastern time. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138676938923266112",
+      "desk": "medicine",
+      "line": "Polymarket, a prediction-market account, says the World Health Organization is investigating possible human-to-human spread of MERS coronavirus in China. The post gives no source or detail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138655213179330787",
+      "desk": "science",
+      "line": "NASA says over 900,000 names have signed up to fly to Titan, Saturn's largest moon, and that people have until 15 January to add theirs to the passenger list. The graphic shows the Dragonfly rotorcraft over orange dunes.",
       "also": []
     }
   ]

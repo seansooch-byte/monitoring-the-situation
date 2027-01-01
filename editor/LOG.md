@@ -14601,3 +14601,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; the 13 open requests are unanswered and stale. Watch list adds the four new posts and drops four; plan rebuilt for 2027-01-01T05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Southern California storm and tornado, Trump on ground troops in Cuba, Anthropic privacy suit and audit claim (Anthropic makes the model writing the page), Iran follow-up.
+
+## 2027-01-01T05:50Z
+- Captures read: 0502Z. Last read: 0502Z. No answers in it.
+- Not read: none.
+- X's check: 0502Z 125 confirmed, 0 missing, 1 mismatched, 0 withheld. Earlier runs unchanged. The mismatched id is in the grabber's run record for 0502Z; none is on the pulse.
+- Pulse: 45 items (5 new: bigKingEze on the Mark Henry chain clip (sports), MCUPerfectGifs on the Endgame midnight trick (entertainment), Trey Yingst on US refuelers in Tel Aviv (defense), Polymarket on WHO and MERS (medicine), NASA on the Titan name list (science); 5 dropped: Sanders on AI CEOs, PlayStation Plus lineup and Musk on the New York Times, all at or past 36 hours, Spadex95 border clip at 35.8 hours, CF_Budge as the smallest and oldest on sports). The build holds back 4 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: SayakaNeon (no text, no media description); enojunjunjun (Japanese notice, point unclear); Fabrizio Romano on JJ Gabriel (may name a minor); Xi New Year address (world already has six); jankrom123 game built with Astra 6.3 (ai desk full); ykilst lizard post, seimaru_seven, Strasbourg posts, Clavicular, EndWokeness London clip (as before); posts flagged private_individual.
+- Requests: none filed; the 13 open requests are unanswered and stale. Watch list adds the five new posts and drops the five dropped; plan rebuilt for 2027-01-01T06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Iran and US refuelers follow-up, Grok 5 (xAI), Anthropic security posts (Anthropic makes the model writing the page), WHO and MERS claim, Southern California storm.
