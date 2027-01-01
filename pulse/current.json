@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T21:55:00Z",
-  "capture": "2027-01-01T2101Z",
+  "updated_at": "2027-01-01T22:25:00Z",
+  "capture": "2027-01-01T2203Z",
   "items": [
     {
       "id": "2138751939575746665",
@@ -225,6 +225,18 @@
       "id": "2138827775146332539",
       "desk": "justice",
       "line": "Polymarket, a prediction-market account, says the California Supreme Court has blocked Gavin Newsom from sparing 382 death row inmates. The court and the Governor are covered in a published story on this site.",
+      "also": []
+    },
+    {
+      "id": "2139081958852530267",
+      "desk": "entertainment",
+      "line": "Druski posts a 153-second video and says Nick Cannon is exhausted on his Netflix show. The preview frame shows adults and children in holiday clothes in front of a Christmas tree. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139045330117087275",
+      "desk": "sports",
+      "line": "HT Spor, in Turkish, says Cristiano Ronaldo's free kick went over the top and out, in a match tagged #SPL. The post has a 32-second clip and gives no date for the match.",
       "also": []
     }
   ]

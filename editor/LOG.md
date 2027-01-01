@@ -14777,3 +14777,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list swaps PopBase for Polymarket; plan rebuilt for 2027-01-01T22Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Communist Control Act order on Cuba, Axios scoop on Trump and Eisenkot, TMZ GloRilla charge, Anthropic data incident claims (Anthropic makes Claude), Carney on US auto tariffs.
+
+## 2027-01-01T22:30Z
+- Captures read: 2203Z. Last read: 2203Z. Answers: none.
+- Not read: none.
+- X's check: 2203Z 169 confirmed, 0 missing, 1 mismatched (2114840219413307603), 0 withheld. Also 2101Z mismatches: 1892879397142532107, 2139098445055160538. None is on the pulse or in a story.
+- Pulse: 40 items (2 new: Druski on Nick Cannon's Netflix show (entertainment); HT Spor on Ronaldo's free kick (sports, Turkish); 0 dropped, all within 36 hours). The build shows 36 and holds back second posts from polymarket, nytimes and reuters.
+- Added: none. Updated: none.
+- Left out: Romano JJ Gabriel video (the post does not say who he is; nothing to check it against); Yamamoto marriage post, EndWokeness London audio, VeridianZero volcano post (as before); private_individual posts (stingray clip, undead_mum, Ethan Klein chat).
+- Requests: none filed; 13 open requests stay stale. Watch list adds the two new ids; plan rebuilt for 2027-01-01T23Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Real Madrid and JJ Gabriel move (Romano), Communist Control Act order, Axios scoop on Trump and Eisenkot, Anthropic data incident claims (Anthropic makes Claude), Carney on US auto tariffs.
