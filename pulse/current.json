@@ -1,24 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T00:40:00Z",
-  "capture": "2027-01-01T0004Z",
+  "updated_at": "2027-01-01T01:50:00Z",
+  "capture": "2027-01-01T0106Z",
   "items": [
-    {
-      "id": "2138251996243128399",
-      "desk": "sports",
-      "line": "Football journalist Fabrizio Romano says police confirmed to ESPN that Santos goalkeeper Diógenes, 25, has died after a speedboat accident in Rio de Janeiro, and that his body was found today after searches. The post carries a photo of the player. Not checked here.",
-      "also": []
-    },
     {
       "id": "2138350574596759632",
       "desk": "markets",
       "line": "ZeroHedge posts lines it attributes to the Federal Reserve: most officials said progress on lowering inflation had stalled, several said price pressures had become more widespread, and a number said cyber incidents could worsen the downside risk. The post does not name the document. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138260759797022930",
-      "desk": "offbeat",
-      "line": "User cyanopsis jokes that a player named \"seen a move ahead\" is leading a chess World Championship, a play on the name of Iranian grandmaster Sina Movahhed, whose profile page the photo shows. The post ends \"well done Hideo Kojima\". Not checked here.",
       "also": []
     },
     {
@@ -234,6 +222,24 @@
       "id": "2138763399253442942",
       "desk": "politics",
       "line": "Nick Sortor says President Trump has ordered the Justice Department to prioritize enforcing the Communist Control Act against people and groups tied to the Cuban government, and quotes a memorandum he says the White House issued. He says the full text is in his replies. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138771886859301109",
+      "desk": "sports",
+      "line": "ESPN reporter Shams Charania says, citing sources, that Kristaps Porzingis and the Washington Wizards are expected to finalize a contract buyout in the coming days. He also says the Wizards are letting Draymond Green stay away from the team while the sides explore a trade. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138456358714237047",
+      "desk": "defense",
+      "line": "The Wall Street Journal reports, in an exclusive it links, that a Ukrainian special-operations team went on a secret mission to the outskirts of El Fasher in Sudan's Darfur region. The link's title says the team ended up aiding Sudanese rebels accused of a massacre. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2138734801968312428",
+      "desk": "disaster",
+      "line": "The account ScooterCasterNY says people were trampled and knocked down on the evening of 31 December as a crowd rushed a gate on Sixth Avenue on the way to Times Square. It says police shut the barricades and an officer told the crowd everyone would get in. The post carries a 129-second video. Not checked here.",
       "also": []
     }
   ]

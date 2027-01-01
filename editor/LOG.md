@@ -14557,3 +14557,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed. Watch list adds two posts and drops five; plan rebuilt for 2027-01-01T01Z.
 - Shipped: see report.
 - For the main editor: grabber alert #2450 (X rate limiting, HTTP 429) noted. For the next story pass: Trump memorandum on the Communist Control Act and Cuba, Canada auto tariff to 35%, Grok 5 (xAI), Iran explosions reports.
+
+## 2027-01-01T01:50Z
+- Captures read: 0106Z. Last read: 0106Z. No answers in it.
+- Not read: none.
+- X's check: 0106Z 144 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier runs unchanged.
+- Pulse: 41 items (3 new: Shams Charania on the Porzingis buyout (sports), WSJ on Ukrainian special forces in Darfur (defense), ScooterCasterNY on the Times Square gate crowd (disaster); 2 dropped at the 36 hour edge: Fabrizio Romano on Diogenes (sports), cyanopsis chess joke (offbeat)). The build holds back 3 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: SayakaNeon (no text or media description); ykilst lizard post (point cannot be worked out); theblaze Walz "moving to Boston" clip (not confirmed, meaning unclear); Strasbourg cathedral evacuation (non-English, names a man, not confirmed); Elon Musk Grok 5 posts (same account, xAI involved, for the story pass); posts flagged private_individual or minor.
+- Requests: none filed. Watch list adds the three new posts and drops two; plan rebuilt for 2027-01-01T02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 (xAI), Iran escalation, Times Square crowd on New Year's Eve, WSJ Ukraine and Sudan.
