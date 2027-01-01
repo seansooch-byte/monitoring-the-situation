@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T16:20:00Z",
-  "capture": "2027-01-01T1600Z",
+  "updated_at": "2027-01-01T17:30:00Z",
+  "capture": "2027-01-01T1708Z",
   "items": [
     {
       "id": "2138561491271835838",
@@ -15,20 +15,9 @@
       "also": []
     },
     {
-      "id": "2138498767909191886",
-      "desk": "politics",
-      "line": "BBC Breaking reports that Trump has signed a law banning Chinese cars from the US, which it calls one of the biggest moves in the motor industry by Washington in decades."
-    },
-    {
       "id": "2138577187142078915",
       "desk": "life",
       "line": "PopBase says Kiritimati (Christmas Island) has become the first place in the world to enter 2027. Not checked here."
-    },
-    {
-      "id": "2138500495199391869",
-      "desk": "music",
-      "line": "The official NCT 127 account announces concert dates for Jaehyun's \"Stereo\" tour in Asia, from Seoul on 13 and 14 March 2027 to Kaohsiung on 19 June 2027, with Kuala Lumpur, Macau, Bangkok, Jakarta, Hong Kong and Tokyo between. It says more details are coming.",
-      "also": []
     },
     {
       "id": "2138607748120227896",
@@ -225,6 +214,19 @@
       "desk": "medicine",
       "line": "The New York Times, in a breaking news post on 31 December, reports that a congressional report found a large New York City hospital quietly made deals to give organ transplants to foreign patients in exchange for hefty fees. The post links the Times story. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2138892990856953996",
+      "desk": "ideas",
+      "line": "The Pope's official account, Pontifex, posts a New Year message for World Day of Peace. It asks people to treat the challenges of our time as a chance to take personal responsibility, and to make \"choices for life\" and \"of love and forgiveness\", not of hatred and revenge."
+    },
+    {
+      "id": "2138863309717745669",
+      "desk": "internet",
+      "line": "The X account posts \"i'll be here all year\" just after midnight Eastern on 1 January, with no other context. The quote post attached says people will \"still call you twitter\".",
+      "also": [
+        "2138864250902982855"
+      ]
     }
   ]
 }

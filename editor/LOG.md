@@ -14722,3 +14722,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list drops the dropped post; plan rebuilt for 2027-01-01T17Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. Two npm test failures appeared once while a background job ran in the same tree; a clean rerun passed 316 of 316. For the next story pass: Reuters on Anthropic's data audit, New York AI law, DC golf course vote, Reuters on the A2A AI-assisted cyberattack.
+
+## 2027-01-01T17:30Z
+- Captures read: 1708Z. Last read: 1708Z. Answers: none.
+- Not read: none.
+- X's check: 1708Z 126 confirmed, 0 missing, 0 mismatched, 0 withheld. Older mismatches (0305Z, 0502Z, 1008Z, 1508Z) and withheld posts are not on the pulse.
+- Pulse: 38 items (2 new: Pontifex World Day of Peace message (ideas), X account "i'll be here all year" with a quote post (internet); 2 dropped: BBCBreaking 2138498767909191886 and NCTsmtown_127 2138500495199391869, past 36 hours). The build holds back 3 second posts from accounts already on the front.
+- Added: none. Updated: none.
+- Left out: Arthur Sales death post (FabrizioRomano; sports already has three); stingray, RadioGenoa, undead_mum, MAMAplott (private_individual); Yamamoto marriage post and EndWokeness London audio (as before).
+- Requests: none filed; 13 open requests stay stale. Watch list drops the two, adds the three new ids; plan rebuilt for 2027-01-01T18Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.
