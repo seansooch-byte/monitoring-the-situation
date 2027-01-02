@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T03:07:00Z",
-  "capture": "2027-01-02T0300Z",
+  "updated_at": "2027-01-02T04:20:00Z",
+  "capture": "2027-01-02T0407Z",
   "items": [
     {
       "id": "2138751939575746665",
@@ -13,12 +13,6 @@
       "id": "2138675713834365309",
       "desk": "tech",
       "line": "Tesla says its Optimus Gen 3 robot in this 109-second video is fully autonomous, with no teleoperation, running on its cameras and on-board AI compute, and invites viewers to join its Optimus team. The video itself shows two people and a white humanoid robot on a lawn. Not checked here."
-    },
-    {
-      "id": "2138666849218802026",
-      "desk": "world",
-      "line": "CNN reports, citing sources, that Israel's new prime minister Gadi Eisenkot is living in a hotel while his predecessor Benjamin Netanyahu remains in the Jerusalem apartment used as the temporary official residence. The post carries a video of a speech and a link to CNN's article.",
-      "also": []
     },
     {
       "id": "2138687991082053846",
@@ -56,12 +50,6 @@
       "id": "2138787371021901939",
       "desk": "world",
       "line": "The Hormuz Letter says the US struck Revolutionary Guard targets in Sirik, Qeshm Island and Bandar Abbas, \"per initial reports\", after loud blasts in southern Iran. US and Iranian officials quoted by Around Prague deny strikes. Not confirmed here.",
-      "also": []
-    },
-    {
-      "id": "2138668504027214191",
-      "desk": "life",
-      "line": "The account travel_xx posts a 19-second video of what it calls New Year night in Hong Kong. It shows a drone light display forming a large figure above the city skyline. The post does not say which display this is. Not checked here.",
       "also": []
     },
     {
@@ -259,6 +247,18 @@
       "id": "2138772111787225355",
       "desk": "world",
       "line": "Canadian Prime Minister Mark Carney says the US announced it intends to raise tariffs on Canadian cars and core parts to 35%, calls the move unjustified and a breach of the trade agreement, and says Canada will respond if they take effect. The US side of this is not in the post. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139170335249580084",
+      "desk": "defense",
+      "line": "The Hormuz Letter, an aggregator account, says the US dropped the MOAB, the largest conventional bomb in its arsenal, on Iran, \"per CNN\". The post gives no detail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139205198752952579",
+      "desk": "entertainment",
+      "line": "DiscussingFilm says the original 1931 films \"Dracula\" and \"Frankenstein\" have now entered the public domain. The post carries two images.",
       "also": []
     }
   ]

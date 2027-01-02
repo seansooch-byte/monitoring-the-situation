@@ -14843,3 +14843,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds the Carney id; plan rebuilt for 2027-01-02T04Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the US tariff plan on Canadian autos (35%; Carney's post only, US side not researched); Iran (as in earlier entries).
+
+## 2027-01-02T04:22Z
+- Captures read: 0407Z. Last read: 0407Z. Answers: none.
+- Not read: none.
+- X's check: 0407Z 63 confirmed, 0 missing, 0 mismatched, 2 withheld by X (neither on the pulse; both are cited by older stories and shown as unavailable). Earlier mismatches and withheld posts stand.
+- Pulse: 44 items (2 new: Hormuz Letter on the reported MOAB strike on Iran (defense); DiscussingFilm on the 1931 Dracula and Frankenstein films entering the public domain (entertainment). 2 dropped at the 36 hour edge: CNN on Gadi Eisenkot (world), travel_xx New Year video (life)). The build shows 40 and holds back second posts from hormuzletter, polymarket, nytimes and unusual_whales.
+- Added: none. Updated: none.
+- Left out: Polis commutations (partisan aggregator, ten convicts named, not researched); Tim Sweeney on AI firms (names Anthropic, unresearched); second Mamdani post (one account); Araghchi-alive and Khanna impeachment posts (aggregators, unchecked); unusual_whales MOAB post (same claim); private_individual and sexual posts.
+- Requests: none filed; 13 open requests stay stale. Watch list adds the two new ids and drops the two dropped; plan rebuilt for 2027-01-02T05Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the reported MOAB strike (Hormuz Letter says per CNN; unusual_whales says CENTCOM confirms; nothing confirmed outside X here); Iran as in earlier entries.
