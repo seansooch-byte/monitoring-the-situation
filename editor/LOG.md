@@ -14898,3 +14898,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list drops the Optimus id; plan rebuilt for 2027-01-02T09Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 rollout claims (xAI staff and users; nothing confirmed outside X here); Iran as in earlier entries.
+
+## 2027-01-02T10:20Z
+- Captures read: 0900Z, 1005Z. Last read: 1005Z. Answers: none.
+- Not read: none.
+- X's check: 0900Z 18 confirmed, 0 missing, 0 mismatched, 0 withheld. 1005Z 49 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and withheld posts stand.
+- Pulse: 43 items in the file, 40 shown (2 new: Elon Musk on the Grok 5 beta (ai) and his New Year post (life); 3 dropped at the 36 hour edge: Musk Grok 5 nerf post, Sortor Communist Control Act post, Kleibor door video). The build holds back second posts from elonmusk and unusual_whales.
+- Added: none. Updated: none.
+- Left out: GIF_hubb 21M clip (self-harm theme, point unclear); Iran_Army_Stan posts (no point I can work out); JD Vance New Year post (shows children); Japanese marriage post (private individual); Starry Night at MoMA (claim, nothing outside X); Guatemala volcano and London audio claims (unchecked); IDF and HormuzReport strike posts (same accounts already on the pulse, or small).
+- Requests: none filed; 13 open requests stay stale. Watch list adds two ids, drops three; plan rebuilt for 2027-01-02T11Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 beta rollout claims (xAI; nothing confirmed outside X here); MoMA Starry Night report; Iran as in earlier entries.
