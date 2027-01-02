@@ -14821,3 +14821,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds the five new ids; plan rebuilt for 2027-01-02T02Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the US and Israeli strikes on Iran (Trump statement, IDF, CENTCOM, Hegseth, Iranian missile fire on Israel, Democratic war powers moves); Trump's claims of assassination plots, fentanyl dispersal plans and 75,000 protesters killed rest on his post alone; the Axios report of an attempt on Mojtaba Khamenei and an i24 report that he was killed (nothing confirmed outside X).
+
+## 2027-01-02T02:40Z
+- Captures read: 0202Z. Last read: 0202Z. Answers: none.
+- Not read: none.
+- X's check: 0202Z 171 confirmed, 0 missing, 1 mismatched (not on the pulse or in a story), 0 withheld. The 0104Z mismatch 2139034379393577039 and withheld 2125430118067908731, 2126831619139072027 stand.
+- Pulse: 45 items (2 new: White House on the declassified Iran intelligence (politics); Dogan Ural's AI century timeline (ai). 2 dropped: Araghchi "locked and loaded" (world) and an offbeat post, both at the 36 hour edge). The build shows 41.
+- Added: 2027-01-01-us-israel-strike-iran-operation-true-alliance (world). Updated: 2026-12-31-iran-explosions-reported-us-denies-strikes (later strikes noted, correction added).
+- Left out: Khamenei-killed and missile-impact posts (nothing confirmed outside X); Abdul El-Sayed and Khanna posts (impeachment plan not researched); the GIF_hubb video (no point I could work out); AFpost on Ramaswamy (partisan framing); private_individual posts. Only one new story: I found nothing else checkable for other desks this pass.
+- Requests: none filed; 13 open requests stay stale. Watch list adds the new pulse and story ids; plan rebuilt for 2027-01-02T03Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Iran (Khamenei status, casualties, Jeffries war powers bill, Khanna impeachment plan); Grok 5 beta (xAI makes Grok).

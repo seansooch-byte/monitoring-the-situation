@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T01:35:00Z",
-  "capture": "2027-01-02T0104Z",
+  "updated_at": "2027-01-02T02:35:00Z",
+  "capture": "2027-01-02T0202Z",
   "items": [
     {
       "id": "2138751939575746665",
@@ -26,24 +26,12 @@
       "also": []
     },
     {
-      "id": "2138633585846366299",
-      "desk": "world",
-      "line": "The account named Seyed Abbas Araghchi, the name of Iran's foreign minister, says Iran's armed forces are \"locked and loaded\" and that any aggression will get a prompt and decisive response. He says any US threat is a threat to the whole region. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2138687991082053846",
       "desk": "sports",
       "line": "NFL reporter Dov Kleiman passes on a report from The Athletic's Jonathan Jones that the Atlanta Falcons plan to release defensive end James Pearce Jr. The story that followed is covered in a published story here.",
       "also": [
         "2138724579157876787"
       ]
-    },
-    {
-      "id": "2138644767164821640",
-      "desk": "offbeat",
-      "line": "A New Year video of Chongqing, China, shot by drone according to the poster, showing a nighttime crowd beside a river facing a skyline lit in orange. The poster says the city has a population of 31.87 million and was China's wartime capital in World War II. Not checked here.",
-      "also": []
     },
     {
       "id": "2138737888007487986",
@@ -264,6 +252,18 @@
       "id": "2139142163191738532",
       "desk": "world",
       "line": "The account Acyn shares a 51-second video of what he says is a Fox News reporter in Tel Aviv. He says the reporter heard large explosions and air raid sirens amid incoming Iranian ballistic missile fire. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139159924567429232",
+      "desk": "politics",
+      "line": "The White House account says newly declassified intelligence, including Iranian plans to assassinate US officials, shows the duty President Trump had to act, and posts an infographic listing eight alleged Iranian actions. These are the White House's claims. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139099274659172528",
+      "desk": "ai",
+      "line": "Designer Dogan Ural posts 20 AI-generated images, from 2027 to 2127, as an imagined timeline of the next century. The post says it was made with AI. It is speculative art and not a forecast.",
       "also": []
     }
   ]
