@@ -14876,3 +14876,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds the two new ids and drops the two dropped; plan rebuilt for 2027-01-02T07Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the Karbala strike report (Drop Site only, origin not found; nothing confirmed outside X here); Khamenei reported dead per Axios via unusual_whales; Iran as in earlier entries.
+
+## 2027-01-02T07:15Z
+- Captures read: 0703Z. Last read: 0703Z. Answers: none.
+- Not read: none.
+- X's check: 0703Z 51 confirmed, 0 missing, 1 mismatched (2139247819894518270 Wuthering_Waves), 1 withheld (1958331630902182273 Show_Me_Briefs). Earlier mismatches and withheld posts stand.
+- Pulse: 45 items (1 new: AJEnglish on Iran's claim that Fordow was attacked (world); 0 dropped). The build shows 43 and holds back second posts from elonmusk and unusual_whales.
+- Added: none. Updated: none.
+- Left out: FearedBuck OTF Jam death post (claim about a named person, nothing outside X); ScottPresler and Polymarket posts (same claims as items already on the pulse, or unchecked); Romano Rashford post (sports already has four); Vahid Persian-language post (non-English, point not sure); MarioNawfal Erbil, Dubai and declassified-intel posts (small, origin not found).
+- Requests: none filed; 13 open requests stay stale. Watch list adds the new id; plan rebuilt for 2027-01-02T08Z.
+- Shipped: yes, commit e9c2c266, live audit clean (698 files match).
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Fordow attack claim (Iranian state media via Al Jazeera; nothing confirmed outside X here); Dubai debris death and Erbil fire reports (Mario Nawfal, unconfirmed here); Iran as in earlier entries.
