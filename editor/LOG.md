@@ -14997,3 +14997,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds one id; plan rebuilt for 2027-01-02T19Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the AI OVERWATCH, Chip Security and MATCH Acts Amodei says are law (check Congress.gov; Anthropic involved); Emirates EK302 footage during the Iran strikes; Trump's Iran press conference.
+
+## 2027-01-02T19:45Z
+- Captures read: 1900Z. Last read: 1900Z. Answers: none.
+- Not read: none.
+- X's check: 1900Z 108 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches, missing and withheld posts stand (pre-existing).
+- Pulse: 44 items in the file, 42 shown (4 new: Iran_Army_Stan on Mojtaba Khamenei footage with the AlertesInfos i24News claim attached (world), OfflineTV engagement announcement (internet), Voirak on Starry Night at MoMA (justice), Dexerto on the UK cigarette ban (medicine); 0 dropped). Quiet: life, ideas, tech.
+- Added: none. Updated: none.
+- Left out: GIF_hubb video (the post does not say what it shows); JDVance and Roger Stone (politics full; Stone's post is a promotion); nyaika256 anime clip (entertainment full); Musk's other Grok 5 posts and Neuralink (account already on the pulse); mhmd_s09, tsmeTii, _Hrst (flagged private_individual); Dan Orlovsky's son (a minor); Engineers_View1 and sentdefender A380 footage (as before).
+- Requests: none filed; 13 open requests stay stale. Watch list adds five ids; plan rebuilt for 2027-01-02T20Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Mojtaba Khamenei's reported death versus army-media footage (i24News claim unchecked); Starry Night at MoMA; UK tobacco sales legislation and what took effect on 1 January 2027; Emirates EK302 footage.
