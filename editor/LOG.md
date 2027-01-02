@@ -14942,3 +14942,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds two ids; plan rebuilt for 2027-01-02T14Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract.
+
+## 2027-01-02T14:42Z
+- Captures read: 1405Z. Last read: 1405Z. Answers: none.
+- Not read: none.
+- X's check: 1405Z 161 confirmed, 1 missing (2139198799192993961, patientlvr; not used), 0 mismatched, 0 withheld. Earlier mismatches and withheld posts stand (pre-existing).
+- Pulse: 40 items in the file, 36 shown (6 new: Ipswich Town on Benítez (sports), _MaxBlade Grok 5 game (ai), Trey Yingst on Tel Aviv (world), NYC mayor's account on Iran (politics), 0xduy2211 tree clip (offbeat), Romano on JJ Gabriel (sports); 7 dropped: AnthropicAI (36 hours), Reuters, Polymarket, gmannVOLS, Romano on Austin, WhiteHouse redacted pages, RapidResponse47). Quiet: justice, medicine, tech.
+- Added: none. Updated: none.
+- Left out: GIF_hubb, nhiegss, Iran_Army_Stan (point unclear, as before); JDVance and retardmode Bengals posts (show minors); Voirak Starry Night and AlertesInfos Khamenei claim (unconfirmed); tsmeTii and mhmd_s09 (flagged private_individual); LibOrNormal and NiklasKorber gunfire clips (private people); mark_slapinski martial law claim (unconfirmed); bebryantrn nurse rant (medical, reference only); SuccessBluePrtX wealth post (advice).
+- Requests: none filed; 13 open requests stay stale. Watch list adds six ids; plan rebuilt for 2027-01-02T15Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: AlphaWireHQ claim that five AI CEOs (including Musk and Amodei) testify on 9 February (Anthropic and xAI involved; unchecked); Benítez at Ipswich; Grok 5 rollout (xAI); Iran as in earlier entries.

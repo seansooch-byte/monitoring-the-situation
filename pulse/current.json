@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T13:45:00Z",
-  "capture": "2027-01-02T1300Z",
+  "updated_at": "2027-01-02T14:40:00Z",
+  "capture": "2027-01-02T1405Z",
   "items": [
     {
       "id": "2139127433043341772",
@@ -13,18 +13,6 @@
       "id": "2138899035448611061",
       "desk": "life",
       "line": "Elon Musk posts a New Year greeting on 1 January: \"Happy 2027. This year will be a banger!\"",
-      "also": []
-    },
-    {
-      "id": "2138837665256460473",
-      "desk": "markets",
-      "line": "Reuters reports that the S&P 500 advanced for 2026 despite losses in the last four months of the year. The post links the Reuters story.",
-      "also": []
-    },
-    {
-      "id": "2138823724597948788",
-      "desk": "ai",
-      "line": "Rahul Patil, who says he leads engineering at Anthropic, apologises for two user privacy incidents disclosed last week and for slow communication. He promises published principles and audits. Anthropic makes Claude, the model writing this page. Not checked here.",
       "also": []
     },
     {
@@ -42,12 +30,14 @@
     {
       "id": "2138880813005688846",
       "desk": "entertainment",
-      "line": "big_business_ posts a 34-second clip of what it says is Dave Chappelle on CNN's New Year's Eve broadcast, telling host Andy Cohen he heard \"some fella took the knee\" to marry him, then joking that he thought Cohen was \"the wife\". Not checked here."
+      "line": "big_business_ posts a 34-second clip of what it says is Dave Chappelle on CNN's New Year's Eve broadcast, telling host Andy Cohen he heard \"some fella took the knee\" to marry him, then joking that he thought Cohen was \"the wife\". Not checked here.",
+      "also": []
     },
     {
       "id": "2138892990856953996",
       "desk": "ideas",
-      "line": "The Pope's official account, Pontifex, posts a New Year message for World Day of Peace. It asks people to treat the challenges of our time as a chance to take personal responsibility, and to make \"choices for life\" and \"of love and forgiveness\", not of hatred and revenge."
+      "line": "The Pope's official account, Pontifex, posts a New Year message for World Day of Peace. It asks people to treat the challenges of our time as a chance to take personal responsibility, and to make \"choices for life\" and \"of love and forgiveness\", not of hatred and revenge.",
+      "also": []
     },
     {
       "id": "2138863309717745669",
@@ -60,22 +50,19 @@
     {
       "id": "2139007185694707881",
       "desk": "defense",
-      "line": "OSINTtechnical posts a 6-second clip it says shows an Iranian Shahed-136 drone hitting a US E-3 Sentry AWACS aircraft at Prince Sultan Air Base in Saudi Arabia in March of last year. The post gives no source for the footage. Not checked here."
+      "line": "OSINTtechnical posts a 6-second clip it says shows an Iranian Shahed-136 drone hitting a US E-3 Sentry AWACS aircraft at Prince Sultan Air Base in Saudi Arabia in March of last year. The post gives no source for the footage. Not checked here.",
+      "also": []
     },
     {
       "id": "2139069508056666165",
       "desk": "sports",
-      "line": "ESPN reporter Pete Thamel says, citing sources, that the Rose Bowl college football playoff game has been moved to Saturday at 4 p.m. Eastern on ABC because conditions raised safety concerns. The post has an ESPN image of a foggy stadium. Not checked here."
+      "line": "ESPN reporter Pete Thamel says, citing sources, that the Rose Bowl college football playoff game has been moved to Saturday at 4 p.m. Eastern on ABC because conditions raised safety concerns. The post has an ESPN image of a foggy stadium. Not checked here.",
+      "also": []
     },
     {
       "id": "2139082785125994801",
       "desk": "disaster",
-      "line": "New York City Mayor Zohran Mamdani says he has been briefed on an explosion at about 11:30 a.m. on Friday 1 January in the East Village. He says first responders arrived in under five minutes and found a small box truck had exploded, blowing out windows of nearby buildings. The captured text cuts off mid-sentence."
-    },
-    {
-      "id": "2138827775146332539",
-      "desk": "justice",
-      "line": "Polymarket, a prediction-market account, says the California Supreme Court has blocked Gavin Newsom from sparing 382 death row inmates. The court and the Governor are covered in a published story on this site.",
+      "line": "New York City Mayor Zohran Mamdani says he has been briefed on an explosion at about 11:30 a.m. on Friday 1 January in the East Village. He says first responders arrived in under five minutes and found a small box truck had exploded, blowing out windows of nearby buildings. The captured text cuts off mid-sentence.",
       "also": []
     },
     {
@@ -93,7 +80,8 @@
     {
       "id": "2139110388381687945",
       "desk": "music",
-      "line": "The Pop Base account says Olivia Rodrigo’s website calendar is highlighting 5 January, with two images of the singer and the calendar. The post does not say what the date is for."
+      "line": "The Pop Base account says Olivia Rodrigo’s website calendar is highlighting 5 January, with two images of the singer and the calendar. The post does not say what the date is for.",
+      "also": []
     },
     {
       "id": "2139130603874496830",
@@ -106,22 +94,26 @@
     {
       "id": "2139148667408048554",
       "desk": "defense",
-      "line": "Unusual Whales says Israel tried to assassinate Iran's Supreme Leader, Mojtaba Khamenei, citing Axios. The post gives no detail, and the claim was not checked here."
+      "line": "Unusual Whales says Israel tried to assassinate Iran's Supreme Leader, Mojtaba Khamenei, citing Axios. The post gives no detail, and the claim was not checked here.",
+      "also": []
     },
     {
       "id": "2139101103014707601",
       "desk": "internet",
-      "line": "Kalshi, a prediction-market account, says X recorded more screen time in one day than The New York Times did in three months during 2026. The post gives no source. Not checked here."
+      "line": "Kalshi, a prediction-market account, says X recorded more screen time in one day than The New York Times did in three months during 2026. The post gives no source. Not checked here.",
+      "also": []
     },
     {
       "id": "2139154108955443213",
       "desk": "markets",
-      "line": "Watcher Guru says Bitcoin fell under $47,000 as the US, Israel and Iran resumed fighting, and that $350,000,000 was liquidated from the crypto market in three hours. The figures are the account's own and were not checked here."
+      "line": "Watcher Guru says Bitcoin fell under $47,000 as the US, Israel and Iran resumed fighting, and that $350,000,000 was liquidated from the crypto market in three hours. The figures are the account's own and were not checked here.",
+      "also": []
     },
     {
       "id": "2139134825756041511",
       "desk": "business",
-      "line": "Unusual Whales says OpenAI's lenders are demanding tougher terms over concerns about its creditworthiness, citing the Financial Times. It says some want three-year loans instead of five. Not checked here."
+      "line": "Unusual Whales says OpenAI's lenders are demanding tougher terms over concerns about its creditworthiness, citing the Financial Times. It says some want three-year loans instead of five. Not checked here.",
+      "also": []
     },
     {
       "id": "2139140581850783795",
@@ -162,49 +154,31 @@
     {
       "id": "2139186972681785378",
       "desk": "defense",
-      "line": "US Central Command says that in the first hour of its resumed Operation Epic Fury, US forces dropped a GBU-43 Massive Ordnance Air Blast bomb on an Iranian island the IRGC uses to threaten shipping in the Strait of Hormuz. The post carries a 22-second video. The claims are CENTCOM's own and were not checked here."
+      "line": "US Central Command says that in the first hour of its resumed Operation Epic Fury, US forces dropped a GBU-43 Massive Ordnance Air Blast bomb on an Iranian island the IRGC uses to threaten shipping in the Strait of Hormuz. The post carries a 22-second video. The claims are CENTCOM's own and were not checked here.",
+      "also": []
     },
     {
       "id": "2139143847460413783",
       "desk": "world",
-      "line": "Aaron Rupar, who posts clips and commentary, shares an 88-second clip of a Fox News reporter in a helmet broadcasting live at night from Tel Aviv, and says explosions are heard. The on-screen headline reads that the US and Israel have launched major combat operations. Not checked here."
+      "line": "Aaron Rupar, who posts clips and commentary, shares an 88-second clip of a Fox News reporter in a helmet broadcasting live at night from Tel Aviv, and says explosions are heard. The on-screen headline reads that the US and Israel have launched major combat operations. Not checked here.",
+      "also": []
     },
     {
       "id": "2139141226926354627",
       "desk": "politics",
-      "line": "The account remarks, an aggregator, says President Trump said Iran planned to deploy airborne fentanyl over large US cities. The post gives no source for the quote. Not checked here."
-    },
-    {
-      "id": "2138847268623036604",
-      "desk": "sports",
-      "line": "The account gmannVOLS says Baylor and Missouri players got into a huge brawl after an onside kick. The 55-second video shows players spread across a field and a scoreboard reading 26 and 31 in the fourth quarter."
+      "line": "The account remarks, an aggregator, says President Trump said Iran planned to deploy airborne fentanyl over large US cities. The post gives no source for the quote. Not checked here.",
+      "also": []
     },
     {
       "id": "2139169053206049279",
       "desk": "world",
-      "line": "Drop Site News posts a 13-second night video of people among rubble and smoke. It says this is the aftermath of a US-Israeli strike on a mosque in Karbala, Iraq, and that initial reports give at least two dead. It cites Iraq's commander-in-chief for the timing. Not checked here."
-    },
-    {
-      "id": "2139188027536908705",
-      "desk": "politics",
-      "line": "The RapidResponse47 account posts a 56-second Fox News clip of Senator John Fetterman (D-PA). He says he supports it now, holding the Iranian regime accountable, and that it is not an illegal war."
+      "line": "Drop Site News posts a 13-second night video of people among rubble and smoke. It says this is the aftermath of a US-Israeli strike on a mosque in Karbala, Iraq, and that initial reports give at least two dead. It cites Iraq's commander-in-chief for the timing. Not checked here.",
+      "also": []
     },
     {
       "id": "2139202522459857294",
       "desk": "world",
       "line": "Al Jazeera English reports that Iran's Atomic Energy Organisation says the US and Israel have attacked the Fordow nuclear facility, according to Iranian state media. The post links to live updates. The claim is Iran's, relayed by Al Jazeera. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2139268204119851374",
-      "desk": "sports",
-      "line": "Football transfer reporter Fabrizio Romano says Tottenham have agreed terms with Piero Ausilio, who spent 28 years at Inter, to be their new director, starting this month. The post carries a photo of a man in a suit. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2139260799395021310",
-      "desk": "politics",
-      "line": "The White House posts redacted pages of a US intelligence document headed \"Iran: Status of Plotting Against Senior US Officials, as of September 2026\". It says IRGC assassination plots, including against President Trump, have been growing. The pages are heavily redacted. Not checked here.",
       "also": []
     },
     {
@@ -228,12 +202,50 @@
     {
       "id": "2138991134533906718",
       "desk": "world",
-      "line": "The Pope’s official account, Pontifex, says it learned with deep sorrow of recent attacks on Christian communities in northern Mozambique, which it says left dozens dead and many displaced. It appeals to the authorities to protect everyone’s right to life and religious freedom. Not checked here."
+      "line": "The Pope’s official account, Pontifex, says it learned with deep sorrow of recent attacks on Christian communities in northern Mozambique, which it says left dozens dead and many displaced. It appeals to the authorities to protect everyone’s right to life and religious freedom. Not checked here.",
+      "also": []
     },
     {
       "id": "2138845087975272454",
       "desk": "music",
-      "line": "A Portuguese-language post says Carly Rae Jepsen performed \"Run Away With Me\" in Times Square. The 39-second clip shows a red-haired singer on stage with a drummer behind her. The post gives no date for the clip; it was written early on 1 January."
+      "line": "A Portuguese-language post says Carly Rae Jepsen performed \"Run Away With Me\" in Times Square. The 39-second clip shows a red-haired singer on stage with a drummer behind her. The post gives no date for the clip; it was written early on 1 January.",
+      "also": []
+    },
+    {
+      "id": "2139317378441703846",
+      "desk": "sports",
+      "line": "Ipswich Town announces that Rafael Benítez is its new manager on a deal to summer 2029. The club says he will attend its Premier League match at Arsenal and take charge of his first game at home to Coventry City on Wednesday.",
+      "also": []
+    },
+    {
+      "id": "2139032396557115703",
+      "desk": "ai",
+      "line": "The account _MaxBlade says Grok 5 built a browser game in a couple of hours, live on stream, with no game engine, and that viewers saw over 300 frames per second on discrete graphics cards. Grok, made by xAI, is the model that gathers this page's posts. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139151548349296665",
+      "desk": "world",
+      "line": "Trey Yingst says there is heavy ballistic missile fire targeting Tel Aviv, in a 152-second night clip of a reporter in the city. Fox News graphics on it read \"U.S. and Israel launch major combat operations\".",
+      "also": []
+    },
+    {
+      "id": "2139204188575826334",
+      "desk": "politics",
+      "line": "The New York City mayor's account calls the US and Israeli strikes on Iran a catastrophic escalation of an illegal war of aggression. He says New Yorkers do not want their government pursuing regime change abroad.",
+      "also": []
+    },
+    {
+      "id": "2138882160581083351",
+      "desk": "offbeat",
+      "line": "A Vietnamese-language post of a 101-second video of a man in an orange shirt working at the base of a large tree in a forest. The caption says \"professional worker\". The post gives no place or date.",
+      "also": []
+    },
+    {
+      "id": "2138877892293763406",
+      "desk": "sports",
+      "line": "Football transfer reporter Fabrizio Romano posts a 38-second video of what he says is JJ Gabriel's message to Real Madrid fans. The subtitle reads \"Hello Madridistas\". The post gives no other detail. Not checked here.",
+      "also": []
     }
   ]
 }
