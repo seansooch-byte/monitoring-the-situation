@@ -1,21 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T05:20:00Z",
-  "capture": "2027-01-02T0500Z",
+  "updated_at": "2027-01-02T06:40:00Z",
+  "capture": "2027-01-02T0602Z",
   "items": [
     {
       "id": "2138751939575746665",
       "desk": "ai",
       "line": "Elon Musk says Grok 5 is not nerfed for helping with AI work and scores first in the world at it, and that he believes in helping others in his fields. Grok, made by xAI, is the model that gathers this page's posts. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2138687991082053846",
-      "desk": "sports",
-      "line": "NFL reporter Dov Kleiman passes on a report from The Athletic's Jonathan Jones that the Atlanta Falcons plan to release defensive end James Pearce Jr. The story that followed is covered in a published story here.",
-      "also": [
-        "2138724579157876787"
-      ]
     },
     {
       "id": "2138737888007487986",
@@ -99,12 +91,6 @@
       "id": "2138880813005688846",
       "desk": "entertainment",
       "line": "big_business_ posts a 34-second clip of what it says is Dave Chappelle on CNN's New Year's Eve broadcast, telling host Andy Cohen he heard \"some fella took the knee\" to marry him, then joking that he thought Cohen was \"the wife\". Not checked here."
-    },
-    {
-      "id": "2138710648574136740",
-      "desk": "medicine",
-      "line": "The New York Times, in a breaking news post on 31 December, reports that a congressional report found a large New York City hospital quietly made deals to give organ transplants to foreign patients in exchange for hefty fees. The post links the Times story. Not checked here.",
-      "also": []
     },
     {
       "id": "2138892990856953996",
@@ -256,6 +242,16 @@
       "id": "2138847268623036604",
       "desk": "sports",
       "line": "The account gmannVOLS says Baylor and Missouri players got into a huge brawl after an onside kick. The 55-second video shows players spread across a field and a scoreboard reading 26 and 31 in the fourth quarter."
+    },
+    {
+      "id": "2139169053206049279",
+      "desk": "world",
+      "line": "Drop Site News posts a 13-second night video of people among rubble and smoke. It says this is the aftermath of a US-Israeli strike on a mosque in Karbala, Iraq, and that initial reports give at least two dead. It cites Iraq's commander-in-chief for the timing. Not checked here."
+    },
+    {
+      "id": "2139188027536908705",
+      "desk": "politics",
+      "line": "The RapidResponse47 account posts a 56-second Fox News clip of Senator John Fetterman (D-PA). He says he supports it now, holding the Iranian regime accountable, and that it is not an illegal war."
     }
   ]
 }

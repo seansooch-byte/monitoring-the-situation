@@ -14865,3 +14865,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds the new pulse ids and drops the Tesla, Polymarket, Hormuz MOAB and Acyn ids; plan rebuilt for 2027-01-02T06Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the GBU-43 strike (CENTCOM says it; nothing confirmed outside X here); Trump's fentanyl claim about Iran (no source checked); Iran as in earlier entries.
+
+## 2027-01-02T06:45Z
+- Captures read: 0602Z. Last read: 0602Z. Answers: none.
+- Not read: none.
+- X's check: 0602Z 62 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and withheld posts stand.
+- Pulse: 44 items (2 new: Drop Site News on the reported strike on a mosque in Karbala (world); RapidResponse47 on Fetterman's remarks (politics). 2 dropped at the 36 hour edge: NFL_DovKleiman (sports), nytimes (medicine; medicine is now quiet)). The build shows 42 and holds back second posts from elonmusk and unusual_whales.
+- Added: none. Updated: none.
+- Left out: clashreport fentanyl post (same claim as remarks); unusual_whales Khamenei post (aggregator citing Axios, unchecked); WhiteHouse intelligence post (no media, not yet large); SPIB3Y, AnimeTokki, tkrse7 and realJoeBonham (nothing to say or private persons); elonmusk heart post (non-English, no point).
+- Requests: none filed; 13 open requests stay stale. Watch list adds the two new ids and drops the two dropped; plan rebuilt for 2027-01-02T07Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the Karbala strike report (Drop Site only, origin not found; nothing confirmed outside X here); Khamenei reported dead per Axios via unusual_whales; Iran as in earlier entries.
