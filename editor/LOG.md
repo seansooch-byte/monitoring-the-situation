@@ -14799,3 +14799,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds the two new ids; plan rebuilt for 2027-01-02T00Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: reported US and Israeli strikes on Iran with explosions in Mashhad (Axios via Pop Base; nothing confirmed outside X), Communist Control Act order on Cuba, Anthropic data incident claims (Anthropic makes Claude), Carney on US auto tariffs.
+
+## 2027-01-02T00:40Z
+- Captures read: 0009Z. Last read: 0009Z. Answers: none.
+- Not read: none.
+- X's check: 0009Z 60 confirmed, 0 missing, 0 mismatched, 0 withheld.
+- Pulse: 45 items (8 new: Axios on US and Israeli strikes on Iran, with the NYT line attached (world); the Trump statement as reposted from Truth Social (world); NetBlocks Iran internet cut via Spectator Index (world); Unusual Whales on Axios's assassination-attempt report (defense); Kalshi on X screen time (internet); stoolpresidente on BYU (sports); Watcher Guru on Bitcoin (markets); Unusual Whales on OpenAI's lenders (business). 5 dropped: ohmytws, PolitlcsUK, IShowSpeedHQ, bigKingEze, Reuters Evergrande). The build shows 41 and holds back second posts from polymarket, nytimes and unusual_whales.
+- Added: none. Updated: none.
+- Left out: Elon Musk's Supercharger and Grok 5 beta posts (one account, one place); private_individual posts (as before); the soccer-robots post (unverified claim about people in suits); the NFL cat post (no point I could work out); Mashhad and Kermanshah video posts (unconfirmed, not researched); Trump Daily Posts, AboutMusic, Andrew Curran (partisan or unverifiable).
+- Requests: none filed; 13 open requests stay stale. Watch list adds 9 ids; plan rebuilt for 2027-01-02T01Z.
+- Shipped: yes, commit 23a3690d, live audit clean (690 files match).
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: US and Israeli strikes on Iran on 1 January (Axios, Trump statement at 6:17 p.m. ET, reported Iranian missile launches, NetBlocks internet cut, Bitcoin drop), the Axios report of an attempt on the Supreme Leader (nothing confirmed outside X), OpenAI lender terms (FT), Grok 5 beta expansion (xAI makes Grok).
