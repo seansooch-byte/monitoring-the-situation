@@ -1,24 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-01T23:35:00Z",
-  "capture": "2027-01-01T2307Z",
+  "updated_at": "2027-01-02T00:35:00Z",
+  "capture": "2027-01-02T0009Z",
   "items": [
     {
       "id": "2138751939575746665",
       "desk": "ai",
       "line": "Elon Musk says Grok 5 is not nerfed for helping with AI work and scores first in the world at it, and that he believes in helping others in his fields. Grok, made by xAI, is the model that gathers this page's posts. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2138607748120227896",
-      "desk": "music",
-      "line": "A fan account posts a 141-second video of what the post calls a performance by the group TWS at a year-end music festival on 31 December. The post is in Korean; the video preview shows three performers on stage with an MBC logo.",
-      "also": []
-    },
-    {
-      "id": "2138609246615093506",
-      "desk": "world",
-      "line": "Politics UK, an aggregator account, says that from 1 January anyone in the UK born on or after 1 January 2009 will never be able to buy tobacco, and that adults face fines of up to £5,000 for buying on their behalf. Not checked here."
     },
     {
       "id": "2138658983195906100",
@@ -29,12 +18,6 @@
       "id": "2138675713834365309",
       "desk": "tech",
       "line": "Tesla says its Optimus Gen 3 robot in this 109-second video is fully autonomous, with no teleoperation, running on its cameras and on-board AI compute, and invites viewers to join its Optimus team. The video itself shows two people and a white humanoid robot on a lawn. Not checked here."
-    },
-    {
-      "id": "2138613857367081116",
-      "desk": "music",
-      "line": "The Speedy HQ fan account says streamer IShowSpeed performed alongside the K-pop group LNGSHOT at the 2026 MBC Gayo Daejejeon, a year-end music show, in South Korea. The post carries a 71-second video. Not checked here.",
-      "also": []
     },
     {
       "id": "2138666849218802026",
@@ -123,12 +106,6 @@
       "also": []
     },
     {
-      "id": "2138609013243707739",
-      "desk": "sports",
-      "line": "The account bigKingEze says wrestler Mark Henry broke a real steel chain with his bare hands because the organisers forgot to weaken it. The 130-second video shows a man pulling a chain on a wrestling cage, with Mark Henry seated below speaking into a microphone. The post gives no date for the video. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2138785559690756343",
       "desk": "defense",
       "line": "Journalist Trey Yingst says multiple US aerial refuelers landed in Tel Aviv within the last hour, and that the flights can be seen on public flight trackers. He posted on the evening of 31 December, Eastern time. Not checked here.",
@@ -156,12 +133,6 @@
       "id": "2138862784750231839",
       "desk": "politics",
       "line": "The White House account posts a New Year greeting, \"Happy New Year from the White House\", over a photo of Donald Trump and a woman in white embracing as they watch fireworks, under the text \"Happy New Year 2027\".",
-      "also": []
-    },
-    {
-      "id": "2138887993326723170",
-      "desk": "business",
-      "line": "Reuters reports that a Chinese court has declared the main property unit of Evergrande bankrupt. The post gives no court, date or detail beyond the headline and links to the Reuters story.",
       "also": []
     },
     {
@@ -248,6 +219,49 @@
       "id": "2139110388381687945",
       "desk": "music",
       "line": "The Pop Base account says Olivia Rodrigo’s website calendar is highlighting 5 January, with two images of the singer and the calendar. The post does not say what the date is for."
+    },
+    {
+      "id": "2139130603874496830",
+      "desk": "world",
+      "also": [
+        "2139138395838574838"
+      ],
+      "line": "Axios reports that the US and Israel have launched major strikes against Iran, with a link to its story. The New York Times posts a similar breaking-news line. Details of the strikes were not confirmed here."
+    },
+    {
+      "id": "2139139233524949428",
+      "desk": "world",
+      "line": "An account that reposts Truth Social carries what it says is a statement from President Trump, timed 6:17 p.m. Eastern on 1 January. It says the US struck Iran and gives his reasons, and it warns of a response if Iran attacks regional energy. The claims in it are his own and were not checked here."
+    },
+    {
+      "id": "2139148227463319595",
+      "desk": "world",
+      "line": "The Spectator Index says Iran has cut internet connectivity, according to NetBlocks data. Not checked here."
+    },
+    {
+      "id": "2139148667408048554",
+      "desk": "defense",
+      "line": "Unusual Whales says Israel tried to assassinate Iran's Supreme Leader, Mojtaba Khamenei, citing Axios. The post gives no detail, and the claim was not checked here."
+    },
+    {
+      "id": "2139101103014707601",
+      "desk": "internet",
+      "line": "Kalshi, a prediction-market account, says X recorded more screen time in one day than The New York Times did in three months during 2026. The post gives no source. Not checked here."
+    },
+    {
+      "id": "2139105345712562387",
+      "desk": "sports",
+      "line": "The account stoolpresidente says it has backed BYU football for years and that BYU will not be intimidated in its coming game, which it calls a \"15 round heavyweight fight\". The post does not name the game."
+    },
+    {
+      "id": "2139154108955443213",
+      "desk": "markets",
+      "line": "Watcher Guru says Bitcoin fell under $47,000 as the US, Israel and Iran resumed fighting, and that $350,000,000 was liquidated from the crypto market in three hours. The figures are the account's own and were not checked here."
+    },
+    {
+      "id": "2139134825756041511",
+      "desk": "business",
+      "line": "Unusual Whales says OpenAI's lenders are demanding tougher terms over concerns about its creditworthiness, citing the Financial Times. It says some want three-year loans instead of five. Not checked here."
     }
   ]
 }
