@@ -1,18 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T04:20:00Z",
-  "capture": "2027-01-02T0407Z",
+  "updated_at": "2027-01-02T05:20:00Z",
+  "capture": "2027-01-02T0500Z",
   "items": [
     {
       "id": "2138751939575746665",
       "desk": "ai",
       "line": "Elon Musk says Grok 5 is not nerfed for helping with AI work and scores first in the world at it, and that he believes in helping others in his fields. Grok, made by xAI, is the model that gathers this page's posts. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2138675713834365309",
-      "desk": "tech",
-      "line": "Tesla says its Optimus Gen 3 robot in this 109-second video is fully autonomous, with no teleoperation, running on its cameras and on-board AI compute, and invites viewers to join its Optimus team. The video itself shows two people and a white humanoid robot on a lawn. Not checked here."
     },
     {
       "id": "2138687991082053846",
@@ -74,12 +69,6 @@
       "id": "2138785559690756343",
       "desk": "defense",
       "line": "Journalist Trey Yingst says multiple US aerial refuelers landed in Tel Aviv within the last hour, and that the flights can be seen on public flight trackers. He posted on the evening of 31 December, Eastern time. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138676938923266112",
-      "desk": "medicine",
-      "line": "Polymarket, a prediction-market account, says the World Health Organization is investigating possible human-to-human spread of MERS coronavirus in China. The post gives no source or detail. Not checked here.",
       "also": []
     },
     {
@@ -214,21 +203,9 @@
       "also": []
     },
     {
-      "id": "2139161443886829708",
-      "desk": "defense",
-      "line": "US Central Command says it has begun major combat operations against Iran's Islamic Revolutionary Guard Corps, that they are ongoing, and that Iranian civilians should stay indoors and away from the IRGC. The post carries a 61-second video. The claims are its own and were not checked here.",
-      "also": []
-    },
-    {
       "id": "2139143345561559321",
       "desk": "politics",
       "line": "House Democratic leader Hakeem Jeffries says House Democrats will advance binding legislation early next week to end what he calls the war of choice in Iran.",
-      "also": []
-    },
-    {
-      "id": "2139142163191738532",
-      "desk": "world",
-      "line": "The account Acyn shares a 51-second video of what he says is a Fox News reporter in Tel Aviv. He says the reporter heard large explosions and air raid sirens amid incoming Iranian ballistic missile fire. Not checked here.",
       "also": []
     },
     {
@@ -250,16 +227,35 @@
       "also": []
     },
     {
-      "id": "2139170335249580084",
-      "desk": "defense",
-      "line": "The Hormuz Letter, an aggregator account, says the US dropped the MOAB, the largest conventional bomb in its arsenal, on Iran, \"per CNN\". The post gives no detail. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2139205198752952579",
       "desk": "entertainment",
       "line": "DiscussingFilm says the original 1931 films \"Dracula\" and \"Frankenstein\" have now entered the public domain. The post carries two images.",
       "also": []
+    },
+    {
+      "id": "2139186972681785378",
+      "desk": "defense",
+      "line": "US Central Command says that in the first hour of its resumed Operation Epic Fury, US forces dropped a GBU-43 Massive Ordnance Air Blast bomb on an Iranian island the IRGC uses to threaten shipping in the Strait of Hormuz. The post carries a 22-second video. The claims are CENTCOM's own and were not checked here."
+    },
+    {
+      "id": "2139143847460413783",
+      "desk": "world",
+      "line": "Aaron Rupar, who posts clips and commentary, shares an 88-second clip of a Fox News reporter in a helmet broadcasting live at night from Tel Aviv, and says explosions are heard. The on-screen headline reads that the US and Israel have launched major combat operations. Not checked here."
+    },
+    {
+      "id": "2139141226926354627",
+      "desk": "politics",
+      "line": "The account remarks, an aggregator, says President Trump said Iran planned to deploy airborne fentanyl over large US cities. The post gives no source for the quote. Not checked here."
+    },
+    {
+      "id": "2138723985147982294",
+      "desk": "tech",
+      "line": "Elon Musk says of Tesla's Optimus robot video that these are not canned demos and that the Optimi do these tasks autonomously all day. His post quotes Tesla's 31 December Optimus Gen 3 post. Not checked here."
+    },
+    {
+      "id": "2138847268623036604",
+      "desk": "sports",
+      "line": "The account gmannVOLS says Baylor and Missouri players got into a huge brawl after an onside kick. The 55-second video shows players spread across a field and a scoreboard reading 26 and 31 in the fourth quarter."
     }
   ]
 }

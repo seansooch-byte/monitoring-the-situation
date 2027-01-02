@@ -14854,3 +14854,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds the two new ids and drops the two dropped; plan rebuilt for 2027-01-02T05Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the reported MOAB strike (Hormuz Letter says per CNN; unusual_whales says CENTCOM confirms; nothing confirmed outside X here); Iran as in earlier entries.
+
+## 2027-01-02T05:20Z
+- Captures read: 0500Z. Last read: 0500Z. Answers: none.
+- Not read: none.
+- X's check: 0500Z 140 confirmed, 0 missing, 2 mismatched (2006954143819378763 katseyeworld, 2139174795833147796 xtns_official; neither on the pulse or in a story), 0 withheld. Earlier mismatches and withheld posts stand.
+- Pulse: 44 items (5 new: CENTCOM on the GBU-43 strike on an Iranian island (defense; the origin, replacing the Hormuz Letter "per CNN" post and CENTCOM's earlier combat-operations post, which a story cites); Aaron Rupar's Fox clip from Tel Aviv (world; replacing Acyn's smaller post of the same broadcast); remarks on Trump's fentanyl claim (politics); Elon Musk on Optimus (tech); gmannVOLS on the Baylor-Missouri brawl (sports). 2 dropped at the 36 hour edge: Tesla Optimus Gen 3 video (tech), Polymarket on the WHO (medicine)). The build shows 41 and holds back second posts from elonmusk, nytimes and unusual_whales.
+- Added: none. Updated: none.
+- Left out: GIF_hubb video, Iran_Army_Stan, EndWokeness, VeridianZero (as before); JD Vance greeting (nothing to say); Yamamoto marriage post (non-English, concerns a private man); NatureUnedited stingray and other private_individual posts; nhiegss Tagalog clip (no point I could work out); Romano JJ Gabriel video (content not clear); Hormuz Letter fentanyl post (same claim as remarks).
+- Requests: none filed; 13 open requests stay stale. Watch list adds the new pulse ids and drops the Tesla, Polymarket, Hormuz MOAB and Acyn ids; plan rebuilt for 2027-01-02T06Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the GBU-43 strike (CENTCOM says it; nothing confirmed outside X here); Trump's fentanyl claim about Iran (no source checked); Iran as in earlier entries.
