@@ -1,18 +1,12 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T08:10:00Z",
-  "capture": "2027-01-02T0800Z",
+  "updated_at": "2027-01-02T09:10:00Z",
+  "capture": "2027-01-02T0900Z",
   "items": [
     {
       "id": "2138751939575746665",
       "desk": "ai",
       "line": "Elon Musk says Grok 5 is not nerfed for helping with AI work and scores first in the world at it, and that he believes in helping others in his fields. Grok, made by xAI, is the model that gathers this page's posts. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138737888007487986",
-      "desk": "ai",
-      "line": "The SpaceX Super Intelligence account says Grok 5 beats all other frontier models on SpaceX and Tesla engineering benchmarks and scores 60 on Artificial Analysis. A benchmark table is attached. Grok is made by xAI, whose Grok gathers this page's posts. These are the account's own claims. Not checked here.",
       "also": []
     },
     {
@@ -25,12 +19,6 @@
       "id": "2138771886859301109",
       "desk": "sports",
       "line": "ESPN reporter Shams Charania says, citing sources, that Kristaps Porzingis and the Washington Wizards are expected to finalize a contract buyout in the coming days. He also says the Wizards are letting Draymond Green stay away from the team while the sides explore a trade. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138734801968312428",
-      "desk": "disaster",
-      "line": "The account ScooterCasterNY says people were trampled and knocked down on the evening of 31 December as a crowd rushed a gate on Sixth Avenue on the way to Times Square. It says police shut the barricades and an officer told the crowd everyone would get in. The post carries a 129-second video. Not checked here.",
       "also": []
     },
     {
@@ -252,6 +240,12 @@
       "id": "2139202522459857294",
       "desk": "world",
       "line": "Al Jazeera English reports that Iran's Atomic Energy Organisation says the US and Israel have attacked the Fordow nuclear facility, according to Iranian state media. The post links to live updates. The claim is Iran's, relayed by Al Jazeera. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139268204119851374",
+      "desk": "sports",
+      "line": "Football transfer reporter Fabrizio Romano says Tottenham have agreed terms with Piero Ausilio, who spent 28 years at Inter, to be their new director, starting this month. The post carries a photo of a man in a suit. Not checked here.",
       "also": []
     }
   ]
