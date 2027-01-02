@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T06:40:00Z",
-  "capture": "2027-01-02T0602Z",
+  "updated_at": "2027-01-02T07:15:00Z",
+  "capture": "2027-01-02T0703Z",
   "items": [
     {
       "id": "2138751939575746665",
@@ -252,6 +252,12 @@
       "id": "2139188027536908705",
       "desk": "politics",
       "line": "The RapidResponse47 account posts a 56-second Fox News clip of Senator John Fetterman (D-PA). He says he supports it now, holding the Iranian regime accountable, and that it is not an illegal war."
+    },
+    {
+      "id": "2139202522459857294",
+      "desk": "world",
+      "line": "Al Jazeera English reports that Iran's Atomic Energy Organisation says the US and Israel have attacked the Fordow nuclear facility, according to Iranian state media. The post links to live updates. The claim is Iran's, relayed by Al Jazeera. Not checked here.",
+      "also": []
     }
   ]
 }
