@@ -14810,3 +14810,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds 9 ids; plan rebuilt for 2027-01-02T01Z.
 - Shipped: yes, commit 23a3690d, live audit clean (690 files match).
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: US and Israeli strikes on Iran on 1 January (Axios, Trump statement at 6:17 p.m. ET, reported Iranian missile launches, NetBlocks internet cut, Bitcoin drop), the Axios report of an attempt on the Supreme Leader (nothing confirmed outside X), OpenAI lender terms (FT), Grok 5 beta expansion (xAI makes Grok).
+
+## 2027-01-02T01:36Z
+- Captures read: 0104Z. Last read: 0104Z. Answers: none.
+- Not read: none.
+- X's check: 0104Z 146 confirmed, 0 missing, 1 mismatched (2139034379393577039), 2 withheld (2125430118067908731, 2126831619139072027). None is on the pulse or in a story.
+- Pulse: 45 items (5 new: Trump's own statement on the Iran strikes, replacing the repost of it (world); IDF on Operation True Alliance (defense); CENTCOM on combat operations (defense); Jeffries on war powers legislation (politics); Acyn's Fox clip from Tel Aviv (world). 5 dropped: TrumpTruthOnX repost, AMAZlNGNATURE, White House New Year greeting, stoolpresidente BYU, Roger Stone list, to keep 45). The build shows 41 and holds back second posts from polymarket, nytimes and unusual_whales.
+- Added: none. Updated: none.
+- Left out: Hegseth's statement (CENTCOM and the President's own post cover it); Schumer (one politics addition only); WarMonitor missile-impact and AlertesInfos Khamenei-killed posts (unconfirmed, not researched); private_individual posts; sensitive-flagged drops; Yamamoto, EndWokeness, VeridianZero (as before).
+- Requests: none filed; 13 open requests stay stale. Watch list adds the five new ids; plan rebuilt for 2027-01-02T02Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the US and Israeli strikes on Iran (Trump statement, IDF, CENTCOM, Hegseth, Iranian missile fire on Israel, Democratic war powers moves); Trump's claims of assassination plots, fentanyl dispersal plans and 75,000 protesters killed rest on his post alone; the Axios report of an attempt on Mojtaba Khamenei and an i24 report that he was killed (nothing confirmed outside X).
