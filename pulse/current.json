@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T10:20:00Z",
-  "capture": "2027-01-02T1005Z",
+  "updated_at": "2027-01-02T11:50:00Z",
+  "capture": "2027-01-02T1108Z",
   "items": [
     {
       "id": "2139127433043341772",
@@ -16,24 +16,6 @@
       "also": []
     },
     {
-      "id": "2138771886859301109",
-      "desk": "sports",
-      "line": "ESPN reporter Shams Charania says, citing sources, that Kristaps Porzingis and the Washington Wizards are expected to finalize a contract buyout in the coming days. He also says the Wizards are letting Draymond Green stay away from the team while the sides explore a trade. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138787371021901939",
-      "desk": "world",
-      "line": "The Hormuz Letter says the US struck Revolutionary Guard targets in Sirik, Qeshm Island and Bandar Abbas, \"per initial reports\", after loud blasts in southern Iran. US and Iranian officials quoted by Around Prague deny strikes. Not confirmed here.",
-      "also": []
-    },
-    {
-      "id": "2138789168884941300",
-      "desk": "internet",
-      "line": "The account ProgressBar202_ posts an image of a progress bar, mostly black with a thin gray unfilled strip at the right edge, with the caption \"2027 is 0% complete.\" It is a New Year joke posted just after midnight on 1 January, Eastern time.",
-      "also": []
-    },
-    {
       "id": "2138802574904152450",
       "desk": "disaster",
       "line": "The New York Times says an intense storm system has so far brought heavy rain, mudslides and a tornado to Southern California. The post links the Times report and gives no figures. Not checked here.",
@@ -43,12 +25,6 @@
       "id": "2138837665256460473",
       "desk": "markets",
       "line": "Reuters reports that the S&P 500 advanced for 2026 despite losses in the last four months of the year. The post links the Reuters story.",
-      "also": []
-    },
-    {
-      "id": "2138785559690756343",
-      "desk": "defense",
-      "line": "Journalist Trey Yingst says multiple US aerial refuelers landed in Tel Aviv within the last hour, and that the flights can be seen on public flight trackers. He posted on the evening of 31 December, Eastern time. Not checked here.",
       "also": []
     },
     {
@@ -189,12 +165,6 @@
       "also": []
     },
     {
-      "id": "2138772111787225355",
-      "desk": "world",
-      "line": "Canadian Prime Minister Mark Carney says the US announced it intends to raise tariffs on Canadian cars and core parts to 35%, calls the move unjustified and a breach of the trade agreement, and says Canada will respond if they take effect. The US side of this is not in the post. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2139205198752952579",
       "desk": "entertainment",
       "line": "DiscussingFilm says the original 1931 films \"Dracula\" and \"Frankenstein\" have now entered the public domain. The post carries two images.",
@@ -240,6 +210,18 @@
       "id": "2139268204119851374",
       "desk": "sports",
       "line": "Football transfer reporter Fabrizio Romano says Tottenham have agreed terms with Piero Ausilio, who spent 28 years at Inter, to be their new director, starting this month. The post carries a photo of a man in a suit. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139260799395021310",
+      "desk": "politics",
+      "line": "The White House posts redacted pages of a US intelligence document headed \"Iran: Status of Plotting Against Senior US Officials, as of September 2026\". It says IRGC assassination plots, including against President Trump, have been growing. The pages are heavily redacted. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139293758353178781",
+      "desk": "defense",
+      "line": "Clash Report, an aggregator, relays a statement it attributes to the Israel Defense Forces: no time limit on the campaign in Iran, and it will take as long as needed. The post gives no date or source for the statement. Not checked here.",
       "also": []
     }
   ]

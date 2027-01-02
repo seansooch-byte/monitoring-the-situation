@@ -14909,3 +14909,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds two ids, drops three; plan rebuilt for 2027-01-02T11Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 beta rollout claims (xAI; nothing confirmed outside X here); MoMA Starry Night report; Iran as in earlier entries.
+
+## 2027-01-02T11:50Z
+- Captures read: 1108Z. Last read: 1108Z. Answers: none.
+- Not read: none.
+- X's check: 1108Z 36 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and withheld posts stand (four old stories cite posts X withholds or cannot find; pre-existing).
+- Pulse: 39 items in the file (2 new: White House IRGC plots document (politics), Clash Report relaying an IDF statement (defense); 5 dropped at the 36 hour edge). The build holds back second posts from elonmusk, whitehouse and unusual_whales.
+- Added: none. Updated: 2027-01-01-us-israel-strike-iran-operation-true-alliance (White House intelligence pages, MOAB report, differing counts of Israeli aircraft, Iranian denial on the Supreme Leader; Times of Israel live blog only; correction line added).
+- Left out: BRICSinfo and NDTV MOAB posts (video origin unconfirmed; the story carries the claim); Mario Nawfal 200+ warplanes post (figure not found elsewhere; noted in story); police and movie theatre posts (private individuals); old_content posts; Twitch, Harry Potter and Arsenal posts (not worth a line).
+- Requests: none filed; 13 open requests stay stale. Watch list adds two ids, drops five; plan rebuilt for 2027-01-02T12Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the Iran story rests mostly on one live blog; a second source (Axios, CENTCOM, Reuters) is wanted.

@@ -3,30 +3,77 @@
   "id": "2027-01-01-us-israel-strike-iran-operation-true-alliance",
   "title": "US and Israel launch strikes on Iran; Iran fires missiles at Israel",
   "dek": "Both governments say they struck. What was hit, and the reports about Iran's leader, are not confirmed.",
-  "desks": ["world", "defense", "politics"],
+  "desks": [
+    "world",
+    "defense",
+    "politics"
+  ],
   "standing": "developing",
   "started_at": "2027-01-01T22:44:13Z",
-  "updated_at": "2027-01-02T02:30:00Z",
+  "updated_at": "2027-01-02T11:40:00Z",
   "what": [
     "On the evening of Friday 1 January, Eastern time, Axios reported that the US and Israel had launched major strikes against Iran. Hours earlier, posts had reported explosions in southern Iran on New Year's Eve, which officials said were not US strikes (see the earlier story on this page).",
     "At 6:23 p.m. Eastern, President Trump posted a statement saying the US struck Iran \"in a missile, aerial, and drone attack\". He said he had declassified intelligence showing an \"absolute duty to act\". He listed claims about Iran: plots to assassinate US officials, work on chemical weapons, attacks on shipping, a renewed nuclear drive, and 75,000 protesters killed. He warned that any Iranian attack on regional energy would bring the destruction of Iran's energy and infrastructure. These claims are his own. I could not find outside confirmation of them.",
     "The Israel Defense Forces announced \"Operation True Alliance\", which they call a joint Israeli and US operation. They say the opening strikes hit military commanders, missile launch sites and air defenses in central and western Iran. US Central Command said it had begun major combat operations against Iran's Islamic Revolutionary Guard Corps, that they were ongoing, and that Iranian civilians should stay indoors and away from the IRGC.",
     "The Times of Israel live blog reports several Iranian ballistic missile salvos fired at Israel. It relays a US official telling CNN that B-1 bombers dropped large bombs, including a MOAB. It also relays unconfirmed reports of a strike near Natanz, a strike on a bunker of the Supreme Leader, and two bridges destroyed on the Urmia to Tabriz highway. A Fox News reporter in Tel Aviv, in a clip shared by Acyn, says he heard large explosions and sirens during incoming fire.",
-    "Some accounts say Supreme Leader Mojtaba Khamenei was killed, and Axios is cited for a report that Israel tried to assassinate him. I found no confirmation outside X of his death or of what happened to him. Other posts claim missile impacts and an Iranian internet cut. I did not confirm those either.",
+    "Some accounts said Supreme Leader Mojtaba Khamenei was killed, and Axios is cited for a report that Israel tried to assassinate him (see below for Saturday). I found no confirmation outside X of his death or of what happened to him. Other posts claim missile impacts and an Iranian internet cut. I did not confirm those either.",
+    "On Saturday 2 January the White House posted pages of a redacted intelligence document headed \"Iran: Status of Plotting Against Senior US Officials, as of September 2026\". It says IRGC plots against the President, his family and other US officials have been growing. The Times of Israel live blog reports that US officials also claimed Iran was weeks from material to arm a chemical weapon. The pages are heavily redacted, and I could not check either claim outside the White House and these reports.",
+    "The Times of Israel live blog reports that the US used a GBU-43 bomb, known as the MOAB, on Saturday 2 January. Posts carry a video said to show it. I could not confirm where or when the video was made. On the scale of the Israeli wave, the live blog says the IDF used dozens of fighter jets. A post by Mario Nawfal says more than 200 Israeli warplanes hit at once. I found no source for that figure.",
+    "On the Supreme Leader, the live blog says Israeli sources reported that Mojtaba Khamenei was killed in a strike on his bunker in Mashhad, with IRGC chief Ahmad Vahidi. It also says Iran denied this and that Israel has not officially confirmed it. This is a report by unnamed sources, denied by Iran. It is not established.",
+    "The live blog reports one seriously injured person in East Jerusalem from missile fragments, a death in Karbala, Iraq, and one death in Dubai. It reports Iranian strikes on radar and satellite sites in Oman and a claimed strike on US Navy facilities in Bahrain. The UAE has issued more missile warnings. I could not confirm these outside the live blog.",
+    "A post by Clash Report relays an IDF statement, undated, that it set no time limit on its campaign and that it is planned in stages.",
     "House Democratic leader Hakeem Jeffries said House Democrats would advance binding legislation early in the week of 4 January to end the war."
   ],
   "why": "Talk of strikes had run for days. When both governments confirmed them, claims about a leader killed and about energy targets moved faster than any confirmation.",
   "next": "Confirmed casualty figures, independent word on the Supreme Leader, any Iranian attack on regional energy, and the House legislation promised for early in the week of 4 January.",
   "posts": [
-    { "id": "2139130603874496830", "role": "origin" },
-    { "id": "2139140581850783795", "role": "official" },
-    { "id": "2139141125348700508", "role": "official" },
-    { "id": "2139161443886829708", "role": "official" },
-    { "id": "2139142163191738532", "role": "voice" },
-    { "id": "2139143345561559321", "role": "voice" }
+    {
+      "id": "2139130603874496830",
+      "role": "origin"
+    },
+    {
+      "id": "2139140581850783795",
+      "role": "official"
+    },
+    {
+      "id": "2139141125348700508",
+      "role": "official"
+    },
+    {
+      "id": "2139161443886829708",
+      "role": "official"
+    },
+    {
+      "id": "2139142163191738532",
+      "role": "voice"
+    },
+    {
+      "id": "2139143345561559321",
+      "role": "voice"
+    },
+    {
+      "id": "2139260799395021310",
+      "role": "official"
+    },
+    {
+      "id": "2139293758353178781",
+      "role": "voice"
+    }
   ],
   "sources": [
-    { "label": "Times of Israel live blog, 2 January 2027", "url": "https://www.timesofisrael.com/liveblog-january-2-2027" },
-    { "label": "Times of Israel live blog, 1 January 2027", "url": "https://www.timesofisrael.com/liveblog-january-1-2027" }
+    {
+      "label": "Times of Israel live blog, 2 January 2027",
+      "url": "https://www.timesofisrael.com/liveblog-january-2-2027"
+    },
+    {
+      "label": "Times of Israel live blog, 1 January 2027",
+      "url": "https://www.timesofisrael.com/liveblog-january-1-2027"
+    }
+  ],
+  "corrections": [
+    {
+      "at": "2027-01-02T11:40:00Z",
+      "text": "Added Saturday 2 January developments: the White House intelligence pages, the MOAB report, differing counts of Israeli aircraft, and the Iranian denial of the Supreme Leader reports."
+    }
   ]
 }
