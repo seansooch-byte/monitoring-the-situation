@@ -14931,3 +14931,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds three ids, drops one; plan rebuilt for 2027-01-02T13Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: EU statement on Iran; Grok 5 claims (xAI); Iran as in earlier entries.
+
+## 2027-01-02T13:48Z
+- Captures read: 1300Z. Last read: 1300Z. Answers: none.
+- Not read: none.
+- X's check: 1300Z 87 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and withheld posts stand (pre-existing).
+- Pulse: 41 items in the file, 37 shown (2 new: Pontifex on Mozambique (world), Carly Rae Jepsen Times Square clip (music); 2 dropped: clashreport and spectatorindex, small). Several items written early on 1 January (AnthropicAI, Polymarket, Reuters) reach 36 hours in the next pass.
+- Added: none. Updated: none.
+- Left out: Dexerto UK smoking ban post (claim of an official ban not checked); VeridianZero Guatemala volcano clip ("meteor" claim, no source); Voirak Starry Night post (vandalism claim unconfirmed); OfflineTV engagement and TiredActor anniversary post (not worth a line); Iran_Army_Stan, GIF_hubb, nhiegss (point unclear, as before); Sam Altman child post (minor).
+- Requests: none filed; 13 open requests stay stale. Watch list adds two ids; plan rebuilt for 2027-01-02T14Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract.

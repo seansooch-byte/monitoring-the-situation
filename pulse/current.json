@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T12:18:00Z",
-  "capture": "2027-01-02T1206Z",
+  "updated_at": "2027-01-02T13:45:00Z",
+  "capture": "2027-01-02T1300Z",
   "items": [
     {
       "id": "2139127433043341772",
@@ -102,11 +102,6 @@
         "2139138395838574838"
       ],
       "line": "Axios reports that the US and Israel have launched major strikes against Iran, with a link to its story. The New York Times posts a similar breaking-news line. Details of the strikes were not confirmed here."
-    },
-    {
-      "id": "2139148227463319595",
-      "desk": "world",
-      "line": "The Spectator Index says Iran has cut internet connectivity, according to NetBlocks data. Not checked here."
     },
     {
       "id": "2139148667408048554",
@@ -213,12 +208,6 @@
       "also": []
     },
     {
-      "id": "2139293758353178781",
-      "desk": "defense",
-      "line": "Clash Report, an aggregator, relays a statement it attributes to the Israel Defense Forces: no time limit on the campaign in Iran, and it will take as long as needed. The post gives no date or source for the statement. Not checked here.",
-      "also": []
-    },
-    {
       "id": "2139303557174010020",
       "desk": "world",
       "line": "Ursula von der Leyen, President of the European Commission, posts a joint statement with the European Council president. It calls the Middle East escalation a threat to peace, urges restraint and talks, says Iran must never have a nuclear weapon, and says Europe stands with Gulf partners.",
@@ -235,6 +224,16 @@
       "desk": "offbeat",
       "line": "A Korean-language post says twin lambs were born on the first day of the Year of the Sheep. The video shows a man holding two white lambs in a barn, under a YTN news caption. Not checked here.",
       "also": []
+    },
+    {
+      "id": "2138991134533906718",
+      "desk": "world",
+      "line": "The Pope’s official account, Pontifex, says it learned with deep sorrow of recent attacks on Christian communities in northern Mozambique, which it says left dozens dead and many displaced. It appeals to the authorities to protect everyone’s right to life and religious freedom. Not checked here."
+    },
+    {
+      "id": "2138845087975272454",
+      "desk": "music",
+      "line": "A Portuguese-language post says Carly Rae Jepsen performed \"Run Away With Me\" in Times Square. The 39-second clip shows a red-haired singer on stage with a drummer behind her. The post gives no date for the clip; it was written early on 1 January."
     }
   ]
 }
