@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T11:50:00Z",
-  "capture": "2027-01-02T1108Z",
+  "updated_at": "2027-01-02T12:18:00Z",
+  "capture": "2027-01-02T1206Z",
   "items": [
     {
       "id": "2139127433043341772",
@@ -13,12 +13,6 @@
       "id": "2138899035448611061",
       "desk": "life",
       "line": "Elon Musk posts a New Year greeting on 1 January: \"Happy 2027. This year will be a banger!\"",
-      "also": []
-    },
-    {
-      "id": "2138802574904152450",
-      "desk": "disaster",
-      "line": "The New York Times says an intense storm system has so far brought heavy rain, mudslides and a tornado to Southern California. The post links the Times report and gives no figures. Not checked here.",
       "also": []
     },
     {
@@ -222,6 +216,24 @@
       "id": "2139293758353178781",
       "desk": "defense",
       "line": "Clash Report, an aggregator, relays a statement it attributes to the Israel Defense Forces: no time limit on the campaign in Iran, and it will take as long as needed. The post gives no date or source for the statement. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139303557174010020",
+      "desk": "world",
+      "line": "Ursula von der Leyen, President of the European Commission, posts a joint statement with the European Council president. It calls the escalation in the Middle East a threat to peace, asks all parties for restraint and a return to talks, says Iran must never have a nuclear weapon, and says Europe stands with its Gulf partners.",
+      "also": []
+    },
+    {
+      "id": "2139006228885917746",
+      "desk": "science",
+      "line": "NASA posts a New Year greeting \"from the Moon, to Earth\" to explorers, dreamers and everyone on and around the planet.",
+      "also": []
+    },
+    {
+      "id": "2138999440740659314",
+      "desk": "offbeat",
+      "line": "A Korean-language post says twin lambs were born on the first day of the Year of the Sheep. The video shows a man holding two white lambs in a barn, under a YTN news caption. Not checked here.",
       "also": []
     }
   ]

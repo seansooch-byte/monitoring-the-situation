@@ -14920,3 +14920,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds two ids, drops five; plan rebuilt for 2027-01-02T12Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the Iran story rests mostly on one live blog; a second source (Axios, CENTCOM, Reuters) is wanted.
+
+## 2027-01-02T12:25Z
+- Captures read: 1206Z. Last read: 1206Z. Answers: none.
+- Not read: none.
+- X's check: 1206Z 62 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches and withheld posts stand (four old stories cite posts X withholds or cannot find; pre-existing).
+- Pulse: 41 items in the file, 38 shown (3 new: von der Leyen joint statement (world), NASA New Year post (science), Korean twin lambs video (offbeat); 1 dropped: NYT storm post, small). The build holds back second posts from elonmusk, whitehouse and unusual_whales.
+- Added: none. Updated: none.
+- Left out: Zelda film date post (old_content); Fordow and Khamenei-death posts from small accounts (unconfirmed, the Iran story carries the claims); Tesla robotaxi clip (point unclear, unchecked); Iran_Army_Stan, GIF_hubb and nhiegss posts (as before, point unclear).
+- Requests: none filed; 13 open requests stay stale. Watch list adds three ids, drops one; plan rebuilt for 2027-01-02T13Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: EU statement on Iran; Grok 5 claims (xAI); Iran as in earlier entries.
