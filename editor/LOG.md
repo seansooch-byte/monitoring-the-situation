@@ -14964,3 +14964,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds three ids; plan rebuilt for 2027-01-02T16Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Baghdad embassy attack claim and attacks on US diplomatic sites (Faytuks, BNONews; unchecked); Iran as in earlier entries.
+
+## 2027-01-02T16:35Z
+- Captures read: 1601Z. Last read: 1601Z. Answers: none.
+- Not read: none.
+- X's check: 1601Z 59 confirmed, 0 missing, 0 mismatched, 1 withheld. Earlier mismatches, missing and withheld posts stand (pre-existing).
+- Pulse: 43 items in the file (3 new: Araghchi on self-defense (world), Hormuz Letter on Gulf refineries (world), AshCrypto on Trump "not leaving Iran" (markets); 2 dropped: tarak9999 and X, near 36 hours). Several more written on 1 January reach 36 hours in the next pass. Quiet: justice, medicine, tech.
+- Added: none. Updated: 2027-01-01-us-israel-strike-iran-operation-true-alliance (Araghchi statement; refinery and Hormuz claims, marked as resting on posts only).
+- Left out: a separate Iran story on refineries and Hormuz (no outside source found; the Times of Israel live blog for 2 January does not report them as far as I read; web search returned only March 2026 coverage, not this event); Grok 5 posts (unchecked claims); MOAB explainer (not news); Utah "sharia" post (unconfirmed, inflammatory).
+- Requests: none filed; 13 open requests stay stale. Watch list adds four ids; plan rebuilt for 2027-01-02T17Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: confirm or drop the Gulf refinery and Hormuz claims from Aramco, UAE or shipping sources; AlphaWireHQ AI CEOs testimony claim (Anthropic and xAI involved); Grok 5 rollout (xAI).

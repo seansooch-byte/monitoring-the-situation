@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T15:45:00Z",
-  "capture": "2027-01-02T1507Z",
+  "updated_at": "2027-01-02T16:30:00Z",
+  "capture": "2027-01-02T1601Z",
   "items": [
     {
       "id": "2139127433043341772",
@@ -13,12 +13,6 @@
       "id": "2138899035448611061",
       "desk": "life",
       "line": "Elon Musk posts a New Year greeting on 1 January: \"Happy 2027. This year will be a banger!\"",
-      "also": []
-    },
-    {
-      "id": "2138872078921306435",
-      "desk": "entertainment",
-      "line": "The account tarak9999 posts a poster with the titles \"Dragon\" and \"Luger\" and says Luger is coming on June 11, 2027. The poster reads \"worldwide release 11 June 2027\". Not checked here.",
       "also": []
     },
     {
@@ -38,14 +32,6 @@
       "desk": "ideas",
       "line": "The Pope's official account, Pontifex, posts a New Year message for World Day of Peace. It asks people to treat the challenges of our time as a chance to take personal responsibility, and to make \"choices for life\" and \"of love and forgiveness\", not of hatred and revenge.",
       "also": []
-    },
-    {
-      "id": "2138863309717745669",
-      "desk": "internet",
-      "line": "The X account posts \"i'll be here all year\" just after midnight Eastern on 1 January, with no other context. The quote post attached says people will \"still call you twitter\".",
-      "also": [
-        "2138864250902982855"
-      ]
     },
     {
       "id": "2139007185694707881",
@@ -257,6 +243,24 @@
       "id": "2139257834248258009",
       "desk": "entertainment",
       "line": "odaunpaidintern posts a 92-second clip comparing anime Luffy with the live-action Luffy, and says Netflix \"really nerfed Luffy here\". The post names no show.",
+      "also": []
+    },
+    {
+      "id": "2139372595115970799",
+      "desk": "world",
+      "line": "Iran's foreign minister Abbas Araghchi says Iran has come under \"unprovoked and unjustified\" Israeli and US aggression and is entitled to self-defense under Article 51 of the UN Charter, \"using every means at our disposal\". Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139366255219843512",
+      "desk": "world",
+      "line": "The Hormuz Letter, an aggregator, says Iran announced it struck and destroyed large parts of the Ruwais refinery in the UAE and the Ras Tanura refinery and Al Jubail petrochemical plant in Saudi Arabia. The post names no source for the announcement. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139377532642509204",
+      "desk": "markets",
+      "line": "Ash Crypto says President Trump said \"We're not leaving Iran\", in a six-second clip of Trump at a microphone, and adds that this is not good for markets. The post gives no date or place for the clip. Not checked here.",
       "also": []
     }
   ]

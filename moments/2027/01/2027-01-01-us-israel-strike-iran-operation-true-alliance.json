@@ -10,7 +10,7 @@
   ],
   "standing": "developing",
   "started_at": "2027-01-01T22:44:13Z",
-  "updated_at": "2027-01-02T11:40:00Z",
+  "updated_at": "2027-01-02T16:25:00Z",
   "what": [
     "On the evening of Friday 1 January, Eastern time, Axios reported that the US and Israel had launched major strikes against Iran. Hours earlier, posts had reported explosions in southern Iran on New Year's Eve, which officials said were not US strikes (see the earlier story on this page).",
     "At 6:23 p.m. Eastern, President Trump posted a statement saying the US struck Iran \"in a missile, aerial, and drone attack\". He said he had declassified intelligence showing an \"absolute duty to act\". He listed claims about Iran: plots to assassinate US officials, work on chemical weapons, attacks on shipping, a renewed nuclear drive, and 75,000 protesters killed. He warned that any Iranian attack on regional energy would bring the destruction of Iran's energy and infrastructure. These claims are his own. I could not find outside confirmation of them.",
@@ -22,10 +22,11 @@
     "On the Supreme Leader, the live blog says Israeli sources reported that Mojtaba Khamenei was killed in a strike on his bunker in Mashhad, with IRGC chief Ahmad Vahidi. It also says Iran denied this and that Israel has not officially confirmed it. This is a report by unnamed sources, denied by Iran. It is not established.",
     "The live blog reports one seriously injured person in East Jerusalem from missile fragments, a death in Karbala, Iraq, and one death in Dubai. It reports Iranian strikes on radar and satellite sites in Oman and a claimed strike on US Navy facilities in Bahrain. The UAE has issued more missile warnings. I could not confirm these outside the live blog.",
     "A post by Clash Report relays an IDF statement, undated, that it set no time limit on its campaign and that it is planned in stages.",
-    "House Democratic leader Hakeem Jeffries said House Democrats would advance binding legislation early in the week of 4 January to end the war."
+    "House Democratic leader Hakeem Jeffries said House Democrats would advance binding legislation early in the week of 4 January to end the war.",
+    "Later on Saturday 2 January, Iran's foreign minister Abbas Araghchi posted that Iran had come under \"unprovoked and unjustified\" Israeli and US aggression and is entitled to self-defense under Article 51 of the UN Charter. The Hormuz Letter, an aggregator account, posted at 14:20 UTC that Iran announced it had struck and destroyed large parts of the Ruwais refinery in the UAE and the Ras Tanura refinery and Al Jubail petrochemical plant in Saudi Arabia. Watcher Guru posted at 14:30 UTC that shipping through the Strait of Hormuz had almost completely halted. I could not confirm either claim outside X. The Times of Israel live blog for 2 January, as far as I read it, does not report them. The refinery and shipping claims rest only on posts."
   ],
   "why": "Talk of strikes had run for days. When both governments confirmed them, claims about a leader killed and about energy targets moved faster than any confirmation.",
-  "next": "Confirmed casualty figures, independent word on the Supreme Leader, any Iranian attack on regional energy, and the House legislation promised for early in the week of 4 January.",
+  "next": "Confirmed casualty figures, independent word on the Supreme Leader, whether the claimed Iranian strikes on Gulf refineries and the halt in Hormuz shipping are confirmed by the operators or governments, and the House legislation promised for early in the week of 4 January.",
   "posts": [
     {
       "id": "2139130603874496830",
@@ -58,6 +59,18 @@
     {
       "id": "2139293758353178781",
       "role": "voice"
+    },
+    {
+      "id": "2139372595115970799",
+      "role": "official"
+    },
+    {
+      "id": "2139366255219843512",
+      "role": "voice"
+    },
+    {
+      "id": "2139368655557472693",
+      "role": "voice"
     }
   ],
   "sources": [
@@ -74,6 +87,10 @@
     {
       "at": "2027-01-02T11:40:00Z",
       "text": "Added Saturday 2 January developments: the White House intelligence pages, the MOAB report, differing counts of Israeli aircraft, and the Iranian denial of the Supreme Leader reports."
+    },
+    {
+      "at": "2027-01-02T16:25:00Z",
+      "text": "Added the Iranian foreign minister's statement and unconfirmed posts claiming Iranian strikes on Gulf refineries and a halt in Hormuz shipping."
     }
   ]
 }
