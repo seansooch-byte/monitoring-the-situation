@@ -14887,3 +14887,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds the new id; plan rebuilt for 2027-01-02T08Z.
 - Shipped: yes, commit e9c2c266, live audit clean (698 files match).
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Fordow attack claim (Iranian state media via Al Jazeera; nothing confirmed outside X here); Dubai debris death and Erbil fire reports (Mario Nawfal, unconfirmed here); Iran as in earlier entries.
+
+## 2027-01-02T08:10Z
+- Captures read: 0800Z. Last read: 0800Z. Answers: none.
+- Not read: none.
+- X's check: 0800Z 54 confirmed, 0 missing, 1 mismatched (id not on the pulse or in a story), 0 withheld. Earlier mismatches and withheld posts stand.
+- Pulse: 44 items (0 new; 1 dropped at the 36 hour edge: Elon Musk on Optimus (tech)). The build holds back second posts from elonmusk and unusual_whales.
+- Added: none. Updated: none.
+- Left out: mattshumer_ and other Grok 5 posts (ai has four items and xAI is in them; for the story pass); RT_com Rezaei threat (state outlet, small next to the world items); DonaldTDaily Tel Aviv missile video (aggregator, origin not found); Aymoune92 French clip (non-English, point not sure); old_content and private_individual posts.
+- Requests: none filed; 13 open requests stay stale. Watch list drops the Optimus id; plan rebuilt for 2027-01-02T09Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Grok 5 rollout claims (xAI staff and users; nothing confirmed outside X here); Iran as in earlier entries.
