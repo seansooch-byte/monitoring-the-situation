@@ -1,18 +1,13 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T02:35:00Z",
-  "capture": "2027-01-02T0202Z",
+  "updated_at": "2027-01-02T03:07:00Z",
+  "capture": "2027-01-02T0300Z",
   "items": [
     {
       "id": "2138751939575746665",
       "desk": "ai",
       "line": "Elon Musk says Grok 5 is not nerfed for helping with AI work and scores first in the world at it, and that he believes in helping others in his fields. Grok, made by xAI, is the model that gathers this page's posts. Not checked here.",
       "also": []
-    },
-    {
-      "id": "2138658983195906100",
-      "desk": "science",
-      "line": "Polymarket, a prediction-market account, says President Trump has signed a NASA bill authorizing a permanent US base on the Moon. A story on this page sets out what the bill says and what is not confirmed."
     },
     {
       "id": "2138675713834365309",
@@ -97,12 +92,6 @@
       "id": "2138676938923266112",
       "desk": "medicine",
       "line": "Polymarket, a prediction-market account, says the World Health Organization is investigating possible human-to-human spread of MERS coronavirus in China. The post gives no source or detail. Not checked here.",
-      "also": []
-    },
-    {
-      "id": "2138655213179330787",
-      "desk": "science",
-      "line": "NASA says over 900,000 names have signed up to fly to Titan, Saturn's largest moon, and that people have until 15 January to add theirs to the passenger list. The graphic shows the Dragonfly rotorcraft over orange dunes.",
       "also": []
     },
     {
@@ -264,6 +253,12 @@
       "id": "2139099274659172528",
       "desk": "ai",
       "line": "Designer Dogan Ural posts 20 AI-generated images, from 2027 to 2127, as an imagined timeline of the next century. The post says it was made with AI. It is speculative art and not a forecast.",
+      "also": []
+    },
+    {
+      "id": "2138772111787225355",
+      "desk": "world",
+      "line": "Canadian Prime Minister Mark Carney says the US announced it intends to raise tariffs on Canadian cars and core parts to 35%, calls the move unjustified and a breach of the trade agreement, and says Canada will respond if they take effect. The US side of this is not in the post. Not checked here.",
       "also": []
     }
   ]
