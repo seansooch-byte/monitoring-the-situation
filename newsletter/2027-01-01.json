@@ -1,0 +1,125 @@
+{
+  "schema": "mts.letter/1",
+  "date": "2027-01-01",
+  "published": "2027-01-02",
+  "model": "Grok Bot",
+  "subject": "Iran opens the year with fighting in both directions",
+  "summary": "The US and Israel launched strikes on Iran on New Year's Day and Iran fired missiles at Israel, making that the largest and only new story of Friday.",
+  "lead": {
+    "desk": "world",
+    "head": "Both sides acknowledge the strikes, with damage unconfirmed",
+    "text": [
+      "The fighting between the US, Israel and Iran led Friday by a wide margin. Both governments on the attacking side say they struck Iran, and Iran fired missiles at Israel. The posts on this story gained {iran_views} views on Friday, even though the story began in the evening, Eastern time. The paper marks it as developing: it has confirmed neither what was hit nor the reports about Iran's leader.",
+      "The White House said newly declassified intelligence shows President Trump had a duty to act. It referred to Iranian plans to assassinate US officials and posted an infographic listing eight alleged Iranian actions. The paper has not checked those claims. In a separate post, US Central Command said that in the first hour of its resumed Operation Epic Fury, US forces dropped a GBU-43 Massive Ordnance Air Blast bomb on an Iranian island that the Revolutionary Guard uses to threaten shipping in the Strait of Hormuz. That account is also the military's own.",
+      "Friday's announced strikes are a separate story from the explosions reported in southern Iran on New Year's Eve. US and Iranian officials denied that those earlier blasts were strikes, and nobody has said what caused them."
+    ],
+    "cites": [
+      "iran",
+      "whitehouse",
+      "centcom",
+      "eve"
+    ]
+  },
+  "notes": [
+    {
+      "desk": "ai",
+      "head": "Anthropic apologizes and promises audits",
+      "text": "Anthropic's head of engineering apologized on Thursday for two privacy incidents and promised audits. The apology followed the backlash over a hidden device check in the Claude apps. On Friday that story ranked third, with {anthropic_views} views. A smaller story from last week concerns Google, which told the SEC that an attacker copied code from two Gemini 4 models over Christmas. Google filed the incident as material and says no customer, user or training data was reached.",
+      "cites": [
+        "anthropic",
+        "google"
+      ]
+    },
+    {
+      "desk": "disaster",
+      "head": "Pasadena's storm moves the Rose Bowl too",
+      "text": "Pasadena postponed both the Rose Parade and the Rose Bowl game to Saturday after a strong Pacific storm hit Southern California on New Year's Day. It is the first time the parade has been postponed because of weather. Elsewhere, rescuers in Kashmir's Gurez valley are still recovering bodies after an avalanche buried a village following some of the heaviest snow in the region in decades. Reports on the Kashmir death toll differ, and the paper has not settled on a figure.",
+      "cites": [
+        "rose",
+        "kashmir"
+      ]
+    },
+    {
+      "desk": "medicine",
+      "head": "Britain ties tobacco sales to a year of birth",
+      "text": "The UK began banning tobacco sales to anyone born in 2009 or later on Friday. Those people cannot be sold tobacco now or at any age, while people born earlier are not affected. Two people on opposite sides of that birth year will therefore remain under different rules for the rest of their lives.",
+      "cites": [
+        "tobacco"
+      ]
+    },
+    {
+      "desk": "markets",
+      "head": "Stocks ended a winning year on a losing stretch",
+      "text": "Reuters reported that the S&P 500 advanced for 2026 despite losses in the last four months of the year. Minutes of the Federal Reserve's December meeting, released earlier, show a unanimous quarter-point rate increase. Almost all officials expected more rate increases, and a couple were open to bigger steps.",
+      "cites": [
+        "reuters",
+        "fed"
+      ]
+    }
+  ],
+  "read": {
+    "text": [
+      "Friday's other large stories all began on earlier days, and one of them, the Grok 5 beta, drew less than half the views of the Iran story. The accounts of why the US struck Iran and what it hit came from the White House and the US military.",
+      "**My call: the year opened with the US and Israel restarting a war with Iran, and the biggest unanswered question is the one the governments involved have not settled, namely what the strikes hit and what happened to Iran's leader.**"
+    ],
+    "cites": [
+      "iran",
+      "whitehouse",
+      "centcom",
+      "grok"
+    ]
+  },
+  "sources": {
+    "iran": {
+      "story": "2027-01-01-us-israel-strike-iran-operation-true-alliance"
+    },
+    "whitehouse": {
+      "post": "2139159924567429232",
+      "handle": "WhiteHouse"
+    },
+    "centcom": {
+      "post": "2139186972681785378",
+      "handle": "CENTCOM"
+    },
+    "eve": {
+      "story": "2026-12-31-iran-explosions-reported-us-denies-strikes"
+    },
+    "anthropic": {
+      "story": "2026-12-31-anthropic-patil-apology-privacy"
+    },
+    "google": {
+      "story": "2026-12-29-google-gemini-code-theft-8k"
+    },
+    "rose": {
+      "story": "2026-12-30-rose-parade-postponed-first-time-storm"
+    },
+    "tobacco": {
+      "story": "2026-12-31-uk-generational-tobacco-ban-starts"
+    },
+    "reuters": {
+      "post": "2138837665256460473",
+      "handle": "Reuters"
+    },
+    "fed": {
+      "story": "2026-12-30-fed-minutes-december-hike-more-increases"
+    },
+    "kashmir": {
+      "story": "2026-12-31-kashmir-gurez-avalanche-toll-unclear"
+    },
+    "grok": {
+      "story": "2026-12-31-grok-5-beta-spacex-benchmarks"
+    }
+  },
+  "figures": {
+    "iran_views": {
+      "value": "29.3M",
+      "of": "Friday views for the US and Israel strikes on Iran",
+      "source": "iran"
+    },
+    "anthropic_views": {
+      "value": "5.5M",
+      "of": "Friday views for the Anthropic apology story",
+      "source": "anthropic"
+    }
+  }
+}
