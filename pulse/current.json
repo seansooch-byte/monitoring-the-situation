@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T14:40:00Z",
-  "capture": "2027-01-02T1405Z",
+  "updated_at": "2027-01-02T15:45:00Z",
+  "capture": "2027-01-02T1507Z",
   "items": [
     {
       "id": "2139127433043341772",
@@ -206,12 +206,6 @@
       "also": []
     },
     {
-      "id": "2138845087975272454",
-      "desk": "music",
-      "line": "A Portuguese-language post says Carly Rae Jepsen performed \"Run Away With Me\" in Times Square. The 39-second clip shows a red-haired singer on stage with a drummer behind her. The post gives no date for the clip; it was written early on 1 January.",
-      "also": []
-    },
-    {
       "id": "2139317378441703846",
       "desk": "sports",
       "line": "Ipswich Town announces that Rafael Benítez is its new manager on a deal to summer 2029. The club says he will attend its Premier League match at Arsenal and take charge of his first game at home to Coventry City on Wednesday.",
@@ -245,6 +239,24 @@
       "id": "2138877892293763406",
       "desk": "sports",
       "line": "Football transfer reporter Fabrizio Romano posts a 38-second video of what he says is JJ Gabriel's message to Real Madrid fans. The subtitle reads \"Hello Madridistas\". The post gives no other detail. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139346302530138306",
+      "desk": "world",
+      "line": "Faytuks, an account that posts conflict news, shares a 12-second clip it says shows an Iranian drone hitting the US embassy in Baghdad, and says US diplomatic sites in several countries have come under attack. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139177294594023689",
+      "desk": "gaming",
+      "line": "borzy247 posts a 44-second clip of a Pokémon-style underwater game, captioned \"pokemon if gamefreak locked in\", and says it is fully playable in the browser. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139257834248258009",
+      "desk": "entertainment",
+      "line": "odaunpaidintern posts a 92-second clip comparing anime Luffy with the live-action Luffy, and says Netflix \"really nerfed Luffy here\". The post names no show.",
       "also": []
     }
   ]

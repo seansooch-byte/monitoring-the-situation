@@ -14953,3 +14953,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds six ids; plan rebuilt for 2027-01-02T15Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: AlphaWireHQ claim that five AI CEOs (including Musk and Amodei) testify on 9 February (Anthropic and xAI involved; unchecked); Benítez at Ipswich; Grok 5 rollout (xAI); Iran as in earlier entries.
+
+## 2027-01-02T15:47Z
+- Captures read: 1507Z. Last read: 1507Z. Answers: none.
+- Not read: none.
+- X's check: 1507Z 89 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches, missing and withheld posts stand (pre-existing).
+- Pulse: 42 items in the file, 38 shown (3 new: Faytuks on the Baghdad embassy clip (world), borzy247 browser Pokémon-style game (gaming), odaunpaidintern Luffy comparison (entertainment); 1 dropped: carlyraeportal, at 36 hours). Several items written on 1 January (tarak9999, anshuc, big_business_, Pontifex, X, 0xduy2211, Romano) reach 36 hours in the next pass. Quiet: justice, medicine, tech.
+- Added: none. Updated: none.
+- Left out: Iran_Army_Stan Khamenei-alive clip (claim unconfirmed, media not described); sentdefender Emirates A380 clip (unconfirmed, media not described); AmericaSpoof "one hour" countdown (unconfirmed); Romano Lewis-Skelly post (account already on the pulse); Schefter posts (sports already full).
+- Requests: none filed; 13 open requests stay stale. Watch list adds three ids; plan rebuilt for 2027-01-02T16Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Baghdad embassy attack claim and attacks on US diplomatic sites (Faytuks, BNONews; unchecked); Iran as in earlier entries.
