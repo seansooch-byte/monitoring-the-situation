@@ -15008,3 +15008,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds five ids; plan rebuilt for 2027-01-02T20Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Mojtaba Khamenei's reported death versus army-media footage (i24News claim unchecked); Starry Night at MoMA; UK tobacco sales legislation and what took effect on 1 January 2027; Emirates EK302 footage.
+
+## 2027-01-02T20:45Z
+- Captures read: 2000Z. Last read: 2000Z. Answers: none.
+- Not read: none.
+- X's check: 2000Z 66 confirmed, 0 missing, 0 mismatched, 0 withheld. Earlier mismatches, missing and withheld posts stand (pre-existing).
+- Pulse: 47 items in the file, 45 shown (3 new: NFL on the Chiefs releasing Harrison Butker (sports), Spectator Index on Ghalibaf's oil claim (markets), Sawyer Merritt on Tesla's Optimus Gen 3 video (tech); 0 dropped, none yet past 36 hours). Held back by the one-account rule: nycmayor, unusual_whales. Quiet: life, ideas, justice, medicine.
+- Added: none. Updated: none.
+- Left out: Musk's Grok 5 RSI, Foundation game and other posts (account already on the pulse); second posts from araghchi, WhiteHouse, Jeffries, CENTCOM, PopBase, Kalshi, unusual_whales (account already on the pulse); MarioNawfal MOAB strike footage claim (unchecked, defense full); FoxNews Rubio quote and other Iran posts (world full); cryptorover and Cointelegraph Satoshi post (no desk; crypto retired); AndrewCurran_ and kimmonismus Grok 5 posts (ai full).
+- Requests: none filed; 13 open requests stay stale. Watch list adds three ids; plan rebuilt for 2027-01-02T21Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Ghalibaf's $130 to $160 oil statement (source not found); Chiefs and Butker (check the team's release); Tesla Optimus Gen 3 video claim; Mojtaba Khamenei reports (Trump and Israel's PM office per Cointelegraph); Grok 5 ranking claims (xAI; Anthropic also named).

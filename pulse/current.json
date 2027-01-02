@@ -1,7 +1,7 @@
 {
   "schema": "mts.pulse/1",
-  "updated_at": "2027-01-02T19:40:00Z",
-  "capture": "2027-01-02T1900Z",
+  "updated_at": "2027-01-02T20:40:00Z",
+  "capture": "2027-01-02T2000Z",
   "items": [
     {
       "id": "2139007185694707881",
@@ -269,6 +269,24 @@
       "id": "2139028980191658479",
       "desk": "medicine",
       "line": "Dexerto says the UK has banned the sale of cigarettes to anyone born after 2008 for life, and that the government aims to create the country's first smoke-free generation. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139433931464376519",
+      "desk": "sports",
+      "line": "The NFL account says the Kansas City Chiefs are releasing kicker Harrison Butker, crediting a report by Adam Schefter. The post carries a graphic and gives no reason. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139438219423101303",
+      "desk": "markets",
+      "line": "The Spectator Index, an aggregator, says Iran's parliament speaker Mohammad Bagher Ghalibaf said oil at $130 will be the \"new baseline\" and that Iran will aim for \"$160+\". The post names no source for the quote. Not checked here.",
+      "also": []
+    },
+    {
+      "id": "2139440249600200994",
+      "desk": "tech",
+      "line": "Sawyer Merritt, who posts about Tesla, says Tesla released a 178-second video to show its Optimus Gen 3 robot is not a person in a suit, by shining a light through it and removing fabric and a leg cover. That is Tesla's claim as relayed in the post. Not checked here.",
       "also": []
     }
   ]
