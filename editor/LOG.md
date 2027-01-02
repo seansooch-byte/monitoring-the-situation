@@ -14986,3 +14986,14 @@ One entry per pass, newest last. Each pass starts by reading the last entry. For
 - Requests: none filed; 13 open requests stay stale. Watch list adds three ids; plan rebuilt for 2027-01-02T18Z.
 - Shipped: see report.
 - For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: Trump's 2 January press conference on Iran; Gulf refinery and Hormuz claims still unchecked; Grok 5 rollout and ranking claim (xAI); AlphaWireHQ AI CEOs testimony claim (Anthropic and xAI).
+
+## 2027-01-02T18:30Z
+- Captures read: 1806Z. Last read: 1806Z. Answers: none.
+- Not read: none.
+- X's check: 1806Z 159 confirmed, 0 missing, 0 mismatched, 3 withheld. Earlier mismatches, missing and withheld posts stand (pre-existing).
+- Pulse: 40 items in the file, 38 shown (1 new: Dario Amodei on the chip export laws (ai, says Anthropic makes Claude); 2 dropped: Musk New Year greeting and Pontifex New Year message, both near 36 hours). Quiet: life, ideas, justice, medicine, tech.
+- Added: none. Updated: none.
+- Left out: Engineers_View1 video (no description of what it shows); Musk Grok 5 New York sim (account already on the pulse); sentdefender Emirates A380 footage (defense already full; the claim is unchecked); Mace OnlyFans post (politics full); kangminlee, TRobinsonNewEra, bugwitchery (flagged private_individual).
+- Requests: none filed; 13 open requests stay stale. Watch list adds one id; plan rebuilt for 2027-01-02T19Z.
+- Shipped: see report.
+- For the main editor: nothing. The starting message had no instructions beyond the contract. For the next story pass: the AI OVERWATCH, Chip Security and MATCH Acts Amodei says are law (check Congress.gov; Anthropic involved); Emirates EK302 footage during the Iran strikes; Trump's Iran press conference.
